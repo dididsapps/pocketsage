@@ -12884,7 +12884,11 @@ const CLASS_MODS=['savoirs','logique'];   // modules rangés par classe
 // (niveau Adulte activé seulement quand ses questions ont été vérifiées : window.SUP_ACTIF)
 function _profClasse(){const n=ageNum((P()&&P().age)||'8');return n<=5?'GS':(n>=19&&window.SUP_ACTIF)?'Sup':n>=15?'Lycée':CLASSES[n-5];}
 function _selClasse(){const i=CLASSES.indexOf(_profClasse());const j=Math.max(0,Math.min(CLASSES.length-1,i+(APP.classOff||0)));return CLASSES[j];}
-function _classeFits(item,cl){if(cl==='Sup'&&_estSup(item))return true;if(item.classe)return item.classe===cl;if(item.age){const r=String(_classeToAgeRange(cl)||'').split('-').map(Number);return !r[0]||_ageMatch(item.age,Math.round((r[0]+(r[1]||r[0]))/2),false);}return true;}
+// Progression de l'année : une question avec « periode » (1 = sept-oct … 5 = mai-juin) n'apparaît dans SA classe
+// qu'à partir de cette période (juillet-août : tout). Les questions des classes précédentes restent toutes disponibles.
+function _periodeActuelle(){const m=new Date().getMonth()+1;return m>=9&&m<=10?1:m>=11?2:m<=2?3:m<=4?4:5;}
+function _periodeOk(item,cl){return !item.periode||(typeof _globalShowAll!=='undefined'&&_globalShowAll)||item.classe!==cl||item.periode<=_periodeActuelle();}
+function _classeFits(item,cl){if(cl==='Sup'&&_estSup(item))return true;if(item.classe)return item.classe===cl&&_periodeOk(item,cl);if(item.age){const r=String(_classeToAgeRange(cl)||'').split('-').map(Number);return !r[0]||_ageMatch(item.age,Math.round((r[0]+(r[1]||r[0]))/2),false);}return true;}
 function _classBarHTML(){
   const i=CLASSES.indexOf(_profClasse()),off=APP.classOff||0;
   const opts=[[-1,'↩️ Réviser'],[0,'🎯 Ma classe'],[1,'🚀 En avance']].filter(([o])=>CLASSES[i+o]&&(CLASSES[i+o]!=='Sup'||window.SUP_ACTIF));
@@ -12949,7 +12953,7 @@ function filterByAge(items, profileAge, mini){
   // Items avec classe : filtrer strictement
   // Items avec age range (ex: "4-6") : vérifier si l'âge du profil est dans la plage
   return items.filter(item => {
-    if(item.classe) return allowed.includes(item.classe);
+    if(item.classe) return allowed.includes(item.classe)&&_periodeOk(item,CLASSES[ci]);
     if(item.age) {
       const parts = String(item.age).split('-').map(Number);
       if(parts.length === 2) return n >= parts[0] && n <= parts[1];
