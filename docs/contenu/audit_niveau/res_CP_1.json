@@ -1,0 +1,1392 @@
+[
+ {
+  "id": "LG-CP-001",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-002",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CP-003",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CP-004",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-005",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-006",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE1",
+  "choix": [
+   "impairs",
+   "pairs",
+   "des dizaines"
+  ],
+  "rep": "impairs",
+  "hint": "On ne peut pas partager ces nombres en deux parts égales.",
+  "note": "« Pair / impair » et « nombres premiers » ne sont pas au CP : CE1 (pair/impair), choix « premiers » remplacé."
+ },
+ {
+  "id": "LG-CP-007",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-008",
+  "action": "corriger",
+  "periode": 4,
+  "hint": "4 + 4 + 4 = ?",
+  "note": "Problème multiplicatif résolu par addition répétée au CP ; l'indice « × » n'est pas encore connu."
+ },
+ {
+  "id": "LG-CP-009",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CE1",
+  "enonce": "A est plus grand que B. B est plus grand que C. Alors A est plus ___ que C.",
+  "choix": [
+   "grand",
+   "petit",
+   "pareil"
+  ],
+  "rep": "grand",
+  "hint": "Range-les : A, puis B, puis C, du plus grand au plus petit.",
+  "note": "Lettres abstraites et symbole > : trop abstrait pour le CP (même notion que LG-CP-003). Reformulé, CE1."
+ },
+ {
+  "id": "LG-CP-010",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-011",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE1",
+  "note": "Compter de 3 en 3 : CE1 (au CP on compte de 2, 5, 10)."
+ },
+ {
+  "id": "LG-CP-012",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CE2",
+  "choix": [
+   "Non, pas forcément",
+   "Oui, forcément",
+   "Non, jamais"
+  ],
+  "rep": "Non, pas forcément",
+  "hint": "Un rectangle a aussi 4 côtés !",
+  "note": "Raisonnement « forcément / pas forcément » trop fin pour le CP ; « On ne peut pas savoir » était aussi juste. CE2."
+ },
+ {
+  "id": "LG-CP-013",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM1",
+  "note": "Syllogisme abstrait sur des lettres (inclusion d'ensembles) : CM1."
+ },
+ {
+  "id": "LG-CP-014",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-015",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-016",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Dans un jeu, si tu gagnes tu avances de 3 cases, si tu perds tu recules de 1 case. Après 2 victoires et 1 défaite, de combien de cases as-tu avancé ?",
+  "choix": [
+   "5",
+   "4",
+   "6"
+  ],
+  "rep": "5",
+  "hint": "3 + 3 = 6, puis tu recules de 1 : 6 - 1 = ?",
+  "note": "Notation « +5 cases » (nombres relatifs) inadaptée ; reformulé en addition/soustraction simple."
+ },
+ {
+  "id": "LG-CP-017",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CP-018",
+  "action": "corriger",
+  "periode": 3,
+  "hint": "Chaque groupe a 2 ● : 2 + 2 + 2 + 2 = ?",
+  "note": "Indice avec « × » : remplacé par une addition répétée."
+ },
+ {
+  "id": "LG-CP-019",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Peut-on être mouillé sans qu'il ait plu ?",
+  "choix": [
+   "Oui, on peut se mouiller autrement",
+   "Non, si on est mouillé c'est qu'il a plu",
+   "On ne peut pas savoir"
+  ],
+  "rep": "Oui, on peut se mouiller autrement",
+  "hint": "Douche, piscine, arrosage... on peut être mouillé sans pluie !",
+  "note": "Énoncé confus (« Vrai ou faux » + question oui/non). Reformulé simplement."
+ },
+ {
+  "id": "LG-CP-020",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE1",
+  "note": "Suite décroissante de 3 en 3 : CE1."
+ },
+ {
+  "id": "LG-CP-021",
+  "action": "supprimer",
+  "note": "Même notion et même réponse que LG-CP-012 (réciproque « pas forcément »)."
+ },
+ {
+  "id": "LG-CP-022",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Le crayon sert à dessiner. Le couteau sert à...",
+  "choix": [
+   "découper",
+   "dormir",
+   "chanter"
+  ],
+  "rep": "découper",
+  "hint": "Que fait-on avec un couteau à table ?",
+  "note": "Ambigu : « stylo est à écrire » et « livre est à lire » respectaient aussi la relation. Reformulé."
+ },
+ {
+  "id": "LG-CP-023",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Trois enfants font la queue. Lisa est derrière Tom et devant Marie. Qui est au milieu ?",
+  "choix": [
+   "Lisa",
+   "Tom",
+   "Marie"
+  ],
+  "rep": "Lisa",
+  "hint": "Tom, puis Lisa, puis Marie.",
+  "note": "Incohérent : « 4 enfants » mais 3 nommés. Corrigé à 3 enfants."
+ },
+ {
+  "id": "LG-CP-024",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM1",
+  "note": "Notion abstraite de contre-exemple / règle universelle : CM1."
+ },
+ {
+  "id": "LG-CP-025",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CE1",
+  "note": "Lecture de deux propositions et quantificateur « tous » : CE1."
+ },
+ {
+  "id": "LG-CP-026",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "5 + ? = 9. Quel nombre manque ?",
+  "hint": "Compte depuis 5 jusqu'à 9 : 6, 7, 8, 9.",
+  "note": "Mot « équation » hors programme CP ; reformulé. Indice par surcomptage."
+ },
+ {
+  "id": "LG-CP-027",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE1",
+  "choix": [
+   "On multiplie par 2",
+   "On ajoute 2",
+   "On ajoute 3"
+  ],
+  "rep": "On multiplie par 2",
+  "note": "« Multiplier par 2 » : CE1 (table de 2) ; choix « on ajoute le nombre précédent » ambigu, remplacé."
+ },
+ {
+  "id": "LG-CP-028",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-029",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "enonce": "Règle : « Si A est vrai, alors B est vrai. » On sait que B est faux. Alors A est...",
+  "note": "Contraposée (implication logique) : collège, 4ème. Énoncé explicité."
+ },
+ {
+  "id": "LG-CP-030",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CP-031",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-002 (suite 2, 4, 6, 8 -> 10)."
+ },
+ {
+  "id": "LG-CP-032",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-033",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-034",
+  "action": "corriger",
+  "periode": 3,
+  "hint": "On ajoute 2 à chaque fois !",
+  "note": "Le mot « impairs » est vu en CE1 : indice remplacé."
+ },
+ {
+  "id": "LG-CP-035",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-036",
+  "action": "supprimer",
+  "note": "Analogie incohérente (pluie/nuage vs soleil/ciel bleu) : aucune relation commune."
+ },
+ {
+  "id": "LG-CP-037",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CP-038",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-039",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-040",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CP-041",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-042",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-043",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-011 (3, 6, 9, 12 -> 15)."
+ },
+ {
+  "id": "LG-CP-044",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CP-045",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-046",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CP-047",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-048",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-049",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-037 (10, 20, 30, 40 -> 50)."
+ },
+ {
+  "id": "LG-CP-050",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-051",
+  "action": "supprimer",
+  "note": "Analogie mal construite (réponse « lumière aussi »), sans intérêt logique."
+ },
+ {
+  "id": "LG-CP-052",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "LG-CP-053",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-054",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-055",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE1",
+  "note": "Doublement jusqu'à 32 : CE1 (table de 2)."
+ },
+ {
+  "id": "LG-CP-056",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-057",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-058",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE1",
+  "note": "Suite de 3 en 3 : CE1."
+ },
+ {
+  "id": "LG-CP-059",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-060",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-061",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CP-062",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-063",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-064",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-034 (1, 3, 5, 7 -> 9)."
+ },
+ {
+  "id": "LG-CP-065",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-066",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-067",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "LG-CP-068",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-035 (fruits + carotte -> carotte)."
+ },
+ {
+  "id": "LG-CP-069",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-070",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM1",
+  "hint": "Additionne les deux nombres précédents : 2 + 3 = 5, puis 3 + 5 = ?",
+  "note": "Suite de Fibonacci (somme des deux précédents) : CM1 ; indice sans nom savant."
+ },
+ {
+  "id": "LG-CP-071",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-002 (suite 2, 4, 6, 8 -> 10), catégorie 📚 erronée."
+ },
+ {
+  "id": "LG-CP-072",
+  "action": "supprimer",
+  "note": "Doublon exact de LG-CP-035 (intrus carotte)."
+ },
+ {
+  "id": "LG-CP-073",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CP-074",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-075",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-019 (2, 4, 6 -> 8)."
+ },
+ {
+  "id": "LG-CP-076",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-077",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CP-078",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CP-079",
+  "action": "corriger",
+  "periode": 2,
+  "choix": [
+   "jardin",
+   "garage",
+   "grenier",
+   "salon"
+  ],
+  "rep": "garage",
+  "note": "Choix « greffe » sans rapport (mot inconnu des élèves) remplacé."
+ },
+ {
+  "id": "LG-CP-080",
+  "action": "supprimer",
+  "note": "Doublon exact de LG-CP-065 (intrus pinceau)."
+ },
+ {
+  "id": "LG-CP-081",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-082",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-032 (animaux + table -> table)."
+ },
+ {
+  "id": "LG-CP-083",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CP-084",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-085",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-086",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-038 (fournitures + chaussure -> chaussure)."
+ },
+ {
+  "id": "LG-CP-087",
+  "action": "corriger",
+  "periode": 1,
+  "choix": [
+   "œufs",
+   "lait",
+   "miel",
+   "laine"
+  ],
+  "rep": "œufs",
+  "note": "« miels » fautif ; « plumes » aussi défendable (la poule a des plumes). Choix corrigés."
+ },
+ {
+  "id": "LG-CP-088",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-044 (mois + lundi -> lundi)."
+ },
+ {
+  "id": "LG-CP-089",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-034 (1, 3, 5, 7 -> 9)."
+ },
+ {
+  "id": "LG-CP-090",
+  "action": "corriger",
+  "periode": 1,
+  "hint": "Un oiseau se cache parmi ces animaux à poils !",
+  "note": "« Mammifères » : vocabulaire de cycle 3 ; indice simplifié."
+ },
+ {
+  "id": "LG-CP-091",
+  "action": "corriger",
+  "periode": 1,
+  "choix": [
+   "lune",
+   "nuage",
+   "pluie",
+   "vent"
+  ],
+  "rep": "lune",
+  "note": "« étoile » était aussi une bonne réponse (la nuit). Choix corrigés."
+ },
+ {
+  "id": "LG-CP-092",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-093",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CP-094",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-095",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-096",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-097",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-085 (motif alterné ABAB -> A)."
+ },
+ {
+  "id": "LG-CP-098",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-099",
+  "action": "corriger",
+  "periode": 1,
+  "hint": "C'est le papa de ton papa ou de ta maman.",
+  "note": "Indice inexact (le grand-père n'est pas forcément le plus vieux)."
+ },
+ {
+  "id": "LG-CP-100",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-101",
+  "action": "supprimer",
+  "note": "Même notion que LG-CP-011 (compter de 3 en 3), déjà déplacée en CE1."
+ },
+ {
+  "id": "LG-6-070",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-6-076",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-078 (jours + un mois)."
+ },
+ {
+  "id": "LG-6-089",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-6-103",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-001",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CP-002",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-003",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CP-004",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-005",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-006",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-007",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-008",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CP-009",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-010",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE2",
+  "hint": "Compte les côtés : un pentagone a un côté de plus qu'un carré.",
+  "note": "Pentagone et préfixes « penta » : polygones en CE2."
+ },
+ {
+  "id": "MA-CP-011",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CP-012",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-013",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CP-014",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "4 + 5 = ?",
+  "note": "Parenthèse « 4+5 ≠ 4+4 » inutile et déroutante."
+ },
+ {
+  "id": "MA-CP-015",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CP-016",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-017",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-018",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-019",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-020",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-021",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-022",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CE1",
+  "note": "Dénombrer les faces d'un cube : CE1 (CP : reconnaître le cube)."
+ },
+ {
+  "id": "MA-CP-023",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-024",
+  "action": "corriger",
+  "periode": 4,
+  "hint": "2 + 2 + 2 + 2 + 2 = ?",
+  "note": "Indice avec « × » : remplacé par une addition répétée."
+ },
+ {
+  "id": "MA-CP-025",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-026",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-027",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-028",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CE1",
+  "note": "Relation m / cm : CE1."
+ },
+ {
+  "id": "MA-CP-029",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "8 + 4 = ?",
+  "note": "« (Piège...) » dans l'énoncé donne la méthode ; reformulé."
+ },
+ {
+  "id": "MA-CP-030",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CP-031",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-032",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-033",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-034",
+  "action": "corriger",
+  "periode": 3,
+  "hint": "9 + 10 = 19, donc 9 + 9, c'est un de moins.",
+  "note": "Indice « 2 × 9 » : multiplication pas vue au CP."
+ },
+ {
+  "id": "MA-CP-035",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-009 (10 - 4 = 6)."
+ },
+ {
+  "id": "MA-CP-036",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-037",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-038",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-039",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-040",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-041",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-042",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-043",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-044",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-045",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-046",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-047",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-029 (8 + 4 = 12)."
+ },
+ {
+  "id": "MA-CP-048",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE2",
+  "hint": "Compte les côtés d'une alvéole d'abeille !",
+  "note": "Hexagone : polygones en CE2."
+ },
+ {
+  "id": "MA-CP-049",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-050",
+  "action": "corriger",
+  "periode": 4,
+  "hint": "4 + 4 + 4 = ?",
+  "note": "Indice avec « × » : remplacé."
+ },
+ {
+  "id": "MA-CP-051",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-052",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-017 (double de 7 = 14)."
+ },
+ {
+  "id": "MA-CP-053",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-054",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-055",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-056",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-057",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-058",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-034 (9 + 9 = 18)."
+ },
+ {
+  "id": "MA-CP-059",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-060",
+  "action": "corriger",
+  "periode": 4,
+  "hint": "3 + 3 + 3 + 3 + 3 = ?",
+  "note": "Indice avec « × » : remplacé."
+ },
+ {
+  "id": "MA-CP-061",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-062",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-063",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-064",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE1",
+  "note": "Nombres pairs : CE1."
+ },
+ {
+  "id": "MA-CP-065",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-066",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "J'ai 14 cartes. J'en donne la moitié. Combien m'en reste-t-il ?",
+  "choix": [
+   "7",
+   "5",
+   "10",
+   "14"
+  ],
+  "rep": "7",
+  "hint": "Partage 14 en 2 parts égales : 7 + 7 = 14.",
+  "note": "Moitié de 15 impossible (réponse « 7 ou 8 » fausse). Remplacé par 14."
+ },
+ {
+  "id": "MA-CP-067",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-068",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CE1",
+  "hint": "Partage 9 en 3 parts égales : 3 + 3 + 3 = 9.",
+  "note": "« Tiers » (fractions simples) : CE1, fin d'année."
+ },
+ {
+  "id": "MA-CP-069",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-070",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-071",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-012 (dizaines dans 30)."
+ },
+ {
+  "id": "MA-CP-072",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-073",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-053 (18 - 9 = 9)."
+ },
+ {
+  "id": "MA-CP-074",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE1",
+  "note": "Nombres impairs : CE1."
+ },
+ {
+  "id": "MA-CP-075",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-076",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-077",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-078",
+  "action": "corriger",
+  "periode": 4,
+  "hint": "5 + 5 + 5 + 5 = ?",
+  "note": "Indice avec « × » : remplacé."
+ },
+ {
+  "id": "MA-CP-079",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE1",
+  "hint": "Un nombre pair se partage en deux parts égales.",
+  "note": "Nombres pairs : CE1 ; indice reformulé."
+ },
+ {
+  "id": "MA-CP-080",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-081",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Table de 9 : CE2."
+ },
+ {
+  "id": "MA-CP-082",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-083",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-084",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-085",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CP-086",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-055 (4 + 4 + 4 = 12)."
+ },
+ {
+  "id": "MA-CP-087",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-088",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-034 (9 + 9 = 18)."
+ },
+ {
+  "id": "MA-CP-089",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-063 (12 - 5 = 7)."
+ },
+ {
+  "id": "MA-CP-090",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-038 (après 19 -> 20)."
+ },
+ {
+  "id": "MA-CP-091",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CP-092",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-037 (7 + 6 = 6 + 7 = 13)."
+ },
+ {
+  "id": "MA-CP-093",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-003 (5 + 5 = 10)."
+ },
+ {
+  "id": "MA-CP-094",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-095",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-096",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-097",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-061 (8 + 8 = 16, double de 8)."
+ },
+ {
+  "id": "MA-CP-098",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-099",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-100",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-036 (comparer 17 à un nombre plus petit)."
+ },
+ {
+  "id": "MA-CP-101",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CP-102",
+  "action": "supprimer",
+  "note": "Doublon exact de MA-CP-037 (6 + 7 = 13)."
+ },
+ {
+  "id": "MA-CP-103",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-104",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-053 (18 - 9 = 9)."
+ },
+ {
+  "id": "MA-CP-105",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-050 (3 groupes de 4 = 12)."
+ },
+ {
+  "id": "MA-CP-106",
+  "action": "supprimer",
+  "note": "Doublon de MA-CP-003 (5 + 5 = 10, deux mains)."
+ },
+ {
+  "id": "MA-CP-107",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-108",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-109",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CP-110",
+  "action": "supprimer",
+  "note": "Doublon exact de MA-CP-040 (5 + 5 + 5 = 15)."
+ },
+ {
+  "id": "MA-CP-111",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-001",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-002",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE1",
+  "note": "Continents sur le planisphère : CE1."
+ },
+ {
+  "id": "GE-CP-003",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-004",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-005",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-006",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Fleuves de France : CE2 (carte de France)."
+ },
+ {
+  "id": "GE-CP-007",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Reliefs de France : CE2."
+ },
+ {
+  "id": "GE-CP-008",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Points cardinaux et façades maritimes : CE2."
+ },
+ {
+  "id": "GE-CP-009",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Nombre de continents (convention) : CE2."
+ },
+ {
+  "id": "GE-CP-010",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-011",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Océans du monde : CE2."
+ },
+ {
+  "id": "GE-CP-012",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM1",
+  "hint": "C'est un pays immense, à cheval sur l'Europe et l'Asie.",
+  "note": "Culture mondiale (superficies), indice « fuseaux horaires » : CM1."
+ },
+ {
+  "id": "GE-CP-013",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Notion de frontière naturelle : CE2."
+ },
+ {
+  "id": "GE-CP-014",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM1",
+  "enonce": "D'après la plupart des atlas, quel est le fleuve le plus long du monde ?",
+  "hint": "Il traverse l'Égypte avant de se jeter dans la mer Méditerranée.",
+  "note": "Culture mondiale ; Nil/Amazone discuté selon les mesures : CM1, énoncé nuancé."
+ },
+ {
+  "id": "GE-CP-015",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CE2",
+  "hint": "C'est un très grand pays d'Asie où l'on mange souvent avec des baguettes.",
+  "note": "Monument du monde : culture CE2 ; chiffre de l'indice discutable, remplacé."
+ },
+ {
+  "id": "GE-CP-016",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Reliefs de France : CE2."
+ },
+ {
+  "id": "GE-CP-017",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "hint": "Sa capitale est Bruxelles.",
+  "note": "Pays voisins : CE2 ; indice contradictoire (« nord-est »)."
+ },
+ {
+  "id": "GE-CP-018",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM1",
+  "note": "Population mondiale : CM1."
+ },
+ {
+  "id": "GE-CP-019",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Océans et continents : CE2."
+ },
+ {
+  "id": "GE-CP-020",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CE2",
+  "note": "Mers bordant la France : CE2."
+ }
+]
