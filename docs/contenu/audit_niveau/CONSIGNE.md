@@ -22,7 +22,8 @@ Repères à respecter (exemples) :
 - Géographie : en CP-CE2, son environnement proche, la carte, les paysages, quelques repères (continents,
   océans) ; pas de géopolitique.
 - Une question « Logique » doit pouvoir se résoudre avec les connaissances de la classe.
-- Les questions d'anglais/espagnol (AN-, ES-) : vocabulaire de base adapté à l'âge.
+- Les questions d'anglais/espagnol (AN-, ES-) : vocabulaire de base adapté à l'âge. De la GS au CE2, l'indice est
+  TOUJOURS en français et ne donne pas la traduction.
 
 Pour chaque question, une décision :
 - "ok" : adaptée, juste, une seule bonne réponse ;
