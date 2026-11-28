@@ -1,0 +1,1934 @@
+[
+ {
+  "id": "LG-CP-013",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-024",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CP-070",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CE1-013",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Suite numérique : 100 ; 50 ; 25 ; 12,5… Quelle règle s'applique ?",
+  "choix": [
+   "On divise par 2",
+   "On soustrait 50",
+   "On divise par 3"
+  ],
+  "rep": "On divise par 2",
+  "hint": "100 ÷ 2 = 50, 50 ÷ 2 = 25...",
+  "note": "Décimal 12,5 : période des décimaux ; séparateurs « ; » pour éviter la confusion avec la virgule"
+ },
+ {
+  "id": "LG-CE1-050",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CE1-070",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CE1-094",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CE1-108",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel nombre est à la fois multiple de 3 et de 4 ?",
+  "choix": [
+   "6",
+   "12",
+   "15"
+  ],
+  "rep": "12",
+  "hint": "Cherche un nombre qui est à la fois dans la table de 3 et dans la table de 4.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM1-001",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Lois de De Morgan : logique formelle, lycée"
+ },
+ {
+  "id": "LG-CM1-002",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Complexité d'algorithme : NSI lycée"
+ },
+ {
+  "id": "LG-CM1-003",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Tautologie : logique formelle du supérieur"
+ },
+ {
+  "id": "LG-CM1-004",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Graphe complet, combinaisons C(5,2) : lycée"
+ },
+ {
+  "id": "LG-CM1-005",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Récursivité : NSI terminale"
+ },
+ {
+  "id": "LG-CM1-006",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Sup",
+  "note": "Logique modale : supérieur"
+ },
+ {
+  "id": "LG-CM1-007",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "enonce": "Si x² = 4, quelles sont les solutions ?",
+  "choix": [
+   "x = 2 et x = -2",
+   "x = 2 seulement",
+   "x = 4"
+  ],
+  "rep": "x = 2 et x = -2",
+  "hint": "(-2)² = 4 aussi. Il y a deux racines.",
+  "note": "Équation x² = a : 3ème ; X/x harmonisé"
+ },
+ {
+  "id": "LG-CM1-008",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Quantificateur ∃ : supérieur"
+ },
+ {
+  "id": "LG-CM1-009",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Contradiction logique formelle : supérieur"
+ },
+ {
+  "id": "LG-CM1-010",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Tiers exclu : logique/philosophie du supérieur"
+ },
+ {
+  "id": "LG-CM1-011",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Proportionnalité : CM2"
+ },
+ {
+  "id": "LG-CM1-012",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Fraction non unitaire d'une quantité (3/5 de 30) : CM2"
+ },
+ {
+  "id": "LG-CM1-013",
+  "action": "supprimer",
+  "note": "Doublon de LG-6-048 (carrés, réponse 36)"
+ },
+ {
+  "id": "LG-CM1-014",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Décimal × entier (1,50 × 20) : CM2"
+ },
+ {
+  "id": "LG-CM1-015",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Raisonnement de proportionnalité (inverse) : CM2 au plus tôt"
+ },
+ {
+  "id": "LG-CM1-016",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : cycle 4 (5ème)"
+ },
+ {
+  "id": "LG-CM1-017",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "enonce": "Sophie a 3 fois l'âge de son frère. Dans 5 ans, elle aura 2 fois son âge. Quel âge a le frère ?",
+  "choix": [
+   "3 ans",
+   "4 ans",
+   "5 ans",
+   "6 ans"
+  ],
+  "rep": "5 ans",
+  "hint": "Essaie chaque réponse : si le frère a 5 ans, Sophie en a 15. Dans 5 ans ?",
+  "note": "Indice algébrique (équation) remplacé par une méthode par essais"
+ },
+ {
+  "id": "LG-CM1-018",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Conversion km/h en m/s et vitesse : cycle 4"
+ },
+ {
+  "id": "LG-CM1-019",
+  "action": "supprimer",
+  "note": "Doublon de LG-6-105 (Fibonacci, réponse 34)"
+ },
+ {
+  "id": "LG-CM1-020",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-021",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "note": "Aire du carré : CM2"
+ },
+ {
+  "id": "LG-CM1-022",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Probabilités : cycle 4"
+ },
+ {
+  "id": "LG-CM1-023",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM2",
+  "note": "Pourcentages : CM2"
+ },
+ {
+  "id": "LG-CM1-024",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM1-025",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM1-026",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "enonce": "Deux trains partent en même temps dans la même direction : l'un roule à 80 km/h, l'autre à 120 km/h. Au bout de 3 h, quel est leur écart ?",
+  "choix": [
+   "60 km",
+   "90 km",
+   "120 km",
+   "150 km"
+  ],
+  "rep": "120 km",
+  "hint": "Écart de vitesse = 40 km/h × 3h",
+  "note": "Vitesses en km/h : CM2 ; faute d'accord (quel est leur écart)"
+ },
+ {
+  "id": "LG-CM1-027",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "PGCD : 3ème"
+ },
+ {
+  "id": "LG-CM1-028",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-029",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Égalité de fractions (simplification) : CM2"
+ },
+ {
+  "id": "LG-CM1-030",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM1-085 (côté doublé, aire ×4)"
+ },
+ {
+  "id": "LG-CM1-031",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM2",
+  "note": "Proportionnalité avec décimaux : CM2"
+ },
+ {
+  "id": "LG-CM1-032",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM1-033",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Conversion avec décimal (2,5 t) : CM2"
+ },
+ {
+  "id": "LG-CM1-034",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "enonce": "Une remise de 20% puis une autre de 10% sur 100€, quel est le prix final ?",
+  "choix": [
+   "70€",
+   "72€",
+   "75€",
+   "78€"
+  ],
+  "rep": "72€",
+  "hint": "Après −20 % il reste 80 €. 10 % de 80 €, c'est 8 €.",
+  "note": "Remises successives : 6ème ; indice sans × 0,9"
+ },
+ {
+  "id": "LG-CM1-035",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "enonce": "Combien mesure chaque angle d'un triangle équilatéral ?",
+  "choix": [
+   "45°",
+   "60°",
+   "90°",
+   "120°"
+  ],
+  "rep": "60°",
+  "hint": "La somme des angles d'un triangle = 180°, divisés en 3 parts égales !",
+  "note": "Somme des angles d'un triangle, mesure en degrés : 5ème ; énoncé précisé"
+ },
+ {
+  "id": "LG-CM1-036",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM1-037",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel nombre est à la fois multiple de 3 et de 4, entre 20 et 30 ?",
+  "choix": [
+   "21",
+   "24",
+   "28"
+  ],
+  "rep": "24",
+  "hint": "Cherche dans la table de 4 un nombre entre 20 et 30 qui est aussi dans la table de 3.",
+  "note": "Indice « PPCM » hors programme"
+ },
+ {
+  "id": "LG-CM1-038",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-039",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-040",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Combien y a-t-il de carrés dans un quadrillage 3×3 (en comptant toutes les tailles) ?",
+  "choix": [
+   "9",
+   "14",
+   "16"
+  ],
+  "rep": "14",
+  "hint": "9 petits + 4 moyens + 1 grand",
+  "note": "Faute d'accord (toutes les tailles)"
+ },
+ {
+  "id": "LG-CM1-041",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM1-042",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CE1",
+  "enonce": "Quel est l'intrus : pomme, poire, carotte, cerise ?",
+  "choix": [
+   "pomme",
+   "poire",
+   "carotte",
+   "cerise"
+  ],
+  "rep": "carotte",
+  "hint": "Légume vs fruits",
+  "note": "Fruits/légume : niveau CE1 ; « cerise » ajoutée aux choix"
+ },
+ {
+  "id": "LG-CM1-043",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-044",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Marie a 48 billes. Elle en donne le quart à Paul. Combien lui en reste-t-il ?",
+  "choix": [
+   "12",
+   "36",
+   "40"
+  ],
+  "rep": "36",
+  "hint": "Le quart de 48, c'est 48 ÷ 4. Enlève-le à 48.",
+  "note": "50 ÷ 4 ne tombe pas juste (réponse « 37 ou 38 ») ; nombre changé, clé rep en double"
+ },
+ {
+  "id": "LG-CM1-045",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-046",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quelle figure a autant de faces que de sommets : le cube ou la pyramide à base carrée ?",
+  "choix": [
+   "Le cube",
+   "La pyramide à base carrée",
+   "Les deux"
+  ],
+  "rep": "La pyramide à base carrée",
+  "hint": "Compte les faces et les sommets de chaque solide. Le cube : 6 faces et 8 sommets.",
+  "note": "Le choix juste contenait la justification (réponse donnée)"
+ },
+ {
+  "id": "LG-CM1-047",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Raisonnement de proportionnalité inverse : CM2"
+ },
+ {
+  "id": "LG-CM1-048",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-049",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-050",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est le plus petit nombre qui est à la fois multiple de 2, de 3 et de 5 ?",
+  "choix": [
+   "15",
+   "30",
+   "60"
+  ],
+  "rep": "30",
+  "hint": "Cherche le plus petit nombre présent dans les tables de 2, de 3 et de 5.",
+  "note": "Indice « PPCM » hors programme ; formulation en multiples"
+ },
+ {
+  "id": "LG-CM1-051",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM2",
+  "note": "Raisonnement « au moins » sur des ensembles : CM2"
+ },
+ {
+  "id": "LG-CM1-052",
+  "action": "supprimer",
+  "note": "Doublon de LG-6-048 (carrés, réponse 36)"
+ },
+ {
+  "id": "LG-CM1-053",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM1-054",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-055",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "enonce": "Paul court 2 km en 10 minutes. À ce rythme, combien de km court-il en 25 minutes ?",
+  "choix": [
+   "4 km",
+   "5 km",
+   "6 km"
+  ],
+  "rep": "5 km",
+  "hint": "En 5 minutes, Paul court 1 km. Et en 25 minutes ?",
+  "note": "Proportionnalité : CM2 ; indice clarifié"
+ },
+ {
+  "id": "LG-CM1-056",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM1-035 (angle du triangle équilatéral)"
+ },
+ {
+  "id": "LG-CM1-057",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-058",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM1-059",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Nombres premiers (définis dans l'indice) / divisibilité : CM2 au plus tôt"
+ },
+ {
+  "id": "LG-CM1-060",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-061",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-062",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Proportionnalité à deux grandeurs : CM2"
+ },
+ {
+  "id": "LG-CM1-063",
+  "action": "supprimer",
+  "note": "Énoncé confus, réponse « impossible » non pédagogique"
+ },
+ {
+  "id": "LG-CM1-065",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-066",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-067",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Combien de mois ont 28 jours ?",
+  "choix": [
+   "1",
+   "2",
+   "12"
+  ],
+  "rep": "12",
+  "hint": "Attention : la question ne dit pas « exactement 28 jours ».",
+  "note": "Le choix juste contenait l'explication"
+ },
+ {
+  "id": "LG-CM1-068",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-069",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Dans une famille, il y a 4 garçons. Chaque garçon a une seule sœur. Combien y a-t-il d'enfants ?",
+  "choix": [
+   "4",
+   "5",
+   "8"
+  ],
+  "rep": "5",
+  "hint": "Les 4 garçons ont tous la même sœur.",
+  "note": "Erreur logique : la fille unique n'a pas de sœur ; énoncé refait"
+ },
+ {
+  "id": "LG-CM1-070",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel est le suivant : 1, 8, 27, 64, ___",
+  "choix": [
+   "100",
+   "125",
+   "150"
+  ],
+  "rep": "125",
+  "hint": "1×1×1, 2×2×2, 3×3×3, 4×4×4… et ensuite ?",
+  "note": "Indice « cubes parfaits » remplacé"
+ },
+ {
+  "id": "LG-CM1-071",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Sarah est plus grande qu'Anna. Anna est plus grande que Clara. Qui est la plus petite ?",
+  "choix": [
+   "Sarah",
+   "Anna",
+   "Clara"
+  ],
+  "rep": "Clara",
+  "hint": "Range les trois filles de la plus grande à la plus petite.",
+  "note": "Indice « transitivité » trop savant"
+ },
+ {
+  "id": "LG-CM1-072",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Division par zéro : notion de collège"
+ },
+ {
+  "id": "LG-CM1-073",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM1-108 (3 + 5 = 8)"
+ },
+ {
+  "id": "LG-CM1-074",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM1-075",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Un palindrome se lit pareil à l'endroit et à l'envers. Lequel est un palindrome ?",
+  "choix": [
+   "RADAR",
+   "KAYAK",
+   "Les deux"
+  ],
+  "rep": "Les deux",
+  "hint": "Lis chaque mot de droite à gauche.",
+  "note": "Réponse fausse : RADAR et KAYAK sont tous deux des palindromes"
+ },
+ {
+  "id": "LG-CM1-076",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-077",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM1-078",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM1-079",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-080",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Pourcentage d'un pourcentage : 6ème"
+ },
+ {
+  "id": "LG-CM1-081",
+  "action": "supprimer",
+  "note": "Doublon de LG-6-105 (Fibonacci, réponse 34)"
+ },
+ {
+  "id": "LG-CM1-082",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Un rectangle a un périmètre de 30 cm et une longueur de 10 cm. Quelle est sa largeur ?",
+  "choix": [
+   "5 cm",
+   "10 cm",
+   "20 cm"
+  ],
+  "rep": "5 cm",
+  "hint": "Longueur + largeur = la moitié du périmètre, soit 15 cm.",
+  "note": "Indice algébrique remplacé"
+ },
+ {
+  "id": "LG-CM1-083",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-084",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-085",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "enonce": "Un carré a un côté de 5 cm. Si on double le côté, l'aire est multipliée par combien ?",
+  "choix": [
+   "2",
+   "4",
+   "8"
+  ],
+  "rep": "4",
+  "hint": "Calcule l'aire avec 5 cm (5 × 5), puis avec 10 cm (10 × 10), et compare.",
+  "note": "Aire du carré : CM2 ; indice sans notation ²"
+ },
+ {
+  "id": "LG-CM1-086",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Problème de croisement (fractions de trajet, vitesses relatives) : 6ème au plus tôt"
+ },
+ {
+  "id": "LG-CM1-087",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM1-088",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si je lis 10 pages par jour, combien de jours pour lire un livre de 250 pages ?",
+  "choix": [
+   "20 jours",
+   "25 jours",
+   "30 jours"
+  ],
+  "rep": "25 jours",
+  "hint": "250 ÷ 10",
+  "note": "Choix harmonisés avec l'unité"
+ },
+ {
+  "id": "LG-CM1-089",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-090",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Somme de Gauss (50 × 101) : CM2"
+ },
+ {
+  "id": "LG-CM1-091",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "enonce": "Si un carré a un périmètre de 40 cm, quelle est son aire ?",
+  "choix": [
+   "80 cm²",
+   "100 cm²",
+   "160 cm²"
+  ],
+  "rep": "100 cm²",
+  "hint": "Côté = 40 ÷ 4 = 10 cm. Aire = côté × côté.",
+  "note": "Aire du carré : CM2 ; indice sans notation ²"
+ },
+ {
+  "id": "LG-CM1-092",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-093",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel nombre multiplié par lui-même donne 144 ?",
+  "choix": [
+   "11",
+   "12",
+   "13"
+  ],
+  "rep": "12",
+  "hint": "Essaie : 11 × 11, 12 × 12, 13 × 13.",
+  "note": "Indice « racine carrée » hors programme"
+ },
+ {
+  "id": "LG-CM1-094",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-095",
+  "action": "supprimer",
+  "note": "Réponse fausse : une lettre sur deux donne PRNHS ou AETÈE, aucun mot caché"
+ },
+ {
+  "id": "LG-CM1-096",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "enonce": "Une bouteille + bouchon = 1,10€. La bouteille coûte 1€ de plus que le bouchon. Combien coûte le bouchon ?",
+  "choix": [
+   "10 centimes",
+   "5 centimes",
+   "1 centime"
+  ],
+  "rep": "5 centimes",
+  "hint": "Si le bouchon coûtait 10 centimes, la bouteille coûterait 1,10 € : total 1,20 €. Trop cher !",
+  "note": "Problème piège avec décimaux ; indice algébrique remplacé"
+ },
+ {
+  "id": "LG-CM1-097",
+  "action": "supprimer",
+  "note": "Doublon de LG-6-048 (carrés, réponse 36)"
+ },
+ {
+  "id": "LG-CM1-098",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Proportionnalité à deux grandeurs : CM2"
+ },
+ {
+  "id": "LG-CM1-099",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "L'alphabet a 26 lettres. Quelle est la 13e lettre ?",
+  "choix": [
+   "L",
+   "M",
+   "N"
+  ],
+  "rep": "M",
+  "hint": "Compte : A, B, C… jusqu'à 13.",
+  "note": "Question ambiguë (26 lettres : pas de lettre du milieu) ; reformulée"
+ },
+ {
+  "id": "LG-CM1-101",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-103",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-104",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quel triangle a exactement un axe de symétrie ?",
+  "choix": [
+   "Le triangle quelconque",
+   "Le triangle isocèle (non équilatéral)",
+   "Le triangle équilatéral"
+  ],
+  "rep": "Le triangle isocèle (non équilatéral)",
+  "hint": "Imagine que tu plies le triangle : de combien de façons les deux moitiés se superposent-elles ?",
+  "note": "Vocabulaire « scalène » de collège, choix juste redondant, indice donnant la réponse"
+ },
+ {
+  "id": "LG-CM1-105",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Dans une ferme, il y a 7 animaux : des cochons et des poules. On compte 20 pattes en tout. Combien y a-t-il de cochons ?",
+  "choix": [
+   "2",
+   "3",
+   "4"
+  ],
+  "rep": "3",
+  "hint": "Si les 7 animaux étaient des poules, il y aurait 14 pattes. Chaque cochon ajoute 2 pattes.",
+  "note": "« 20 en tout » ambigu (pattes), choix hétérogènes"
+ },
+ {
+  "id": "LG-CM1-106",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM1-107",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "LION va avec LIONNE comme CHAT va avec… ?",
+  "choix": [
+   "CHATTE",
+   "CHATON",
+   "CHATIE"
+  ],
+  "rep": "CHATTE",
+  "hint": "Cherche la femelle du chat.",
+  "note": "Notation « :: » inconnue des élèves"
+ },
+ {
+  "id": "LG-CM1-108",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CE1",
+  "enonce": "Si bleu = 3 et vert = 5, et que rouge = bleu + vert, combien vaut rouge ?",
+  "choix": [
+   "6",
+   "8",
+   "15"
+  ],
+  "rep": "8",
+  "hint": "3+5=8",
+  "note": "Addition 3 + 5 : niveau CE1 ; énoncé simplifié"
+ },
+ {
+  "id": "LG-CM1-109",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Je pense à un nombre. Je le multiplie par 3, j'ajoute 6, je divise par 3, je soustrais 2. Résultat : 4. Quel est mon nombre ?",
+  "choix": [
+   "4",
+   "5",
+   "6"
+  ],
+  "rep": "4",
+  "hint": "Remonte les étapes à l'envers en partant de 4 : ajoute 2, multiplie par 3, enlève 6, divise par 3.",
+  "note": "Indice algébrique remplacé"
+ },
+ {
+  "id": "LG-CM1-110",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM1-111",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-112",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Lequel est plus lourd : 1 kg de plumes ou 1 kg de fer ?",
+  "choix": [
+   "Le fer",
+   "Les plumes",
+   "Ils pèsent pareil"
+  ],
+  "rep": "Ils pèsent pareil",
+  "hint": "Lis bien : combien pèse chaque tas ?",
+  "note": "Le choix juste contenait l'explication"
+ },
+ {
+  "id": "LG-CM1-113",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CE2",
+  "enonce": "Quel est le chiffre des dizaines de 4 587 ?",
+  "choix": [
+   "5",
+   "8",
+   "4"
+  ],
+  "rep": "8",
+  "hint": "Le chiffre des unités est le dernier à droite ; celui des dizaines est juste à sa gauche.",
+  "note": "Nombres jusqu'à 10 000 : CE2 ; l'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM1-114",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "enonce": "Si 3 chats attrapent 3 souris en 3 minutes, combien de chats faut-il pour attraper 99 souris en 99 minutes ?",
+  "choix": [
+   "3",
+   "33",
+   "99"
+  ],
+  "rep": "3",
+  "hint": "Un chat attrape 1 souris en 3 minutes : combien en attrape-t-il en 99 minutes ?",
+  "note": "Réponse fausse avec 100 (3 chats n'attrapent que 99 souris en 100 min) ; nombres changés"
+ },
+ {
+  "id": "LG-CM1-115",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-6-034",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM1-079 (transitivité, A > C)"
+ },
+ {
+  "id": "LG-6-035",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-6-038",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-6-043",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Suite : 0, 1, 1, 2, 3, 5, 8, ... ?",
+  "choix": [
+   "13",
+   "11",
+   "12"
+  ],
+  "rep": "13",
+  "hint": "Chaque nombre est la somme des deux précédents.",
+  "note": "Nom « Fibonacci » inconnu des élèves"
+ },
+ {
+  "id": "LG-6-048",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-6-058",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Un rectangle a une longueur de 8 cm et une largeur de 5 cm. Quel est son périmètre ?",
+  "choix": [
+   "26 cm",
+   "40 cm",
+   "13 cm"
+  ],
+  "rep": "26 cm",
+  "hint": "Périmètre = longueur + largeur + longueur + largeur.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-6-060",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-6-071",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Si 1 heure = 60 minutes, combien de minutes en 3h30 ?",
+  "choix": [
+   "210",
+   "200",
+   "190"
+  ],
+  "rep": "210",
+  "hint": "Calcule d'abord 3 heures en minutes, puis ajoute 30 minutes.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-6-072",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-6-073",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "enonce": "Un carré a un côté de 7 cm. Quel est son aire ?",
+  "choix": [
+   "49 cm²",
+   "28 cm²",
+   "14 cm²"
+  ],
+  "rep": "49 cm²",
+  "hint": "Aire du carré = côté × côté.",
+  "note": "Aire du carré : CM2 ; indice sans notation ²"
+ },
+ {
+  "id": "LG-6-082",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM2",
+  "enonce": "Un train roule à 100 km/h. En 30 min, quelle distance ?",
+  "choix": [
+   "50 km",
+   "30 km",
+   "100 km"
+  ],
+  "rep": "50 km",
+  "hint": "30 minutes, c'est la moitié d'une heure.",
+  "note": "Vitesse / proportionnalité : CM2 ; indice sans × 0,5"
+ },
+ {
+  "id": "LG-6-084",
+  "action": "supprimer",
+  "note": "Doublon de LG-6-105 (Fibonacci, réponse 34)"
+ },
+ {
+  "id": "LG-6-085",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "Si 3 crayons coûtent 1,50€, quel est le prix d'un crayon ?",
+  "choix": [
+   "0,50€",
+   "0,75€",
+   "1€"
+  ],
+  "rep": "0,50€",
+  "hint": "1,50 €, c'est 150 centimes : partage-les en 3.",
+  "note": "Décimaux (monnaie) : fin d'année ; l'indice donnait la réponse"
+ },
+ {
+  "id": "LG-6-092",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-6-105",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-6-116",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Suite : 1, 3, 6, 10, 15, 21, ... ?",
+  "choix": [
+   "28",
+   "27",
+   "26"
+  ],
+  "rep": "28",
+  "hint": "On ajoute 2, puis 3, puis 4, puis 5, puis 6… et ensuite ?",
+  "note": "« Nombres triangulaires » trop savant"
+ },
+ {
+  "id": "MA-CM1-001",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CE2-062",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Comparaison de fractions de dénominateurs différents : CM2"
+ },
+ {
+  "id": "MA-CM1-002",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM1-003",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM2",
+  "note": "Pourcentages : CM2"
+ },
+ {
+  "id": "MA-CM1-004",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Aire du triangle : 6ème"
+ },
+ {
+  "id": "MA-CM1-005",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Décimal × entier : CM2"
+ },
+ {
+  "id": "MA-CM1-006",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "PGCD : 3ème"
+ },
+ {
+  "id": "MA-CM1-007",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : cycle 4"
+ },
+ {
+  "id": "MA-CM1-008",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Calculs avec parenthèses : CM2"
+ },
+ {
+  "id": "MA-CM1-009",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Addition de fractions de même dénominateur : CM2"
+ },
+ {
+  "id": "MA-CM1-010",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "note": "Aire du carré : CM2"
+ },
+ {
+  "id": "MA-CM1-011",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-012",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CM1-013",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM1-014",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-015",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Addition de fractions, résultat > 1 : CM2"
+ },
+ {
+  "id": "MA-CM1-016",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Puissances : 4ème"
+ },
+ {
+  "id": "MA-CM1-017",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Décimal × entier : CM2"
+ },
+ {
+  "id": "MA-CM1-018",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Addition de fractions de dénominateurs différents : 4ème"
+ },
+ {
+  "id": "MA-CM1-019",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Décimal × 10 : CM2"
+ },
+ {
+  "id": "MA-CM1-020",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CM1-021",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-003 (15 % de 200)"
+ },
+ {
+  "id": "MA-CM1-022",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-023",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "enonce": "Quel est le résultat de 2/3 × 3/4 ?",
+  "choix": [
+   "5/12",
+   "1/2",
+   "2/3",
+   "5/7"
+  ],
+  "rep": "1/2",
+  "hint": "Multiplie numérateur×numérateur et dénominateur×dénominateur, puis simplifie",
+  "note": "Produit de fractions : 4ème ; deux choix justes (6/12 et 1/2)"
+ },
+ {
+  "id": "MA-CM1-024",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Conversion d'aires : 6ème"
+ },
+ {
+  "id": "MA-CM1-025",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Puissances : 4ème"
+ },
+ {
+  "id": "MA-CM1-026",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-027",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "enonce": "Quel est le résultat de 5/8 − 2/8 ?",
+  "choix": [
+   "3/8",
+   "3/16",
+   "7/8",
+   "1/2"
+  ],
+  "rep": "3/8",
+  "hint": "Même dénominateur : on soustrait les numérateurs.",
+  "note": "Soustraction de fractions : CM2 ; choix « 3/0 » absurde remplacé"
+ },
+ {
+  "id": "MA-CM1-028",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Théorème de Pythagore : 4ème"
+ },
+ {
+  "id": "MA-CM1-029",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Entier × décimal : CM2"
+ },
+ {
+  "id": "MA-CM1-030",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Décimal × 10 : CM2"
+ },
+ {
+  "id": "MA-CM1-031",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Conversion avec décimal (3,5 L) : CM2"
+ },
+ {
+  "id": "MA-CM1-032",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "enonce": "Quel est le résultat de 3/4 ÷ 3 ?",
+  "choix": [
+   "1/4",
+   "1/3",
+   "9/4",
+   "3/7"
+  ],
+  "rep": "1/4",
+  "hint": "Diviser par 3 = multiplier par 1/3",
+  "note": "Division de fraction : 4ème ; deux choix justes (1/4 et 3/12)"
+ },
+ {
+  "id": "MA-CM1-033",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM1-034",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Moyenne : cycle 4"
+ },
+ {
+  "id": "MA-CM1-035",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Décimal × entier : CM2"
+ },
+ {
+  "id": "MA-CM1-036",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-037",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Puissances (carrés) : 4ème"
+ },
+ {
+  "id": "MA-CM1-038",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-039",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM1-040",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-041",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM1-042",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-043",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Conversion avec décimal : CM2"
+ },
+ {
+  "id": "MA-CM1-044",
+  "action": "supprimer",
+  "note": "Doublon de LG-6-073 (aire du carré de 7 cm)"
+ },
+ {
+  "id": "MA-CM1-045",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-003 (15 % de 200)"
+ },
+ {
+  "id": "MA-CM1-046",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-047",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Fraction irréductible / simplification : 6ème"
+ },
+ {
+  "id": "MA-CM1-048",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Combien de faces a un prisme triangulaire ?",
+  "choix": [
+   "4",
+   "5",
+   "6"
+  ],
+  "rep": "5",
+  "hint": "Compte les deux bases, puis les faces sur les côtés.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM1-049",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Arrondi d'un décimal : CM2"
+ },
+ {
+  "id": "MA-CM1-050",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-051",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Conversion avec décimal : CM2"
+ },
+ {
+  "id": "MA-CM1-052",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-009 (3/4 + 1/4)"
+ },
+ {
+  "id": "MA-CM1-053",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-054",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM1-016 (nombre premier après 17)"
+ },
+ {
+  "id": "MA-CM1-055",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Décimal × 10 : CM2"
+ },
+ {
+  "id": "MA-CM1-056",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "enonce": "Combien mesure un angle plat ?",
+  "choix": [
+   "90°",
+   "180°",
+   "360°"
+  ],
+  "rep": "180°",
+  "hint": "Une ligne droite",
+  "note": "Mesure d'angles en degrés : 6ème ; énoncé précisé"
+ },
+ {
+  "id": "MA-CM1-057",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Fraction non unitaire d'une quantité : CM2"
+ },
+ {
+  "id": "MA-CM1-058",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Combien font 1001 - 999 ?",
+  "choix": [
+   "2",
+   "12",
+   "102"
+  ],
+  "rep": "2",
+  "hint": "Compte de 999 jusqu'à 1001.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM1-059",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM1-060",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Produit de deux décimaux : 6ème"
+ },
+ {
+  "id": "MA-CM1-061",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-062",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM1-027 (PGCD 24 et 36)"
+ },
+ {
+  "id": "MA-CM1-063",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Décimal × entier : CM2"
+ },
+ {
+  "id": "MA-CM1-064",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-065",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-009 (somme de fractions égale à 1)"
+ },
+ {
+  "id": "MA-CM1-066",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Combien font 15 × 15 ?",
+  "choix": [
+   "180",
+   "225",
+   "250"
+  ],
+  "rep": "225",
+  "hint": "15 × 10 + 15 × 5",
+  "note": "Notation 15² de collège remplacée par 15 × 15"
+ },
+ {
+  "id": "MA-CM1-067",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Conversion avec décimal : CM2"
+ },
+ {
+  "id": "MA-CM1-068",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quels sont le quotient et le reste de la division de 100 par 7 ?",
+  "choix": [
+   "14 reste 2",
+   "13 reste 9",
+   "15 reste 5"
+  ],
+  "rep": "14 reste 2",
+  "hint": "7 × 14 = 98",
+  "note": "Formulation corrigée"
+ },
+ {
+  "id": "MA-CM1-069",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Produit de deux décimaux : 6ème"
+ },
+ {
+  "id": "MA-CM1-070",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-071",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM1-072",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Aire du triangle : 6ème"
+ },
+ {
+  "id": "MA-CM1-073",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM2",
+  "note": "Soustraction de fractions : CM2"
+ },
+ {
+  "id": "MA-CM1-074",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-075",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est le plus petit nombre qui est à la fois multiple de 2, de 5 et de 10 ?",
+  "choix": [
+   "10",
+   "20",
+   "50"
+  ],
+  "rep": "10",
+  "hint": "Un multiple de 10 est-il aussi un multiple de 2 et de 5 ?",
+  "note": "Indice « PPCM » hors programme ; formulation en multiples"
+ },
+ {
+  "id": "MA-CM1-076",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Décimal × entier : CM2"
+ },
+ {
+  "id": "MA-CM1-077",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "enonce": "Quel est le résultat de 256 ÷ 16 ?",
+  "choix": [
+   "15",
+   "16",
+   "17"
+  ],
+  "rep": "16",
+  "hint": "16 × 10 = 160. Combien de fois 16 dans ce qui reste ?",
+  "note": "Division par un nombre à deux chiffres : CM2 ; l'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM1-078",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-079",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Combien de sommets a un cube ?",
+  "choix": [
+   "6",
+   "8",
+   "12"
+  ],
+  "rep": "8",
+  "hint": "Compte les coins d'un dé à jouer.",
+  "note": "« Hexaèdre » trop savant"
+ },
+ {
+  "id": "MA-CM1-080",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Puissance d'un décimal : 4ème"
+ },
+ {
+  "id": "MA-CM1-081",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM2",
+  "enonce": "Un article coûte 35€. On le solde à -20%. Quel est le nouveau prix ?",
+  "choix": [
+   "28€",
+   "25€",
+   "30€"
+  ],
+  "rep": "28€",
+  "hint": "10 % de 35 €, c'est 3,50 € ; 20 %, c'est le double.",
+  "note": "Pourcentages : CM2 ; indice sans × 0,20"
+ },
+ {
+  "id": "MA-CM1-082",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-083",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Arrondi au centième d'un nombre à 3 décimales : 6ème"
+ },
+ {
+  "id": "MA-CM1-084",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Combien de diagonales a un pentagone ?",
+  "choix": [
+   "5",
+   "10",
+   "15"
+  ],
+  "rep": "5",
+  "hint": "Dessine un pentagone et relie chaque sommet aux sommets non voisins.",
+  "note": "Formule n(n-3)/2 de collège remplacée"
+ },
+ {
+  "id": "MA-CM1-085",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-086",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM1-087",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Combien font 45 × 45 ?",
+  "choix": [
+   "1825",
+   "2025",
+   "2225"
+  ],
+  "rep": "2025",
+  "hint": "45 × 40 + 45 × 5",
+  "note": "Indice « 45² » remplacé"
+ },
+ {
+  "id": "MA-CM1-088",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Fraction × entier : 6ème"
+ },
+ {
+  "id": "MA-CM1-089",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-025 (2³ + 3²)"
+ },
+ {
+  "id": "MA-CM1-090",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "note": "Aire du rectangle : CM2"
+ },
+ {
+  "id": "MA-CM1-091",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-092",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM2",
+  "enonce": "Un carré a une aire de 49 cm². Quel est son périmètre ?",
+  "choix": [
+   "28 cm",
+   "32 cm",
+   "14 cm"
+  ],
+  "rep": "28 cm",
+  "hint": "Quel nombre multiplié par lui-même donne 49 ? C'est la longueur du côté.",
+  "note": "Aire du carré : CM2 ; indice sans racine carrée"
+ },
+ {
+  "id": "MA-CM1-093",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "enonce": "Combien font 3/4 + 1/3 ?",
+  "choix": [
+   "4/7",
+   "13/12",
+   "4/12"
+  ],
+  "rep": "13/12",
+  "hint": "3/4=9/12, 1/3=4/12 → 13/12",
+  "note": "Addition de fractions de dénominateurs différents : 4ème ; « ≈ 1,08 » retiré du choix"
+ },
+ {
+  "id": "MA-CM1-094",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-007 (nombre premier 53)"
+ },
+ {
+  "id": "MA-CM1-095",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM2",
+  "note": "Pourcentages : CM2"
+ },
+ {
+  "id": "MA-CM1-096",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Calculs avec parenthèses : CM2"
+ },
+ {
+  "id": "MA-CM1-097",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "note": "Fraction non unitaire d'une quantité : CM2"
+ },
+ {
+  "id": "MA-CM1-098",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM1-099",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-100",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM2",
+  "enonce": "Combien font 7/10 de 200 ?",
+  "choix": [
+   "70",
+   "140",
+   "180"
+  ],
+  "rep": "140",
+  "hint": "200 ÷ 10 = 20, puis multiplie par 7.",
+  "note": "Fraction non unitaire d'une quantité : CM2 ; indice sans × 0,7"
+ },
+ {
+  "id": "MA-CM1-101",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM1-102",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Combien font 11 × 11 × 11 ?",
+  "choix": [
+   "1111",
+   "1331",
+   "1441"
+  ],
+  "rep": "1331",
+  "hint": "11 × 11 = 121, puis multiplie 121 par 11.",
+  "note": "Notation 11³ remplacée dans l'indice"
+ },
+ {
+  "id": "MA-CM1-103",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Somme des angles d'un triangle : 5ème"
+ },
+ {
+  "id": "MA-CM1-104",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-014 (125 × 8)"
+ },
+ {
+  "id": "MA-CM1-105",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "note": "Priorités opératoires : 5ème"
+ },
+ {
+  "id": "MA-CM1-106",
+  "action": "ok",
+  "periode": 4
+ }
+]
