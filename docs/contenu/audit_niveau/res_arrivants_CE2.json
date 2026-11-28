@@ -1,0 +1,604 @@
+[
+ {
+  "id": "LG-CP-012",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CP-010",
+  "action": "supprimer",
+  "note": "doublon de LG-CE1-022 (pentagone → 5 côtés)"
+ },
+ {
+  "id": "MA-CP-048",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CP-081",
+  "action": "supprimer",
+  "note": "doublon de MA-CE2-006 (9 × 9 = 81)"
+ },
+ {
+  "id": "GE-GS-017",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-GS-025",
+  "action": "corriger",
+  "periode": 4,
+  "note": "indice donnait la réponse (« tunnel sous la Manche »)",
+  "hint": "On la traverse en bateau, ou en train par un tunnel, pour aller en Angleterre."
+ },
+ {
+  "id": "GE-GS-026",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "GE-GS-029",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-003 (fleuve de Paris → Seine) ; indice donnait la réponse"
+ },
+ {
+  "id": "GE-GS-030",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-GS-032",
+  "action": "supprimer",
+  "note": "doublon de GE-CP-055 (pays à l'est → Allemagne) ; indice « on parle allemand » donnait la réponse"
+ },
+ {
+  "id": "GE-GS-033",
+  "action": "supprimer",
+  "note": "doublon de HI-CE1-013 (mer au sud de la France → Méditerranée)"
+ },
+ {
+  "id": "GE-GS-036",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-100 (point le plus haut de France → mont Blanc) ; indice donnait la réponse"
+ },
+ {
+  "id": "GE-GS-037",
+  "action": "supprimer",
+  "note": "doublon de HI-CE1-014 (océan à l'ouest → Atlantique)"
+ },
+ {
+  "id": "GE-GS-038",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-GS-039",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "GE-GS-044",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-GS-045",
+  "action": "supprimer",
+  "note": "doublon de GE-CE1-042 (continent le plus chaud → Afrique)"
+ },
+ {
+  "id": "GE-GS-047",
+  "action": "supprimer",
+  "note": "doublon de GE-CE1-050 (pyramides → Égypte)"
+ },
+ {
+  "id": "GE-GS-049",
+  "action": "corriger",
+  "periode": 3,
+  "note": "indice « Mamma mia ! » peu utile",
+  "hint": "Regarde la carte de l'Europe : ce pays s'avance dans la mer Méditerranée comme une jambe."
+ },
+ {
+  "id": "GE-GS-054",
+  "action": "supprimer",
+  "note": "doublon de GE-CP-058 (continent glacé → Antarctique), moins précis"
+ },
+ {
+  "id": "GE-GS-059",
+  "action": "supprimer",
+  "note": "doublon de GE-CP-017 (voisin au nord → Belgique)"
+ },
+ {
+  "id": "GE-GS-060",
+  "action": "corriger",
+  "periode": 3,
+  "note": "indice « on y parle espagnol » donnait la réponse",
+  "hint": "Pour y aller en voiture, on traverse les Pyrénées."
+ },
+ {
+  "id": "GE-GS-062",
+  "action": "corriger",
+  "periode": 2,
+  "note": "indice sans rapport avec la question",
+  "hint": "Elle fait de très longs voyages d'un bout à l'autre de la planète."
+ },
+ {
+  "id": "GE-GS-065",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-GS-069",
+  "action": "supprimer",
+  "note": "doublon de HI-CP-021 (plus grand continent → Asie), gardé"
+ },
+ {
+  "id": "GE-GS-071",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-004 (désert chaud d'Afrique du Nord → Sahara, dont l'indice dit déjà « le plus grand »)"
+ },
+ {
+  "id": "GE-GS-074",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "GE-GS-082",
+  "action": "corriger",
+  "periode": 1,
+  "note": "indice « ville sur l'eau » n'aide pas à trouver le pays",
+  "hint": "Cette ville est dans le même pays que Rome et la tour de Pise."
+ },
+ {
+  "id": "GE-GS-089",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-GS-094",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-042 (fleuve d'Égypte → Nil)"
+ },
+ {
+  "id": "GE-GS-098",
+  "action": "supprimer",
+  "note": "doublon inversé de GE-CE2-004 (Sahara ↔ Afrique du Nord)"
+ },
+ {
+  "id": "GE-CP-006",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-CP-007",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-CP-008",
+  "action": "supprimer",
+  "note": "doublon inversé de HI-CE1-014 (Atlantique ↔ ouest)"
+ },
+ {
+  "id": "GE-CP-009",
+  "action": "supprimer",
+  "note": "contredit GE-CE2-016 (6 continents, convention scolaire française) : même notion, réponse différente, source de confusion"
+ },
+ {
+  "id": "GE-CP-011",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-CP-013",
+  "action": "supprimer",
+  "note": "doublon de GE-CE1-058 (montagnes entre France et Espagne → Pyrénées)"
+ },
+ {
+  "id": "GE-CP-015",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-092 (Grande Muraille → Chine) ; indice ambigu (baguettes aussi au Japon)"
+ },
+ {
+  "id": "GE-CP-016",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-100 (point le plus haut de France → mont Blanc)"
+ },
+ {
+  "id": "GE-CP-017",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "GE-CP-019",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-CP-020",
+  "action": "supprimer",
+  "note": "doublon de HI-CE1-013 (mer au sud de la France → Méditerranée)"
+ },
+ {
+  "id": "GE-CP-021",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-022",
+  "action": "supprimer",
+  "note": "doublon de GE-CE1-061 (forêt amazonienne → Amérique du Sud)"
+ },
+ {
+  "id": "GE-CP-023",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-001 (capitale de l'Allemagne → Berlin)"
+ },
+ {
+  "id": "GE-CP-024",
+  "action": "supprimer",
+  "note": "doublon de GE-CE1-117 (Égypte → Afrique)"
+ },
+ {
+  "id": "GE-CP-028",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-030",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-005 (Brésil → Amérique du Sud)"
+ },
+ {
+  "id": "GE-CP-032",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-007 (capitale de l'Italie → Rome)"
+ },
+ {
+  "id": "GE-CP-033",
+  "action": "supprimer",
+  "note": "doublon de GE-CE1-050 (pyramides de Gizeh → Égypte)"
+ },
+ {
+  "id": "GE-CP-036",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-019 (capitale du Royaume-Uni → Londres)"
+ },
+ {
+  "id": "GE-CP-038",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-040",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-049",
+  "action": "supprimer",
+  "note": "doublon de GE-CE2-003 (fleuve de Paris → Seine)"
+ },
+ {
+  "id": "GE-CP-053",
+  "action": "supprimer",
+  "note": "doublon de HI-CE1-014 (océan à l'ouest → Atlantique)"
+ },
+ {
+  "id": "GE-CP-055",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "GE-CP-057",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-058",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-CP-067",
+  "action": "corriger",
+  "periode": 1,
+  "note": "indice « Elle penche ! » n'aide pas à trouver le pays",
+  "hint": "C'est le pays de Rome, en forme de botte."
+ },
+ {
+  "id": "GE-CP-074",
+  "action": "supprimer",
+  "note": "doublon de GE-CE1-122 (le Louvre → en France / à Paris) ; « plus grand musée du monde » discutable"
+ },
+ {
+  "id": "GE-CP-080",
+  "action": "corriger",
+  "periode": 1,
+  "note": "indice « Les célèbres briques ! » n'aide pas",
+  "hint": "C'est un petit pays du nord de l'Europe, juste au-dessus de l'Allemagne."
+ },
+ {
+  "id": "SC-GS-024",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-GS-039",
+  "action": "supprimer",
+  "note": "doublon de SC-CP-045 (reptile → crocodile, même indice)"
+ },
+ {
+  "id": "SC-GS-045",
+  "action": "corriger",
+  "periode": 4,
+  "note": "indice donnait la réponse",
+  "hint": "C'est la partie verte et plate de la plante, tournée vers le soleil."
+ },
+ {
+  "id": "SC-GS-046",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-GS-050",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-GS-095",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-GS-099",
+  "action": "supprimer",
+  "note": "même notion que SC-CP-033 (évaporation), formulation ambiguë (l'air chaud monte aussi)"
+ },
+ {
+  "id": "SC-CP-007",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CP-014",
+  "action": "supprimer",
+  "note": "doublon de SC-CE1-057 (l'eau bout à 100 °C)"
+ },
+ {
+  "id": "SC-CP-018",
+  "action": "supprimer",
+  "note": "doublon de SC-CE2-041 (dauphin → mammifère marin)"
+ },
+ {
+  "id": "SC-CP-033",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CP-035",
+  "action": "corriger",
+  "periode": 2,
+  "note": "indice ambigu : le crocodile (autre choix) vit aussi dans l'eau et sur terre",
+  "hint": "Sa peau est nue et humide, sans écailles, et ses petits naissent dans l'eau."
+ },
+ {
+  "id": "SC-CP-045",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CP-050",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CP-076",
+  "action": "supprimer",
+  "note": "doublon de SC-CE1-012 (l'eau gèle à 0 °C)"
+ },
+ {
+  "id": "SC-CP-086",
+  "action": "supprimer",
+  "note": "doublon de SC-CE1-097 (organe de la digestion → estomac)"
+ },
+ {
+  "id": "SC-CP-094",
+  "action": "corriger",
+  "periode": 3,
+  "note": "inexact : le mouvement de l'air EST le vent, il ne le provoque pas ; indice donnait la réponse",
+  "enonce": "Qu'est-ce que le vent ?",
+  "choix": [
+   "de la pluie",
+   "de l'air qui se déplace",
+   "du froid"
+  ],
+  "rep": "de l'air qui se déplace",
+  "hint": "On ne le voit pas, mais il fait bouger les feuilles des arbres."
+ },
+ {
+  "id": "SC-CP-099",
+  "action": "corriger",
+  "periode": 3,
+  "note": "indice « Eau en suspension ! » donnait la réponse",
+  "hint": "Quand ils deviennent trop lourds, il en tombe de la pluie."
+ },
+ {
+  "id": "CG-DINO-004",
+  "action": "supprimer",
+  "note": "nombre (66 millions) hors programme CE2 et doublon de HI-GS-011 (disparus depuis des millions d'années)"
+ },
+ {
+  "id": "CG-PRE-001",
+  "action": "corriger",
+  "periode": 2,
+  "note": "cliché « hommes des cavernes » (ils vivaient surtout sous des abris et des huttes) ; reformulé",
+  "enonce": "Comment appelle-t-on les hommes qui chassaient le mammouth et taillaient des silex ?",
+  "choix": [
+   "Les hommes préhistoriques",
+   "Les chevaliers",
+   "Les pharaons"
+  ],
+  "rep": "Les hommes préhistoriques",
+  "hint": "Ils vivaient bien avant les rois, les villes et les châteaux."
+ },
+ {
+  "id": "CG-PRE-002",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "CG-PRE-003",
+  "action": "supprimer",
+  "note": "doublon de HI-CE2-002 (premier outil → pierre taillée)"
+ },
+ {
+  "id": "CG-PRE-004",
+  "action": "ok",
+  "periode": 2,
+  "note": "période ajustée (Préhistoire)"
+ },
+ {
+  "id": "CG-EGY-001",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "CG-MA-001",
+  "action": "supprimer",
+  "note": "doublon de HI-CE1-042 (on vivait au château fort au Moyen Âge)"
+ },
+ {
+  "id": "CG-MA-002",
+  "action": "corriger",
+  "periode": 4,
+  "note": "indice donnait la réponse ; période Moyen Âge = 4 comme le reste de la banque",
+  "hint": "Aujourd'hui, les cyclistes en portent un aussi pour se protéger."
+ },
+ {
+  "id": "CG-MA-003",
+  "action": "supprimer",
+  "note": "doublon de HI-CE1-044 (chevalier = soldat à cheval)"
+ },
+ {
+  "id": "CG-MER-002",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "CG-MER-003",
+  "action": "supprimer",
+  "note": "doublon de SC-CE2-021 (la baleine est un mammifère) ; indice donnait la réponse"
+ },
+ {
+  "id": "HI-GS-011",
+  "action": "corriger",
+  "periode": 2,
+  "note": "choix grammaticalement incohérents avec « Ils ont... »",
+  "enonce": "Les dinosaures vivaient il y a très longtemps. Que leur est-il arrivé ?",
+  "choix": [
+   "Ils ont disparu il y a des millions d'années",
+   "Ils ont disparu il y a 100 ans",
+   "Ils vivent encore aujourd'hui"
+  ],
+  "rep": "Ils ont disparu il y a des millions d'années",
+  "hint": "On les connaît seulement grâce aux fossiles."
+ },
+ {
+  "id": "HI-GS-013",
+  "action": "ok",
+  "periode": 4,
+  "note": "période Moyen Âge = 4 comme le reste de la banque"
+ },
+ {
+  "id": "HI-GS-015",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-GS-022",
+  "action": "supprimer",
+  "note": "doublon de HI-CE1-023 (Préhistoire = avant l'écriture)"
+ },
+ {
+  "id": "HI-GS-024",
+  "action": "supprimer",
+  "note": "doublon inversé de HI-CE1-019 (mammouth)"
+ },
+ {
+  "id": "HI-GS-030",
+  "action": "supprimer",
+  "note": "doublon de HI-CE1-044 (chevalier = soldat à cheval)"
+ },
+ {
+  "id": "HI-CP-020",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-CP-021",
+  "action": "ok",
+  "periode": 2,
+  "note": "gardée à la place de GE-GS-069 et GE-6-002 (meilleur indice)"
+ },
+ {
+  "id": "FR-CP-052",
+  "action": "supprimer",
+  "note": "doublon de FR-CE1-003 (pluriel de cheval)"
+ },
+ {
+  "id": "FR-CP-054",
+  "action": "supprimer",
+  "note": "doublon de FR-CE1-032 (pluriel de œil)"
+ },
+ {
+  "id": "FR-CP-071",
+  "action": "supprimer",
+  "note": "doublon de FR-CE1-028 (pluriel de bijou)"
+ },
+ {
+  "id": "FR-CP-075",
+  "action": "supprimer",
+  "note": "doublon de FR-CE2-026 (compter 2 adjectifs) ; indice donnait la réponse"
+ },
+ {
+  "id": "FR-CP-085",
+  "action": "supprimer",
+  "note": "doublon de FR-CE1-036 (pluriel de pneu)"
+ },
+ {
+  "id": "FR-CP-089",
+  "action": "corriger",
+  "periode": 4,
+  "note": "énoncé en majuscules, à reformuler ; imparfait vu en période 4 (cf. FR-CE2-019)",
+  "enonce": "Dans la phrase « Hier, il pleuvait. », à quel temps est le verbe ?",
+  "hint": "C'est un temps du passé qui décrit ce qui durait ; regarde la terminaison en -ait."
+ },
+ {
+  "id": "FR-CP-092",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CP-094",
+  "action": "supprimer",
+  "note": "doublon de FR-CE2-021 (pluriel de travail)"
+ },
+ {
+  "id": "AN-CP-021",
+  "action": "corriger",
+  "periode": 3,
+  "note": "indice donnait la traduction mot à mot",
+  "hint": "Lis bien le petit mot entre les deux pièces : il dit où elles sont l'une par rapport à l'autre."
+ },
+ {
+  "id": "GE-6-002",
+  "action": "supprimer",
+  "note": "doublon de HI-CP-021 (plus grand continent → Asie), arrivant meilleur ; indice « 44 millions de km² » hors programme CE2"
+ },
+ {
+  "id": "GE-5E-015",
+  "action": "supprimer",
+  "note": "doublon inversé de GE-CP-058 (pôle Sud → Antarctique), arrivant plus adapté au CE2"
+ }
+]
