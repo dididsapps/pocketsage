@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "LG-CE1-018",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "3 suspects. Le coupable ment toujours. A dit : « B est innocent. » B dit : « C est coupable. » Si A ment, B est...",
+  "choix": [
+   "coupable",
+   "innocent",
+   "on ne sait pas"
+  ],
+  "rep": "coupable",
+  "hint": "Si A ment, sa phrase « B est innocent » est fausse. Qu'en déduis-tu ?",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-001",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Séries convergentes : lycée"
+ },
+ {
+  "id": "LG-CM2-002",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Théorie des jeux : supérieur"
+ },
+ {
+  "id": "LG-CM2-003",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Gödel : supérieur"
+ },
+ {
+  "id": "LG-CM2-004",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Complexité algorithmique : NSI lycée"
+ },
+ {
+  "id": "LG-CM2-005",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "P=NP : supérieur"
+ },
+ {
+  "id": "LG-CM2-006",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Logique intuitionniste : supérieur"
+ },
+ {
+  "id": "LG-CM2-007",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Paradoxe de Russell : supérieur"
+ },
+ {
+  "id": "LG-CM2-008",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Abduction : philosophie terminale"
+ },
+ {
+  "id": "LG-CM2-009",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Épistémologie : philosophie terminale"
+ },
+ {
+  "id": "LG-CM2-010",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Un jeu de questions à réponse oui/non : avec 3 questions posées à la suite, on peut distinguer au maximum combien d'objets ?",
+  "choix": [
+   "8",
+   "6",
+   "3"
+  ],
+  "rep": "8",
+  "hint": "Avec 1 question : 2 cas. Chaque question en plus double le nombre de cas.",
+  "note": "Vocabulaire « arbre de décision binaire » trop technique"
+ },
+ {
+  "id": "LG-CM2-011",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-012",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Suite : 1, 4, 9, 16, 25, ?",
+  "choix": [
+   "30",
+   "36",
+   "49"
+  ],
+  "rep": "36",
+  "hint": "1 × 1, 2 × 2, 3 × 3… continue !",
+  "note": "Indice « carrés parfaits » remplacé par une aide accessible"
+ },
+ {
+  "id": "LG-CM2-013",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-014",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-015",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-016",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-017",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-018",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-019",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-020",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Un escargot monte 3 m le jour et redescend 1 m la nuit. En combien de jours atteint-il le haut d'un mur de 7 m ?",
+  "choix": [
+   "3 jours",
+   "4 jours",
+   "5 jours"
+  ],
+  "rep": "3 jours",
+  "hint": "Compte jour par jour : attention, le dernier jour il arrive en haut avant de redescendre.",
+  "note": "Réponse fausse : 3 m, 2 m, 5 m, 4 m puis 7 m le 3e jour"
+ },
+ {
+  "id": "LG-CM2-021",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-022",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-023",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-024",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-025",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-026",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-027",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-028",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-029",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-011 (syllogisme chat/animal)"
+ },
+ {
+  "id": "LG-CM2-030",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-031",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-032",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-033",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-034",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-035",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-036",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-037",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-016"
+ },
+ {
+  "id": "LG-CM2-038",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "note": "Probabilités : cycle 4"
+ },
+ {
+  "id": "LG-CM2-039",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-040",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-012"
+ },
+ {
+  "id": "LG-CM2-041",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Implication formelle P⇒Q : logique lycée"
+ },
+ {
+  "id": "LG-CM2-042",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-043",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-044",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-045",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Somme des angles du triangle : 5ème"
+ },
+ {
+  "id": "LG-CM2-046",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-047",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-048",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-049",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est l'intrus ? 12, 18, 24, 30, 35",
+  "choix": [
+   "12",
+   "18",
+   "24",
+   "35"
+  ],
+  "rep": "35",
+  "hint": "Cherche dans quelle table de multiplication se trouvent presque tous ces nombres.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-050",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Calcul littéral (substitution) : 5ème"
+ },
+ {
+  "id": "LG-CM2-051",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-052",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-053",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-033 (périmètre carré de 5 cm)"
+ },
+ {
+  "id": "LG-CM2-054",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-055",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Si demain est mercredi, quel jour était-il hier ?",
+  "choix": [
+   "dimanche",
+   "lundi",
+   "mardi",
+   "mercredi"
+  ],
+  "rep": "lundi",
+  "hint": "Trouve d'abord quel jour on est aujourd'hui.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-056",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est l'intrus ? 15, 25, 35, 42, 45",
+  "choix": [
+   "15",
+   "25",
+   "35",
+   "42"
+  ],
+  "rep": "42",
+  "hint": "Regarde le dernier chiffre de chaque nombre.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-057",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "LG-CM2-058",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-059",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel angle est plus grand qu'un angle droit ?",
+  "choix": [
+   "aigu",
+   "droit",
+   "obtus"
+  ],
+  "rep": "obtus",
+  "hint": "Un angle aigu est plus petit qu'un angle droit.",
+  "note": "Mesure en degrés (6ème) retirée ; « plat » retiré"
+ },
+ {
+  "id": "LG-CM2-060",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Suite : 1, 8, 27, 64, ?",
+  "choix": [
+   "100",
+   "115",
+   "125",
+   "136"
+  ],
+  "rep": "125",
+  "hint": "1 × 1 × 1, 2 × 2 × 2, 3 × 3 × 3… continue !",
+  "note": "Notation puissance (collège) retirée de l'indice"
+ },
+ {
+  "id": "LG-CM2-061",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM2-062",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "LG-CM2-063",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-064",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-010"
+ },
+ {
+  "id": "LG-CM2-065",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-066",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-067",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "note": "Probabilités : cycle 4"
+ },
+ {
+  "id": "LG-CM2-068",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-069",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Suite : 100 ; 50 ; 25 ; 12,5 ; ?",
+  "choix": [
+   "6",
+   "6,25",
+   "7",
+   "12,5"
+  ],
+  "rep": "6,25",
+  "hint": "Chaque nombre est la moitié du précédent.",
+  "note": "Séparateurs « ; » pour éviter la confusion avec la virgule décimale"
+ },
+ {
+  "id": "LG-CM2-070",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-071",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-072",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Somme des angles d'un polygone : au mieux 5ème (hors programme cycle 3)"
+ },
+ {
+  "id": "LG-CM2-073",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-074",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "La somme de deux nombres est 10 et leur différence est 4. Quel est le plus grand des deux ?",
+  "choix": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "rep": "7",
+  "hint": "Essaie des paires de nombres dont la somme fait 10.",
+  "note": "Système d'équations (collège) reformulé en devinette"
+ },
+ {
+  "id": "LG-CM2-075",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-076",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel est l'intrus ? 4, 9, 16, 20, 25",
+  "choix": [
+   "4",
+   "9",
+   "16",
+   "20"
+  ],
+  "rep": "20",
+  "hint": "Cherche les nombres qui s'écrivent n × n (2 × 2, 3 × 3…).",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-077",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-078",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-079",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "6ème",
+  "note": "Formule du volume du cube : 6ème (CM2 = découverte seulement)"
+ },
+ {
+  "id": "LG-CM2-080",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "LG-CM2-082",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-083",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel nombre manque ? 3 × ? = 21",
+  "choix": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "rep": "7",
+  "hint": "Pense à la table de 3.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-084",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Mesure d'angle en degrés : 6ème"
+ },
+ {
+  "id": "LG-CM2-085",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Aujourd'hui, nous sommes le 5 du mois. Quelle date serons-nous dans 3 semaines ?",
+  "choix": [
+   "le 19",
+   "le 22",
+   "le 26",
+   "le 29"
+  ],
+  "rep": "le 26",
+  "hint": "Une semaine = 7 jours.",
+  "note": "Réponse absurde (le 36 n'existe pas)"
+ },
+ {
+  "id": "LG-CM2-086",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-087",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-088",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Un train roule à 100 km par heure pendant 2 h 30. Quelle distance parcourt-il ?",
+  "choix": [
+   "200 km",
+   "225 km",
+   "250 km",
+   "300 km"
+  ],
+  "rep": "250 km",
+  "hint": "En 1 heure : 100 km. Et en une demi-heure ?",
+  "note": "L'indice donnait la réponse ; unités espacées"
+ },
+ {
+  "id": "LG-CM2-089",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Suite : 1, 2, 6, 24, 120, ?",
+  "choix": [
+   "480",
+   "600",
+   "720",
+   "840"
+  ],
+  "rep": "720",
+  "hint": "Regarde par combien on multiplie à chaque étape : × 2, × 3, × 4…",
+  "note": "Terme « factorielles » retiré"
+ },
+ {
+  "id": "LG-CM2-090",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Angles du triangle équilatéral : 5ème"
+ },
+ {
+  "id": "LG-CM2-091",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-092",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Négation formelle d'une proposition : logique lycée"
+ },
+ {
+  "id": "LG-CM2-093",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est l'intrus ? 7, 14, 21, 28, 30",
+  "choix": [
+   "7",
+   "14",
+   "21",
+   "30"
+  ],
+  "rep": "30",
+  "hint": "Pense à la table de 7.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-094",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-095",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "enonce": "Dans un jeu de cartes numérotées de 1 à 10, quelle est la probabilité de tirer un nombre pair ?",
+  "choix": [
+   "1/5",
+   "2/5",
+   "1/2",
+   "3/5"
+  ],
+  "rep": "1/2",
+  "hint": "Compte les nombres pairs de 1 à 10.",
+  "note": "Probabilités : 5ème ; « chiffre » → « nombre » (10 n'est pas un chiffre) ; indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-096",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Somme des angles du quadrilatère : 5ème"
+ },
+ {
+  "id": "LG-CM2-097",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-098",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-100",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-101",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-076 (intrus parmi les carrés)"
+ },
+ {
+  "id": "LG-CM2-102",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-103",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Calcul littéral : 5ème"
+ },
+ {
+  "id": "LG-CM2-104",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Les angles d'un carré sont des angles…",
+  "choix": [
+   "aigus",
+   "droits",
+   "obtus"
+  ],
+  "rep": "droits",
+  "hint": "Vérifie avec ton équerre.",
+  "note": "Mesure en degrés (6ème) remplacée par le type d'angle"
+ },
+ {
+  "id": "LG-CM2-105",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-106",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-107",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-108",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-097 (Fibonacci, réponse 34)"
+ },
+ {
+  "id": "LG-CM2-109",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-110",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation à deux étapes : 4ème"
+ },
+ {
+  "id": "LG-CM2-111",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-112",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "LG-CM2-113",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Proportionnalité inverse : hors cycle 3 élémentaire"
+ },
+ {
+  "id": "MA-CM2-001",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-002",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Produit de deux décimaux : 6ème"
+ },
+ {
+  "id": "MA-CM2-003",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Racine carrée : 4ème"
+ },
+ {
+  "id": "MA-CM2-004",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-005",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "note": "Nombres relatifs : 5ème"
+ },
+ {
+  "id": "MA-CM2-006",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "6ème",
+  "note": "Formule du volume : 6ème"
+ },
+ {
+  "id": "MA-CM2-007",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Addition de fractions à dénominateurs quelconques : 4ème"
+ },
+ {
+  "id": "MA-CM2-008",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "MA-CM2-009",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Produit de deux décimaux : 6ème"
+ },
+ {
+  "id": "MA-CM2-010",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Équation avec inconnue x : collège"
+ },
+ {
+  "id": "MA-CM2-011",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-012",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-013",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "PGCD : 3ème"
+ },
+ {
+  "id": "MA-CM2-014",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-015",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-016",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Aire d'un carré de côté 6 cm ?",
+  "choix": [
+   "24 cm²",
+   "36 cm²",
+   "12 cm²"
+  ],
+  "rep": "36 cm²",
+  "hint": "Aire du carré = côté × côté.",
+  "note": "Notation « côté² » (puissance) retirée"
+ },
+ {
+  "id": "MA-CM2-017",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-018",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "MA-CM2-019",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-020",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-021",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage non usuel (15 %) : 6ème"
+ },
+ {
+  "id": "MA-CM2-022",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-023",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM2-024",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Puissances : 4ème"
+ },
+ {
+  "id": "MA-CM2-025",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-026",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-013"
+ },
+ {
+  "id": "MA-CM2-027",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-028",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-029",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-030",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Fractions à dénominateurs multiples : 6ème"
+ },
+ {
+  "id": "MA-CM2-031",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-032",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-033",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-034",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Produit de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-035",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-021"
+ },
+ {
+  "id": "MA-CM2-036",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Équation : collège"
+ },
+ {
+  "id": "MA-CM2-037",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-006"
+ },
+ {
+  "id": "MA-CM2-038",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Simplification de fraction : 6ème"
+ },
+ {
+  "id": "MA-CM2-039",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 20 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-040",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Équation : collège"
+ },
+ {
+  "id": "MA-CM2-041",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Aire du triangle : 6ème"
+ },
+ {
+  "id": "MA-CM2-042",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "PPCM : 3ème"
+ },
+ {
+  "id": "MA-CM2-043",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-017"
+ },
+ {
+  "id": "MA-CM2-044",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-045",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Dénominateurs différents : 4ème"
+ },
+ {
+  "id": "MA-CM2-046",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-047",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "6ème",
+  "note": "Formule du volume du pavé : 6ème"
+ },
+ {
+  "id": "MA-CM2-048",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 30 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-049",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Simplification de fraction : 6ème"
+ },
+ {
+  "id": "MA-CM2-050",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "12 × 12 = ?",
+  "choix": [
+   "121",
+   "132",
+   "144",
+   "156"
+  ],
+  "rep": "144",
+  "hint": "12 × 10 + 12 × 2.",
+  "note": "« Carré de » (notion de puissance) remplacé par le produit"
+ },
+ {
+  "id": "MA-CM2-051",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-052",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Aire du disque, π : 6ème"
+ },
+ {
+  "id": "MA-CM2-053",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-029"
+ },
+ {
+  "id": "MA-CM2-054",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Produit de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-055",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-003"
+ },
+ {
+  "id": "MA-CM2-056",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation avec parenthèses : 4ème"
+ },
+ {
+  "id": "MA-CM2-057",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-058",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Division de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-059",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 40 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-060",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Équation x² = a : 3ème"
+ },
+ {
+  "id": "MA-CM2-061",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "note": "Volume du cylindre : cycle 4"
+ },
+ {
+  "id": "MA-CM2-062",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Dénominateurs différents : 4ème"
+ },
+ {
+  "id": "MA-CM2-063",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 60 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-064",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-065",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Aire du trapèze : hors cycle 3"
+ },
+ {
+  "id": "MA-CM2-066",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "PGCD : 3ème"
+ },
+ {
+  "id": "MA-CM2-067",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Produit de deux décimaux : 6ème"
+ },
+ {
+  "id": "MA-CM2-068",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 5 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-069",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation avec parenthèses : 4ème"
+ },
+ {
+  "id": "MA-CM2-070",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-071",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-072",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-073",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-074",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-075",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Racine carrée : 4ème"
+ },
+ {
+  "id": "MA-CM2-076",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-077",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Aire du parallélogramme : 5ème"
+ },
+ {
+  "id": "MA-CM2-078",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 0,1 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-079",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-080",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "4 × 4 × 4 = ?",
+  "choix": [
+   "48",
+   "56",
+   "64",
+   "72"
+  ],
+  "rep": "64",
+  "hint": "Calcule d'abord 4 × 4, puis multiplie par 4.",
+  "note": "« Cube de » (puissance) remplacé par le produit"
+ },
+ {
+  "id": "MA-CM2-081",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-082",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel est le diamètre d'un cercle de rayon 7 cm ?",
+  "choix": [
+   "7 cm",
+   "10,5 cm",
+   "14 cm",
+   "21 cm"
+  ],
+  "rep": "14 cm",
+  "hint": "Le diamètre vaut deux rayons.",
+  "note": "Unités ajoutées ; l'indice donnait la formule"
+ },
+ {
+  "id": "MA-CM2-083",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Produit de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-084",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 35 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-085",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Équation : collège"
+ },
+ {
+  "id": "MA-CM2-086",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "note": "Aire latérale du cylindre : cycle 4"
+ },
+ {
+  "id": "MA-CM2-087",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Division de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-088",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Racine carrée : 4ème"
+ },
+ {
+  "id": "MA-CM2-089",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-090",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le périmètre d'un rectangle de 9 cm sur 5 cm ?",
+  "choix": [
+   "14 cm",
+   "18 cm",
+   "24 cm",
+   "28 cm"
+  ],
+  "rep": "28 cm",
+  "hint": "Additionne les 4 côtés.",
+  "note": "Unités ajoutées"
+ },
+ {
+  "id": "MA-CM2-091",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-092",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 1 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-093",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-094",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "4ème",
+  "note": "Volume de la pyramide : 4ème"
+ },
+ {
+  "id": "MA-CM2-095",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-096",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 90 % : 6ème"
+ }
+]
