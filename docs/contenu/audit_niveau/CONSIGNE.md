@@ -16,7 +16,7 @@ Repères à respecter (exemples) :
 - CE1 : nombres jusqu'à 1 000 ; addition et soustraction ; la multiplication n'arrive qu'en cours d'année,
   et seulement des produits très simples (tables de 2, 5, 10 ; doubles). Pas de suites factorielles, pas de
   divisions posées, pas de fractions décimales.
-- Histoire de France (Napoléon, rois, révolutions, inventeurs, dates) : c'est le CM1-CM2. En CP-CE2 on se
+- Histoire de France (Napoléon, rois, Révolution, inventeurs, dates) : c'est le CM1-CM2 (Révolution et Empire = fin de CM1). En CP-CE2 on se
   limite au temps vécu (jours, mois, saisons, frise de la famille, « autrefois / aujourd'hui », grandes
   périodes seulement en CE2, sans personnages ni dates précises).
 - Géographie : en CP-CE2, son environnement proche, la carte, les paysages, quelques repères (continents,
@@ -40,8 +40,9 @@ l'année scolaire où la notion est vue dans cette classe selon la progression d
 (1 = septembre-octobre, 2 = novembre-décembre, 3 = janvier-février, 4 = mars-avril, 5 = mai-juin).
 L'appli ne proposera une question qu'à partir de sa période. Exemples : CE1, addition = 1 ; tables de 2 et 5 = 4 ;
 tables de 10 / doubles = 3 ; heures et quarts d'heure = 4. Histoire : suis l'ordre chronologique du programme
-(CM1 : Préhistoire et Antiquité en 1, Moyen Âge en 2-3, Temps modernes en 4-5 ; CM2 : Révolution et Empire en 1,
-XIXe en 2-3, guerres mondiales en 4-5 ; même logique au collège et au lycée). Vocabulaire, culture générale,
+(programme cycle 3 — CM1 : « Avant la France » (Préhistoire, Gaulois, Romains) en 1, « Le temps des rois » en 2-4,
+« Le temps de la Révolution et de l'Empire » en 5 ; CM2 : « Le temps de la République » en 1-2, « L'âge industriel »
+en 2-3, « La France, des guerres mondiales à l'Union européenne » en 4-5 ; même logique au collège et au lycée). Vocabulaire, culture générale,
 logique simple, langues de base : 1 sauf si la notion dépend d'un apprentissage plus tardif. Si la question est
 déplacée, la période est celle de la NOUVELLE classe.
 
