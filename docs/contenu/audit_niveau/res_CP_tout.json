@@ -1,0 +1,6538 @@
+[
+{
+"id": "LG-CP-001",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-002",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "LG-CP-003",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "LG-CP-004",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-005",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-006",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"choix": [
+"impairs",
+"pairs",
+"des dizaines"
+],
+"rep": "impairs",
+"hint": "On ne peut pas partager ces nombres en deux parts égales.",
+"note": "« Pair / impair » et « nombres premiers » ne sont pas au CP : CE1 (pair/impair), choix « premiers » remplacé."
+},
+{
+"id": "LG-CP-007",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-008",
+"action": "corriger",
+"periode": 4,
+"hint": "4 + 4 + 4 = ?",
+"note": "Problème multiplicatif résolu par addition répétée au CP ; l'indice « × » n'est pas encore connu."
+},
+{
+"id": "LG-CP-009",
+"action": "corriger",
+"periode": 1,
+"classe": "CE1",
+"enonce": "A est plus grand que B. B est plus grand que C. Alors A est plus ___ que C.",
+"choix": [
+"grand",
+"petit",
+"pareil"
+],
+"rep": "grand",
+"hint": "Range-les : A, puis B, puis C, du plus grand au plus petit.",
+"note": "Lettres abstraites et symbole > : trop abstrait pour le CP (même notion que LG-CP-003). Reformulé, CE1."
+},
+{
+"id": "LG-CP-010",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-011",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Compter de 3 en 3 : CE1 (au CP on compte de 2, 5, 10)."
+},
+{
+"id": "LG-CP-012",
+"action": "corriger",
+"periode": 1,
+"classe": "CE2",
+"choix": [
+"Non, pas forcément",
+"Oui, forcément",
+"Non, jamais"
+],
+"rep": "Non, pas forcément",
+"hint": "Un rectangle a aussi 4 côtés !",
+"note": "Raisonnement « forcément / pas forcément » trop fin pour le CP ; « On ne peut pas savoir » était aussi juste. CE2."
+},
+{
+"id": "LG-CP-013",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"note": "Syllogisme abstrait sur des lettres (inclusion d'ensembles) : CM1."
+},
+{
+"id": "LG-CP-014",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-015",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-016",
+"action": "corriger",
+"periode": 3,
+"enonce": "Dans un jeu, si tu gagnes tu avances de 3 cases, si tu perds tu recules de 1 case. Après 2 victoires et 1 défaite, de combien de cases as-tu avancé ?",
+"choix": [
+"5",
+"4",
+"6"
+],
+"rep": "5",
+"hint": "3 + 3 = 6, puis tu recules de 1 : 6 - 1 = ?",
+"note": "Notation « +5 cases » (nombres relatifs) inadaptée ; reformulé en addition/soustraction simple."
+},
+{
+"id": "LG-CP-017",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "LG-CP-018",
+"action": "corriger",
+"periode": 3,
+"hint": "Chaque groupe a 2 ● : 2 + 2 + 2 + 2 = ?",
+"note": "Indice avec « × » : remplacé par une addition répétée."
+},
+{
+"id": "LG-CP-019",
+"action": "corriger",
+"periode": 1,
+"enonce": "Peut-on être mouillé sans qu'il ait plu ?",
+"choix": [
+"Oui, on peut se mouiller autrement",
+"Non, si on est mouillé c'est qu'il a plu",
+"On ne peut pas savoir"
+],
+"rep": "Oui, on peut se mouiller autrement",
+"hint": "Douche, piscine, arrosage... on peut être mouillé sans pluie !",
+"note": "Énoncé confus (« Vrai ou faux » + question oui/non). Reformulé simplement."
+},
+{
+"id": "LG-CP-020",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Suite décroissante de 3 en 3 : CE1."
+},
+{
+"id": "LG-CP-021",
+"action": "supprimer",
+"note": "Même notion et même réponse que LG-CP-012 (réciproque « pas forcément »)."
+},
+{
+"id": "LG-CP-022",
+"action": "corriger",
+"periode": 1,
+"enonce": "Le crayon sert à dessiner. Le couteau sert à...",
+"choix": [
+"découper",
+"dormir",
+"chanter"
+],
+"rep": "découper",
+"hint": "Que fait-on avec un couteau à table ?",
+"note": "Ambigu : « stylo est à écrire » et « livre est à lire » respectaient aussi la relation. Reformulé."
+},
+{
+"id": "LG-CP-023",
+"action": "corriger",
+"periode": 2,
+"enonce": "Trois enfants font la queue. Lisa est derrière Tom et devant Marie. Qui est au milieu ?",
+"choix": [
+"Lisa",
+"Tom",
+"Marie"
+],
+"rep": "Lisa",
+"hint": "Tom, puis Lisa, puis Marie.",
+"note": "Incohérent : « 4 enfants » mais 3 nommés. Corrigé à 3 enfants."
+},
+{
+"id": "LG-CP-024",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"note": "Notion abstraite de contre-exemple / règle universelle : CM1."
+},
+{
+"id": "LG-CP-025",
+"action": "corriger",
+"periode": 1,
+"classe": "CE1",
+"note": "Lecture de deux propositions et quantificateur « tous » : CE1."
+},
+{
+"id": "LG-CP-026",
+"action": "corriger",
+"periode": 2,
+"enonce": "5 + ? = 9. Quel nombre manque ?",
+"hint": "Compte depuis 5 jusqu'à 9 : 6, 7, 8, 9.",
+"note": "Mot « équation » hors programme CP ; reformulé. Indice par surcomptage."
+},
+{
+"id": "LG-CP-027",
+"action": "corriger",
+"periode": 4,
+"classe": "CE1",
+"choix": [
+"On multiplie par 2",
+"On ajoute 2",
+"On ajoute 3"
+],
+"rep": "On multiplie par 2",
+"note": "« Multiplier par 2 » : CE1 (table de 2) ; choix « on ajoute le nombre précédent » ambigu, remplacé."
+},
+{
+"id": "LG-CP-028",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-029",
+"action": "corriger",
+"periode": 1,
+"classe": "4ème",
+"enonce": "Règle : « Si A est vrai, alors B est vrai. » On sait que B est faux. Alors A est...",
+"note": "Contraposée (implication logique) : collège, 4ème. Énoncé explicité."
+},
+{
+"id": "LG-CP-030",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "LG-CP-031",
+"action": "supprimer",
+"note": "Doublon de LG-CP-002 (suite 2, 4, 6, 8 -> 10)."
+},
+{
+"id": "LG-CP-032",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-033",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-034",
+"action": "corriger",
+"periode": 3,
+"hint": "On ajoute 2 à chaque fois !",
+"note": "Le mot « impairs » est vu en CE1 : indice remplacé."
+},
+{
+"id": "LG-CP-035",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-036",
+"action": "supprimer",
+"note": "Analogie incohérente (pluie/nuage vs soleil/ciel bleu) : aucune relation commune."
+},
+{
+"id": "LG-CP-037",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "LG-CP-038",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-039",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-040",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "LG-CP-041",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-042",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-043",
+"action": "supprimer",
+"note": "Doublon de LG-CP-011 (3, 6, 9, 12 -> 15)."
+},
+{
+"id": "LG-CP-044",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "LG-CP-045",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-046",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "LG-CP-047",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-048",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-049",
+"action": "supprimer",
+"note": "Doublon de LG-CP-037 (10, 20, 30, 40 -> 50)."
+},
+{
+"id": "LG-CP-050",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-051",
+"action": "supprimer",
+"note": "Analogie mal construite (réponse « lumière aussi »), sans intérêt logique."
+},
+{
+"id": "LG-CP-052",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "LG-CP-053",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-054",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-055",
+"action": "corriger",
+"periode": 4,
+"classe": "CE1",
+"note": "Doublement jusqu'à 32 : CE1 (table de 2)."
+},
+{
+"id": "LG-CP-056",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-057",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-058",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Suite de 3 en 3 : CE1."
+},
+{
+"id": "LG-CP-059",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-060",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-061",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "LG-CP-062",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-063",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-064",
+"action": "supprimer",
+"note": "Doublon de LG-CP-034 (1, 3, 5, 7 -> 9)."
+},
+{
+"id": "LG-CP-065",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-066",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-067",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "LG-CP-068",
+"action": "supprimer",
+"note": "Doublon de LG-CP-035 (fruits + carotte -> carotte)."
+},
+{
+"id": "LG-CP-069",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-070",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "Additionne les deux nombres précédents : 2 + 3 = 5, puis 3 + 5 = ?",
+"note": "Suite de Fibonacci (somme des deux précédents) : CM1 ; indice sans nom savant."
+},
+{
+"id": "LG-CP-071",
+"action": "supprimer",
+"note": "Doublon de LG-CP-002 (suite 2, 4, 6, 8 -> 10), catégorie 📚 erronée."
+},
+{
+"id": "LG-CP-072",
+"action": "supprimer",
+"note": "Doublon exact de LG-CP-035 (intrus carotte)."
+},
+{
+"id": "LG-CP-073",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "LG-CP-074",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-075",
+"action": "supprimer",
+"note": "Doublon de MA-CP-019 (2, 4, 6 -> 8)."
+},
+{
+"id": "LG-CP-076",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-077",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "LG-CP-078",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "LG-CP-079",
+"action": "corriger",
+"periode": 2,
+"choix": [
+"jardin",
+"garage",
+"grenier",
+"salon"
+],
+"rep": "garage",
+"note": "Choix « greffe » sans rapport (mot inconnu des élèves) remplacé."
+},
+{
+"id": "LG-CP-080",
+"action": "supprimer",
+"note": "Doublon exact de LG-CP-065 (intrus pinceau)."
+},
+{
+"id": "LG-CP-081",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-082",
+"action": "supprimer",
+"note": "Doublon de LG-CP-032 (animaux + table -> table)."
+},
+{
+"id": "LG-CP-083",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "LG-CP-084",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-085",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-086",
+"action": "supprimer",
+"note": "Doublon de LG-CP-038 (fournitures + chaussure -> chaussure)."
+},
+{
+"id": "LG-CP-087",
+"action": "corriger",
+"periode": 1,
+"choix": [
+"œufs",
+"lait",
+"miel",
+"laine"
+],
+"rep": "œufs",
+"note": "« miels » fautif ; « plumes » aussi défendable (la poule a des plumes). Choix corrigés."
+},
+{
+"id": "LG-CP-088",
+"action": "supprimer",
+"note": "Doublon de LG-CP-044 (mois + lundi -> lundi)."
+},
+{
+"id": "LG-CP-089",
+"action": "supprimer",
+"note": "Doublon de LG-CP-034 (1, 3, 5, 7 -> 9)."
+},
+{
+"id": "LG-CP-090",
+"action": "corriger",
+"periode": 1,
+"hint": "Un oiseau se cache parmi ces animaux à poils !",
+"note": "« Mammifères » : vocabulaire de cycle 3 ; indice simplifié."
+},
+{
+"id": "LG-CP-091",
+"action": "corriger",
+"periode": 1,
+"choix": [
+"lune",
+"nuage",
+"pluie",
+"vent"
+],
+"rep": "lune",
+"note": "« étoile » était aussi une bonne réponse (la nuit). Choix corrigés."
+},
+{
+"id": "LG-CP-092",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-093",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "LG-CP-094",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-095",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-096",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-097",
+"action": "supprimer",
+"note": "Doublon de LG-CP-085 (motif alterné ABAB -> A)."
+},
+{
+"id": "LG-CP-098",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-099",
+"action": "corriger",
+"periode": 1,
+"hint": "C'est le papa de ton papa ou de ta maman.",
+"note": "Indice inexact (le grand-père n'est pas forcément le plus vieux)."
+},
+{
+"id": "LG-CP-100",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-CP-101",
+"action": "supprimer",
+"note": "Même notion que LG-CP-011 (compter de 3 en 3), déjà déplacée en CE1."
+},
+{
+"id": "LG-6-070",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "LG-6-076",
+"action": "supprimer",
+"note": "Doublon de LG-CP-078 (jours + un mois)."
+},
+{
+"id": "LG-6-089",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "LG-6-103",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-001",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "MA-CP-002",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-003",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "MA-CP-004",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-005",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-006",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-007",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-008",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "MA-CP-009",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-010",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"hint": "Compte les côtés : un pentagone a un côté de plus qu'un carré.",
+"note": "Pentagone et préfixes « penta » : polygones en CE2."
+},
+{
+"id": "MA-CP-011",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "MA-CP-012",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-013",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "MA-CP-014",
+"action": "corriger",
+"periode": 1,
+"enonce": "4 + 5 = ?",
+"note": "Parenthèse « 4+5 ≠ 4+4 » inutile et déroutante."
+},
+{
+"id": "MA-CP-015",
+"action": "ok",
+"periode": 5
+},
+{
+"id": "MA-CP-016",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-017",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-018",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-019",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-020",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-021",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-022",
+"action": "corriger",
+"periode": 3,
+"classe": "CE1",
+"note": "Dénombrer les faces d'un cube : CE1 (CP : reconnaître le cube)."
+},
+{
+"id": "MA-CP-023",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-024",
+"action": "corriger",
+"periode": 4,
+"hint": "2 + 2 + 2 + 2 + 2 = ?",
+"note": "Indice avec « × » : remplacé par une addition répétée."
+},
+{
+"id": "MA-CP-025",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-026",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-027",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-028",
+"action": "corriger",
+"periode": 3,
+"classe": "CE1",
+"note": "Relation m / cm : CE1."
+},
+{
+"id": "MA-CP-029",
+"action": "corriger",
+"periode": 3,
+"enonce": "8 + 4 = ?",
+"note": "« (Piège...) » dans l'énoncé donne la méthode ; reformulé."
+},
+{
+"id": "MA-CP-030",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "MA-CP-031",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-032",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-033",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-034",
+"action": "corriger",
+"periode": 3,
+"hint": "9 + 10 = 19, donc 9 + 9, c'est un de moins.",
+"note": "Indice « 2 × 9 » : multiplication pas vue au CP."
+},
+{
+"id": "MA-CP-035",
+"action": "supprimer",
+"note": "Doublon de MA-CP-009 (10 - 4 = 6)."
+},
+{
+"id": "MA-CP-036",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-037",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-038",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-039",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-040",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-041",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-042",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-043",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-044",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-045",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-046",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-047",
+"action": "supprimer",
+"note": "Doublon de MA-CP-029 (8 + 4 = 12)."
+},
+{
+"id": "MA-CP-048",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"hint": "Compte les côtés d'une alvéole d'abeille !",
+"note": "Hexagone : polygones en CE2."
+},
+{
+"id": "MA-CP-049",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-050",
+"action": "corriger",
+"periode": 4,
+"hint": "4 + 4 + 4 = ?",
+"note": "Indice avec « × » : remplacé."
+},
+{
+"id": "MA-CP-051",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-052",
+"action": "supprimer",
+"note": "Doublon de MA-CP-017 (double de 7 = 14)."
+},
+{
+"id": "MA-CP-053",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-054",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-055",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-056",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-057",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-058",
+"action": "supprimer",
+"note": "Doublon de MA-CP-034 (9 + 9 = 18)."
+},
+{
+"id": "MA-CP-059",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-060",
+"action": "corriger",
+"periode": 4,
+"hint": "3 + 3 + 3 + 3 + 3 = ?",
+"note": "Indice avec « × » : remplacé."
+},
+{
+"id": "MA-CP-061",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-062",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-063",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-064",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Nombres pairs : CE1."
+},
+{
+"id": "MA-CP-065",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-066",
+"action": "corriger",
+"periode": 5,
+"enonce": "J'ai 14 cartes. J'en donne la moitié. Combien m'en reste-t-il ?",
+"choix": [
+"7",
+"5",
+"10",
+"14"
+],
+"rep": "7",
+"hint": "Partage 14 en 2 parts égales : 7 + 7 = 14.",
+"note": "Moitié de 15 impossible (réponse « 7 ou 8 » fausse). Remplacé par 14."
+},
+{
+"id": "MA-CP-067",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-068",
+"action": "corriger",
+"periode": 5,
+"classe": "CE1",
+"hint": "Partage 9 en 3 parts égales : 3 + 3 + 3 = 9.",
+"note": "« Tiers » (fractions simples) : CE1, fin d'année."
+},
+{
+"id": "MA-CP-069",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-070",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-071",
+"action": "supprimer",
+"note": "Doublon de MA-CP-012 (dizaines dans 30)."
+},
+{
+"id": "MA-CP-072",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-073",
+"action": "supprimer",
+"note": "Doublon de MA-CP-053 (18 - 9 = 9)."
+},
+{
+"id": "MA-CP-074",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Nombres impairs : CE1."
+},
+{
+"id": "MA-CP-075",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-076",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-077",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-078",
+"action": "corriger",
+"periode": 4,
+"hint": "5 + 5 + 5 + 5 = ?",
+"note": "Indice avec « × » : remplacé."
+},
+{
+"id": "MA-CP-079",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"hint": "Un nombre pair se partage en deux parts égales.",
+"note": "Nombres pairs : CE1 ; indice reformulé."
+},
+{
+"id": "MA-CP-080",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-081",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Table de 9 : CE2."
+},
+{
+"id": "MA-CP-082",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-083",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-084",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-085",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "MA-CP-086",
+"action": "supprimer",
+"note": "Doublon de MA-CP-055 (4 + 4 + 4 = 12)."
+},
+{
+"id": "MA-CP-087",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-088",
+"action": "supprimer",
+"note": "Doublon de MA-CP-034 (9 + 9 = 18)."
+},
+{
+"id": "MA-CP-089",
+"action": "supprimer",
+"note": "Doublon de MA-CP-063 (12 - 5 = 7)."
+},
+{
+"id": "MA-CP-090",
+"action": "supprimer",
+"note": "Doublon de MA-CP-038 (après 19 -> 20)."
+},
+{
+"id": "MA-CP-091",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "MA-CP-092",
+"action": "supprimer",
+"note": "Doublon de MA-CP-037 (7 + 6 = 6 + 7 = 13)."
+},
+{
+"id": "MA-CP-093",
+"action": "supprimer",
+"note": "Doublon de MA-CP-003 (5 + 5 = 10)."
+},
+{
+"id": "MA-CP-094",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-095",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-096",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-097",
+"action": "supprimer",
+"note": "Doublon de MA-CP-061 (8 + 8 = 16, double de 8)."
+},
+{
+"id": "MA-CP-098",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-099",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-100",
+"action": "supprimer",
+"note": "Doublon de MA-CP-036 (comparer 17 à un nombre plus petit)."
+},
+{
+"id": "MA-CP-101",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "MA-CP-102",
+"action": "supprimer",
+"note": "Doublon exact de MA-CP-037 (6 + 7 = 13)."
+},
+{
+"id": "MA-CP-103",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-104",
+"action": "supprimer",
+"note": "Doublon de MA-CP-053 (18 - 9 = 9)."
+},
+{
+"id": "MA-CP-105",
+"action": "supprimer",
+"note": "Doublon de MA-CP-050 (3 groupes de 4 = 12)."
+},
+{
+"id": "MA-CP-106",
+"action": "supprimer",
+"note": "Doublon de MA-CP-003 (5 + 5 = 10, deux mains)."
+},
+{
+"id": "MA-CP-107",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-108",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "MA-CP-109",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "MA-CP-110",
+"action": "supprimer",
+"note": "Doublon exact de MA-CP-040 (5 + 5 + 5 = 15)."
+},
+{
+"id": "MA-CP-111",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "GE-CP-001",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "GE-CP-002",
+"action": "corriger",
+"periode": 4,
+"classe": "CE1",
+"note": "Continents sur le planisphère : CE1."
+},
+{
+"id": "GE-CP-003",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "GE-CP-004",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "GE-CP-005",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "GE-CP-006",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Fleuves de France : CE2 (carte de France)."
+},
+{
+"id": "GE-CP-007",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Reliefs de France : CE2."
+},
+{
+"id": "GE-CP-008",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Points cardinaux et façades maritimes : CE2."
+},
+{
+"id": "GE-CP-009",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Nombre de continents (convention) : CE2."
+},
+{
+"id": "GE-CP-010",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "GE-CP-011",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Océans du monde : CE2."
+},
+{
+"id": "GE-CP-012",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "C'est un pays immense, à cheval sur l'Europe et l'Asie.",
+"note": "Culture mondiale (superficies), indice « fuseaux horaires » : CM1."
+},
+{
+"id": "GE-CP-013",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Notion de frontière naturelle : CE2."
+},
+{
+"id": "GE-CP-014",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"enonce": "D'après la plupart des atlas, quel est le fleuve le plus long du monde ?",
+"hint": "Il traverse l'Égypte avant de se jeter dans la mer Méditerranée.",
+"note": "Culture mondiale ; Nil/Amazone discuté selon les mesures : CM1, énoncé nuancé."
+},
+{
+"id": "GE-CP-015",
+"action": "corriger",
+"periode": 1,
+"classe": "CE2",
+"hint": "C'est un très grand pays d'Asie où l'on mange souvent avec des baguettes.",
+"note": "Monument du monde : culture CE2 ; chiffre de l'indice discutable, remplacé."
+},
+{
+"id": "GE-CP-016",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Reliefs de France : CE2."
+},
+{
+"id": "GE-CP-017",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"hint": "Sa capitale est Bruxelles.",
+"note": "Pays voisins : CE2 ; indice contradictoire (« nord-est »)."
+},
+{
+"id": "GE-CP-018",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"note": "Population mondiale : CM1."
+},
+{
+"id": "GE-CP-019",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Océans et continents : CE2."
+},
+{
+"id": "GE-CP-020",
+"action": "corriger",
+"periode": 4,
+"classe": "CE2",
+"note": "Mers bordant la France : CE2."
+},
+{
+"id": "GE-CP-021",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Capitales étrangères : hors programme CP ; repères européens au plus tôt en CE2."
+},
+{
+"id": "GE-CP-022",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Continents et grands repères mondiaux : fin de cycle 2 (CE2)."
+},
+{
+"id": "GE-CP-023",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"hint": "Berlin est la plus grande ville d'Allemagne, au nord du pays.",
+"note": "Capitale étrangère : CE2. Indice simplifié (réunification 1990 hors niveau)."
+},
+{
+"id": "GE-CP-024",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Situer un pays sur un continent : CE2."
+},
+{
+"id": "GE-CP-025",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"note": "Repère géographique précis (mer Rouge, Arabie) : cycle 3."
+},
+{
+"id": "GE-CP-027",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"note": "Ville transcontinentale, détroit du Bosphore : culture géographique de cycle 3."
+},
+{
+"id": "GE-CP-028",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Pôles et régions polaires : repères de CE2."
+},
+{
+"id": "GE-CP-029",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"choix": [
+"72",
+"96",
+"101"
+],
+"rep": "101",
+"hint": "Additionne les départements de métropole et ceux d'outre-mer.",
+"note": "Départements : géographie de CM1. Réponse qui se trahissait par sa longueur, indice qui donnait la réponse."
+},
+{
+"id": "GE-CP-030",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Situer un pays sur un continent : CE2."
+},
+{
+"id": "GE-CP-031",
+"action": "corriger",
+"periode": 1,
+"classe": "6ème",
+"note": "Tropiques et lignes imaginaires du globe : géographie de 6ème."
+},
+{
+"id": "GE-CP-032",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Capitale européenne majeure : CE2."
+},
+{
+"id": "GE-CP-033",
+"action": "corriger",
+"periode": 1,
+"classe": "CE2",
+"note": "Culture générale sur un pays étranger : CE2."
+},
+{
+"id": "GE-CP-034",
+"action": "corriger",
+"periode": 1,
+"classe": "6ème",
+"note": "Notion piège (la Caspienne est un lac) : culture géographique de collège."
+},
+{
+"id": "GE-CP-035",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"enonce": "Quel pays a la plus grande surface de forêts du monde ?",
+"note": "Ambigu : la plus grande forêt d'un seul tenant est l'Amazonie (Brésil, dans les choix) ; c'est la Russie qui a la plus grande surface de forêts. Reformulé."
+},
+{
+"id": "GE-CP-036",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Capitale européenne majeure : CE2."
+},
+{
+"id": "GE-CP-038",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Océans : repères de CE2."
+},
+{
+"id": "GE-CP-039",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "C'est une immense ville du Japon, en Asie.",
+"note": "Capitale asiatique : cycle 3. « Plus grande mégalopole » discutable selon les sources, indice reformulé."
+},
+{
+"id": "GE-CP-040",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Grands reliefs de France : CE2."
+},
+{
+"id": "GE-CP-041",
+"action": "supprimer",
+"note": "Doublon de GE-CP-023 (capitale de l'Allemagne)."
+},
+{
+"id": "GE-CP-042",
+"action": "supprimer",
+"note": "Doublon de GE-CP-032 (capitale de l'Italie)."
+},
+{
+"id": "GE-CP-043",
+"action": "supprimer",
+"note": "Doublon de GE-CP-021 (capitale de l'Espagne)."
+},
+{
+"id": "GE-CP-044",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "C'est une grande ville au bord de l'océan Atlantique, sur le Tage.",
+"note": "Capitale moins connue : cycle 3. Indice « Fado » inutile pour un enfant."
+},
+{
+"id": "GE-CP-045",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "C'est dans cette ville belge que se réunit souvent l'Union européenne.",
+"note": "Capitale : cycle 3. Indice « Siège de l'UE » reformulé."
+},
+{
+"id": "GE-CP-046",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "Une ville pleine de canaux et de vélos.",
+"note": "Capitale : cycle 3. Indice en anglais (« Canal city »)."
+},
+{
+"id": "GE-CP-047",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"hint": "Ce n'est pas la plus grande ville du pays ; son emblème est un ours.",
+"note": "Capitale piège (ni la plus grande ville ni Genève) : CM2. Indice reformulé."
+},
+{
+"id": "GE-CP-048",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "On y voit l'Acropole, un temple très ancien sur une colline.",
+"note": "Capitale : cycle 3. Indice étoffé."
+},
+{
+"id": "GE-CP-049",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Fleuves de France : CE2."
+},
+{
+"id": "GE-CP-050",
+"action": "corriger",
+"periode": 1,
+"classe": "CE1",
+"note": "Comparer des villes de France : au-delà du CP, CE1."
+},
+{
+"id": "GE-CP-051",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"choix": [
+"le puy de Dôme",
+"le Mont-Blanc",
+"le mont Ventoux"
+],
+"rep": "le Mont-Blanc",
+"hint": "Il est dans les Alpes et toujours couvert de neige.",
+"note": "Reliefs de France : CE2. Deux choix n'étaient pas des sommets (Pyrénées, Massif central) ; altitude 4 807 m obsolète (environ 4 806 m)."
+},
+{
+"id": "GE-CP-052",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Mers et océans autour de la France : CE2."
+},
+{
+"id": "GE-CP-053",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"hint": "Il borde la Bretagne et le Pays basque.",
+"note": "Océans : CE2. Indice « Biarritz » peu parlant."
+},
+{
+"id": "GE-CP-054",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"choix": [
+"la Suisse",
+"la Belgique",
+"l'Espagne"
+],
+"rep": "la Belgique",
+"note": "Pays voisins : CE2. Le Luxembourg est aussi au nord(-est) : choix ambigu remplacé."
+},
+{
+"id": "GE-CP-055",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"choix": [
+"l'Espagne",
+"l'Allemagne",
+"le Royaume-Uni"
+],
+"rep": "l'Allemagne",
+"hint": "Sa capitale est Berlin.",
+"note": "Pays voisins : CE2. Suisse et Italie aussi à l'est : choix remplacés ; indice en anglais."
+},
+{
+"id": "GE-CP-056",
+"action": "corriger",
+"periode": 3,
+"classe": "CE1",
+"hint": "Le même continent que l'Italie et l'Espagne.",
+"note": "Continents : CE1 au plus tôt. Indice « Vieille Europe » reformulé. Gardée face au doublon HI-CP-022."
+},
+{
+"id": "GE-CP-057",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"enonce": "Lequel de ces noms est un continent ?",
+"choix": [
+"la France",
+"l'Océanie",
+"la Méditerranée"
+],
+"rep": "l'Océanie",
+"hint": "Un continent est une immense étendue de terre, bien plus grande qu'un pays.",
+"note": "Nombre de continents non unique (5, 6 ou 7 selon les conventions ; l'indice en listait 6). Reformulé."
+},
+{
+"id": "GE-CP-058",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"enonce": "Quel continent glacé se trouve au pôle Sud ?",
+"choix": [
+"l'Afrique",
+"l'Antarctique",
+"l'Europe"
+],
+"rep": "l'Antarctique",
+"hint": "C'est là que vivent les manchots.",
+"note": "Énoncé vague (l'Australie est aussi « au sud »). Reformulé."
+},
+{
+"id": "GE-CP-059",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"enonce": "Quel est le plus grand pays du monde ?",
+"choix": [
+"la Chine",
+"la Russie",
+"la France"
+],
+"rep": "la Russie",
+"hint": "Il s'étend de l'Europe jusqu'au bout de l'Asie, avec la Sibérie.",
+"note": "Ambigu : la Russie est à cheval sur l'Europe et l'Asie (l'Ukraine est le plus grand pays entièrement européen). Reformulé."
+},
+{
+"id": "GE-CP-060",
+"action": "supprimer",
+"note": "Doublon de GE-CP-036 (capitale du Royaume-Uni)."
+},
+{
+"id": "GE-CP-061",
+"action": "supprimer",
+"note": "Doublon de HI-CP-018 (tour Eiffel) ; « symbole » subjectif."
+},
+{
+"id": "GE-CP-062",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"hint": "Le grand fleuve Rhône se jette dans la mer près de Marseille.",
+"note": "Départements : cycle 3. Indice « BDR » incompréhensible."
+},
+{
+"id": "GE-CP-063",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"hint": "Son roi habite à Bruxelles.",
+"note": "Régimes politiques : cycle 3. Indice reformulé."
+},
+{
+"id": "GE-CP-064",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "De nombreux châteaux célèbres sont construits sur ses rives.",
+"note": "Fleuves de France comparés : cycle 3. Indice reformulé."
+},
+{
+"id": "GE-CP-065",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Reliefs de France : CE2."
+},
+{
+"id": "GE-CP-066",
+"action": "supprimer",
+"note": "Doublon de GE-CP-040 (Alpes entre France et Italie)."
+},
+{
+"id": "GE-CP-067",
+"action": "corriger",
+"periode": 1,
+"classe": "CE2",
+"note": "Monument étranger : culture de CE2."
+},
+{
+"id": "GE-CP-068",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"choix": [
+"l'Espagne",
+"le Portugal",
+"l'Italie"
+],
+"rep": "le Portugal",
+"hint": "Sa capitale est Lisbonne.",
+"note": "Deux bonnes réponses (on parle portugais au Brésil). Choix corrigés, indice reformulé."
+},
+{
+"id": "GE-CP-069",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"note": "Monument antique : cycle 3."
+},
+{
+"id": "GE-CP-070",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"hint": "Une ville célèbre pour sa musique et ses valses.",
+"note": "Capitale moins connue : CM2. Indice reformulé."
+},
+{
+"id": "GE-CP-071",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"note": "Monument étranger : cycle 3."
+},
+{
+"id": "GE-CP-072",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"hint": "Elle a été reconstruite après la guerre, au bord de la Vistule.",
+"note": "Capitale moins connue : CM2. Indice reformulé."
+},
+{
+"id": "GE-CP-073",
+"action": "supprimer",
+"note": "Géopolitique/économie hors niveau, et ambigu : Iran et Irak (dans les choix) produisent aussi beaucoup de pétrole."
+},
+{
+"id": "GE-CP-074",
+"action": "corriger",
+"periode": 1,
+"classe": "CE2",
+"note": "Culture (musées) : CE2."
+},
+{
+"id": "GE-CP-075",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"note": "Capitale moins connue : CM2."
+},
+{
+"id": "GE-CP-076",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"choix": [
+"l'Espagne",
+"la Norvège",
+"l'Italie"
+],
+"rep": "la Norvège",
+"note": "Aurores boréales aussi en Suède et en Islande (dans les choix). Choix corrigés."
+},
+{
+"id": "GE-CP-077",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"note": "Pays insulaires d'Europe : cycle 3."
+},
+{
+"id": "GE-CP-078",
+"action": "supprimer",
+"note": "Inexact : le siège officiel du Parlement européen est Strasbourg (France) ; institutions européennes hors niveau."
+},
+{
+"id": "GE-CP-079",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"note": "Capitale : cycle 3."
+},
+{
+"id": "GE-CP-080",
+"action": "corriger",
+"periode": 1,
+"classe": "CE2",
+"enonce": "Dans quel pays a été inventé le jeu de briques Lego ?",
+"note": "« Où se trouve Lego » imprécis (marque vendue partout). Reformulé."
+},
+{
+"id": "GE-CP-081",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"enonce": "Quel est le plus petit pays du monde ?",
+"hint": "Le pape y habite, au milieu de Rome !",
+"note": "Faux : Monaco (dans les choix) est aussi une cité-État. Reformulé."
+},
+{
+"id": "GE-CP-082",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"note": "Capitale moins connue : CM2."
+},
+{
+"id": "GE-CP-083",
+"action": "corriger",
+"periode": 1,
+"classe": "CE1",
+"note": "Culture générale simple : CE1 (dans le doute, au-dessus du CP)."
+},
+{
+"id": "GE-CP-084",
+"action": "supprimer",
+"note": "Institutions européennes hors niveau ; formulation confuse (« côté Alsace »)."
+},
+{
+"id": "GE-CP-085",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"note": "Capitale moins connue : CM2."
+},
+{
+"id": "GE-CP-086",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"enonce": "Quel pays très plat a une grande partie de ses terres sous le niveau de la mer ?",
+"note": "Inexact : seule une partie des Pays-Bas est sous le niveau de la mer. Reformulé."
+},
+{
+"id": "GE-CP-087",
+"action": "supprimer",
+"note": "Doublon de GE-CP-048 (Athènes / Grèce)."
+},
+{
+"id": "GE-CP-088",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"enonce": "Comment s'appelle le passage de mer très étroit entre l'Espagne et le Maroc ?",
+"choix": [
+"le canal de Suez",
+"le détroit de Gibraltar",
+"la Manche"
+],
+"rep": "le détroit de Gibraltar",
+"hint": "Il relie la Méditerranée à l'océan Atlantique.",
+"note": "Énoncé faux : un détroit n'est pas une mer (et la Méditerranée serait aussi juste). Reformulé."
+},
+{
+"id": "GE-CP-089",
+"action": "corriger",
+"periode": 1,
+"classe": "CM2",
+"hint": "Un grand port au bord de la mer Baltique, au pays des mille lacs.",
+"note": "Capitale moins connue : CM2. Indice reformulé."
+},
+{
+"id": "GE-CP-090",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "Il a inspiré le château de la Belle au bois dormant de Disney.",
+"note": "Monument étranger : cycle 3. Indice mal construit."
+},
+{
+"id": "GE-6-004",
+"action": "supprimer",
+"note": "Doublon de HI-CP-023 (capitale de la France), mieux construite."
+},
+{
+"id": "SC-CP-001",
+"action": "supprimer",
+"note": "Doublon de SC-CP-055 / SC-CP-062 (besoin d'eau des plantes) ; réponse floue."
+},
+{
+"id": "SC-CP-002",
+"action": "corriger",
+"periode": 3,
+"enonce": "Que se développe-t-il dans un œuf couvé par la poule ?",
+"choix": [
+"Seulement du blanc et du jaune",
+"Un bébé poussin",
+"Une graine"
+],
+"rep": "Un bébé poussin",
+"note": "Formulation maladroite et inexacte (un œuf non couvé ne donne pas de poussin). Reformulé."
+},
+{
+"id": "SC-CP-003",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "SC-CP-004",
+"action": "corriger",
+"periode": 2,
+"choix": [
+"Des étoiles",
+"Des montagnes",
+"Des nuages"
+],
+"rep": "Des nuages",
+"hint": "Quand il va pleuvoir, le ciel devient gris.",
+"note": "Réponse trop technique (cycle de l'eau = CE2) et distracteurs flous. Simplifiée pour le CP."
+},
+{
+"id": "SC-CP-005",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Vocabulaire herbivore/carnivore/omnivore : régimes alimentaires, CE1."
+},
+{
+"id": "SC-CP-006",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "SC-CP-007",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"note": "Dissolution, mélanges : matière en CE2."
+},
+{
+"id": "SC-CP-008",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "SC-CP-009",
+"action": "ok",
+"periode": 5
+},
+{
+"id": "SC-CP-010",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "SC-CP-011",
+"action": "corriger",
+"periode": 2,
+"classe": "6ème",
+"enonce": "Qu'est-ce que la photosynthèse ?",
+"note": "Photosynthèse : programme de 6ème."
+},
+{
+"id": "SC-CP-012",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-013",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"hint": "Nos poumons prennent ce gaz dans l'air que l'on respire.",
+"note": "Gaz de l'air, oxygène : cycle 3. Indice inexact (les poumons ne « filtrent » pas)."
+},
+{
+"id": "SC-CP-014",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"note": "Changements d'état et thermomètre : CE2."
+},
+{
+"id": "SC-CP-015",
+"action": "supprimer",
+"note": "Doublon de SC-CP-006 (racines)."
+},
+{
+"id": "SC-CP-016",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-017",
+"action": "corriger",
+"periode": 3,
+"classe": "CM2",
+"note": "Mouvements Terre/Lune/Soleil : CM2. Gardée face au doublon SC-CP-098."
+},
+{
+"id": "SC-CP-018",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Classification (mammifère) : CE2."
+},
+{
+"id": "SC-CP-019",
+"action": "corriger",
+"periode": 3,
+"enonce": "Que faut-il pour voir un arc-en-ciel ?",
+"choix": [
+"De la neige et du vent",
+"Du soleil et de la pluie",
+"La nuit et des étoiles"
+],
+"rep": "Du soleil et de la pluie",
+"hint": "On le voit quand le soleil brille pendant qu'il pleut.",
+"note": "Décomposition de la lumière : collège. Reformulé au niveau CP (observation)."
+},
+{
+"id": "SC-CP-020",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Régimes alimentaires : CE1."
+},
+{
+"id": "SC-CP-021",
+"action": "supprimer",
+"note": "Doublon de SC-CP-036 (gravité)."
+},
+{
+"id": "SC-CP-022",
+"action": "corriger",
+"periode": 3,
+"classe": "CM1",
+"note": "Système solaire : cycle 3. Gardée face au doublon SC-CP-097."
+},
+{
+"id": "SC-CP-023",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Microbes et hygiène : CE1."
+},
+{
+"id": "SC-CP-024",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "SC-CP-025",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "SC-CP-026",
+"action": "corriger",
+"periode": 3,
+"classe": "CM1",
+"note": "Système solaire : cycle 3."
+},
+{
+"id": "SC-CP-027",
+"action": "corriger",
+"periode": 1,
+"classe": "CE1",
+"note": "Vocabulaire « migration » : CE1."
+},
+{
+"id": "SC-CP-028",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-029",
+"action": "corriger",
+"periode": 1,
+"classe": "6ème",
+"note": "Cellule, unité du vivant : 6ème."
+},
+{
+"id": "SC-CP-030",
+"action": "corriger",
+"periode": 3,
+"classe": "Lycée",
+"note": "Diffusion de la lumière par l'atmosphère : lycée."
+},
+{
+"id": "SC-CP-031",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Vocabulaire alimentation : CE1."
+},
+{
+"id": "SC-CP-032",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-033",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"note": "États de l'eau, évaporation : CE2."
+},
+{
+"id": "SC-CP-034",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Régimes alimentaires : CE1."
+},
+{
+"id": "SC-CP-035",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Classification (amphibiens) : CE2."
+},
+{
+"id": "SC-CP-036",
+"action": "corriger",
+"periode": 2,
+"classe": "CM2",
+"note": "Gravité (attraction terrestre) : cycle 3 au plus tôt."
+},
+{
+"id": "SC-CP-037",
+"action": "supprimer",
+"note": "Doublon de SC-CP-073 (poumons/respirer) ; O2/CO2 hors niveau."
+},
+{
+"id": "SC-CP-038",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-039",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Déchets et compost : CE1."
+},
+{
+"id": "SC-CP-040",
+"action": "corriger",
+"periode": 3,
+"classe": "CM1",
+"choix": [
+"Un morceau de glace",
+"Une énorme boule de gaz très chaude, comme le Soleil",
+"Un caillou dans l'espace"
+],
+"rep": "Une énorme boule de gaz très chaude, comme le Soleil",
+"hint": "Le Soleil est une étoile : il produit sa propre lumière.",
+"note": "Étoiles : cycle 3. Inexact : le Soleil ne « brûle » pas (fusion nucléaire)."
+},
+{
+"id": "SC-CP-041",
+"action": "corriger",
+"periode": 3,
+"classe": "CM1",
+"note": "Digestion : cycle 3."
+},
+{
+"id": "SC-CP-042",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-043",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"choix": [
+"Il repousse tout",
+"Il attire les objets en fer",
+"Il brûle"
+],
+"rep": "Il attire les objets en fer",
+"hint": "Un aimant colle sur la porte du frigo, qui contient du fer.",
+"note": "Aimants : CE1. Inexact : un aimant n'attire que certains métaux (fer, nickel...)."
+},
+{
+"id": "SC-CP-044",
+"action": "corriger",
+"periode": 3,
+"classe": "CM1",
+"note": "Condensation, cycle de l'eau : cycle 3."
+},
+{
+"id": "SC-CP-045",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Classification (reptiles) : CE2."
+},
+{
+"id": "SC-CP-046",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "SC-CP-047",
+"action": "corriger",
+"periode": 3,
+"classe": "CM1",
+"note": "Système solaire : cycle 3."
+},
+{
+"id": "SC-CP-048",
+"action": "corriger",
+"periode": 2,
+"classe": "Lycée",
+"choix": [
+"Phototropisme",
+"Géotropisme",
+"Thigmotropisme"
+],
+"rep": "Phototropisme",
+"note": "Tropismes : lycée. « Héliotropisme » aussi plausible : choix remplacé."
+},
+{
+"id": "SC-CP-049",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Prédateur/proie : CE1."
+},
+{
+"id": "SC-CP-050",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"note": "Énergie : CE2."
+},
+{
+"id": "SC-CP-051",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-052",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-053",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "SC-CP-054",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "SC-CP-055",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "SC-CP-056",
+"action": "corriger",
+"periode": 1,
+"enonce": "Quel animal court le plus vite sur la terre ?",
+"note": "Le faucon pèlerin est plus rapide en piqué : préciser « sur terre »."
+},
+{
+"id": "SC-CP-057",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-058",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "SC-CP-059",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "SC-CP-060",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "SC-CP-061",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "SC-CP-062",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "SC-CP-063",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-064",
+"action": "supprimer",
+"note": "Doublon de SC-CP-032 (bébé du cheval)."
+},
+{
+"id": "SC-CP-065",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "SC-CP-066",
+"action": "supprimer",
+"note": "Doublon de SC-CP-028 (caméléon) ; « la grenouille » et « le lézard » ambigus (le caméléon est un lézard)."
+},
+{
+"id": "SC-CP-068",
+"action": "supprimer",
+"note": "Doublon de CG-INS-003 (abeilles/miel) ; le bourdon (dans les choix) fait aussi un peu de miel."
+},
+{
+"id": "SC-CP-069",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-070",
+"action": "supprimer",
+"note": "Doublon de SC-CP-035 (amphibien, grenouille)."
+},
+{
+"id": "SC-CP-071",
+"action": "corriger",
+"periode": 2,
+"classe": "CE1",
+"note": "Notion d'omnivore : CE1."
+},
+{
+"id": "SC-CP-072",
+"action": "corriger",
+"periode": 3,
+"classe": "CE1",
+"note": "Organes du corps : CE1."
+},
+{
+"id": "SC-CP-073",
+"action": "corriger",
+"periode": 3,
+"classe": "CE1",
+"note": "Organes du corps : CE1."
+},
+{
+"id": "SC-CP-074",
+"action": "corriger",
+"periode": 3,
+"classe": "CM1",
+"note": "Squelette, nombre d'os : cycle 3."
+},
+{
+"id": "SC-CP-075",
+"action": "supprimer",
+"note": "Doublon de SC-CP-014 (ébullition à 100 °C) ; choix « elle évapore » incorrect."
+},
+{
+"id": "SC-CP-076",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"note": "Changements d'état et température : CE2."
+},
+{
+"id": "SC-CP-077",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-078",
+"action": "corriger",
+"periode": 4,
+"classe": "CE1",
+"note": "Métamorphose, cycle de vie : CE1."
+},
+{
+"id": "SC-CP-079",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-080",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-081",
+"action": "corriger",
+"periode": 3,
+"classe": "CM1",
+"hint": "On en fait l'acier des voitures, des ponts et des outils.",
+"note": "Matériaux : cycle 3. Indice faux (radiateurs souvent en aluminium)."
+},
+{
+"id": "SC-CP-082",
+"action": "corriger",
+"periode": 4,
+"hint": "Les plantes poussent vers la fenêtre pour en avoir plus.",
+"note": "Indice « photosynthèse » hors niveau CP."
+},
+{
+"id": "SC-CP-083",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-084",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "SC-CP-085",
+"action": "corriger",
+"periode": 4,
+"classe": "CE1",
+"choix": [
+"de l'eau de pluie",
+"le liquide qui circule dans la plante",
+"le bois de l'arbre"
+],
+"rep": "le liquide qui circule dans la plante",
+"hint": "Elle monte et descend dans le tronc pour nourrir l'arbre.",
+"note": "« Le sang de l'arbre » est une image, pas une réponse exacte. Corrigé."
+},
+{
+"id": "SC-CP-086",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"note": "Digestion : CE2."
+},
+{
+"id": "SC-CP-087",
+"action": "corriger",
+"periode": 1,
+"hint": "Hou hou !",
+"note": "Indice en anglais (« Hoot hoot »). Gardée face à CG-OIS-004."
+},
+{
+"id": "SC-CP-088",
+"action": "supprimer",
+"note": "Doublon de SC-CP-012 (pattes de l'araignée)."
+},
+{
+"id": "SC-CP-089",
+"action": "supprimer",
+"note": "Doublon de SC-CP-042 (pattes d'un insecte)."
+},
+{
+"id": "SC-CP-090",
+"action": "supprimer",
+"note": "Doublon de SC-CP-005 (herbivore)."
+},
+{
+"id": "SC-CP-091",
+"action": "supprimer",
+"note": "Doublon de SC-CP-020 (carnivore)."
+},
+{
+"id": "SC-CP-092",
+"action": "supprimer",
+"note": "Doublon de SC-CP-034 (omnivore)."
+},
+{
+"id": "SC-CP-093",
+"action": "corriger",
+"periode": 3,
+"classe": "CM2",
+"note": "Système nerveux : cycle 3."
+},
+{
+"id": "SC-CP-094",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"hint": "Le vent, c'est de l'air qui bouge.",
+"note": "Air et vent : CE2. Indice « pression » hors niveau."
+},
+{
+"id": "SC-CP-095",
+"action": "supprimer",
+"note": "Doublon de SC-CP-024 (ours qui dort l'hiver)."
+},
+{
+"id": "SC-CP-096",
+"action": "corriger",
+"periode": 1,
+"classe": "CE1",
+"note": "Vocabulaire des petits d'animaux moins courant : CE1."
+},
+{
+"id": "SC-CP-097",
+"action": "supprimer",
+"note": "Doublon de SC-CP-022 (planète la plus proche du Soleil)."
+},
+{
+"id": "SC-CP-098",
+"action": "supprimer",
+"note": "Doublon de SC-CP-017 (éclipse solaire)."
+},
+{
+"id": "SC-CP-099",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"enonce": "De quoi sont faits les nuages ?",
+"choix": [
+"de coton",
+"de gouttelettes d'eau",
+"de fumée"
+],
+"rep": "de gouttelettes d'eau",
+"note": "Nuages : CE2. « De glace » aussi juste (nuages hauts) : choix remplacés ; accord corrigé."
+},
+{
+"id": "SC-CP-100",
+"action": "corriger",
+"periode": 3,
+"classe": "CM2",
+"note": "Météorites, astéroïdes, comètes : cycle 3."
+},
+{
+"id": "SC-6-059",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "CG-DINO-003",
+"action": "corriger",
+"periode": 1,
+"hint": "Tri veut dire trois : Tri-cératops = tête à trois cornes.",
+"note": "Indice inexact : « tri » vient du grec, pas du latin."
+},
+{
+"id": "CG-DINO-004",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"note": "Temps long, ères géologiques : CE2 (grandes périodes)."
+},
+{
+"id": "CG-PRE-003",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"note": "Préhistoire : grandes périodes en CE2."
+},
+{
+"id": "CG-PRE-004",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"enonce": "Qu'a appris à maîtriser l'homme préhistorique, qui a tout changé ?",
+"note": "Préhistoire : CE2. Le feu n'a pas été « inventé » mais maîtrisé."
+},
+{
+"id": "CG-EGY-003",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"enonce": "Quels grands monuments les Égyptiens ont-ils construits comme tombeaux de pharaons ?",
+"note": "Antiquité : CM1. Inexact : beaucoup de pharaons sont enterrés dans la Vallée des Rois. Reformulé."
+},
+{
+"id": "CG-EGY-004",
+"action": "corriger",
+"periode": 1,
+"classe": "CM1",
+"note": "Antiquité : CM1."
+},
+{
+"id": "CG-MA-003",
+"action": "corriger",
+"periode": 3,
+"classe": "CE2",
+"note": "Moyen Âge (grandes périodes) : CE2."
+},
+{
+"id": "CG-MA-004",
+"action": "corriger",
+"periode": 2,
+"classe": "CM1",
+"note": "Vie au Moyen Âge, vocabulaire précis : CM1."
+},
+{
+"id": "CG-ANI-004",
+"action": "supprimer",
+"note": "Doublon de SC-CP-063 (l'araignée tisse une toile)."
+},
+{
+"id": "CG-OIS-003",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "CG-OIS-004",
+"action": "supprimer",
+"note": "Doublon de SC-CP-087 (chouette, animal de la nuit)."
+},
+{
+"id": "CG-INS-003",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "CG-INS-004",
+"action": "supprimer",
+"note": "Doublon de SC-CP-012 (pattes de l'araignée)."
+},
+{
+"id": "CG-MER-003",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Classification (mammifère) : CE2."
+},
+{
+"id": "CG-MER-004",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "CG-SPO-003",
+"action": "corriger",
+"periode": 1,
+"enonce": "Comment s'appelle la grande compétition où des athlètes du monde entier pratiquent plein de sports différents ?",
+"hint": "On y voit un drapeau avec cinq anneaux de couleur.",
+"note": "Ambigu : la Coupe du monde (dans les choix) a aussi lieu tous les 4 ans. Reformulé."
+},
+{
+"id": "CG-SPO-004",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-001",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-002",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-003",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "HI-CP-004",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "HI-CP-005",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-006",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "HI-CP-007",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "HI-CP-008",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "HI-CP-009",
+"action": "corriger",
+"periode": 2,
+"enonce": "Quelle fête célèbre-t-on le 25 décembre ?",
+"note": "Faute d'orthographe « célébre ». Gardée face au doublon HI-CP-046."
+},
+{
+"id": "HI-CP-010",
+"action": "corriger",
+"periode": 4,
+"enonce": "Dans la tradition, quel animal apporte les œufs en chocolat à Pâques ?",
+"choix": [
+"lapin",
+"cochon",
+"renard",
+"vache"
+],
+"rep": "lapin",
+"note": "Un animal ne pond pas d'œufs en chocolat, et « poule » (dans les choix) est aussi une tradition. Reformulé."
+},
+{
+"id": "HI-CP-011",
+"action": "corriger",
+"periode": 2,
+"enonce": "Combien y a-t-il de jours du lundi au vendredi ?",
+"hint": "Lundi, mardi, mercredi, jeudi, vendredi : compte-les !",
+"note": "« Semaine de travail » : notion d'adulte (et beaucoup d'écoles sont à 4 jours). Reformulé."
+},
+{
+"id": "HI-CP-012",
+"action": "supprimer",
+"note": "Formulation confuse (« (1er) », mercredi souvent sans école) ; doublon de HI-CP-032 (samedi)."
+},
+{
+"id": "HI-CP-013",
+"action": "ok",
+"periode": 5
+},
+{
+"id": "HI-CP-014",
+"action": "corriger",
+"periode": 4,
+"enonce": "En quelle saison la nature se réveille et les fleurs poussent ?",
+"note": "Formulation maladroite (« les fleurs reverdissent »). Gardée face au doublon HI-CP-037."
+},
+{
+"id": "HI-CP-015",
+"action": "corriger",
+"periode": 4,
+"choix": [
+"machine à écrire",
+"téléphone portable",
+"tablette",
+"console de jeux"
+],
+"rep": "machine à écrire",
+"note": "Deux bonnes réponses : le stylo existait aussi avant l'ordinateur. Choix corrigés."
+},
+{
+"id": "HI-CP-016",
+"action": "corriger",
+"periode": 3,
+"classe": "CM2",
+"note": "Inventeurs et date précise : histoire de CM2 (début XXe)."
+},
+{
+"id": "HI-CP-017",
+"action": "corriger",
+"periode": 4,
+"choix": [
+"cheval",
+"chat",
+"chien",
+"mouton"
+],
+"rep": "cheval",
+"note": "La vache (et les bœufs) tirait aussi des charrettes autrefois : choix remplacé."
+},
+{
+"id": "HI-CP-018",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-019",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-020",
+"action": "corriger",
+"periode": 1,
+"classe": "CE2",
+"note": "Institutions (chef de l'État) : EMC fin de cycle 2."
+},
+{
+"id": "HI-CP-021",
+"action": "corriger",
+"periode": 2,
+"classe": "CE2",
+"note": "Comparer les continents : CE2."
+},
+{
+"id": "HI-CP-022",
+"action": "supprimer",
+"note": "Doublon de GE-CP-056 (continent de la France)."
+},
+{
+"id": "HI-CP-023",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-024",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-025",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-026",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-027",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-028",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-029",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-030",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-031",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-032",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-033",
+"action": "supprimer",
+"note": "Doublon de HI-CP-004 (janvier, premier mois)."
+},
+{
+"id": "HI-CP-034",
+"action": "supprimer",
+"note": "Doublon de HI-CP-008 (décembre, dernier mois)."
+},
+{
+"id": "HI-CP-035",
+"action": "supprimer",
+"note": "Doublon de HI-CP-005 (automne) ; faute d'accord « tombe les feuilles »."
+},
+{
+"id": "HI-CP-036",
+"action": "supprimer",
+"note": "Doublon de HI-CP-007 (hiver, neige)."
+},
+{
+"id": "HI-CP-037",
+"action": "supprimer",
+"note": "Doublon de HI-CP-014 (printemps, floraison)."
+},
+{
+"id": "HI-CP-038",
+"action": "supprimer",
+"note": "Doublon de HI-CP-006 (été, le plus chaud)."
+},
+{
+"id": "HI-CP-039",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "HI-CP-040",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "HI-CP-041",
+"action": "supprimer",
+"note": "Doublon de HI-CP-029 (boulanger)."
+},
+{
+"id": "HI-CP-042",
+"action": "supprimer",
+"note": "Doublon de HI-CP-028 (médecin)."
+},
+{
+"id": "HI-CP-043",
+"action": "supprimer",
+"note": "Doublon de HI-CP-030 (pompier)."
+},
+{
+"id": "HI-CP-044",
+"action": "corriger",
+"periode": 1,
+"choix": [
+"le médecin",
+"le professeur des écoles",
+"le pompier"
+],
+"rep": "le professeur des écoles",
+"note": "« Instituteur » est un terme ancien : on dit professeur des écoles."
+},
+{
+"id": "HI-CP-045",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-046",
+"action": "supprimer",
+"note": "Doublon de HI-CP-009 (Noël, 25 décembre)."
+},
+{
+"id": "HI-CP-047",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-048",
+"action": "corriger",
+"periode": 5,
+"classe": "6ème",
+"note": "Fait religieux (résurrection, christianisme) : histoire de 6ème, fin d'année."
+},
+{
+"id": "HI-CP-049",
+"action": "supprimer",
+"note": "Doublon de HI-CP-013 (14 juillet, fête nationale) ; indice Bastille 1789 hors niveau."
+},
+{
+"id": "HI-CP-050",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-051",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-052",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-053",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-054",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-055",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-056",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-057",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "HI-CP-058",
+"action": "corriger",
+"periode": 2,
+"enonce": "Lequel de ces mois est un mois des grandes vacances d'été ?",
+"choix": [
+"mai",
+"juillet",
+"septembre"
+],
+"rep": "juillet",
+"hint": "Les grandes vacances, c'est juillet et août !",
+"note": "Les vacances d'été couvrent juillet ET août : « le mois » était inexact ; indice « le plus ensoleillé » discutable."
+},
+{
+"id": "HI-CP-059",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-060",
+"action": "corriger",
+"periode": 3,
+"enonce": "Combien de semaines environ dans un mois ?",
+"choix": [
+"2",
+"3",
+"4"
+],
+"rep": "4",
+"hint": "Regarde le calendrier : compte les lignes de lundi à dimanche dans un mois.",
+"note": "Indice avec une division (÷ 7) hors programme CP."
+},
+{
+"id": "HI-CP-061",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-062",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-063",
+"action": "corriger",
+"periode": 1,
+"enonce": "Qui fait les piqûres et les pansements à l'hôpital, en aidant le médecin ?",
+"choix": [
+"le médecin",
+"l'infirmier",
+"le pharmacien"
+],
+"rep": "l'infirmier",
+"hint": "Il aide le médecin à soigner les malades.",
+"note": "« Garder les malades » : le médecin aussi s'en occupe ; réponse ambiguë."
+},
+{
+"id": "HI-CP-064",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-065",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "HI-CP-066",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "HI-CP-067",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "HI-CP-068",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-069",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-070",
+"action": "corriger",
+"periode": 1,
+"enonce": "Quel métier coud des vêtements ?",
+"choix": [
+"le boulanger",
+"le couturier",
+"le plombier"
+],
+"rep": "le couturier",
+"hint": "Avec du fil et une aiguille !",
+"note": "Styliste et couturier « créent » tous deux des vêtements : deux bonnes réponses."
+},
+{
+"id": "HI-CP-071",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-072",
+"action": "corriger",
+"periode": 1,
+"enonce": "Quel métier peint des tableaux ?",
+"choix": [
+"le boulanger",
+"le peintre",
+"le facteur"
+],
+"rep": "le peintre",
+"hint": "Pinceau et toile !",
+"note": "Distracteur « l'artiste » aussi correct."
+},
+{
+"id": "HI-CP-073",
+"action": "corriger",
+"periode": 1,
+"enonce": "Qui commande un bateau ?",
+"choix": [
+"le facteur",
+"le capitaine",
+"le pompier"
+],
+"rep": "le capitaine",
+"hint": "C'est le chef à bord !",
+"note": "Marin et pilote conduisent aussi des bateaux : ambigu."
+},
+{
+"id": "HI-CP-074",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "HI-CP-075",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-076",
+"action": "supprimer",
+"note": "Doublon de HI-CP-075 (dimanche) ; de plus beaucoup d'écoles n'ont pas classe le mercredi : ambigu."
+},
+{
+"id": "HI-CP-077",
+"action": "corriger",
+"periode": 1,
+"enonce": "Quel est le mois d'Halloween ?",
+"choix": [
+"septembre",
+"octobre",
+"novembre"
+],
+"rep": "octobre",
+"hint": "Les citrouilles et les déguisements, juste avant les vacances de la Toussaint !",
+"note": "Indice en anglais (Jack-o-lantern) incompréhensible en CP."
+},
+{
+"id": "HI-CP-078",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "HI-CP-079",
+"action": "corriger",
+"periode": 1,
+"enonce": "Qui fait la classe aux élèves dans une école ?",
+"choix": [
+"le boulanger",
+"l'enseignant",
+"le facteur"
+],
+"rep": "l'enseignant",
+"hint": "C'est la maîtresse ou le maître !",
+"note": "Université/lycée hors du vécu CP ; instituteur/professeur ambigus."
+},
+{
+"id": "HI-CP-080",
+"action": "corriger",
+"periode": 1,
+"enonce": "Qui arrête les voleurs et règle la circulation en ville ?",
+"choix": [
+"le pompier",
+"le policier",
+"le boulanger"
+],
+"rep": "le policier",
+"hint": "On l'appelle avec le 17 !",
+"note": "« Protéger les citoyens » : pompier et gendarme aussi ; ambigu."
+},
+{
+"id": "FR-CP-001",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "FR-CP-002",
+"action": "corriger",
+"periode": 2,
+"enonce": "Quel son fait 'ch' dans 'chat' ?",
+"choix": [
+"comme dans cadeau",
+"comme dans chapeau",
+"comme dans sac"
+],
+"rep": "comme dans chapeau",
+"hint": "Ch-apeau, ch-eval, ch-at : toujours le même son.",
+"note": "Symboles phonétiques [ʃ] [k] illisibles en CP."
+},
+{
+"id": "FR-CP-003",
+"action": "corriger",
+"classe": "CE1",
+"periode": 2,
+"note": "Marque du féminin à l'écrit (ami/amie) : étude de la langue CE1."
+},
+{
+"id": "FR-CP-004",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "FR-CP-005",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-006",
+"action": "corriger",
+"periode": 4,
+"enonce": "Quel son font les lettres 'gn' dans 'montagne' ?",
+"choix": [
+"comme dans gare",
+"comme dans agneau",
+"comme dans nuit"
+],
+"rep": "comme dans agneau",
+"hint": "Monta-gne, campa-gne, arai-gnée : toujours ce son.",
+"note": "Symboles phonétiques retirés."
+},
+{
+"id": "FR-CP-007",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-008",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-009",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-010",
+"action": "corriger",
+"periode": 2,
+"enonce": "Quel son fait 'ou' dans 'loup' ?",
+"choix": [
+"comme dans roue",
+"comme dans eau",
+"comme dans feu"
+],
+"rep": "comme dans roue",
+"hint": "L-ou-p : comme dans roue, pou, cou.",
+"note": "Symboles phonétiques retirés."
+},
+{
+"id": "FR-CP-011",
+"action": "corriger",
+"classe": "CE1",
+"periode": 2,
+"note": "Notion de verbe (classe grammaticale) : CE1."
+},
+{
+"id": "FR-CP-012",
+"action": "corriger",
+"classe": "CE1",
+"periode": 3,
+"note": "Conjugaison des verbes en -er au présent : CE1."
+},
+{
+"id": "FR-CP-013",
+"action": "corriger",
+"periode": 3,
+"enonce": "Dans 'lapin', comment s'écrit le son qu'on entend à la fin ?",
+"choix": [
+"in",
+"un",
+"an"
+],
+"rep": "in",
+"hint": "Lap-in : le son de la fin s'écrit I-N.",
+"note": "Symbole phonétique [ɛ̃] retiré de l'énoncé."
+},
+{
+"id": "FR-CP-014",
+"action": "corriger",
+"periode": 2,
+"enonce": "Quel mot est un nom d'animal ?",
+"choix": [
+"renard",
+"courir",
+"beau"
+],
+"rep": "renard",
+"hint": "Un seul de ces mots désigne un animal.",
+"note": "Terme « nom commun » propre au CE1 ; question recentrée sur le sens."
+},
+{
+"id": "FR-CP-015",
+"action": "corriger",
+"classe": "CE1",
+"periode": 2,
+"note": "Conjugaison de être au présent : CE1."
+},
+{
+"id": "FR-CP-016",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-017",
+"action": "corriger",
+"classe": "CE1",
+"periode": 2,
+"note": "Conjugaison de avoir au présent : CE1."
+},
+{
+"id": "FR-CP-018",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-019",
+"action": "corriger",
+"periode": 3,
+"enonce": "Quel son font les lettres 'an' dans 'maman' ?",
+"choix": [
+"comme dans chat",
+"comme dans banane",
+"comme dans fête"
+],
+"rep": "comme dans banane",
+"hint": "Mam-an, ban-ane : le son « an » !",
+"note": "Symboles phonétiques retirés."
+},
+{
+"id": "FR-CP-020",
+"action": "corriger",
+"classe": "CE1",
+"periode": 3,
+"note": "Notion de synonyme : lexique CE1."
+},
+{
+"id": "FR-CP-021",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-022",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-023",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-024",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-025",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-026",
+"action": "corriger",
+"periode": 3,
+"enonce": "Quel son entends-tu dans 'dent' ?",
+"choix": [
+"an",
+"on",
+"in",
+"ou"
+],
+"rep": "an",
+"hint": "D-en-t : le même son que dans « maman ».",
+"note": "« an » et « en » font le même son : deux bonnes réponses."
+},
+{
+"id": "FR-CP-027",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-028",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-029",
+"action": "corriger",
+"periode": 3,
+"enonce": "Quel son entends-tu à la fin de 'lapin' ?",
+"choix": [
+"an",
+"on",
+"in",
+"ou"
+],
+"rep": "in",
+"hint": "la-p-IN : écoute la fin !",
+"note": "« in » et « un » se prononcent pareil pour la plupart des francophones : ambigu."
+},
+{
+"id": "FR-CP-030",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-031",
+"action": "corriger",
+"periode": 1,
+"enonce": "Combien de syllabes dans 'domino' ?",
+"choix": [
+"1",
+"2",
+"3",
+"4"
+],
+"rep": "3",
+"hint": "Frappe dans tes mains : do-mi-no !",
+"note": "« école » : 2 syllabes orales ou 3 écrites selon le e muet ; ambigu."
+},
+{
+"id": "FR-CP-032",
+"action": "corriger",
+"periode": 3,
+"enonce": "Quel son entends-tu au début de 'lundi' ?",
+"choix": [
+"an",
+"on",
+"un",
+"ou"
+],
+"rep": "un",
+"hint": "L-UN-di !",
+"note": "« in » et « un » se prononcent pareil : ambigu."
+},
+{
+"id": "FR-CP-033",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-034",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-035",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-036",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-037",
+"action": "corriger",
+"periode": 1,
+"enonce": "Quel mot rime avec 'maison' ?",
+"choix": [
+"vélo",
+"table",
+"saison",
+"chaise"
+],
+"rep": "saison",
+"hint": "Même fin que mai-SON !",
+"note": "Le mot « maison » figurait parmi les choix."
+},
+{
+"id": "FR-CP-038",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "FR-CP-039",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-040",
+"action": "corriger",
+"periode": 3,
+"enonce": "Quel son entends-tu à la fin de 'marin' ?",
+"choix": [
+"an",
+"on",
+"in",
+"ou"
+],
+"rep": "in",
+"hint": "mar-IN !",
+"note": "« in » et « un » : même son, ambigu."
+},
+{
+"id": "FR-CP-041",
+"action": "corriger",
+"periode": 1,
+"enonce": "Quel mot rime avec 'fleur' ?",
+"choix": [
+"lune",
+"arbre",
+"couleur",
+"oiseau"
+],
+"rep": "couleur",
+"hint": "Même fin que fl-EUR !",
+"note": "Le mot « fleur » figurait parmi les choix."
+},
+{
+"id": "FR-CP-042",
+"action": "corriger",
+"periode": 3,
+"enonce": "Quelle lettre commence le mot 'yaourt' ?",
+"choix": [
+"I",
+"J",
+"Y",
+"G"
+],
+"rep": "Y",
+"hint": "Ya-ourt, une lettre peu commune !",
+"note": "« yacht » inconnu et de graphie irrégulière en CP."
+},
+{
+"id": "FR-CP-043",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-044",
+"action": "corriger",
+"periode": 2,
+"enonce": "Quel son entends-tu à la fin de 'tambour' ?",
+"choix": [
+"on",
+"ou",
+"eu",
+"in"
+],
+"rep": "ou",
+"hint": "tam-b-OUR !",
+"note": "« an » (tam-) est aussi entendu dans tambour : ambigu."
+},
+{
+"id": "FR-CP-045",
+"action": "ok",
+"periode": 5
+},
+{
+"id": "FR-CP-046",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "FR-CP-047",
+"action": "corriger",
+"periode": 1,
+"enonce": "Combien de syllabes dans 'kangourou' ?",
+"choix": [
+"2",
+"3",
+"4",
+"5"
+],
+"rep": "3",
+"hint": "Kan-gou-rou !",
+"note": "« baleine » : 2 ou 3 syllabes selon le e muet ; ambigu."
+},
+{
+"id": "FR-CP-048",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-049",
+"action": "corriger",
+"periode": 3,
+"enonce": "Quels sons entends-tu dans 'chanson' ?",
+"choix": [
+"un seul son",
+"an et on",
+"in et on",
+"ou et on"
+],
+"rep": "an et on",
+"hint": "CH-AN-s-ON : deux sons !",
+"note": "Distracteur « en seul » incompréhensible."
+},
+{
+"id": "FR-CP-050",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-051",
+"action": "corriger",
+"classe": "CE1",
+"periode": 3,
+"note": "Féminin irrégulier d'adjectif (beau/belle) : CE1."
+},
+{
+"id": "FR-CP-052",
+"action": "corriger",
+"classe": "CE2",
+"periode": 1,
+"note": "Pluriel en -al/-aux : CE2."
+},
+{
+"id": "FR-CP-053",
+"action": "corriger",
+"classe": "CE1",
+"periode": 3,
+"note": "Mots de liaison / connecteurs : CE1."
+},
+{
+"id": "FR-CP-054",
+"action": "corriger",
+"classe": "CE2",
+"periode": 1,
+"note": "Pluriel irrégulier œil/yeux : CE2."
+},
+{
+"id": "FR-CP-055",
+"action": "corriger",
+"classe": "CE1",
+"periode": 2,
+"note": "Identifier le verbe : CE1."
+},
+{
+"id": "FR-CP-056",
+"action": "corriger",
+"classe": "CE1",
+"periode": 3,
+"note": "Identifier le sujet : CE1."
+},
+{
+"id": "FR-CP-057",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-058",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-059",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-060",
+"action": "supprimer",
+"note": "Doublon de FR-CP-043 (ordinateur, 4 syllabes)."
+},
+{
+"id": "FR-CP-061",
+"action": "ok",
+"periode": 5
+},
+{
+"id": "FR-CP-063",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Féminin des noms (-eur/-rice) : CE1."
+},
+{
+"id": "FR-CP-064",
+"action": "corriger",
+"periode": 2,
+"enonce": "Dans 'Paul mange une pomme', quel est le nom commun ?",
+"choix": [
+"Paul",
+"mange",
+"pomme"
+],
+"rep": "pomme",
+"hint": "Paul est un prénom : c'est un nom propre !",
+"note": "Faute d'accord (« quelle est le ») ; notion nom commun/nom propre : CE1.",
+"classe": "CE1"
+},
+{
+"id": "FR-CP-065",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-066",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-067",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-068",
+"action": "supprimer",
+"note": "Doublon de FR-CP-016 (point d'exclamation)."
+},
+{
+"id": "FR-CP-069",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-070",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Féminin des noms (-er/-ère) : CE1."
+},
+{
+"id": "FR-CP-071",
+"action": "corriger",
+"classe": "CE2",
+"periode": 2,
+"note": "Pluriel en -x des noms en -ou : CE2."
+},
+{
+"id": "FR-CP-072",
+"action": "corriger",
+"classe": "CM1",
+"periode": 3,
+"note": "Notion d'adverbe : cycle 3."
+},
+{
+"id": "FR-CP-073",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FR-CP-074",
+"action": "supprimer",
+"note": "Même notion que FR-CP-071 (pluriel en -oux) ; garder une seule."
+},
+{
+"id": "FR-CP-075",
+"action": "corriger",
+"classe": "CE2",
+"periode": 2,
+"note": "Identifier et compter les adjectifs dans une phrase : CE2."
+},
+{
+"id": "FR-CP-076",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Féminin des noms (-eur/-euse) : CE1."
+},
+{
+"id": "FR-CP-077",
+"action": "supprimer",
+"note": "Doublon de FR-CP-056 (sujet) et réponse inexacte : le sujet est « le soleil », pas « soleil »."
+},
+{
+"id": "FR-CP-078",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-079",
+"action": "corriger",
+"classe": "CM1",
+"periode": 2,
+"note": "Exception du pluriel en -al (festivals) : cycle 3. Indice « souvent als » faux : la règle est -aux, festival est une exception."
+},
+{
+"id": "FR-CP-080",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Féminin des noms (-on/-onne) : CE1."
+},
+{
+"id": "FR-CP-081",
+"action": "supprimer",
+"note": "Doublon de FR-CP-011 (mot qui désigne une action = verbe)."
+},
+{
+"id": "FR-CP-082",
+"action": "corriger",
+"classe": "CE1",
+"periode": 2,
+"note": "Classe grammaticale du nom : CE1."
+},
+{
+"id": "FR-CP-083",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Classe grammaticale de l'adjectif : CE1."
+},
+{
+"id": "FR-CP-084",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Féminin des noms (-teur/-trice) : CE1."
+},
+{
+"id": "FR-CP-085",
+"action": "corriger",
+"classe": "CE2",
+"periode": 2,
+"note": "Pluriel des noms en -eu et exception pneus : CE2."
+},
+{
+"id": "FR-CP-086",
+"action": "supprimer",
+"note": "Contraire de « timide » flou : « courageux » et « confiant » conviennent tous deux, sans correction simple."
+},
+{
+"id": "FR-CP-087",
+"action": "supprimer",
+"note": "Doublon de FR-CP-043 (ordinateur, 4 syllabes)."
+},
+{
+"id": "FR-CP-088",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Féminin des noms (-esse) : CE1."
+},
+{
+"id": "FR-CP-089",
+"action": "corriger",
+"classe": "CE2",
+"periode": 3,
+"note": "Imparfait de l'indicatif : CE2."
+},
+{
+"id": "FR-CP-090",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-091",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-092",
+"action": "corriger",
+"classe": "CE2",
+"periode": 2,
+"note": "Féminin irrégulier d'adjectif (vieux/vieille) : CE2."
+},
+{
+"id": "FR-CP-093",
+"action": "corriger",
+"periode": 4,
+"enonce": "C'est le livre de Paul. C'est ___ livre.",
+"choix": [
+"mon",
+"son",
+"ta"
+],
+"rep": "son",
+"hint": "Le livre est à lui, à Paul.",
+"note": "« ses » veut aussi dire « à lui » : ambigu ; remplacé par une phrase à compléter."
+},
+{
+"id": "FR-CP-094",
+"action": "corriger",
+"classe": "CE2",
+"periode": 2,
+"note": "Pluriel en -ail/-aux : CE2."
+},
+{
+"id": "FR-CP-095",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-096",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Féminin des noms (-er/-ère) : CE1."
+},
+{
+"id": "FR-CP-097",
+"action": "supprimer",
+"note": "Doublon inversé de FR-CP-128 (vide/plein) et distracteur « rempli » aussi correct."
+},
+{
+"id": "FR-CP-098",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "FR-CP-099",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Pluriel des noms en -eau (x) : CE1."
+},
+{
+"id": "FR-CP-100",
+"action": "corriger",
+"classe": "CE1",
+"periode": 1,
+"note": "Vocabulaire de la parenté (neveu/nièce) : CE1."
+},
+{
+"id": "FR-CP-101",
+"action": "ok",
+"periode": 5
+},
+{
+"id": "FR-CP-102",
+"action": "supprimer",
+"note": "Doublon de FR-CP-034 (rime avec chat = rat)."
+},
+{
+"id": "FR-CP-103",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-104",
+"action": "supprimer",
+"note": "Doublon de FR-CP-022 (maison, 2 syllabes)."
+},
+{
+"id": "FR-CP-105",
+"action": "supprimer",
+"note": "« eau », « au » et « o » font le même son : ambigu ; notion déjà vue en FR-CP-001."
+},
+{
+"id": "FR-CP-106",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-107",
+"action": "supprimer",
+"note": "Doublon de FR-CP-025 (papillon, 3 syllabes)."
+},
+{
+"id": "FR-CP-108",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-109",
+"action": "corriger",
+"periode": 5,
+"enonce": "Quel son entends-tu au début de 'girafe' ?",
+"choix": [
+"comme dans gare",
+"comme dans jupe",
+"comme dans chat"
+],
+"rep": "comme dans jupe",
+"hint": "Le 'g' devant 'i' se prononce comme un 'j' !",
+"note": "Choix « zh » incompréhensible et « g »/« j » lettres vs sons confus."
+},
+{
+"id": "FR-CP-110",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "FR-CP-111",
+"action": "corriger",
+"periode": 4,
+"enonce": "Dans 'train', comment s'écrit le son « in » ?",
+"choix": [
+"in",
+"ain",
+"un",
+"on"
+],
+"rep": "ain",
+"hint": "Tr-ain : comme dans pain et main !",
+"note": "« ain » et « in » font le même son : question transformée en question d'écriture."
+},
+{
+"id": "FR-CP-112",
+"action": "supprimer",
+"note": "Doublon de FR-CP-041 (rime avec fleur), et « fleur » parmi les choix."
+},
+{
+"id": "FR-CP-113",
+"action": "supprimer",
+"note": "Doublon de FR-CP-025 (papillon, 3 syllabes)."
+},
+{
+"id": "FR-CP-114",
+"action": "corriger",
+"periode": 1,
+"enonce": "Quel est le contraire de 'vite' ?",
+"choix": [
+"fort",
+"lentement",
+"bientôt",
+"souvent"
+],
+"rep": "lentement",
+"hint": "Une tortue avance... ?",
+"note": "Distracteur « doucement » aussi correct ; « vite » parmi les choix."
+},
+{
+"id": "FR-CP-115",
+"action": "corriger",
+"periode": 2,
+"enonce": "Quel son entends-tu à la fin de 'genou' ?",
+"choix": [
+"o",
+"ou",
+"eu",
+"u"
+],
+"rep": "ou",
+"hint": "Ge-n-OU : écoute la fin !",
+"note": "Sans « à la fin », « eu » (ge-) est aussi entendu."
+},
+{
+"id": "FR-CP-116",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-117",
+"action": "corriger",
+"periode": 1,
+"enonce": "Quel est le contraire de 'dur' ?",
+"choix": [
+"solide",
+"mou",
+"lourd",
+"fort"
+],
+"rep": "mou",
+"hint": "Une éponge est... ?",
+"note": "Le mot « dur » figurait parmi les choix."
+},
+{
+"id": "FR-CP-118",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-119",
+"action": "ok",
+"periode": 5
+},
+{
+"id": "FR-CP-120",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "FR-CP-121",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-122",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-123",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-124",
+"action": "corriger",
+"periode": 2,
+"enonce": "Quel son entends-tu à la fin de 'lion' ?",
+"choix": [
+"an",
+"in",
+"on",
+"ou"
+],
+"rep": "on",
+"hint": "Li-ON : écoute la fin !",
+"note": "« on » et « ion » tous deux entendus : ambigu."
+},
+{
+"id": "FR-CP-125",
+"action": "corriger",
+"classe": "CE1",
+"periode": 2,
+"note": "Identifier le verbe parmi des mots : CE1."
+},
+{
+"id": "FR-CP-126",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-127",
+"action": "supprimer",
+"note": "Doublon de FR-CP-039 (éléphant, 3 syllabes)."
+},
+{
+"id": "FR-CP-128",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FR-CP-129",
+"action": "ok",
+"periode": 5
+},
+{
+"id": "FR-CP-130",
+"action": "corriger",
+"classe": "CE1",
+"periode": 4,
+"note": "Identifier l'adjectif : CE1."
+},
+{
+"id": "FLE-CP-001",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FLE-CP-002",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FLE-CP-003",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FLE-CP-004",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FLE-CP-005",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "FLE-CP-006",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "FLE-CP-007",
+"action": "corriger",
+"periode": 1,
+"enonce": "Comment dit-on 'I am 6 years old' en français ?",
+"choix": [
+"Je suis 6 ans",
+"J'ai 6 ans",
+"J'ai 6 années"
+],
+"rep": "J'ai 6 ans",
+"hint": "En français on dit 'avoir' (to have) pour l'âge, pas 'être' (to be) : J'AI 6 ans !",
+"note": "Âge adapté à un élève de CP (6 ans)."
+},
+{
+"id": "FLE-CP-008",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-001",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-002",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-003",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-004",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-005",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "AN-CP-006",
+"action": "corriger",
+"periode": 3,
+"enonce": "'It's sunny today!' means…",
+"choix": [
+"Il pleut aujourd'hui",
+"Il y a du soleil aujourd'hui",
+"Il neige aujourd'hui"
+],
+"rep": "Il y a du soleil aujourd'hui",
+"hint": "'Sun' = soleil. 'Sunny' = ensoleillé.",
+"note": "« Il fait soleil » est incorrect en français."
+},
+{
+"id": "AN-CP-007",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "AN-CP-008",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "AN-CP-009",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-010",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "AN-CP-011",
+"action": "corriger",
+"classe": "CE1",
+"periode": 2,
+"note": "Question complète « Where do you live? » : plutôt CE1."
+},
+{
+"id": "AN-CP-012",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-013",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "AN-CP-014",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-015",
+"action": "corriger",
+"periode": 3,
+"enonce": "'Have you got a pencil?' means…",
+"choix": [
+"Tu aimes les crayons ?",
+"Est-ce que tu as un crayon ?",
+"Où est ton crayon ?"
+],
+"rep": "Est-ce que tu as un crayon ?",
+"hint": "'Have you got...?' = est-ce que tu as... ? 'Pencil' = crayon.",
+"note": "Indice faux (« got = eu ») ; structure « have got » : CE1.",
+"classe": "CE1"
+},
+{
+"id": "AN-CP-016",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "AN-CP-017",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "AN-CP-018",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-019",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-020",
+"action": "corriger",
+"periode": 3,
+"enonce": "'I have five fingers on each hand.' How many fingers total?",
+"choix": [
+"Cinq (5)",
+"Dix (10)",
+"Vingt (20)"
+],
+"rep": "Dix (10)",
+"hint": "'Five' = 5. Compte les doigts de tes deux mains !",
+"note": "Indice avec multiplication (×) hors programme CP."
+},
+{
+"id": "AN-CP-021",
+"action": "corriger",
+"classe": "CE2",
+"periode": 2,
+"note": "Phrase longue avec préposition « next to » et deux pièces : CE2."
+},
+{
+"id": "AN-CP-022",
+"action": "corriger",
+"classe": "CE1",
+"periode": 3,
+"note": "Compréhension d'une question longue avec plusieurs couleurs : CE1."
+},
+{
+"id": "AN-CP-023",
+"action": "corriger",
+"classe": "CE1",
+"periode": 3,
+"note": "Formule « Would you like...? » et notion de proposition : CE1."
+},
+{
+"id": "AN-CP-024",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-025",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "AN-CP-026",
+"action": "corriger",
+"classe": "CE1",
+"periode": 2,
+"note": "Prépositions de lieu (on/under/next to) : CE1."
+},
+{
+"id": "AN-CP-027",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-028",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-029",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-030",
+"action": "ok",
+"periode": 4
+},
+{
+"id": "AN-CP-031",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-032",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-033",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-034",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-035",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-036",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-037",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-038",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-039",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-040",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-041",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-042",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-043",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-044",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "AN-CP-045",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-046",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "AN-CP-047",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-048",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-049",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-050",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-122",
+"action": "supprimer",
+"note": "Doublon de AN-CP-047 (même mot, même réponse)."
+},
+{
+"id": "AN-CP-123",
+"action": "supprimer",
+"note": "Doublon de AN-CP-039 (même mot, même réponse)."
+},
+{
+"id": "AN-CP-124",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-125",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-126",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-127",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-128",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-129",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-130",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-131",
+"action": "supprimer",
+"note": "Doublon de AN-CP-041 (même mot, même réponse)."
+},
+{
+"id": "AN-CP-132",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-133",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-134",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-135",
+"action": "supprimer",
+"note": "Doublon de AN-CP-035 (même mot, même réponse)."
+},
+{
+"id": "AN-CP-136",
+"action": "supprimer",
+"note": "Même notion que AN-CP-050 (ten = dix/10)."
+},
+{
+"id": "AN-CP-137",
+"action": "supprimer",
+"note": "Doublon de AN-CP-037 (même mot, même réponse)."
+},
+{
+"id": "AN-CP-138",
+"action": "supprimer",
+"note": "Doublon de AN-CP-043 (même mot, même réponse)."
+},
+{
+"id": "AN-CP-139",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-140",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-141",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-051",
+"action": "corriger",
+"periode": 1,
+"enonce": "How do you say 'sœur' in English?",
+"choix": [
+"dad",
+"mum",
+"sister",
+"brother"
+],
+"rep": "sister",
+"hint": "Une fille dans ta famille !",
+"note": "Orthographe : « sœur » (œ)."
+},
+{
+"id": "AN-CP-052",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-053",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-054",
+"action": "corriger",
+"periode": 1,
+"enonce": "What color is snow?",
+"choix": [
+"white",
+"black",
+"grey",
+"brown"
+],
+"rep": "white",
+"hint": "La couleur d'un bonhomme de neige !",
+"note": "Indice « It is cold and... ! » peu clair."
+},
+{
+"id": "AN-CP-055",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-056",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-057",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-058",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-059",
+"action": "corriger",
+"periode": 1,
+"enonce": "What number is 'seven'?",
+"choix": [
+"5",
+"6",
+"7",
+"8"
+],
+"rep": "7",
+"hint": "Après six !",
+"note": "« How many is » incorrect en anglais."
+},
+{
+"id": "AN-CP-060",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-061",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'forêt' in English?",
+"choix": [
+"jungle",
+"forest",
+"desert"
+],
+"rep": "forest",
+"hint": "Il y a des arbres partout !",
+"note": "« woods » est aussi une traduction de forêt/bois : 2 bonnes réponses. Indice en français."
+},
+{
+"id": "AN-CP-062",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'montagne' in English?",
+"choix": [
+"hill",
+"mountain",
+"valley"
+],
+"rep": "mountain",
+"hint": "Très très haute, avec de la neige en haut !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-063",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'rivière' in English?",
+"choix": [
+"sea",
+"river",
+"lake"
+],
+"rep": "river",
+"hint": "Son eau coule jusqu'à la mer !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-064",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'mer' in English?",
+"choix": [
+"lake",
+"sea",
+"pond"
+],
+"rep": "sea",
+"hint": "Son eau est salée, on s'y baigne en été !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-065",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'cheval' in English?",
+"choix": [
+"cow",
+"horse",
+"pig"
+],
+"rep": "horse",
+"hint": "Il galope !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-066",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-067",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "AN-CP-068",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'lapin' in English?",
+"choix": [
+"hamster",
+"rabbit",
+"squirrel"
+],
+"rep": "rabbit",
+"hint": "Il saute et il a de grandes oreilles !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-069",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'renard' in English?",
+"choix": [
+"wolf",
+"fox",
+"bear"
+],
+"rep": "fox",
+"hint": "Il est roux avec une grande queue touffue !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-070",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'loup' in English?",
+"choix": [
+"fox",
+"wolf",
+"bear"
+],
+"rep": "wolf",
+"hint": "Il hurle à la lune : Aouuuh !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-071",
+"action": "corriger",
+"periode": 1,
+"enonce": "How do you say 'frère' in English?",
+"choix": [
+"sister",
+"brother",
+"cousin"
+],
+"rep": "brother",
+"hint": "Un garçon de ta famille, qui a les mêmes parents que toi !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-072",
+"action": "supprimer",
+"note": "Doublon de AN-CP-051 (sœur = sister) ; on garde 051."
+},
+{
+"id": "AN-CP-073",
+"action": "corriger",
+"periode": 1,
+"enonce": "How do you say 'grand-mère' in English?",
+"choix": [
+"aunt",
+"grandmother",
+"mother"
+],
+"rep": "grandmother",
+"hint": "La maman de ta maman ou de ton papa !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-074",
+"action": "corriger",
+"periode": 1,
+"enonce": "How do you say 'grand-père' in English?",
+"choix": [
+"uncle",
+"grandfather",
+"father"
+],
+"rep": "grandfather",
+"hint": "Le papa de ton papa ou de ta maman !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-075",
+"action": "corriger",
+"periode": 2,
+"enonce": "What is 'printemps' in English?",
+"choix": [
+"autumn",
+"spring",
+"summer"
+],
+"rep": "spring",
+"hint": "Les fleurs poussent !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-076",
+"action": "corriger",
+"periode": 2,
+"enonce": "What is 'été' in English?",
+"choix": [
+"spring",
+"summer",
+"autumn"
+],
+"rep": "summer",
+"hint": "Il fait chaud, ce sont les grandes vacances !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-077",
+"action": "corriger",
+"periode": 2,
+"enonce": "What is 'automne' in English?",
+"choix": [
+"summer",
+"autumn",
+"winter"
+],
+"rep": "autumn",
+"hint": "Les feuilles tombent des arbres !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-078",
+"action": "corriger",
+"periode": 2,
+"enonce": "What is 'hiver' in English?",
+"choix": [
+"autumn",
+"winter",
+"spring"
+],
+"rep": "winter",
+"hint": "Il fait froid et il neige !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-079",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'beau' in English?",
+"choix": [
+"ugly",
+"beautiful",
+"good"
+],
+"rep": "beautiful",
+"hint": "Comme une jolie fleur !",
+"note": "Indice « Pretty! » en anglais (et lui-même traduction de beau)."
+},
+{
+"id": "AN-CP-080",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'laid' (pas beau) in English?",
+"choix": [
+"nice",
+"ugly",
+"happy"
+],
+"rep": "ugly",
+"hint": "Le contraire de beau !",
+"note": "« vilain » pour un enfant = pas sage (bad/naughty) : ambigu avec « bad ». Mot et choix revus."
+},
+{
+"id": "AN-CP-081",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'chaud' in English?",
+"choix": [
+"cold",
+"hot",
+"wet"
+],
+"rep": "hot",
+"hint": "Comme en été !",
+"note": "« warm » veut aussi dire chaud : 2 bonnes réponses. Indice en français."
+},
+{
+"id": "AN-CP-082",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'froid' in English?",
+"choix": [
+"hot",
+"cold",
+"wet"
+],
+"rep": "cold",
+"hint": "Comme en hiver !",
+"note": "Choix harmonisés avec 081 ; indice en français."
+},
+{
+"id": "AN-CP-083",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'vite' in English?",
+"choix": [
+"slow",
+"fast",
+"big"
+],
+"rep": "fast",
+"hint": "Comme une voiture de course !",
+"note": "« quick » est aussi une bonne réponse. Indice en français."
+},
+{
+"id": "AN-CP-084",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'lentement' in English?",
+"choix": [
+"quickly",
+"slowly",
+"fast"
+],
+"rep": "slowly",
+"hint": "Comme une tortue !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-085",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'rouge' in English?",
+"choix": [
+"blue",
+"red",
+"pink"
+],
+"rep": "red",
+"hint": "La couleur d'une fraise !",
+"note": "Indice « Like blood! » en anglais et peu adapté."
+},
+{
+"id": "AN-CP-086",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'rose' in English?",
+"choix": [
+"red",
+"pink",
+"purple"
+],
+"rep": "pink",
+"hint": "La couleur d'un petit cochon !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-087",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'marron' in English?",
+"choix": [
+"orange",
+"brown",
+"grey"
+],
+"rep": "brown",
+"hint": "La couleur du chocolat !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-088",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'gris' in English?",
+"choix": [
+"brown",
+"grey",
+"black"
+],
+"rep": "grey",
+"hint": "La couleur d'un éléphant !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-089",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-090",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-091",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'jouer' in English?",
+"choix": [
+"to work",
+"to play",
+"to study"
+],
+"rep": "to play",
+"hint": "Comme à la récréation !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-092",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'courir' in English?",
+"choix": [
+"to walk",
+"to run",
+"to jump"
+],
+"rep": "to run",
+"hint": "Aller très vite avec ses jambes !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-093",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'nager' in English?",
+"choix": [
+"to fly",
+"to swim",
+"to dive"
+],
+"rep": "to swim",
+"hint": "Dans la piscine !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-094",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'voler' in English?",
+"choix": [
+"to swim",
+"to fly",
+"to jump"
+],
+"rep": "to fly",
+"hint": "Comme un oiseau dans le ciel !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-095",
+"action": "corriger",
+"periode": 2,
+"enonce": "What is 'maison' in English?",
+"choix": [
+"flat",
+"house",
+"school"
+],
+"rep": "house",
+"hint": "Là où tu habites avec ta famille !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-096",
+"action": "corriger",
+"periode": 2,
+"enonce": "What is 'chambre' in English?",
+"choix": [
+"bathroom",
+"bedroom",
+"kitchen"
+],
+"rep": "bedroom",
+"hint": "La pièce où tu dors !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-097",
+"action": "corriger",
+"periode": 2,
+"enonce": "What is 'cuisine' in English?",
+"choix": [
+"bedroom",
+"kitchen",
+"garden"
+],
+"rep": "kitchen",
+"hint": "La pièce où on prépare à manger !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-098",
+"action": "corriger",
+"periode": 2,
+"enonce": "What is 'jardin' in English?",
+"choix": [
+"park",
+"garden",
+"forest"
+],
+"rep": "garden",
+"hint": "Dehors, à côté de la maison, avec des fleurs !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-099",
+"action": "corriger",
+"periode": 2,
+"enonce": "What is 'fenêtre' in English?",
+"choix": [
+"door",
+"window",
+"wall"
+],
+"rep": "window",
+"hint": "On regarde dehors à travers !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-100",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "AN-CP-101",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'lundi' in English?",
+"choix": [
+"Sunday",
+"Monday",
+"Tuesday"
+],
+"rep": "Monday",
+"hint": "Le premier jour de la semaine !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-102",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'mardi' in English?",
+"choix": [
+"Monday",
+"Tuesday",
+"Wednesday"
+],
+"rep": "Tuesday",
+"hint": "Le jour après lundi !",
+"note": "Indice « Two's day! » trompeur et en anglais."
+},
+{
+"id": "AN-CP-103",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'mercredi' in English?",
+"choix": [
+"Tuesday",
+"Wednesday",
+"Thursday"
+],
+"rep": "Wednesday",
+"hint": "Le jour après mardi !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-104",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'jeudi' in English?",
+"choix": [
+"Wednesday",
+"Thursday",
+"Friday"
+],
+"rep": "Thursday",
+"hint": "Le jour après mercredi !",
+"note": "Indice « Thors day! » incompréhensible pour un CP."
+},
+{
+"id": "AN-CP-105",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'vendredi' in English?",
+"choix": [
+"Thursday",
+"Friday",
+"Saturday"
+],
+"rep": "Friday",
+"hint": "Le jour après jeudi !",
+"note": "Indice « TGIF! » (sigle argotique) inadapté."
+},
+{
+"id": "AN-CP-106",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'samedi' in English?",
+"choix": [
+"Friday",
+"Saturday",
+"Sunday"
+],
+"rep": "Saturday",
+"hint": "Le premier jour du week-end !",
+"note": "« Weekend! » vaut aussi pour Sunday : ambigu."
+},
+{
+"id": "AN-CP-107",
+"action": "corriger",
+"periode": 2,
+"enonce": "How do you say 'dimanche' in English?",
+"choix": [
+"Saturday",
+"Sunday",
+"Monday"
+],
+"rep": "Sunday",
+"hint": "Le dernier jour de la semaine !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-108",
+"action": "supprimer",
+"note": "Doublon de AN-CP-056 (stylo = pen) ; on garde 056."
+},
+{
+"id": "AN-CP-109",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'règle' in English?",
+"choix": [
+"pencil",
+"ruler",
+"pen"
+],
+"rep": "ruler",
+"hint": "Pour tracer des traits bien droits !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-110",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is 'gomme' in English?",
+"choix": [
+"pencil",
+"eraser",
+"sharpener"
+],
+"rep": "eraser",
+"hint": "Pour effacer le crayon !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-111",
+"action": "corriger",
+"periode": 3,
+"enonce": "What is 'sac à dos' in English?",
+"choix": [
+"bag",
+"backpack",
+"suitcase"
+],
+"rep": "backpack",
+"hint": "Tu le portes sur ton dos pour aller à l'école !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-112",
+"action": "corriger",
+"periode": 3,
+"enonce": "What is 'chaussures' in English?",
+"choix": [
+"socks",
+"shoes",
+"boots"
+],
+"rep": "shoes",
+"hint": "Tu les mets pour sortir, parfois avec des lacets !",
+"note": "« On your feet! » vaut aussi pour socks/boots ; indice en français."
+},
+{
+"id": "AN-CP-113",
+"action": "corriger",
+"periode": 3,
+"enonce": "What is 'chapeau' in English?",
+"choix": [
+"gloves",
+"hat",
+"scarf"
+],
+"rep": "hat",
+"hint": "Tu le portes sur la tête !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-114",
+"action": "corriger",
+"periode": 3,
+"enonce": "What is 'manteau' in English?",
+"choix": [
+"jacket",
+"coat",
+"jumper"
+],
+"rep": "coat",
+"hint": "Le gros vêtement chaud de l'hiver !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-115",
+"action": "supprimer",
+"note": "Doublon de AN-CP-085 (rouge = red) ; on garde 085."
+},
+{
+"id": "AN-CP-116",
+"action": "corriger",
+"periode": 1,
+"enonce": "How do you say 'bleu' in English?",
+"choix": [
+"red",
+"blue",
+"green"
+],
+"rep": "blue",
+"hint": "La couleur du ciel !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-117",
+"action": "corriger",
+"periode": 1,
+"enonce": "How do you say 'vert' in English?",
+"choix": [
+"blue",
+"green",
+"yellow"
+],
+"rep": "green",
+"hint": "La couleur de l'herbe !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-118",
+"action": "corriger",
+"periode": 1,
+"enonce": "How do you say 'jaune' in English?",
+"choix": [
+"orange",
+"yellow",
+"white"
+],
+"rep": "yellow",
+"hint": "La couleur du soleil !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-119",
+"action": "corriger",
+"periode": 2,
+"enonce": "What does 'I love you' mean in French?",
+"choix": [
+"bonjour",
+"je t'aime",
+"au revoir"
+],
+"rep": "je t'aime",
+"hint": "Ce qu'on dit à quelqu'un qu'on aime très fort !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-120",
+"action": "corriger",
+"periode": 2,
+"enonce": "What does 'good night' mean in French?",
+"choix": [
+"bonne journée",
+"bonne nuit",
+"bonsoir"
+],
+"rep": "bonne nuit",
+"hint": "Ce qu'on dit avant d'aller dormir !",
+"note": "Indice en anglais/espagnol abstrait, incompréhensible pour un CP : remplacé par un indice en français."
+},
+{
+"id": "AN-CP-121",
+"action": "corriger",
+"periode": 1,
+"enonce": "What is the English word for 'soleil' ?",
+"choix": [
+"moon",
+"sun",
+"star"
+],
+"rep": "sun",
+"hint": "Il brille dans le ciel et il nous chauffe !",
+"note": "Indice en anglais et inexact (le soleil ne brille pas la nuit/par temps gris)."
+},
+{
+"id": "ES-CP-001",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-002",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-003",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-004",
+"action": "corriger",
+"periode": 3,
+"classe": "CM2",
+"note": "Conjugaison d'un verbe espagnol par personne : hors CP, cycle 3 fin."
+},
+{
+"id": "ES-CP-005",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-006",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-007",
+"action": "corriger",
+"periode": 2,
+"classe": "5ème",
+"note": "Faux ami « embarazada = enceinte » : notion et vocabulaire de collège (LV2)."
+},
+{
+"id": "ES-CP-008",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-009",
+"action": "corriger",
+"periode": 3,
+"classe": "CE1",
+"note": "Genre des noms et accord de l'article : réflexion grammaticale de CE1."
+},
+{
+"id": "ES-CP-010",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-011",
+"action": "corriger",
+"periode": 2,
+"enonce": "Juegan al fútbol. Que font-ils ?",
+"choix": [
+"Ils jouent au foot",
+"Ils regardent le foot",
+"Ils courent"
+],
+"rep": "Ils jouent au foot",
+"hint": "'Jugar' = jouer, 'fútbol' = football.",
+"note": "Erreur : « Jugamos » = nous jouons, pas « ils ». Énoncé corrigé en « Juegan »."
+},
+{
+"id": "ES-CP-012",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-013",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-014",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-015",
+"action": "supprimer",
+"note": "Doublon de ES-CP-090 (lundi = lunes) ; on garde 090."
+},
+{
+"id": "ES-CP-016",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-017",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-018",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-019",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-020",
+"action": "corriger",
+"periode": 3,
+"classe": "CM2",
+"note": "Accord de « gustar » (me gusta / me gustan) : grammaire de cycle 3."
+},
+{
+"id": "ES-CP-021",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-022",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-023",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-024",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-025",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-026",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-027",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-028",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-029",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "ES-CP-030",
+"action": "corriger",
+"periode": 2,
+"classe": "CM2",
+"enonce": "¿ De dónde eres ? Pour dire qu'on vient de France, on répond...",
+"choix": [
+"Soy de Francia",
+"Tengo de Francia",
+"Estoy de Francia"
+],
+"rep": "Soy de Francia",
+"hint": "'Ser de' = être originaire de quelque part.",
+"note": "« Vengo de Francia » est aussi correct (2 bonnes réponses) ; distinction ser/estar : cycle 3."
+},
+{
+"id": "ES-CP-031",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-032",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-033",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-034",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-035",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-036",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-037",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-038",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-039",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-040",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-041",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-042",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-043",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-044",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-045",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿De qué color es la nieve?",
+"choix": [
+"azul",
+"blanca",
+"negra",
+"gris"
+],
+"rep": "blanca",
+"hint": "¡Como el papel !",
+"note": "Erreur d'accord : « la nieve » est féminin → « blanca »."
+},
+{
+"id": "ES-CP-046",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-047",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿Cómo se dice 'grand' en español?",
+"choix": [
+"pequeño",
+"grande",
+"rápido",
+"gordo"
+],
+"rep": "grande",
+"hint": "El elefante es muy... !",
+"note": "« alto » traduit aussi « grand » (taille) : 2 bonnes réponses."
+},
+{
+"id": "ES-CP-048",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-049",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-050",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-051",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-052",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-053",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-054",
+"action": "supprimer",
+"note": "Doublon de ES-CP-034 (mer = mar) ; en plus « océano » rendait le choix ambigu."
+},
+{
+"id": "ES-CP-055",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-056",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-057",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-058",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-059",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-060",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-061",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿Cómo se dice 'frère' en español?",
+"choix": [
+"hermana",
+"hermano",
+"primo"
+],
+"rep": "hermano",
+"hint": "¡Un chico de tu familia, hijo de tus padres!",
+"note": "Indice « ¡Hermano varón! » donnait la réponse."
+},
+{
+"id": "ES-CP-062",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿Cómo se dice 'sœur' en español?",
+"choix": [
+"hermano",
+"hermana",
+"tía"
+],
+"rep": "hermana",
+"hint": "¡Una chica de tu familia, hija de tus padres!",
+"note": "Indice « ¡Hermana mujer! » donnait la réponse."
+},
+{
+"id": "ES-CP-063",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿Cómo se dice 'grand-mère' en español?",
+"choix": [
+"tía",
+"abuela",
+"madre"
+],
+"rep": "abuela",
+"hint": "¡La mamá de tu mamá o de tu papá!",
+"note": "Indice « ¡Abuelita! » donnait la réponse."
+},
+{
+"id": "ES-CP-064",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿Cómo se dice 'grand-père' en español?",
+"choix": [
+"tío",
+"abuelo",
+"padre"
+],
+"rep": "abuelo",
+"hint": "¡El papá de tu papá o de tu mamá!",
+"note": "Indice « ¡Abuelito! » donnait la réponse."
+},
+{
+"id": "ES-CP-065",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-066",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-067",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-068",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-069",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-070",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-071",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-072",
+"action": "corriger",
+"periode": 2,
+"enonce": "¿Cómo se dice 'vite' en español?",
+"choix": [
+"lento",
+"rápido",
+"grande"
+],
+"rep": "rápido",
+"hint": "¡Como un coche de carreras!",
+"note": "« veloz » est aussi une bonne réponse (et l'indice était « ¡Veloz! »)."
+},
+{
+"id": "ES-CP-073",
+"action": "corriger",
+"periode": 2,
+"enonce": "¿Cómo se dice 'lentement' en español?",
+"choix": [
+"rápido",
+"despacio",
+"alto"
+],
+"rep": "despacio",
+"hint": "¡Sin prisa!",
+"note": "« lento » s'emploie aussi pour « lentement » : 2 bonnes réponses."
+},
+{
+"id": "ES-CP-074",
+"action": "supprimer",
+"note": "Doublon de ES-CP-048 (rouge = rojo) ; on garde 048."
+},
+{
+"id": "ES-CP-075",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-076",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-077",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-078",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-079",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-080",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-081",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-082",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-083",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-084",
+"action": "supprimer",
+"note": "Doublon de ES-CP-044 (maison = casa) ; on garde 044."
+},
+{
+"id": "ES-CP-085",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-086",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-087",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-088",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-089",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-090",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-091",
+"action": "corriger",
+"periode": 2,
+"enonce": "¿Cómo se dice 'mardi' en español?",
+"choix": [
+"lunes",
+"martes",
+"miércoles"
+],
+"rep": "martes",
+"hint": "¡El día después del lunes!",
+"note": "« Martes y trece » (superstition) inadapté pour un CP."
+},
+{
+"id": "ES-CP-092",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-093",
+"action": "corriger",
+"periode": 2,
+"enonce": "¿Cómo se dice 'jeudi' en español?",
+"choix": [
+"miércoles",
+"jueves",
+"viernes"
+],
+"rep": "jueves",
+"hint": "¡El día después del miércoles!",
+"note": "Indice « ¡Jueves! » donnait la réponse."
+},
+{
+"id": "ES-CP-094",
+"action": "corriger",
+"periode": 2,
+"enonce": "¿Cómo se dice 'vendredi' en español?",
+"choix": [
+"jueves",
+"viernes",
+"sábado"
+],
+"rep": "viernes",
+"hint": "¡El día después del jueves!",
+"note": "Indice « TGIF » (anglais argotique) inadapté."
+},
+{
+"id": "ES-CP-095",
+"action": "corriger",
+"periode": 2,
+"enonce": "¿Cómo se dice 'samedi' en español?",
+"choix": [
+"viernes",
+"sábado",
+"domingo"
+],
+"rep": "sábado",
+"hint": "¡El primer día del fin de semana!",
+"note": "« Fin de semana » vaut aussi pour domingo."
+},
+{
+"id": "ES-CP-096",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-097",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-098",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-099",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "ES-CP-100",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "ES-CP-101",
+"action": "corriger",
+"periode": 3,
+"enonce": "¿Qué es 'chaussures' en español?",
+"choix": [
+"calcetines",
+"zapatos",
+"botas"
+],
+"rep": "zapatos",
+"hint": "¡Con cordones, para salir a la calle!",
+"note": "« En tus pies » vaut aussi pour calcetines/botas."
+},
+{
+"id": "ES-CP-102",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "ES-CP-103",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "ES-CP-104",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-105",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-106",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-107",
+"action": "corriger",
+"periode": 3,
+"enonce": "¿Qué animal vive en el polo norte?",
+"choix": [
+"el pingüino",
+"el oso polar",
+"el camello"
+],
+"rep": "el oso polar",
+"hint": "¡Blanco como la nieve!",
+"note": "Le phoque (foca) vit aussi au pôle Nord : 2 bonnes réponses."
+},
+{
+"id": "ES-CP-108",
+"action": "corriger",
+"periode": 3,
+"enonce": "¿Qué animal vive en el polo sur?",
+"choix": [
+"el oso polar",
+"el pingüino",
+"el león"
+],
+"rep": "el pingüino",
+"hint": "¡Un pájaro blanco y negro que no vuela!",
+"note": "La baleine (ballena) vit aussi près du pôle Sud ; l'indice « nada muy bien » valait pour elle."
+},
+{
+"id": "ES-CP-109",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿De qué color es el mar?",
+"choix": [
+"rojo",
+"azul",
+"amarillo"
+],
+"rep": "azul",
+"hint": "¡Como el cielo!",
+"note": "La mer peut être verte ou grise : choix ambigus."
+},
+{
+"id": "ES-CP-110",
+"action": "supprimer",
+"note": "Doublon de ES-CP-049 (7 jours dans la semaine) ; on garde 049."
+},
+{
+"id": "ES-CP-111",
+"action": "corriger",
+"periode": 3,
+"classe": "CE1",
+"note": "Continents : repères de Questionner le monde plutôt CE1."
+},
+{
+"id": "ES-CP-112",
+"action": "corriger",
+"periode": 3,
+"classe": "CE1",
+"note": "Capitale d'un pays : repère géographique de CE1."
+},
+{
+"id": "ES-CP-113",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿Cómo se llama el idioma que hablan en Francia?",
+"choix": [
+"inglés",
+"francés",
+"italiano"
+],
+"rep": "francés",
+"hint": "¡Es la lengua que hablas en la escuela!",
+"note": "« La lengua de Molière » : culture savante, hors CP."
+},
+{
+"id": "ES-CP-114",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-115",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿Cómo se dice 'guitare' en español?",
+"choix": [
+"el violín",
+"la guitarra",
+"el piano"
+],
+"rep": "la guitarra",
+"hint": "¡Se parece mucho a la palabra francesa!",
+"note": "Savoir qu'une guitare a 6 cordes n'est pas une connaissance de CP : question recentrée sur le vocabulaire."
+},
+{
+"id": "ES-CP-116",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-117",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "ES-CP-118",
+"action": "corriger",
+"periode": 2,
+"enonce": "¿Cómo se dice 'je t'aime' en español?",
+"choix": [
+"te odio",
+"te quiero",
+"te gusto"
+],
+"rep": "te quiero",
+"hint": "¡Se lo dices a mamá con un abrazo!",
+"note": "Indice faux : « te quiero » = 2 mots, pas 3."
+},
+{
+"id": "ES-CP-119",
+"action": "corriger",
+"periode": 3,
+"enonce": "¿Qué animal tiene una joroba?",
+"choix": [
+"el elefante",
+"el camello",
+"la jirafa"
+],
+"rep": "el camello",
+"hint": "¡Vive en el desierto!",
+"note": "Le bison (búfalo) a aussi une bosse : ambigu."
+},
+{
+"id": "ES-CP-120",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "ES-CP-121",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "ES-CP-122",
+"action": "corriger",
+"periode": 3,
+"classe": "CE1",
+"note": "Nombre de jours des mois (calendrier) : CE1."
+},
+{
+"id": "ES-CP-123",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "ES-CP-124",
+"action": "corriger",
+"periode": 1,
+"enonce": "¿Cómo se dice 'lune' en español?",
+"choix": [
+"el Sol",
+"la Luna",
+"Marte"
+],
+"rep": "la Luna",
+"hint": "¡Brilla de noche!",
+"note": "Le mot « satellite » n'est pas de CP : question recentrée sur le vocabulaire."
+},
+{
+"id": "ES-CP-125",
+"action": "corriger",
+"periode": 3,
+"classe": "CM1",
+"note": "Système solaire et ordre des planètes : sciences du cycle 3."
+},
+{
+"id": "ES-CP-126",
+"action": "corriger",
+"periode": 2,
+"enonce": "¿Qué es lo contrario de 'grande'?",
+"choix": [
+"rojo",
+"pequeño",
+"gordo"
+],
+"rep": "pequeño",
+"hint": "¡Lo opuesto!",
+"note": "« bajo » peut aussi être un contraire de grand : ambigu."
+},
+{
+"id": "ES-CP-127",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-128",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-129",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "ES-CP-130",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-009",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-010",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-011",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-012",
+"action": "corriger",
+"periode": 1,
+"hint": "'wa' comme 'wô', puis 'teu' tout doux",
+"note": "Erreur : le 'r' anglais ne se roule pas."
+},
+{
+"id": "PR-EN-035",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-036",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-037",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-038",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-039",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-040",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-EN-050",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "PR-EN-050b",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "PR-EN-050c",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "PR-EN-050d",
+"action": "ok",
+"periode": 2
+},
+{
+"id": "PR-ES-003",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-ES-015",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-ES-016",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-ES-017",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-ES-018",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-ES-019",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-ES-027",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "PR-ES-028",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "PR-ES-029",
+"action": "corriger",
+"periode": 2,
+"hint": "'ñ' se prononce 'gn' comme dans 'montagne'",
+"note": "Indice circulaire (« comme en espagnol »)."
+},
+{
+"id": "PR-DE-003",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-DE-015",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-DE-016",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-DE-017",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-DE-018",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-DE-019",
+"action": "ok",
+"periode": 1
+},
+{
+"id": "PR-DE-028",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "PR-DE-029",
+"action": "ok",
+"periode": 3
+},
+{
+"id": "PR-DE-029b",
+"action": "ok",
+"periode": 2
+}
+]
