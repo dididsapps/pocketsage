@@ -1091,7 +1091,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=119">
+<link rel="stylesheet" href="css/jeux.css?v=120">
 </head>
 <body>
 
@@ -1660,11 +1660,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=119"></script>
-<script src="js/jeux-cerveau.js?v=119"></script>
-<script src="js/coach-voix.js?v=119"></script>
-<script src="js/monde-interieur.js?v=119"></script>
-<script src="js/monde-plus.js?v=119"></script>
+<script src="js/jeux.js?v=120"></script>
+<script src="js/jeux-cerveau.js?v=120"></script>
+<script src="js/coach-voix.js?v=120"></script>
+<script src="js/monde-interieur.js?v=120"></script>
+<script src="js/monde-plus.js?v=120"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -2479,7 +2479,7 @@ suites:[
 {id:"LG-CM1-041",classe:"CM1",cat:"🧠",type:"Logique",enonce:"Un train part à 9h15 et arrive à 11h45. Combien de temps dure le trajet ?",rep:"2h30",choix:["2h15","2h30","2h45"],diff:2,hint:"11h45 - 9h15",periode:2},
 {id:"LG-CM1-042",classe:"CE1",cat:"🧠",type:"Logique",enonce:"Quel est l'intrus : pomme, poire, carotte, cerise ?",rep:"carotte",choix:["pomme", "poire", "carotte", "cerise"],diff:1,hint:"Légume vs fruits",periode:1},
 {id:"LG-CM1-043",classe:"CM1",cat:"🧠",type:"Logique",enonce:"Si A=1, B=2, C=3... quelle lettre correspond à 15 ?",rep:"O",choix:["M","N","O"],diff:2,hint:"Compte jusqu'à 15",periode:1},
-{id:"LG-CM1-044",classe:"CM1",cat:"🧠",type:"Logique",enonce:"Marie a 48 billes. Elle en donne le quart à Paul. Combien lui en reste-t-il ?",rep:"36",rep:"37 ou 38 billes",choix:["12", "36", "40"],diff:3,hint:"Le quart de 48, c'est 48 ÷ 4. Enlève-le à 48.",periode:3},
+{id:"LG-CM1-044",classe:"CM1",cat:"🧠",type:"Logique",enonce:"Marie a 48 billes. Elle en donne le quart à Paul. Combien lui en reste-t-il ?",rep:"36",choix:["12", "36", "40"],diff:3,hint:"Le quart de 48, c'est 48 ÷ 4. Enlève-le à 48.",periode:3},
 {id:"LG-CM1-045",classe:"CM1",cat:"🧠",type:"Logique",enonce:"Suite : 100, 95, 89, 82, 74, ___",rep:"65",choix:["66","65","64"],diff:3,hint:"On soustrait 5, 6, 7, 8, 9...",periode:1},
 {id:"LG-CM1-046",classe:"CM1",cat:"🧠",type:"Logique",enonce:"Quelle figure a autant de faces que de sommets : le cube ou la pyramide à base carrée ?",rep:"La pyramide à base carrée",choix:["Le cube", "La pyramide à base carrée", "Les deux"],diff:3,hint:"Compte les faces et les sommets de chaque solide. Le cube : 6 faces et 8 sommets.",periode:4},
 {id:"LG-CM1-047",classe:"CM2",cat:"🧠",type:"Logique",enonce:"Un robinet remplit un bac en 10 minutes. Deux robinets identiques le remplissent en ?",rep:"5 minutes",choix:["5 minutes","7 minutes","20 minutes"],diff:2,hint:"Deux fois plus vite",periode:4},
@@ -7177,7 +7177,7 @@ EN:[
 {id:"LG-5E-019",classe:"5ème",cat:"🧠",type:"Logique",enonce:"Quel est le prochain terme : 1, 1, 2, 3, 5, 8, 13... ?",rep:"21",choix:["18","21","24"],diff:2,hint:"Suite de Fibonacci : somme des deux précédents."},
 {id:"LG-5E-020",classe:"5ème",cat:"🧠",type:"Logique",enonce:"Combien de secondes dans une journée ?",rep:"86 400",choix:["3 600","86 400","36 000"],diff:2,hint:"24 × 60 × 60."},
 {id:"LG-5E-021",classe:"CM2",cat:"🧠",type:"Logique",enonce:"Si je double mon argent et dépense 30 €, il me reste 70 €. Combien avais-je au départ ?",rep:"50 €",choix:["40 €", "50 €", "70 €"],diff:2,hint:"Remonte à l'envers : 70 + 30 = 100, puis la moitié de 100.",periode:2},
-{id:"LG-5E-022",classe:"5ème",cat:"🧠",type:"Logique",enonce:"Quelle forme a 8 arêtes ?",rep:"Prisme triangulaire",rep:"Cube",choix:["Pyramide à base carrée","Prisme triangulaire","Cube"],diff:3,hint:"Cube : 12 arêtes, pyramide carrée : 8 arêtes."},
+{id:"LG-5E-022",classe:"5ème",cat:"🧠",type:"Logique",enonce:"Quelle forme a 8 arêtes ?",rep:"Pyramide à base carrée",choix:["Pyramide à base carrée","Prisme triangulaire","Cube"],diff:3,hint:"Cube : 12 arêtes, pyramide carrée : 8 arêtes."},
 {id:"LG-5E-023",classe:"5ème",cat:"🧠",type:"Logique",enonce:"Quel est le PPCM (plus petit commun multiple) de 4 et 6 ?",rep:"12",choix:["2","12","24"],diff:2,hint:"Cherche le plus petit nombre présent à la fois dans la table de 4 et dans celle de 6."},
 {id:"LG-5E-024",classe:"5ème",cat:"🧠",type:"Logique",enonce:"Une horloge indique 3h. Quel angle l'aiguille des heures fait-elle avec les 12 ?",rep:"90°",choix:["60°","90°","120°"],diff:2,hint:"360° / 12h × 3h."},
 {id:"LG-5E-025",classe:"5ème",cat:"🧠",type:"Logique",enonce:"Lequel est un nombre parfait (= somme de ses diviseurs propres) ?",rep:"6",choix:["4","6","8"],diff:3,hint:"6 = 1+2+3."},
@@ -19155,14 +19155,14 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=119"></script>
-<script src="js/questions-plus.js?v=119"></script>
-<script src="js/parcours-data.js?v=119"></script>
-<script src="js/parcours.js?v=119"></script>
-<script src="js/fiches.js?v=119"></script>
-<script src="js/relax.js?v=119"></script>
-<script src="js/ccm.js?v=119"></script>
-<script src="js/sport-illus.js?v=119"></script>
+<script src="js/questions-plus-data.js?v=120"></script>
+<script src="js/questions-plus.js?v=120"></script>
+<script src="js/parcours-data.js?v=120"></script>
+<script src="js/parcours.js?v=120"></script>
+<script src="js/fiches.js?v=120"></script>
+<script src="js/relax.js?v=120"></script>
+<script src="js/ccm.js?v=120"></script>
+<script src="js/sport-illus.js?v=120"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
