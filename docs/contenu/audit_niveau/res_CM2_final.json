@@ -1,0 +1,8827 @@
+[
+ {
+  "id": "LG-CE1-018",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "3 suspects. Le coupable ment toujours. A dit : « B est innocent. » B dit : « C est coupable. » Si A ment, B est...",
+  "choix": [
+   "coupable",
+   "innocent",
+   "on ne sait pas"
+  ],
+  "rep": "coupable",
+  "hint": "Si A ment, sa phrase « B est innocent » est fausse. Qu'en déduis-tu ?",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-001",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Séries convergentes : lycée"
+ },
+ {
+  "id": "LG-CM2-002",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Théorie des jeux : supérieur"
+ },
+ {
+  "id": "LG-CM2-003",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Gödel : supérieur"
+ },
+ {
+  "id": "LG-CM2-004",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Complexité algorithmique : NSI lycée"
+ },
+ {
+  "id": "LG-CM2-005",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "P=NP : supérieur"
+ },
+ {
+  "id": "LG-CM2-006",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Logique intuitionniste : supérieur"
+ },
+ {
+  "id": "LG-CM2-007",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Paradoxe de Russell : supérieur"
+ },
+ {
+  "id": "LG-CM2-008",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Abduction : philosophie terminale"
+ },
+ {
+  "id": "LG-CM2-009",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Épistémologie : philosophie terminale"
+ },
+ {
+  "id": "LG-CM2-010",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Un jeu de questions à réponse oui/non : avec 3 questions posées à la suite, on peut distinguer au maximum combien d'objets ?",
+  "choix": [
+   "8",
+   "6",
+   "3"
+  ],
+  "rep": "8",
+  "hint": "Avec 1 question : 2 cas. Chaque question en plus double le nombre de cas.",
+  "note": "Vocabulaire « arbre de décision binaire » trop technique"
+ },
+ {
+  "id": "LG-CM2-011",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-012",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Suite : 1, 4, 9, 16, 25, ?",
+  "choix": [
+   "30",
+   "36",
+   "49"
+  ],
+  "rep": "36",
+  "hint": "1 × 1, 2 × 2, 3 × 3… continue !",
+  "note": "Indice « carrés parfaits » remplacé par une aide accessible"
+ },
+ {
+  "id": "LG-CM2-013",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-014",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-015",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-016",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-017",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-018",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-019",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-020",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Un escargot monte 3 m le jour et redescend 1 m la nuit. En combien de jours atteint-il le haut d'un mur de 7 m ?",
+  "choix": [
+   "3 jours",
+   "4 jours",
+   "5 jours"
+  ],
+  "rep": "3 jours",
+  "hint": "Compte jour par jour : attention, le dernier jour il arrive en haut avant de redescendre.",
+  "note": "Réponse fausse : 3 m, 2 m, 5 m, 4 m puis 7 m le 3e jour"
+ },
+ {
+  "id": "LG-CM2-021",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-022",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-023",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-024",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-025",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-026",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-027",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-028",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-029",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-011 (syllogisme chat/animal)"
+ },
+ {
+  "id": "LG-CM2-030",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-031",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-032",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-033",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-034",
+  "action": "supprimer",
+  "note": "Même suite que LG-CM2-097 (Fibonacci 1, 1, 2, 3, 5, 8…)"
+ },
+ {
+  "id": "LG-CM2-035",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-036",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-037",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-016"
+ },
+ {
+  "id": "LG-CM2-038",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "note": "Probabilités : cycle 4"
+ },
+ {
+  "id": "LG-CM2-039",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-040",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-012"
+ },
+ {
+  "id": "LG-CM2-041",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Implication formelle P⇒Q : logique lycée"
+ },
+ {
+  "id": "LG-CM2-042",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-043",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-044",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-045",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Somme des angles du triangle : 5ème"
+ },
+ {
+  "id": "LG-CM2-046",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-047",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-048",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-049",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est l'intrus ? 12, 18, 24, 30, 35",
+  "choix": [
+   "12",
+   "18",
+   "24",
+   "35"
+  ],
+  "rep": "35",
+  "hint": "Cherche dans quelle table de multiplication se trouvent presque tous ces nombres.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-050",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Calcul littéral (substitution) : 5ème"
+ },
+ {
+  "id": "LG-CM2-051",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-052",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-053",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-033 (périmètre carré de 5 cm)"
+ },
+ {
+  "id": "LG-CM2-054",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-055",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Si demain est mercredi, quel jour était-il hier ?",
+  "choix": [
+   "dimanche",
+   "lundi",
+   "mardi",
+   "mercredi"
+  ],
+  "rep": "lundi",
+  "hint": "Trouve d'abord quel jour on est aujourd'hui.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-056",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est l'intrus ? 15, 25, 35, 42, 45",
+  "choix": [
+   "15",
+   "25",
+   "35",
+   "42"
+  ],
+  "rep": "42",
+  "hint": "Regarde le dernier chiffre de chaque nombre.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-057",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "LG-CM2-058",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-059",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel angle est plus grand qu'un angle droit ?",
+  "choix": [
+   "aigu",
+   "droit",
+   "obtus"
+  ],
+  "rep": "obtus",
+  "hint": "Un angle aigu est plus petit qu'un angle droit.",
+  "note": "Mesure en degrés (6ème) retirée ; « plat » retiré"
+ },
+ {
+  "id": "LG-CM2-060",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Suite : 1, 8, 27, 64, ?",
+  "choix": [
+   "100",
+   "115",
+   "125",
+   "136"
+  ],
+  "rep": "125",
+  "hint": "1 × 1 × 1, 2 × 2 × 2, 3 × 3 × 3… continue !",
+  "note": "Notation puissance (collège) retirée de l'indice"
+ },
+ {
+  "id": "LG-CM2-061",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM2-062",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "LG-CM2-063",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-064",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-010"
+ },
+ {
+  "id": "LG-CM2-065",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-066",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-067",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "note": "Probabilités : cycle 4"
+ },
+ {
+  "id": "LG-CM2-068",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-069",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Suite : 100 ; 50 ; 25 ; 12,5 ; ?",
+  "choix": [
+   "6",
+   "6,25",
+   "7",
+   "12,5"
+  ],
+  "rep": "6,25",
+  "hint": "Chaque nombre est la moitié du précédent.",
+  "note": "Séparateurs « ; » pour éviter la confusion avec la virgule décimale"
+ },
+ {
+  "id": "LG-CM2-070",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-071",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-072",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Somme des angles d'un polygone : au mieux 5ème (hors programme cycle 3)"
+ },
+ {
+  "id": "LG-CM2-073",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-074",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "La somme de deux nombres est 10 et leur différence est 4. Quel est le plus grand des deux ?",
+  "choix": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "rep": "7",
+  "hint": "Essaie des paires de nombres dont la somme fait 10.",
+  "note": "Système d'équations (collège) reformulé en devinette"
+ },
+ {
+  "id": "LG-CM2-075",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-076",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel est l'intrus ? 4, 9, 16, 20, 25",
+  "choix": [
+   "4",
+   "9",
+   "16",
+   "20"
+  ],
+  "rep": "20",
+  "hint": "Cherche les nombres qui s'écrivent n × n (2 × 2, 3 × 3…).",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-077",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-078",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-079",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "6ème",
+  "note": "Formule du volume du cube : 6ème (CM2 = découverte seulement)"
+ },
+ {
+  "id": "LG-CM2-080",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "LG-CM2-082",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-083",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel nombre manque ? 3 × ? = 21",
+  "choix": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "rep": "7",
+  "hint": "Pense à la table de 3.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-084",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Mesure d'angle en degrés : 6ème"
+ },
+ {
+  "id": "LG-CM2-085",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Aujourd'hui, nous sommes le 5 du mois. Quelle date serons-nous dans 3 semaines ?",
+  "choix": [
+   "le 19",
+   "le 22",
+   "le 26",
+   "le 29"
+  ],
+  "rep": "le 26",
+  "hint": "Une semaine = 7 jours.",
+  "note": "Réponse absurde (le 36 n'existe pas)"
+ },
+ {
+  "id": "LG-CM2-086",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-087",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-088",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Un train roule à 100 km par heure pendant 2 h 30. Quelle distance parcourt-il ?",
+  "choix": [
+   "200 km",
+   "225 km",
+   "250 km",
+   "300 km"
+  ],
+  "rep": "250 km",
+  "hint": "En 1 heure : 100 km. Et en une demi-heure ?",
+  "note": "L'indice donnait la réponse ; unités espacées"
+ },
+ {
+  "id": "LG-CM2-089",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Suite : 1, 2, 6, 24, 120, ?",
+  "choix": [
+   "480",
+   "600",
+   "720",
+   "840"
+  ],
+  "rep": "720",
+  "hint": "Regarde par combien on multiplie à chaque étape : × 2, × 3, × 4…",
+  "note": "Terme « factorielles » retiré"
+ },
+ {
+  "id": "LG-CM2-090",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Angles du triangle équilatéral : 5ème"
+ },
+ {
+  "id": "LG-CM2-091",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-092",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Négation formelle d'une proposition : logique lycée"
+ },
+ {
+  "id": "LG-CM2-093",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est l'intrus ? 7, 14, 21, 28, 30",
+  "choix": [
+   "7",
+   "14",
+   "21",
+   "30"
+  ],
+  "rep": "30",
+  "hint": "Pense à la table de 7.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-094",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-095",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "enonce": "Dans un jeu de cartes numérotées de 1 à 10, quelle est la probabilité de tirer un nombre pair ?",
+  "choix": [
+   "1/5",
+   "2/5",
+   "1/2",
+   "3/5"
+  ],
+  "rep": "1/2",
+  "hint": "Compte les nombres pairs de 1 à 10.",
+  "note": "Probabilités : 5ème ; « chiffre » → « nombre » (10 n'est pas un chiffre) ; indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM2-096",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Somme des angles du quadrilatère : 5ème"
+ },
+ {
+  "id": "LG-CM2-097",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-098",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-100",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-101",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-076 (intrus parmi les carrés)"
+ },
+ {
+  "id": "LG-CM2-102",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-103",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Calcul littéral : 5ème"
+ },
+ {
+  "id": "LG-CM2-104",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Les angles d'un carré sont des angles…",
+  "choix": [
+   "aigus",
+   "droits",
+   "obtus"
+  ],
+  "rep": "droits",
+  "hint": "Vérifie avec ton équerre.",
+  "note": "Mesure en degrés (6ème) remplacée par le type d'angle"
+ },
+ {
+  "id": "LG-CM2-105",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM2-106",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-107",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-108",
+  "action": "supprimer",
+  "note": "Doublon de LG-CM2-097 (Fibonacci, réponse 34)"
+ },
+ {
+  "id": "LG-CM2-109",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-110",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation à deux étapes : 4ème"
+ },
+ {
+  "id": "LG-CM2-111",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM2-112",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "LG-CM2-113",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Proportionnalité inverse : hors cycle 3 élémentaire"
+ },
+ {
+  "id": "MA-CM2-001",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-002",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Produit de deux décimaux : 6ème"
+ },
+ {
+  "id": "MA-CM2-003",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Racine carrée : 4ème"
+ },
+ {
+  "id": "MA-CM2-004",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-005",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "note": "Nombres relatifs : 5ème"
+ },
+ {
+  "id": "MA-CM2-006",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "6ème",
+  "note": "Formule du volume : 6ème"
+ },
+ {
+  "id": "MA-CM2-007",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Addition de fractions à dénominateurs quelconques : 4ème"
+ },
+ {
+  "id": "MA-CM2-008",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "MA-CM2-009",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Produit de deux décimaux : 6ème"
+ },
+ {
+  "id": "MA-CM2-010",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Équation avec inconnue x : collège"
+ },
+ {
+  "id": "MA-CM2-011",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-012",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-013",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "PGCD : 3ème"
+ },
+ {
+  "id": "MA-CM2-014",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-015",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-016",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Aire d'un carré de côté 6 cm ?",
+  "choix": [
+   "24 cm²",
+   "36 cm²",
+   "12 cm²"
+  ],
+  "rep": "36 cm²",
+  "hint": "Aire du carré = côté × côté.",
+  "note": "Notation « côté² » (puissance) retirée"
+ },
+ {
+  "id": "MA-CM2-017",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-018",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème"
+ },
+ {
+  "id": "MA-CM2-019",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-020",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-021",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage non usuel (15 %) : 6ème"
+ },
+ {
+  "id": "MA-CM2-022",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-023",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM2-024",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Puissances : 4ème"
+ },
+ {
+  "id": "MA-CM2-025",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-026",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-013"
+ },
+ {
+  "id": "MA-CM2-027",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-028",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-029",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-030",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Fractions à dénominateurs multiples : 6ème"
+ },
+ {
+  "id": "MA-CM2-031",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-032",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-033",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-034",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Produit de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-035",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-021"
+ },
+ {
+  "id": "MA-CM2-036",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Équation : collège"
+ },
+ {
+  "id": "MA-CM2-037",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-006"
+ },
+ {
+  "id": "MA-CM2-038",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Simplification de fraction : 6ème"
+ },
+ {
+  "id": "MA-CM2-039",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 20 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-040",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Équation : collège"
+ },
+ {
+  "id": "MA-CM2-041",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Aire du triangle : 6ème"
+ },
+ {
+  "id": "MA-CM2-042",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "PPCM : 3ème"
+ },
+ {
+  "id": "MA-CM2-043",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-017"
+ },
+ {
+  "id": "MA-CM2-044",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-045",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Dénominateurs différents : 4ème"
+ },
+ {
+  "id": "MA-CM2-046",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-047",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "6ème",
+  "note": "Formule du volume du pavé : 6ème"
+ },
+ {
+  "id": "MA-CM2-048",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 30 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-049",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Simplification de fraction : 6ème"
+ },
+ {
+  "id": "MA-CM2-050",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "12 × 12 = ?",
+  "choix": [
+   "121",
+   "132",
+   "144",
+   "156"
+  ],
+  "rep": "144",
+  "hint": "12 × 10 + 12 × 2.",
+  "note": "« Carré de » (notion de puissance) remplacé par le produit"
+ },
+ {
+  "id": "MA-CM2-051",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-052",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Aire du disque, π : 6ème"
+ },
+ {
+  "id": "MA-CM2-053",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-029"
+ },
+ {
+  "id": "MA-CM2-054",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Produit de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-055",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-003"
+ },
+ {
+  "id": "MA-CM2-056",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation avec parenthèses : 4ème"
+ },
+ {
+  "id": "MA-CM2-057",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-058",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Division de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-059",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 40 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-060",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Équation x² = a : 3ème"
+ },
+ {
+  "id": "MA-CM2-061",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "note": "Volume du cylindre : cycle 4"
+ },
+ {
+  "id": "MA-CM2-062",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Dénominateurs différents : 4ème"
+ },
+ {
+  "id": "MA-CM2-063",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 60 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-064",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-065",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Aire du trapèze : hors cycle 3"
+ },
+ {
+  "id": "MA-CM2-066",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "PGCD : 3ème"
+ },
+ {
+  "id": "MA-CM2-067",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Produit de deux décimaux : 6ème"
+ },
+ {
+  "id": "MA-CM2-068",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 5 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-069",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation avec parenthèses : 4ème"
+ },
+ {
+  "id": "MA-CM2-070",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-071",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-072",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM2-073",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-CM2-074",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-075",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Racine carrée : 4ème"
+ },
+ {
+  "id": "MA-CM2-076",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-077",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Aire du parallélogramme : 5ème"
+ },
+ {
+  "id": "MA-CM2-078",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 0,1 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-079",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-080",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "4 × 4 × 4 = ?",
+  "choix": [
+   "48",
+   "56",
+   "64",
+   "72"
+  ],
+  "rep": "64",
+  "hint": "Calcule d'abord 4 × 4, puis multiplie par 4.",
+  "note": "« Cube de » (puissance) remplacé par le produit"
+ },
+ {
+  "id": "MA-CM2-081",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-082",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel est le diamètre d'un cercle de rayon 7 cm ?",
+  "choix": [
+   "7 cm",
+   "10,5 cm",
+   "14 cm",
+   "21 cm"
+  ],
+  "rep": "14 cm",
+  "hint": "Le diamètre vaut deux rayons.",
+  "note": "Unités ajoutées ; l'indice donnait la formule"
+ },
+ {
+  "id": "MA-CM2-083",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Produit de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-084",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 35 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-085",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Équation : collège"
+ },
+ {
+  "id": "MA-CM2-086",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "note": "Aire latérale du cylindre : cycle 4"
+ },
+ {
+  "id": "MA-CM2-087",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Division de fractions : 4ème"
+ },
+ {
+  "id": "MA-CM2-088",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Racine carrée : 4ème"
+ },
+ {
+  "id": "MA-CM2-089",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-090",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le périmètre d'un rectangle de 9 cm sur 5 cm ?",
+  "choix": [
+   "14 cm",
+   "18 cm",
+   "24 cm",
+   "28 cm"
+  ],
+  "rep": "28 cm",
+  "hint": "Additionne les 4 côtés.",
+  "note": "Unités ajoutées"
+ },
+ {
+  "id": "MA-CM2-091",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-092",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 1 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-093",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation : 4ème"
+ },
+ {
+  "id": "MA-CM2-094",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "4ème",
+  "note": "Volume de la pyramide : 4ème"
+ },
+ {
+  "id": "MA-CM2-095",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-096",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage 90 % : 6ème"
+ },
+ {
+  "id": "MA-CM2-097",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Aire du disque : programme de 6e"
+ },
+ {
+  "id": "MA-CM2-098",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Combien font 7/4 - 3/4 ?",
+  "choix": [
+   "1/2",
+   "3/4",
+   "1",
+   "5/4"
+  ],
+  "rep": "1",
+  "hint": "Soustrais les quarts : 7 quarts moins 3 quarts.",
+  "note": "L'indice donnait la réponse ; période 3 comme les autres opérations sur les fractions"
+ },
+ {
+  "id": "MA-CM2-099",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Équation x² = a : 3ème, comme MA-CM2-060"
+ },
+ {
+  "id": "MA-CM2-100",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le périmètre (en cm) d'un pentagone régulier de 5 cm de côté ?",
+  "choix": [
+   "15",
+   "20",
+   "25",
+   "30"
+  ],
+  "rep": "25",
+  "hint": "Un pentagone a 5 côtés, tous de la même longueur ici.",
+  "note": "Unité et longueur du côté précisées ; l'indice donnait le calcul"
+ },
+ {
+  "id": "MA-CM2-101",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Combien font (3+4)×5 ?",
+  "choix": [
+   "17",
+   "25",
+   "35",
+   "70"
+  ],
+  "rep": "35",
+  "hint": "Calcule d'abord ce qui est entre parenthèses.",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "MA-CM2-102",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM2-103",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "La longueur d'un rectangle est le double de sa largeur. Son périmètre est 36 cm. Quelle est sa largeur (en cm) ?",
+  "choix": [
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "rep": "6",
+  "hint": "Fais un schéma : le tour du rectangle fait 6 fois la largeur.",
+  "note": "Énoncé rédigé pour un élève ; indice sans lettre (pas d'algèbre en CM2)"
+ },
+ {
+  "id": "MA-CM2-104",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Produit de fractions : cycle 4"
+ },
+ {
+  "id": "MA-CM2-105",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Racine carrée : collège (4e) ; période alignée sur les autres racines carrées (4ème, p3)"
+ },
+ {
+  "id": "MA-CM2-106",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation du premier degré : collège (4e) ; période alignée sur les autres équations de 4ème (p4)"
+ },
+ {
+  "id": "MA-CM2-107",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Volume de la boule : programme de 3e"
+ },
+ {
+  "id": "MA-CM2-108",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-062 (1/4 + 1/6 = 5/12), envoyé lui aussi en 4ème"
+ },
+ {
+  "id": "MA-CM2-109",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Pourcentage quelconque (18 %) via un produit de décimaux : 6e"
+ },
+ {
+  "id": "MA-CM2-110",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Équation du premier degré : collège (4e) ; période alignée sur les autres équations de 4ème (p4)"
+ },
+ {
+  "id": "MA-CM2-111",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Aire du losange par les diagonales : collège"
+ },
+ {
+  "id": "MA-CM2-112",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Produit de fractions inverses : cycle 4"
+ },
+ {
+  "id": "MA-CM2-113",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Racine carrée : collège (4e) ; période alignée sur les autres racines carrées (4ème, p3)"
+ },
+ {
+  "id": "GE-GS-068",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-086 (fjords, Norvège)"
+ },
+ {
+  "id": "GE-GS-086",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-019 (désert de Gobi en Asie)"
+ },
+ {
+  "id": "GE-GS-092",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-GS-096",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-025",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle mer se trouve entre l'Arabie et l'Afrique ?",
+  "choix": [
+   "La Méditerranée",
+   "La mer Rouge",
+   "La mer Noire"
+  ],
+  "rep": "La mer Rouge",
+  "hint": "Elle borde l'Égypte à l'est.",
+  "note": "L'indice donnait la réponse (« sa couleur est dans son nom »)"
+ },
+ {
+  "id": "GE-CP-027",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-035",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel pays a la plus grande surface de forêts du monde ?",
+  "choix": [
+   "Le Brésil",
+   "La Russie",
+   "Le Canada"
+  ],
+  "rep": "La Russie",
+  "hint": "Ses immenses forêts de sapins, très au nord, s'appellent la taïga.",
+  "note": "L'indice donnait la réponse (« taïga russe »)"
+ },
+ {
+  "id": "GE-CP-047",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-062",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-063",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-070",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-072",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-075",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-082",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle est la capitale de la Suède ?",
+  "choix": [
+   "Oslo",
+   "Stockholm",
+   "Copenhague"
+  ],
+  "rep": "Stockholm",
+  "hint": "Cette capitale est construite sur 14 îles.",
+  "note": "Indice amélioré (repris de GE-CE2-081, supprimé)"
+ },
+ {
+  "id": "GE-CP-085",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle est la capitale de la Norvège ?",
+  "choix": [
+   "Bergen",
+   "Oslo",
+   "Stavanger"
+  ],
+  "rep": "Oslo",
+  "hint": "Cette capitale se trouve au fond d'un fjord, dans le sud du pays.",
+  "note": "Indice amélioré"
+ },
+ {
+  "id": "GE-CP-086",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-088",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CP-089",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-013",
+  "action": "supprimer",
+  "note": "Doublon de GE-CP-088 (détroit de Gibraltar)"
+ },
+ {
+  "id": "GE-CE1-018",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle ville, siège du gouvernement de son pays, est la capitale la plus haute du monde ?",
+  "choix": [
+   "Mexico",
+   "La Paz (Bolivie)",
+   "Bogotá"
+  ],
+  "rep": "La Paz (Bolivie)",
+  "hint": "Elle se trouve dans les Andes, à plus de 3 500 m d'altitude.",
+  "note": "La Paz est le siège du gouvernement (la capitale constitutionnelle est Sucre)"
+ },
+ {
+  "id": "GE-CE1-019",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Où se trouve le désert de Gobi ?",
+  "choix": [
+   "En Afrique",
+   "En Amérique",
+   "En Asie (Chine et Mongolie)"
+  ],
+  "rep": "En Asie (Chine et Mongolie)",
+  "hint": "C'est un désert froid, aux hivers glacés, sur le plus grand des continents.",
+  "note": "Indice faux (le désert d'Arabie est plus grand que le Gobi)"
+ },
+ {
+  "id": "GE-CE1-020",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
+  "choix": [
+   "Le canal de Panama",
+   "Le canal de Suez",
+   "Le détroit de Gibraltar"
+  ],
+  "rep": "Le canal de Suez",
+  "hint": "Il a été creusé en Égypte et évite aux bateaux de faire le tour de l'Afrique.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CE1-021",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle est la capitale de l'Australie ?",
+  "choix": [
+   "Sydney",
+   "Melbourne",
+   "Canberra"
+  ],
+  "rep": "Canberra",
+  "hint": "Ce n'est pas la ville la plus peuplée du pays.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CE1-022",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Dans quel pays se trouve le Machu Picchu ?",
+  "choix": [
+   "En Bolivie",
+   "Au Pérou",
+   "Au Chili"
+  ],
+  "rep": "Au Pérou",
+  "hint": "C'est une ancienne cité inca perchée dans les Andes.",
+  "note": "L'indice donnait la réponse (« péruviennes »)"
+ },
+ {
+  "id": "GE-CE1-025",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Dans quel pays se trouve le Taj Mahal ?",
+  "choix": [
+   "En Inde",
+   "Au Pakistan",
+   "Au Bangladesh"
+  ],
+  "rep": "En Inde",
+  "hint": "C'est un immense monument de marbre blanc construit à Agra.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CE1-026",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle est la capitale de la Chine ?",
+  "choix": [
+   "Shanghai",
+   "Pékin (Beijing)",
+   "Hong Kong"
+  ],
+  "rep": "Pékin (Beijing)",
+  "hint": "On y trouve la Cité interdite, l'ancien palais des empereurs.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CE1-027",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel continent ne compte aucun pays ?",
+  "choix": [
+   "L'Arctique",
+   "L'Antarctique",
+   "L'Océanie"
+  ],
+  "rep": "L'Antarctique",
+  "hint": "Ce continent couvert de glace n'a pas d'habitants permanents, seulement des scientifiques.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CE1-029",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle est la capitale des États-Unis ?",
+  "choix": [
+   "New York",
+   "Los Angeles",
+   "Washington D.C."
+  ],
+  "rep": "Washington D.C.",
+  "hint": "La plus grande ville du pays n'est pas sa capitale.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CE1-030",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-032",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle est la capitale de la Russie ?",
+  "choix": [
+   "Saint-Pétersbourg",
+   "Moscou",
+   "Vladivostok"
+  ],
+  "rep": "Moscou",
+  "hint": "On y trouve le Kremlin et la place Rouge.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CE1-033",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Dans quel pays se trouve le Mont Fuji ?",
+  "choix": [
+   "En Chine",
+   "En Corée",
+   "Au Japon"
+  ],
+  "rep": "Au Japon",
+  "hint": "C'est un volcan au sommet enneigé, symbole du pays du Soleil-Levant.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CE1-034",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-036",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-038",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Dans quel pays se trouve la ville de Dubaï ?",
+  "choix": [
+   "En Arabie Saoudite",
+   "Aux Émirats arabes unis",
+   "Au Qatar"
+  ],
+  "rep": "Aux Émirats arabes unis",
+  "hint": "Ce pays du golfe est formé de sept émirats.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CE1-040",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-060",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-083",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-084",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-086",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-093",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-094",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-106",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-113",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-119",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-124",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE1-130",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE2-077",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "GE-CM2-001",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Sup",
+  "note": "Économie géographique (Krugman) : enseignement supérieur"
+ },
+ {
+  "id": "GE-CM2-002",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Concept de « glocal » : géographie lycée"
+ },
+ {
+  "id": "GE-CM2-003",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Risques et changement climatique : géographie de 5e"
+ },
+ {
+  "id": "GE-CM2-004",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Acidification des océans (acide carbonique, pH) : lycée"
+ },
+ {
+  "id": "GE-CM2-005",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Géopolitique électorale américaine : lycée"
+ },
+ {
+  "id": "GE-CM2-006",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Géopolitique des corridors chinois : lycée"
+ },
+ {
+  "id": "GE-CM2-007",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Prévention des risques urbains : géographie de 5e"
+ },
+ {
+  "id": "GE-CM2-008",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "ZEE et droit de la mer : lycée"
+ },
+ {
+  "id": "GE-CM2-009",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Sup",
+  "note": "Concept universitaire de géographie"
+ },
+ {
+  "id": "GE-CM2-010",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Cyberespace géopolitique : lycée (HGGSP)"
+ },
+ {
+  "id": "GE-CM2-011",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le plus long fleuve de France ?",
+  "choix": [
+   "La Seine",
+   "La Loire",
+   "Le Rhône"
+  ],
+  "rep": "La Loire",
+  "hint": "Il traverse Orléans, Tours et Nantes avant de rejoindre l'Atlantique.",
+  "note": "« Rivière » remplacé par « fleuve » ; énoncé complet ; l'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CM2-012",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le plus grand pays du monde par sa superficie ?",
+  "choix": [
+   "Le Canada",
+   "La Russie",
+   "Les États-Unis"
+  ],
+  "rep": "La Russie",
+  "hint": "S'étend sur deux continents.",
+  "note": "Énoncé complet"
+ },
+ {
+  "id": "GE-CM2-013",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle mer borde la France au sud-est ?",
+  "choix": [
+   "La mer du Nord",
+   "La mer Méditerranée",
+   "La mer Baltique"
+  ],
+  "rep": "La mer Méditerranée",
+  "hint": "C'est la mer de Nice et de Marseille.",
+  "note": "Énoncé complet"
+ },
+ {
+  "id": "GE-CM2-014",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Combien de continents compte-t-on habituellement à l'école ?",
+  "choix": [
+   "4",
+   "6",
+   "8"
+  ],
+  "rep": "6",
+  "hint": "N'oublie pas le continent glacé du pôle Sud.",
+  "note": "Réponse ambiguë « 6 (ou 7) » : on retient les 6 continents enseignés en France"
+ },
+ {
+  "id": "GE-CM2-015",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Dans quel pays se trouve la ville de Rio de Janeiro ?",
+  "choix": [
+   "L'Argentine",
+   "Le Brésil",
+   "Le Mexique"
+  ],
+  "rep": "Le Brésil",
+  "hint": "C'est le plus grand pays d'Amérique du Sud.",
+  "note": "Énoncé complet"
+ },
+ {
+  "id": "GE-CM2-016",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel fleuve traverse Paris ?",
+  "choix": [
+   "La Loire",
+   "La Seine",
+   "Le Rhône"
+  ],
+  "rep": "La Seine",
+  "hint": "Il passe sous le Pont-Neuf et au pied de la tour Eiffel.",
+  "note": "Énoncé complet"
+ },
+ {
+  "id": "GE-CM2-017",
+  "action": "supprimer",
+  "note": "Doublon de GE-CM2-040 (Pyrénées)"
+ },
+ {
+  "id": "GE-CM2-018",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-021 (capitale de l'Australie)"
+ },
+ {
+  "id": "GE-CM2-019",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Dans quelle mer se trouve l'île de Corse ?",
+  "choix": [
+   "L'océan Atlantique",
+   "La mer Méditerranée",
+   "La Manche"
+  ],
+  "rep": "La mer Méditerranée",
+  "hint": "Elle est tout près de l'Italie.",
+  "note": "Énoncé complet"
+ },
+ {
+  "id": "GE-CM2-020",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Comment s'appelle le détroit entre la France et l'Angleterre ?",
+  "choix": [
+   "Le détroit de Gibraltar",
+   "Le pas de Calais",
+   "Le détroit de Magellan"
+  ],
+  "rep": "Le pas de Calais",
+  "hint": "C'est l'endroit où les deux pays sont les plus proches.",
+  "note": "Énoncé complet"
+ },
+ {
+  "id": "GE-CM2-021",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Dans quel océan se trouvent les îles Hawaï ?",
+  "choix": [
+   "L'océan Atlantique",
+   "L'océan Pacifique",
+   "L'océan Indien"
+  ],
+  "rep": "L'océan Pacifique",
+  "hint": "C'est le plus grand océan du monde.",
+  "note": "Énoncé complet"
+ },
+ {
+  "id": "GE-CM2-022",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle est la devise de la République française ?",
+  "choix": [
+   "Dieu et mon droit",
+   "Liberté, Égalité, Fraternité",
+   "Travail, Famille, Patrie"
+  ],
+  "rep": "Liberté, Égalité, Fraternité",
+  "hint": "On la lit sur la façade des mairies et des écoles.",
+  "note": "Énoncé complet ; indice peu clair"
+ },
+ {
+  "id": "GE-CM2-023",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le point culminant de la France métropolitaine ?",
+  "choix": [
+   "Le mont Ventoux",
+   "Le mont Blanc",
+   "Le puy de Dôme"
+  ],
+  "rep": "Le mont Blanc",
+  "hint": "Il est dans les Alpes, à la frontière avec l'Italie.",
+  "note": "Énoncé complet"
+ },
+ {
+  "id": "GE-CM2-024",
+  "action": "supprimer",
+  "note": "Ambigu : l'équateur passe aussi par l'Océanie (Kiribati) ; l'indice donnait la réponse"
+ },
+ {
+  "id": "GE-CM2-025",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-040 (pays le plus peuplé)"
+ },
+ {
+  "id": "GE-CM2-026",
+  "action": "supprimer",
+  "note": "Doublon de GE-CM2-012 (plus grand pays)"
+ },
+ {
+  "id": "GE-CM2-027",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-028",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-029",
+  "action": "supprimer",
+  "note": "Doublon de GE-CM2-014, avec une réponse (7) différente de celle enseignée en France"
+ },
+ {
+  "id": "GE-CM2-030",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-031",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-021 (capitale de l'Australie)"
+ },
+ {
+  "id": "GE-CM2-032",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le plus grand désert chaud du monde ?",
+  "choix": [
+   "le Gobi",
+   "le Kalahari",
+   "le Sahara",
+   "l'Atacama"
+  ],
+  "rep": "le Sahara",
+  "hint": "9 millions de km² !",
+  "note": "Précision « chaud » : le plus grand désert du monde est l'Antarctique"
+ },
+ {
+  "id": "GE-CM2-033",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "Combien de pays font partie de l'Union européenne ?",
+  "choix": [
+   "25",
+   "26",
+   "27",
+   "28"
+  ],
+  "rep": "27",
+  "hint": "Depuis le Brexit !",
+  "note": "Énoncé mal formulé"
+ },
+ {
+  "id": "GE-CM2-034",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-040 (pays le plus peuplé)"
+ },
+ {
+  "id": "GE-CM2-035",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-036",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-037",
+  "action": "supprimer",
+  "note": "Doublon de GE-GS-096 (capitale du Brésil)"
+ },
+ {
+  "id": "GE-CM2-038",
+  "action": "supprimer",
+  "note": "Doublon de GE-CM2-016 (fleuve de Paris)"
+ },
+ {
+  "id": "GE-CM2-039",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-040",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-041",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel continent entoure le pôle Sud ?",
+  "choix": [
+   "l'Afrique",
+   "l'Europe",
+   "l'Antarctique",
+   "l'Asie"
+  ],
+  "rep": "l'Antarctique",
+  "hint": "Ce continent est recouvert d'une immense couche de glace.",
+  "note": "Deux bonnes réponses (l'Australie est aussi entièrement au sud) ; indice faux (Darwin est dans l'hémisphère sud)"
+ },
+ {
+  "id": "GE-CM2-042",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-026 (capitale de la Chine)"
+ },
+ {
+  "id": "GE-CM2-043",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel pays possède le plus de fuseaux horaires ?",
+  "choix": [
+   "la Russie",
+   "les USA",
+   "la Chine",
+   "la France"
+  ],
+  "rep": "la France",
+  "hint": "Grâce à ses territoires d'outre-mer, répartis sur tous les océans !",
+  "note": "Indice : « DOM-TOM » désuet"
+ },
+ {
+  "id": "GE-CM2-044",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-045",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-046",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "enonce": "Le méridien de Greenwich passe par quelle capitale ?",
+  "choix": [
+   "Paris",
+   "Londres",
+   "Madrid",
+   "Berlin"
+  ],
+  "rep": "Londres",
+  "hint": "Greenwich est un quartier de cette ville.",
+  "note": "Plusieurs bonnes réponses (le méridien passe aussi par l'Afrique) ; méridiens = 6e"
+ },
+ {
+  "id": "GE-CM2-047",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-048",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-093 (Argentine / Buenos Aires)"
+ },
+ {
+  "id": "GE-CM2-049",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-050",
+  "action": "supprimer",
+  "note": "Réponse contestée : selon l'ONU (2025), Jakarta a dépassé Tokyo"
+ },
+ {
+  "id": "GE-CM2-051",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le plus grand désert froid du monde ?",
+  "choix": [
+   "le Gobi",
+   "la Patagonie",
+   "l'Antarctique",
+   "l'Alaska"
+  ],
+  "rep": "l'Antarctique",
+  "hint": "Il ne pleut ni ne neige presque jamais sur ce continent glacé !",
+  "note": "Faute d'accord dans un choix (« le Patagonie »)"
+ },
+ {
+  "id": "GE-CM2-052",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle mer se trouve entre la Grèce et la Turquie ?",
+  "choix": [
+   "la mer Baltique",
+   "la mer Noire",
+   "la mer Égée",
+   "la mer Adriatique"
+  ],
+  "rep": "la mer Égée",
+  "hint": "Elle est parsemée de nombreuses îles grecques !",
+  "note": "Deux bonnes réponses : la mer Égée fait partie de la Méditerranée"
+ },
+ {
+  "id": "GE-CM2-053",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel pays est à la fois en Europe et en Asie ?",
+  "choix": [
+   "l'Espagne",
+   "la Russie",
+   "la Chine",
+   "le Japon"
+  ],
+  "rep": "la Russie",
+  "hint": "Les monts Oural traversent ce très grand pays.",
+  "note": "Plusieurs bonnes réponses (Turquie, Kazakhstan, Azerbaïdjan sont aussi sur deux continents)"
+ },
+ {
+  "id": "GE-CM2-054",
+  "action": "supprimer",
+  "note": "Ambigu : l'Afrique du Sud a trois capitales, trop subtil pour le CM2"
+ },
+ {
+  "id": "GE-CM2-055",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-056",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-057",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "enonce": "Lequel de ces pays est traversé par le tropique du Cancer ?",
+  "choix": [
+   "le Mexique",
+   "la France",
+   "l'Argentine",
+   "l'Australie"
+  ],
+  "rep": "le Mexique",
+  "hint": "Le tropique du Cancer est dans l'hémisphère nord, près de l'Amérique centrale.",
+  "note": "Choix incohérents (plusieurs pays dans la réponse) ; tropiques et latitudes = 6e"
+ },
+ {
+  "id": "GE-CM2-058",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le plus grand port à conteneurs du monde ?",
+  "choix": [
+   "Rotterdam",
+   "Singapour",
+   "Shanghai",
+   "Los Angeles"
+  ],
+  "rep": "Shanghai",
+  "hint": "Il se trouve en Chine, à l'embouchure du Yangtsé.",
+  "note": "Ambigu : en tonnage total, Ningbo-Zhoushan dépasse Shanghai ; on précise « à conteneurs »"
+ },
+ {
+  "id": "GE-CM2-059",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-060",
+  "action": "supprimer",
+  "note": "Question vague et invérifiable (« le plus de ressources naturelles »)"
+ },
+ {
+  "id": "GE-CM2-061",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le fleuve sacré de l'Inde ?",
+  "choix": [
+   "l'Indus",
+   "le Brahmapoutre",
+   "le Gange",
+   "la Yamuna"
+  ],
+  "rep": "le Gange",
+  "hint": "Les pèlerins s'y baignent à Varanasi (Bénarès).",
+  "note": "« Rivière » remplacé par « fleuve »"
+ },
+ {
+  "id": "GE-CM2-062",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-063",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-064",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-084 (capitale du Canada)"
+ },
+ {
+  "id": "GE-CM2-065",
+  "action": "supprimer",
+  "note": "Doublon de GE-CP-088 (détroit de Gibraltar)"
+ },
+ {
+  "id": "GE-CM2-066",
+  "action": "supprimer",
+  "note": "Doublon de GE-CM2-011 (plus long fleuve de France)"
+ },
+ {
+  "id": "GE-CM2-067",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle mer borde la Turquie au nord ?",
+  "choix": [
+   "la mer Caspienne",
+   "la mer Rouge",
+   "la mer Noire",
+   "la mer Baltique"
+  ],
+  "rep": "la mer Noire",
+  "hint": "Elle porte le nom d'une couleur sombre.",
+  "note": "« Asie Mineure » : vocabulaire de collège ; énoncé simplifié"
+ },
+ {
+  "id": "GE-CM2-068",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel petit pays se trouve entre la France et l'Espagne, dans les Pyrénées ?",
+  "choix": [
+   "Monaco",
+   "Andorre",
+   "Saint-Marin",
+   "le Liechtenstein"
+  ],
+  "rep": "Andorre",
+  "hint": "C'est un petit pays de montagne où l'on parle catalan.",
+  "note": "Faute (« le France ») ; indice trop vague (Monaco est aussi une principauté)"
+ },
+ {
+  "id": "GE-CM2-069",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-106 (capitale de la Corée du Sud)"
+ },
+ {
+  "id": "GE-CM2-070",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-071",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-036 (capitale du Mexique)"
+ },
+ {
+  "id": "GE-CM2-072",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-073",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-034 (canal de Panama)"
+ },
+ {
+  "id": "GE-CM2-074",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle est la capitale de l'Égypte ?",
+  "choix": [
+   "Alexandrie",
+   "Louxor",
+   "Le Caire",
+   "Assouan"
+  ],
+  "rep": "Le Caire",
+  "hint": "Elle est traversée par le Nil, près des pyramides.",
+  "note": "Indice amélioré (repris de GE-CE2-061, supprimé)"
+ },
+ {
+  "id": "GE-CM2-075",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-076",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-077",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-032 (capitale de la Russie)"
+ },
+ {
+  "id": "GE-CM2-078",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel grand fleuve passe à Strasbourg puis traverse l'Allemagne ?",
+  "choix": [
+   "la Seine",
+   "le Rhin",
+   "la Loire",
+   "le Danube"
+  ],
+  "rep": "le Rhin",
+  "hint": "Il sert de frontière entre l'Alsace et l'Allemagne.",
+  "note": "Plusieurs bonnes réponses (l'Elbe et la Weser traversent aussi l'Allemagne vers la mer du Nord)"
+ },
+ {
+  "id": "GE-CM2-079",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-080",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-081",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le nom du courant marin chaud qui réchauffe l'Europe de l'Ouest ?",
+  "choix": [
+   "le courant des Canaries",
+   "le Gulf Stream",
+   "le courant de Benguela",
+   "le courant du Labrador"
+  ],
+  "rep": "le Gulf Stream",
+  "hint": "Sans lui, Europe très froide !",
+  "note": "Choix « l'AMOC » ambigu (le Gulf Stream en fait partie)"
+ },
+ {
+  "id": "GE-CM2-082",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-083",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Lequel de ces pays d'Afrique est traversé par l'équateur ?",
+  "choix": [
+   "le Nigeria",
+   "le Kenya",
+   "l'Afrique du Sud",
+   "l'Éthiopie"
+  ],
+  "rep": "le Kenya",
+  "hint": "L'équateur coupe l'Afrique à peu près en son milieu, à l'est près du lac Victoria.",
+  "note": "Réponse « (et d'autres) » maladroite ; énoncé reformulé"
+ },
+ {
+  "id": "GE-CM2-084",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-020 (canal de Suez)"
+ },
+ {
+  "id": "GE-CM2-085",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-060 (capitale du Japon)"
+ },
+ {
+  "id": "GE-CM2-086",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel pays a les côtes les plus longues du monde ?",
+  "choix": [
+   "la Russie",
+   "l'Indonésie",
+   "le Canada",
+   "la Norvège"
+  ],
+  "rep": "le Canada",
+  "hint": "Ses côtes découpées et ses milliers d'îles font plus de 200 000 km !",
+  "note": "« Frontière maritime » ≠ littoral : énoncé corrigé"
+ },
+ {
+  "id": "GE-CM2-087",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-088",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-089",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-090",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-091",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-092",
+  "action": "supprimer",
+  "note": "Faux (le désert d'Arabie est plus grand) et doublon de GE-CE1-019 (Gobi)"
+ },
+ {
+  "id": "GE-CM2-093",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Routes du pétrole et détroits stratégiques : géographie de la mondialisation (4e)"
+ },
+ {
+  "id": "GE-CM2-094",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-095",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-096",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-097",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-098",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-099",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-100",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-101",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-102",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-103",
+  "action": "supprimer",
+  "note": "Doublon de GE-CP-072 (capitale de la Pologne)"
+ },
+ {
+  "id": "GE-CM2-104",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "enonce": "Entre quels fleuves se trouvait la Mésopotamie antique ?",
+  "choix": [
+   "le Nil et le Jourdain",
+   "le Gange et l'Indus",
+   "le Tigre et l'Euphrate",
+   "le Rhin et le Danube"
+  ],
+  "rep": "le Tigre et l'Euphrate",
+  "hint": "Mésopotamie veut dire « entre les fleuves », dans l'actuel Irak.",
+  "note": "Mésopotamie : histoire de 6e ; « fleuve » au singulier pour deux fleuves"
+ },
+ {
+  "id": "GE-CM2-105",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle grande chaîne de montagnes traverse l'ouest de l'Amérique du Nord, du Canada aux États-Unis ?",
+  "choix": [
+   "les Appalaches",
+   "les Rocheuses",
+   "les Andes",
+   "les Alpes"
+  ],
+  "rep": "les Rocheuses",
+  "hint": "Elle s'étend sur plus de 4 000 km du nord au sud !",
+  "note": "Inexact : les Rocheuses ne longent pas la côte (ce sont les chaînes côtières et les Cascades)"
+ },
+ {
+  "id": "GE-CM2-106",
+  "action": "supprimer",
+  "note": "Doublon de GE-CP-082 (capitale de la Suède)"
+ },
+ {
+  "id": "GE-CM2-107",
+  "action": "supprimer",
+  "note": "Statistique pointue et discutable (Amérique latine presque aussi urbanisée)"
+ },
+ {
+  "id": "GE-CM2-108",
+  "action": "supprimer",
+  "note": "Connaissance trop pointue, hors programme"
+ },
+ {
+  "id": "GE-CM2-109",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-110",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-111",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quelle est la capitale du Portugal ?",
+  "choix": [
+   "Porto",
+   "Faro",
+   "Lisbonne",
+   "Braga"
+  ],
+  "rep": "Lisbonne",
+  "hint": "Elle est au bord de l'estuaire du Tage.",
+  "note": "Indice en portugais (« Tejo »)"
+ },
+ {
+  "id": "GE-CM2-112",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CM2-113",
+  "action": "supprimer",
+  "note": "Doublon de GE-CP-047 (capitale de la Suisse)"
+ },
+ {
+  "id": "GE-5E-019",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-026 (capitale de la Chine)"
+ },
+ {
+  "id": "GE-4E-012",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-040 (pays le plus peuplé)"
+ },
+ {
+  "id": "GE-4E-021",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "GE-4E-022",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Organisations du commerce mondial : géographie de 4e"
+ },
+ {
+  "id": "GE-4E-024",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Pays émergents / BRICS : géographie de 4e"
+ },
+ {
+  "id": "SC-GS-047",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CP-017",
+  "action": "supprimer",
+  "note": "Doublon de SC-CE1-053 (éclipse solaire)"
+ },
+ {
+  "id": "SC-CP-036",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CP-093",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-027 (organe central du système nerveux : le cerveau)"
+ },
+ {
+  "id": "SC-CP-100",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CE1-010",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CE1-016",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CE1-018",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CE1-022",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CE1-025",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-017 (biodiversité)"
+ },
+ {
+  "id": "SC-CE1-031",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CE1-053",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CE1-066",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CE1-070",
+  "action": "supprimer",
+  "note": "Doublon de SC-CP-036 (gravité)"
+ },
+ {
+  "id": "SC-CE1-075",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CE2-063",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CE2-103",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM2-001",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Transcription de l'ADN : SVT lycée"
+ },
+ {
+  "id": "SC-CM2-002",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Polymères : chimie lycée"
+ },
+ {
+  "id": "SC-CM2-003",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Sup",
+  "note": "Inflation cosmique : enseignement supérieur"
+ },
+ {
+  "id": "SC-CM2-004",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Dualité onde-corpuscule : terminale"
+ },
+ {
+  "id": "SC-CM2-005",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "CRISPR-Cas9 : SVT lycée"
+ },
+ {
+  "id": "SC-CM2-006",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Forces de Van der Waals : physique-chimie lycée"
+ },
+ {
+  "id": "SC-CM2-007",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Effet Doppler : physique terminale"
+ },
+ {
+  "id": "SC-CM2-008",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Matière noire : physique lycée"
+ },
+ {
+  "id": "SC-CM2-009",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Mitose : SVT cycle 4 (3e)"
+ },
+ {
+  "id": "SC-CM2-010",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Principe d'incertitude : physique quantique, supérieur"
+ },
+ {
+  "id": "SC-CM2-011",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM2-012",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel est le plus petit os du corps humain ?",
+  "choix": [
+   "Le coccyx",
+   "L'étrier",
+   "La phalange"
+  ],
+  "rep": "L'étrier",
+  "hint": "Il se cache dans une partie du corps qui sert à entendre.",
+  "note": "Le choix et l'indice donnaient la réponse (« dans l'oreille »)"
+ },
+ {
+  "id": "SC-CM2-013",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM2-014",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel gaz les plantes absorbent-elles lors de la photosynthèse ?",
+  "choix": [
+   "O₂",
+   "CO₂",
+   "N₂"
+  ],
+  "rep": "CO₂",
+  "hint": "Elles rejettent de l'oxygène.",
+  "note": "Énoncé : interrogation incorrecte"
+ },
+ {
+  "id": "SC-CM2-015",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "SC-CM2-016",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quelle partie de la fleur devient le fruit ?",
+  "choix": [
+   "Le pétale",
+   "L'ovaire",
+   "L'étamine"
+  ],
+  "rep": "L'ovaire",
+  "hint": "Elle se trouve tout au fond, au cœur de la fleur.",
+  "note": "« Le pistil » contient l'ovaire (choix ambigu) ; l'indice nommait la réponse"
+ },
+ {
+  "id": "SC-CM2-017",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM2-018",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM2-019",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "SC-CM2-020",
+  "action": "supprimer",
+  "note": "Même notion que SC-CE1-018 (atmosphère = couche de gaz autour de la Terre), question inversée"
+ },
+ {
+  "id": "SC-CM2-021",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM2-022",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Diffusion de Rayleigh : lycée"
+ },
+ {
+  "id": "SC-CM2-023",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM2-024",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM2-025",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Volcanisme effusif/explosif : 4e"
+ },
+ {
+  "id": "SC-CM2-026",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Formule chimique des molécules : 4e"
+ },
+ {
+  "id": "SC-CM2-027",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM2-028",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Reproduction sexuée/asexuée (et « mitose ») : 6e"
+ },
+ {
+  "id": "SC-CM2-029",
+  "action": "supprimer",
+  "note": "Doublon de SC-CP-036 (force qui fait tomber les objets : la gravité)"
+ },
+ {
+  "id": "SC-CM2-030",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "ADN, noyau, mitochondries : génétique 3e"
+ },
+ {
+  "id": "SC-CM2-031",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-015 (fusion)"
+ },
+ {
+  "id": "SC-CM2-032",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Mitochondries : lycée"
+ },
+ {
+  "id": "SC-CM2-033",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-013 (8 planètes)"
+ },
+ {
+  "id": "SC-CM2-034",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-014 (CO₂)"
+ },
+ {
+  "id": "SC-CM2-035",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Biocénose : lycée ; « écosystème » prête à confusion ; Distracteur « écosystème » remplacé (prêtait à confusion)",
+  "enonce": "Comment s'appelle l'ensemble des êtres vivants d'un milieu ?",
+  "choix": [
+   "le biotope",
+   "la biocénose",
+   "la biodiversité",
+   "l'habitat"
+  ],
+  "rep": "la biocénose",
+  "hint": "Communauté vivante !"
+ },
+ {
+  "id": "SC-CM2-036",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel est le plus grand organe du corps humain ?",
+  "choix": [
+   "le foie",
+   "le cerveau",
+   "la peau",
+   "les poumons"
+  ],
+  "rep": "la peau",
+  "hint": "Cet organe n'est pas caché à l'intérieur du corps.",
+  "note": "L'indice nommait la réponse"
+ },
+ {
+  "id": "SC-CM2-037",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM2-038",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-017 (biodiversité)"
+ },
+ {
+  "id": "SC-CM2-039",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Globules rouges, hémoglobine : 5e"
+ },
+ {
+  "id": "SC-CM2-040",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Structure interne du globe : 4e"
+ },
+ {
+  "id": "SC-CM2-041",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "enonce": "Quel gaz est le plus abondant dans l'air ?",
+  "choix": [
+   "l'oxygène",
+   "l'azote",
+   "le CO₂",
+   "l'argon"
+  ],
+  "rep": "l'azote",
+  "hint": "Ce n'est pas le gaz dont nous avons besoin pour respirer.",
+  "note": "Composition de l'air : 5e ; l'indice donnait la réponse"
+ },
+ {
+  "id": "SC-CM2-042",
+  "action": "supprimer",
+  "note": "Même notion et même réponse que SC-CM2-011 (photosynthèse)"
+ },
+ {
+  "id": "SC-CM2-043",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Effet de serre : 5e"
+ },
+ {
+  "id": "SC-CM2-044",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Supernova : lycée"
+ },
+ {
+  "id": "SC-CM2-045",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Rôle du foie : 5e ; indice « filtreur » ambigu avec les reins ; Indice « filtreur » ambigu (reins) remplacé",
+  "enonce": "Quel est le rôle du foie ?",
+  "choix": [
+   "pomper le sang",
+   "filtrer et transformer les substances",
+   "produire de l'oxygène",
+   "digérer les fibres"
+  ],
+  "rep": "filtrer et transformer les substances",
+  "hint": "Il fabrique la bile et stocke des réserves de sucre."
+ },
+ {
+  "id": "SC-CM2-047",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "SC-CM2-048",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Relations entre espèces : 6e"
+ },
+ {
+  "id": "SC-CM2-049",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-018 (reins)"
+ },
+ {
+  "id": "SC-CM2-050",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM2-051",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Vitesse de la lumière : 4e"
+ },
+ {
+  "id": "SC-CM2-052",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "note": "Sublimation : 5e"
+ },
+ {
+  "id": "SC-CM2-053",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Immunité : 3e"
+ },
+ {
+  "id": "SC-CM2-054",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "6ème",
+  "note": "La cellule : 6e"
+ },
+ {
+  "id": "SC-CM2-055",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-023 (écosystème)"
+ },
+ {
+  "id": "SC-CM2-056",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Tectonique des plaques : 4e"
+ },
+ {
+  "id": "SC-CM2-057",
+  "action": "supprimer",
+  "note": "Faux/ambigu : c'est le cerveau qui régule, la peau agit ; notion couverte par SC-CM2-097"
+ },
+ {
+  "id": "SC-CM2-058",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM2-059",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel gaz les plantes rejettent-elles à la lumière ?",
+  "choix": [
+   "le CO₂",
+   "l'azote",
+   "l'oxygène",
+   "le méthane"
+  ],
+  "rep": "l'oxygène",
+  "hint": "C'est le gaz dont nous avons besoin pour respirer.",
+  "note": "« glucose » hors niveau"
+ },
+ {
+  "id": "SC-CM2-060",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Parasitisme : 6e"
+ },
+ {
+  "id": "SC-CM2-061",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "ADN : 3e"
+ },
+ {
+  "id": "SC-CM2-062",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "SC-CM2-063",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Transformation chimique : cycle 4"
+ },
+ {
+  "id": "SC-CM2-064",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM2-065",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Rôle de la membrane : lycée"
+ },
+ {
+  "id": "SC-CM2-066",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Métabolisme : lycée"
+ },
+ {
+  "id": "SC-CM2-067",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Atome : 4e"
+ },
+ {
+  "id": "SC-CM2-068",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "SC-CM2-069",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Absorption intestinale : 5e"
+ },
+ {
+  "id": "SC-CM2-070",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Marées et gravitation : 3e"
+ },
+ {
+  "id": "SC-CM2-071",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Isotopes : 2nde (et « une isotope » à corriger, indice incohérent) ; Accord corrigé (un isotope) ; indice clarifié",
+  "enonce": "Qu'est-ce qu'un isotope ?",
+  "choix": [
+   "un atome chargé",
+   "un atome avec un nombre différent de neutrons",
+   "une molécule",
+   "un ion"
+  ],
+  "rep": "un atome avec un nombre différent de neutrons",
+  "hint": "Deux isotopes d'un même élément ont le même nombre de protons."
+ },
+ {
+  "id": "SC-CM2-072",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "note": "Couches de l'atmosphère : collège"
+ },
+ {
+  "id": "SC-CM2-073",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Pancréas, insuline : lycée"
+ },
+ {
+  "id": "SC-CM2-074",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Symbiose : 6e"
+ },
+ {
+  "id": "SC-CM2-075",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Gène : 3e (et « une chromosome » à corriger) ; Choix « une chromosome » corrigé",
+  "enonce": "Qu'est-ce qu'un gène ?",
+  "choix": [
+   "une cellule",
+   "un chromosome",
+   "une portion d'ADN codant une protéine",
+   "un nucléotide"
+  ],
+  "rep": "une portion d'ADN codant une protéine",
+  "hint": "L'unité de l'hérédité !"
+ },
+ {
+  "id": "SC-CM2-076",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "3ème",
+  "note": "Big Bang, origine de l'Univers : 3e"
+ },
+ {
+  "id": "SC-CM2-077",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "En bouillant à 100 °C, l'eau se transforme en...",
+  "choix": [
+   "glace",
+   "liquide",
+   "vapeur"
+  ],
+  "rep": "vapeur",
+  "hint": "Regarde ce qui sort d'une casserole d'eau qui bout.",
+  "note": "À 100 °C l'eau bout (liquide et vapeur) ; « plasma » hors niveau"
+ },
+ {
+  "id": "SC-CM2-078",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Autotrophe : lycée"
+ },
+ {
+  "id": "SC-CM2-079",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quel est le rôle des décomposeurs dans un écosystème ?",
+  "choix": [
+   "produire de l'oxygène",
+   "recycler la matière organique",
+   "chasser",
+   "polliniser"
+  ],
+  "rep": "recycler la matière organique",
+  "hint": "Champignons, bactéries, vers de terre...",
+  "note": "Faute : « polliniser »"
+ },
+ {
+  "id": "SC-CM2-080",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Infrarouge/ultraviolet : collège"
+ },
+ {
+  "id": "SC-CM2-081",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Sélection naturelle : 3e"
+ },
+ {
+  "id": "SC-CM2-082",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Rétine, vision : collège"
+ },
+ {
+  "id": "SC-CM2-083",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Hémoglobine : lycée"
+ },
+ {
+  "id": "SC-CM2-084",
+  "action": "supprimer",
+  "note": "Question tautologique (la réponse répète l'énoncé)"
+ },
+ {
+  "id": "SC-CM2-085",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Fermentation (glucides, anaérobie) : lycée"
+ },
+ {
+  "id": "SC-CM2-087",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quel est le rôle des os ?",
+  "choix": [
+   "transporter l'oxygène",
+   "soutenir et protéger",
+   "filtrer",
+   "digérer"
+  ],
+  "rep": "soutenir et protéger",
+  "hint": "Pense au crâne et à la colonne vertébrale.",
+  "note": "« produire du sang » est aussi vrai (moelle) et l'indice le disait"
+ },
+ {
+  "id": "SC-CM2-088",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Gamètes : 6e"
+ },
+ {
+  "id": "SC-CM2-089",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Antigène : 3e"
+ },
+ {
+  "id": "SC-CM2-090",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Forces de frottement : cycle 4 (dire « frottements ») ; « friction » remplacé par « frottements »",
+  "enonce": "Comment s'appellent les actions qui s'opposent au glissement d'une surface sur une autre ?",
+  "choix": [
+   "la gravité",
+   "la tension",
+   "les frottements",
+   "la pression"
+  ],
+  "rep": "les frottements",
+  "hint": "Elle ralentit !"
+ },
+ {
+  "id": "SC-CM2-091",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "enonce": "Quel est le rôle de la chlorophylle dans les plantes ?",
+  "choix": [
+   "stocker l'eau",
+   "absorber la lumière pour la photosynthèse",
+   "transporter les nutriments",
+   "défendre contre les insectes"
+  ],
+  "rep": "absorber la lumière pour la photosynthèse",
+  "hint": "C'est elle qui donne la couleur verte.",
+  "note": "Chlorophylle : 6e ; faute « du chlorophylle »"
+ },
+ {
+  "id": "SC-CM2-092",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Génome : lycée"
+ },
+ {
+  "id": "SC-CM2-093",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Onde sonore : 4e"
+ },
+ {
+  "id": "SC-CM2-094",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Biosphère : lycée"
+ },
+ {
+  "id": "SC-CM2-095",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Décomposition de la lumière : 4e"
+ },
+ {
+  "id": "SC-CM2-096",
+  "action": "supprimer",
+  "note": "Faux : en division la chromatine forme des chromosomes ; niveau lycée"
+ },
+ {
+  "id": "SC-CM2-097",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM2-098",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quelle est la distance moyenne entre la Terre et le Soleil ?",
+  "choix": [
+   "1 million de km",
+   "150 000 km",
+   "environ 150 millions de km",
+   "384 000 km"
+  ],
+  "rep": "environ 150 millions de km",
+  "hint": "C'est beaucoup, beaucoup plus loin que la Lune.",
+  "note": "Indice « unité astronomique » hors niveau ; chiffre arrondi"
+ },
+ {
+  "id": "SC-CM2-099",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Liaison covalente : lycée"
+ },
+ {
+  "id": "SC-CM2-100",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM2-101",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Bile : lycée"
+ },
+ {
+  "id": "SC-CM2-102",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Magnétosphère : lycée (c'est une région, pas le champ) ; La magnétosphère est une région, pas le champ : énoncé corrigé",
+  "enonce": "Comment s'appelle la région de l'espace, autour de la Terre, où agit son champ magnétique ?",
+  "choix": [
+   "l'ionosphère",
+   "la magnétosphère",
+   "l'atmosphère",
+   "la géosphère"
+  ],
+  "rep": "la magnétosphère",
+  "hint": "Protège des particules solaires !"
+ },
+ {
+  "id": "SC-CM2-103",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-009 (mitose), envoyé lui aussi en 3ème"
+ },
+ {
+  "id": "SC-CM2-104",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM2-105",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Système endocrinien : lycée"
+ },
+ {
+  "id": "SC-CM2-106",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM2-107",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Résistance électrique : 4e"
+ },
+ {
+  "id": "SC-CM2-108",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM2-109",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Méiose : lycée"
+ },
+ {
+  "id": "SC-CM2-110",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Relations entre espèces : 6e"
+ },
+ {
+  "id": "SC-CM2-111",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Tension superficielle : lycée"
+ },
+ {
+  "id": "SC-CM2-112",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Transferts thermiques : 3e"
+ },
+ {
+  "id": "SC-CM2-113",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Hypothalamus, homéostasie : lycée"
+ },
+ {
+  "id": "SC-5E-011",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-5E-014",
+  "action": "supprimer",
+  "note": "Même notion et même réponse que SC-CM2-011 (photosynthèse)"
+ },
+ {
+  "id": "SC-5E-024",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Fission nucléaire : 3e"
+ },
+ {
+  "id": "SC-5E-025",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-043 (effet de serre) ; « infrarouges » hors niveau"
+ },
+ {
+  "id": "SC-4E-014",
+  "action": "supprimer",
+  "note": "Doublon de SC-CE1-053 (éclipse solaire)"
+ },
+ {
+  "id": "SC-4E-015",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-015 (fusion)"
+ },
+ {
+  "id": "HI-CM1-008",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Stalingrad, tournant à l'Est : 3e"
+ },
+ {
+  "id": "HI-CM2-001",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Démocratie représentative vs directe : réflexion de lycée"
+ },
+ {
+  "id": "HI-CM2-002",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Nuremberg, crimes contre l'humanité : 3e"
+ },
+ {
+  "id": "HI-CM2-003",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Pax Mongolica et peste : lycée"
+ },
+ {
+  "id": "HI-CM2-004",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Question sociale au XIXe : 4e"
+ },
+ {
+  "id": "HI-CM2-005",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Géopolitique chinoise : terminale HGGSP"
+ },
+ {
+  "id": "HI-CM2-006",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Fragilité de Weimar : 1re"
+ },
+ {
+  "id": "HI-CM2-007",
+  "action": "supprimer",
+  "note": "Géopolitique, réponse discutable (l'indice évoque un autre choix)"
+ },
+ {
+  "id": "HI-CM2-008",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "SDN et isolationnisme américain : 1re"
+ },
+ {
+  "id": "HI-CM2-009",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Munich et l'apaisement : 1re"
+ },
+ {
+  "id": "HI-CM2-010",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Dissuasion nucléaire : terminale"
+ },
+ {
+  "id": "HI-CM2-011",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-028 (1789)"
+ },
+ {
+  "id": "HI-CM2-012",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM1",
+  "note": "Léonard de Vinci, Renaissance : temps des rois (CM1)"
+ },
+ {
+  "id": "HI-CM2-013",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Égypte ancienne : 6e"
+ },
+ {
+  "id": "HI-CM2-014",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM1",
+  "note": "Clovis : « Avant la France » (CM1)"
+ },
+ {
+  "id": "HI-CM2-015",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quand a eu lieu la Première Guerre mondiale ?",
+  "choix": [
+   "1870-1871",
+   "1914-1918",
+   "1939-1945"
+  ],
+  "rep": "1914-1918",
+  "hint": "On l'appelle aussi la Grande Guerre.",
+  "note": "Énoncé télégraphique reformulé"
+ },
+ {
+  "id": "HI-CM2-016",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM1-021 (arrivant, mieux rédigé : premier homme sur la Lune)"
+ },
+ {
+  "id": "HI-CM2-017",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM1",
+  "note": "Jeanne d'Arc : temps des rois (CM1)"
+ },
+ {
+  "id": "HI-CM2-018",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "Sacre de Napoléon : Empire, fin de CM1"
+ },
+ {
+  "id": "HI-CM2-019",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "En quelle année la Seconde Guerre mondiale a-t-elle pris fin ?",
+  "choix": [
+   "1944",
+   "1945",
+   "1946"
+  ],
+  "rep": "1945",
+  "hint": "L'Allemagne capitule en mai, le Japon en août.",
+  "note": "Énoncé télégraphique reformulé"
+ },
+ {
+  "id": "HI-CM2-020",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CM1",
+  "note": "Moyen Âge : CM1"
+ },
+ {
+  "id": "HI-CM2-021",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM1",
+  "note": "Gutenberg, Renaissance : CM1"
+ },
+ {
+  "id": "HI-CM2-022",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-CM2-023",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "enonce": "Quelle est l'une des causes de la Révolution française ?",
+  "choix": [
+   "Guerre contre l'Angleterre",
+   "Crise économique et famine du peuple",
+   "Mort de Louis XV"
+  ],
+  "rep": "Crise économique et famine du peuple",
+  "hint": "Le prix du pain avait beaucoup augmenté.",
+  "note": "Révolution : CM1 ; la réponse est une cause, pas un événement ; indice trop direct"
+ },
+ {
+  "id": "HI-CM2-024",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM1",
+  "note": "Siècles et frise : début de CM1"
+ },
+ {
+  "id": "HI-CM2-025",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Qu'est-ce que la colonisation ?",
+  "choix": [
+   "Un échange commercial équitable",
+   "L'établissement d'une domination d'un pays sur d'autres territoires",
+   "Une alliance militaire"
+  ],
+  "rep": "L'établissement d'une domination d'un pays sur d'autres territoires",
+  "hint": "Au XIXe siècle, la France et le Royaume-Uni ont bâti ainsi de grands empires.",
+  "note": "Indice inexact (la colonisation européenne commence au XVIe siècle)"
+ },
+ {
+  "id": "HI-CM2-026",
+  "action": "supprimer",
+  "note": "Même notion que HI-CM2-015 (Première Guerre mondiale, 1914)"
+ },
+ {
+  "id": "HI-CM2-027",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-CM2-028",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "Révolution française : fin de CM1"
+ },
+ {
+  "id": "HI-CM2-029",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quel traité a mis fin à la Première Guerre mondiale ?",
+  "choix": [
+   "le traité de Paris",
+   "le traité de Versailles",
+   "le traité de Rome"
+  ],
+  "rep": "le traité de Versailles",
+  "hint": "Il a été signé en 1919, dans la galerie des Glaces.",
+  "note": "Indice faux (11 novembre = armistice) et choix « l'armistice » ambigu"
+ },
+ {
+  "id": "HI-CM2-030",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Auguste, Empire romain : 6e"
+ },
+ {
+  "id": "HI-CM2-031",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-019 (1945)"
+ },
+ {
+  "id": "HI-CM2-032",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM1",
+  "note": "Louis XIV : temps des rois (CM1)"
+ },
+ {
+  "id": "HI-CM2-033",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-018 (1804)"
+ },
+ {
+  "id": "HI-CM2-034",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Conquête normande de l'Angleterre : 5e"
+ },
+ {
+  "id": "HI-CM2-035",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "Prise de la Bastille : fin de CM1"
+ },
+ {
+  "id": "HI-CM2-036",
+  "action": "supprimer",
+  "note": "Faux : l'Empire britannique était le plus vaste (le mongol, le plus grand d'un seul tenant)"
+ },
+ {
+  "id": "HI-CM2-037",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-CM2-038",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Révolution américaine : 4e"
+ },
+ {
+  "id": "HI-CM2-039",
+  "action": "supprimer",
+  "note": "Même notion que HI-CM2-020 (début du Moyen Âge, 476)"
+ },
+ {
+  "id": "HI-CM2-040",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "CM1",
+  "note": "Charlemagne : « Avant la France » (CM1)"
+ },
+ {
+  "id": "HI-CM2-041",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "Louis XVI, Révolution : fin de CM1"
+ },
+ {
+  "id": "HI-CM2-042",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM1",
+  "enonce": "Comment appelle-t-on la longue guerre entre la France et l'Angleterre de 1337 à 1453 ?",
+  "choix": [
+   "la guerre de Trente Ans",
+   "la guerre de Cent Ans",
+   "la guerre de Sept Ans",
+   "les Croisades"
+  ],
+  "rep": "la guerre de Cent Ans",
+  "hint": "Elle a duré plus d'un siècle.",
+  "note": "CM1 ; l'énoncé donnait la réponse"
+ },
+ {
+  "id": "HI-CM2-043",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-017 (Jeanne d'Arc)"
+ },
+ {
+  "id": "HI-CM2-044",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-CM2-045",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Égypte ancienne : 6e"
+ },
+ {
+  "id": "HI-CM2-046",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "La Marseillaise (1792) : Révolution, fin de CM1"
+ },
+ {
+  "id": "HI-CM2-047",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "3ème",
+  "note": "Chute du mur de Berlin : 3e"
+ },
+ {
+  "id": "HI-CM2-048",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Grandes découvertes : 5e"
+ },
+ {
+  "id": "HI-CM2-049",
+  "action": "supprimer",
+  "note": "Faux : les réformes de Clisthène ne sont pas un document"
+ },
+ {
+  "id": "HI-CM2-050",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-022 (abolition 1848)"
+ },
+ {
+  "id": "HI-CM2-051",
+  "action": "supprimer",
+  "note": "Tradition biblique non établie historiquement"
+ },
+ {
+  "id": "HI-CM2-052",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "CM1",
+  "note": "Grand Siècle, Louis XIV : CM1"
+ },
+ {
+  "id": "HI-CM2-053",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Guerre d'Algérie : 3e"
+ },
+ {
+  "id": "HI-CM2-054",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "enonce": "Qui a fait rédiger le Code civil, publié en 1804 ?",
+  "choix": [
+   "Voltaire",
+   "Napoléon Bonaparte",
+   "Montesquieu",
+   "Robespierre"
+  ],
+  "rep": "Napoléon Bonaparte",
+  "hint": "Il a été publié la même année que le sacre de l'empereur.",
+  "note": "Empire : fin de CM1 ; réponse « Napoléon + juristes » mal formulée"
+ },
+ {
+  "id": "HI-CM2-055",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "Waterloo, fin de l'Empire : CM1"
+ },
+ {
+  "id": "HI-CM2-056",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Conquête de l'Algérie : 4e"
+ },
+ {
+  "id": "HI-CM2-057",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Churchill : 3e"
+ },
+ {
+  "id": "HI-CM2-058",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Programme Apollo, guerre froide : 3e"
+ },
+ {
+  "id": "HI-CM2-059",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Chine communiste : terminale"
+ },
+ {
+  "id": "HI-CM2-060",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Magna Carta : lycée"
+ },
+ {
+  "id": "HI-CM2-061",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "Première République (1792) : fin de CM1"
+ },
+ {
+  "id": "HI-CM2-062",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE1-022 (Fleming, pénicilline)"
+ },
+ {
+  "id": "HI-CM2-063",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Apartheid, ANC : lycée"
+ },
+ {
+  "id": "HI-CM2-064",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "4ème",
+  "note": "Commune de Paris : 4e"
+ },
+ {
+  "id": "HI-CM2-065",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Indépendance américaine : 4e"
+ },
+ {
+  "id": "HI-CM2-066",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Trafalgar : 4e"
+ },
+ {
+  "id": "HI-CM2-067",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Indépendance de l'Inde : 3e"
+ },
+ {
+  "id": "HI-CM2-068",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Austerlitz, coalitions : 4e"
+ },
+ {
+  "id": "HI-CM2-069",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Imprimerie chinoise : 5e (culture)"
+ },
+ {
+  "id": "HI-CM2-070",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Deuxième République : 4e"
+ },
+ {
+  "id": "HI-CM2-071",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "6ème",
+  "note": "Huns, fin de l'Empire romain : 6e"
+ },
+ {
+  "id": "HI-CM2-072",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM1",
+  "enonce": "Quel texte d'Henri IV a mis fin aux guerres de religion en France en 1598 ?",
+  "choix": [
+   "le traité de Westphalie",
+   "l'Édit de Nantes",
+   "la Paix d'Augsbourg",
+   "l'Édit de Fontainebleau"
+  ],
+  "rep": "l'Édit de Nantes",
+  "hint": "Il porte le nom d'une grande ville de l'ouest de la France.",
+  "note": "Henri IV : CM1 ; c'est un édit, pas un traité"
+ },
+ {
+  "id": "HI-CM2-073",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Droits civiques américains : lycée"
+ },
+ {
+  "id": "HI-CM2-074",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "Staline, URSS : 3e"
+ },
+ {
+  "id": "HI-CM2-075",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Universités médiévales : 5e"
+ },
+ {
+  "id": "HI-CM2-076",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-028 (1789)"
+ },
+ {
+  "id": "HI-CM2-077",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Conquête du Mexique : 5e"
+ },
+ {
+  "id": "HI-CM2-078",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Attentat de Sarajevo : 3e"
+ },
+ {
+  "id": "HI-CM2-079",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-044 (Ve République, 1958)"
+ },
+ {
+  "id": "HI-CM2-080",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Akhenaton : lycée"
+ },
+ {
+  "id": "HI-CM2-081",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "enonce": "Quel empire avait pour capitale Constantinople avant sa prise par les Ottomans en 1453 ?",
+  "choix": [
+   "l'Empire romain",
+   "l'Empire byzantin",
+   "l'Empire perse",
+   "l'Empire arabe"
+  ],
+  "rep": "l'Empire byzantin",
+  "hint": "Ses habitants parlaient grec.",
+  "note": "Byzance : 5e ; « précédé » ambigu"
+ },
+ {
+  "id": "HI-CM2-082",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "SDN : 3e"
+ },
+ {
+  "id": "HI-CM2-083",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Jésuites : lycée"
+ },
+ {
+  "id": "HI-CM2-084",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "États généraux : fin de CM1"
+ },
+ {
+  "id": "HI-CM2-085",
+  "action": "supprimer",
+  "note": "Même notion que HI-CM1-103 (arrivant : traité de Rome, 1957, CEE)"
+ },
+ {
+  "id": "HI-CM2-086",
+  "action": "supprimer",
+  "note": "Anecdote hors programme à tout niveau"
+ },
+ {
+  "id": "HI-CM2-087",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Guerre de Sécession : 4e"
+ },
+ {
+  "id": "HI-CM2-088",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Spoutnik, guerre froide : 3e"
+ },
+ {
+  "id": "HI-CM2-089",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Lumières, Rousseau : 4e"
+ },
+ {
+  "id": "HI-CM2-090",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "enonce": "Quel parti, dont Gandhi fut l'un des chefs, a lutté pour l'indépendance de l'Inde ?",
+  "choix": [
+   "la Ligue musulmane",
+   "le Congrès national indien",
+   "le Parti du peuple",
+   "le Comité indépendantiste"
+  ],
+  "rep": "le Congrès national indien",
+  "hint": "Il existait depuis 1885.",
+  "note": "Faux : Gandhi n'a pas fondé le Congrès ; lycée"
+ },
+ {
+  "id": "HI-CM2-091",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "En quelle année les femmes ont-elles obtenu le droit de vote en France ?",
+  "choix": [
+   "1919",
+   "1936",
+   "1944",
+   "1965"
+  ],
+  "rep": "1944",
+  "hint": "C'est à la fin de la Seconde Guerre mondiale.",
+  "note": "Énoncé maladroit ; indice « ordonnance d'Alger » trop obscur"
+ },
+ {
+  "id": "HI-CM2-092",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Nicolas II, révolution russe : 3e"
+ },
+ {
+  "id": "HI-CM2-093",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "Comment appelle-t-on l'extermination des Juifs d'Europe par les nazis ?",
+  "choix": [
+   "la Shoah",
+   "la Réforme",
+   "la Renaissance"
+  ],
+  "rep": "la Shoah",
+  "hint": "C'est un mot hébreu qui signifie « catastrophe ».",
+  "note": "« la Solution finale » était aussi juste : choix ambigus"
+ },
+ {
+  "id": "HI-CM2-094",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Fondation de l'ONU : 3e"
+ },
+ {
+  "id": "HI-CM2-095",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Dernier empereur de Chine : lycée"
+ },
+ {
+  "id": "HI-CM2-096",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quelle grande transformation a commencé en Angleterre au XVIIIe siècle, avec le charbon et la machine à vapeur ?",
+  "choix": [
+   "la révolution numérique",
+   "la révolution industrielle",
+   "la Renaissance"
+  ],
+  "rep": "la révolution industrielle",
+  "hint": "On s'est mis à construire de grandes usines.",
+  "note": "Énoncé confus (« quelle révolution industrielle »)"
+ },
+ {
+  "id": "HI-CM2-097",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Mandela, apartheid : lycée"
+ },
+ {
+  "id": "HI-CM2-098",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Fondateurs des religions : culture de collège"
+ },
+ {
+  "id": "HI-CM2-099",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Doctrine Monroe : terminale"
+ },
+ {
+  "id": "HI-CM2-100",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Date précise du drapeau (1794) : détail de la Révolution, collège 4e ; période 1 comme le reste de la Révolution en 4ème"
+ },
+ {
+  "id": "HI-CM2-101",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Qui fut l'un des deux premiers consuls de la République romaine, en 509 av. J.-C. ?",
+  "choix": [
+   "Cicéron",
+   "Brutus",
+   "César",
+   "Pompée"
+  ],
+  "rep": "Brutus",
+  "hint": "Il aurait chassé le dernier roi de Rome, Tarquin le Superbe.",
+  "note": "Rome républicaine et ses consuls : Seconde ; il y avait deux premiers consuls"
+ },
+ {
+  "id": "HI-CM2-102",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "enonce": "Comment appelle-t-on la politique de Staline qui a regroupé de force les paysans dans des fermes d'État (1929-1933) ?",
+  "choix": [
+   "le Plan Marshall",
+   "la collectivisation",
+   "la Nouvelle Économie",
+   "la déstalinisation"
+  ],
+  "rep": "la collectivisation",
+  "hint": "Les terres deviennent la propriété de la collectivité.",
+  "note": "Totalitarisme stalinien : 3e ; la réponse répétait l'énoncé"
+ },
+ {
+  "id": "HI-CM2-103",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Guerre froide : 3e ; période 4 comme le reste de la guerre froide en 3ème"
+ },
+ {
+  "id": "HI-CM2-104",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "hint": "Écrit en 1513 par un Florentin, publié en 1532.",
+  "enonce": "Qui a écrit Le Prince, guide du politique ?",
+  "choix": [
+   "Dante",
+   "Pétrarque",
+   "Machiavel",
+   "Boccace"
+  ],
+  "rep": "Machiavel",
+  "note": "Machiavel hors programme primaire ; écrit en 1513, publié en 1532"
+ },
+ {
+  "id": "HI-CM2-105",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Traités de l'époque moderne : Seconde"
+ },
+ {
+  "id": "HI-CM2-107",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Anecdote d'histoire contemporaine, hors programme primaire"
+ },
+ {
+  "id": "HI-CM2-108",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "enonce": "Comment appelle-t-on la doctrine soviétique de « souveraineté limitée » des pays du bloc de l'Est ?",
+  "choix": [
+   "la doctrine Monroe",
+   "la doctrine Brejnev",
+   "la doctrine Truman",
+   "le Plan Marshall"
+  ],
+  "rep": "la doctrine Brejnev",
+  "hint": "Elle a servi à justifier l'intervention à Prague en 1968.",
+  "note": "Guerre froide approfondie : Terminale ; énoncé trop vague"
+ },
+ {
+  "id": "HI-CM2-110",
+  "action": "supprimer",
+  "note": "Réponse « inconnu » : question sans réponse réelle"
+ },
+ {
+  "id": "HI-CM2-111",
+  "action": "supprimer",
+  "note": "Sigle géopolitique (PEV) hors de portée et hors programme"
+ },
+ {
+  "id": "HI-CM2-113",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "Commandement allié : détail de la Seconde Guerre mondiale, 3e"
+ },
+ {
+  "id": "HI-5E-011",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "note": "Naissance de l'islam : programme de 5e"
+ },
+ {
+  "id": "HI-5E-018",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CM1",
+  "note": "Renaissance et François Ier : « Le temps des rois », CM1"
+ },
+ {
+  "id": "HI-4E-012",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "Révolution française : fin de CM1"
+ },
+ {
+  "id": "HI-4E-014",
+  "action": "supprimer",
+  "note": "Même notion que HI-CM2-096 (définition de la révolution industrielle), question inversée"
+ },
+ {
+  "id": "HI-4E-017",
+  "action": "supprimer",
+  "note": "Même notion que HI-CM2-037 (guerre franco-prussienne de 1870)"
+ },
+ {
+  "id": "HI-4E-021",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE1-027 (Bell, téléphone)"
+ },
+ {
+  "id": "HI-4E-023",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE1-010 (télégraphe)"
+ },
+ {
+  "id": "HI-GS-018",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE1-080 (Edison, ampoule)"
+ },
+ {
+  "id": "HI-CP-016",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-CE1-004",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-CE1-005",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-CE1-009",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-CE1-010",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "HI-CE1-015",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "HI-CE1-018",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-CE1-022",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-CE1-027",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-CE1-029",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel scientifique français a mis au point le vaccin contre la rage, en 1885 ?",
+  "choix": [
+   "Louis Pasteur",
+   "Marie Curie",
+   "René Descartes",
+   "Blaise Pascal"
+  ],
+  "rep": "Louis Pasteur",
+  "hint": "Son nom a donné le mot « pasteurisé », écrit sur les briques de lait !",
+  "note": "Pasteur a mis au point le vaccin (1885), « inventé » est imprécis"
+ },
+ {
+  "id": "HI-CE1-064",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-CE1-065",
+  "action": "supprimer",
+  "note": "Même notion que HI-CP-016 (premier vol des frères Wright, 1903)"
+ },
+ {
+  "id": "HI-CE1-069",
+  "action": "supprimer",
+  "note": "Même notion que HI-CM2-022 (abolition de l'esclavage en 1848), question inversée"
+ },
+ {
+  "id": "HI-CE1-080",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-CE1-087",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "HI-LY-012",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "HI-LY-030",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE1-018 (débarquement 1944)"
+ },
+ {
+  "id": "HI-LY-066",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "CM1",
+  "note": "Révolution française : fin de CM1"
+ },
+ {
+  "id": "AN-CE1-007",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "AN-CE1-012",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE1-014",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CM2-001",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "'Despite' : hors A1, 4e"
+ },
+ {
+  "id": "AN-CM2-002",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Conditionnel irréel : 3e"
+ },
+ {
+  "id": "AN-CM2-003",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Deny + -ing : lycée"
+ },
+ {
+  "id": "AN-CM2-004",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Terme de rhétorique : supérieur"
+ },
+ {
+  "id": "AN-CM2-005",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Expression idiomatique : lycée"
+ },
+ {
+  "id": "AN-CM2-006",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Inversion formelle : lycée"
+ },
+ {
+  "id": "AN-CM2-007",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "'She's on cloud nine.' means…",
+  "choix": [
+   "Elle travaille en hauteur",
+   "Elle est aux anges (très heureuse)",
+   "Elle est dans la lune (distraite)"
+  ],
+  "rep": "Elle est aux anges (très heureuse)",
+  "hint": "'On cloud nine' = au septième ciel. Ne pas confondre avec 'to have one's head in the clouds' = être dans la lune.",
+  "note": "Idiome : lycée ; l'indice citait une expression inexacte ('in a cloud')"
+ },
+ {
+  "id": "AN-CM2-008",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "'Yet to be' + participe : lycée"
+ },
+ {
+  "id": "AN-CM2-009",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Vocabulaire B1-B2 : lycée"
+ },
+ {
+  "id": "AN-CM2-010",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Expression idiomatique : lycée"
+ },
+ {
+  "id": "AN-CM2-011",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CM2-012",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Prétérit irrégulier : 5e (doublon AN-CM2-026 supprimé)"
+ },
+ {
+  "id": "AN-CM2-013",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM2-029 (doesn't)"
+ },
+ {
+  "id": "AN-CM2-014",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CM2-015",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CM2-016",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CM2-017",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Idiome connu mais hors A1 : 5e"
+ },
+ {
+  "id": "AN-CM2-018",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Present perfect : 4e"
+ },
+ {
+  "id": "AN-CM2-019",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Faux-ami de niveau A2 : 5e"
+ },
+ {
+  "id": "AN-CM2-020",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Comparatif : 6e"
+ },
+ {
+  "id": "AN-CM2-021",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CM2-022",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "6ème",
+  "note": "Vocabulaire A2 : 6e"
+ },
+ {
+  "id": "AN-CM2-023",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CM2-024",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CM2-025",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CM2-026",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM2-012 (past of go)"
+ },
+ {
+  "id": "AN-CM2-027",
+  "action": "supprimer",
+  "note": "Ambigu : 'grand' se traduit d'abord par big/tall, plusieurs choix défendables"
+ },
+ {
+  "id": "AN-CM2-028",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM2-016 (children)"
+ },
+ {
+  "id": "AN-CM2-029",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CM2-030",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "Connecteur de concession : 3e"
+ },
+ {
+  "id": "AN-CM2-031",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Comparatif irrégulier : 5e"
+ },
+ {
+  "id": "AN-CM2-032",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CM2-033",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Present perfect : 4e"
+ },
+ {
+  "id": "AN-CM2-034",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Connecteur logique : 3e"
+ },
+ {
+  "id": "AN-CM2-035",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM2-095 (present perfect continuous)"
+ },
+ {
+  "id": "AN-CM2-036",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM2-044 (throughout)"
+ },
+ {
+  "id": "AN-CM2-037",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "note": "Superlatif irrégulier : 5e"
+ },
+ {
+  "id": "AN-CM2-038",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Vocabulaire B1 : 3e"
+ },
+ {
+  "id": "AN-CM2-039",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Métalangue des temps : 6e"
+ },
+ {
+  "id": "AN-CM2-040",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur formel : lycée"
+ },
+ {
+  "id": "AN-CM2-041",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Participe passé irrégulier : 4e"
+ },
+ {
+  "id": "AN-CM2-042",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Vocabulaire B2 : lycée"
+ },
+ {
+  "id": "AN-CM2-043",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "enonce": "Which sentence is correct in the past?",
+  "choix": [
+   "They was tired after the match",
+   "They were tired after the match",
+   "They is tired after the match",
+   "They been tired"
+  ],
+  "rep": "They were tired after the match",
+  "hint": "Avec 'they', le passé de 'be' est 'were'.",
+  "note": "Prétérit de be : 6e ; 'They are tired' était aussi correct, indice inutile"
+ },
+ {
+  "id": "AN-CM2-044",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Vocabulaire formel : lycée"
+ },
+ {
+  "id": "AN-CM2-045",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Futur antérieur : lycée"
+ },
+ {
+  "id": "AN-CM2-046",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-047",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "enonce": "Which word is an adverb?",
+  "choix": [
+   "quick",
+   "slow",
+   "quickly",
+   "speed"
+  ],
+  "rep": "quickly",
+  "hint": "Beaucoup d'adverbes se terminent par -ly.",
+  "note": "Nature des mots : 6e ; 'fast' est aussi un adverbe"
+ },
+ {
+  "id": "AN-CM2-048",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM2-001 (despite)"
+ },
+ {
+  "id": "AN-CM2-049",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Voix passive : 3e"
+ },
+ {
+  "id": "AN-CM2-050",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Vocabulaire B2 : lycée"
+ },
+ {
+  "id": "AN-CM2-051",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Past continuous : 5e"
+ },
+ {
+  "id": "AN-CM2-052",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Locution conditionnelle : lycée"
+ },
+ {
+  "id": "AN-CM2-053",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Dérivation lexicale : lycée"
+ },
+ {
+  "id": "AN-CM2-054",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-055",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Third conditional : lycée"
+ },
+ {
+  "id": "AN-CM2-056",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM2-044 (throughout)"
+ },
+ {
+  "id": "AN-CM2-057",
+  "action": "supprimer",
+  "note": "Ambigu : 'economical' est aussi un adjectif dérivé de 'economy'"
+ },
+ {
+  "id": "AN-CM2-058",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Verbe à particule courant : 4e"
+ },
+ {
+  "id": "AN-CM2-059",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "enonce": "Which word is a modal verb?",
+  "choix": [
+   "has been",
+   "should",
+   "is going",
+   "was"
+  ],
+  "rep": "should",
+  "hint": "Should, could, would, might !",
+  "note": "Modaux : 4e ; 'shall not' et 'would have' contenaient aussi un modal"
+ },
+ {
+  "id": "AN-CM2-060",
+  "action": "supprimer",
+  "note": "Doublon de notion avec AN-CM2-001 (despite / in spite of = malgré)"
+ },
+ {
+  "id": "AN-CM2-061",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Dérivation nom/verbe : 4e"
+ },
+ {
+  "id": "AN-CM2-062",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-063",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Indénombrable : lycée"
+ },
+ {
+  "id": "AN-CM2-064",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur formel : lycée"
+ },
+ {
+  "id": "AN-CM2-065",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Prétérit irrégulier rare : 4e"
+ },
+ {
+  "id": "AN-CM2-066",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-067",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CM2-068",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Connecteur très formel : supérieur"
+ },
+ {
+  "id": "AN-CM2-069",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Dérivation lexicale : lycée"
+ },
+ {
+  "id": "AN-CM2-070",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-071",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Wish + prétérit : lycée"
+ },
+ {
+  "id": "AN-CM2-072",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "What does 'thorough' mean ?",
+  "choix": [
+   "à travers",
+   "rugueux",
+   "minutieux / approfondi",
+   "difficile"
+  ],
+  "rep": "minutieux / approfondi",
+  "hint": "A thorough analysis !",
+  "note": "Vocabulaire B2 : lycée ; coquille « rugeux »"
+ },
+ {
+  "id": "AN-CM2-073",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Prétérit irrégulier : 5e"
+ },
+ {
+  "id": "AN-CM2-074",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-075",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Discours indirect : lycée"
+ },
+ {
+  "id": "AN-CM2-076",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Connecteur formel : lycée"
+ },
+ {
+  "id": "AN-CM2-077",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Dérivation lexicale : lycée"
+ },
+ {
+  "id": "AN-CM2-078",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-079",
+  "action": "supprimer",
+  "note": "Ambigu : 'The meeting starts at 9' est aussi correct"
+ },
+ {
+  "id": "AN-CM2-080",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-081",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Dérivation lexicale : lycée"
+ },
+ {
+  "id": "AN-CM2-082",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Locution formelle : lycée"
+ },
+ {
+  "id": "AN-CM2-083",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Accord avec 'each' : lycée"
+ },
+ {
+  "id": "AN-CM2-084",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Locution : lycée"
+ },
+ {
+  "id": "AN-CM2-085",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Prétérit irrégulier : 4e"
+ },
+ {
+  "id": "AN-CM2-086",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Vocabulaire B2 : lycée"
+ },
+ {
+  "id": "AN-CM2-087",
+  "action": "supprimer",
+  "note": "Ambigu : 'they' (sujet) ou 'them' (complément) selon la phrase"
+ },
+ {
+  "id": "AN-CM2-088",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-089",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Dérivation lexicale : lycée"
+ },
+ {
+  "id": "AN-CM2-090",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "Locution : 3e"
+ },
+ {
+  "id": "AN-CM2-091",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Indénombrable : lycée"
+ },
+ {
+  "id": "AN-CM2-092",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-093",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Prétérit irrégulier : 4e"
+ },
+ {
+  "id": "AN-CM2-094",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Locution : 4e"
+ },
+ {
+  "id": "AN-CM2-095",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Present perfect continuous : lycée"
+ },
+ {
+  "id": "AN-CM2-096",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "enonce": "What does 'to turn down' mean in 'He turned down the offer' ?",
+  "choix": [
+   "tourner à gauche",
+   "refuser / rejeter",
+   "baisser le volume",
+   "renverser"
+  ],
+  "rep": "refuser / rejeter",
+  "hint": "Ici, il s'agit d'une offre, pas du son de la radio.",
+  "note": "Verbe à particule : lycée ; « baisser le volume » était aussi juste sans contexte"
+ },
+ {
+  "id": "AN-CM2-097",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Dérivation lexicale : lycée"
+ },
+ {
+  "id": "AN-CM2-098",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Conjonction archaïque : supérieur"
+ },
+ {
+  "id": "AN-CM2-099",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Present perfect + how long : 3e"
+ },
+ {
+  "id": "AN-CM2-100",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Verbe à particule rare : supérieur"
+ },
+ {
+  "id": "AN-CM2-101",
+  "action": "supprimer",
+  "note": "Ambigu : 'analytic' est aussi un adjectif correct"
+ },
+ {
+  "id": "AN-CM2-102",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Mot très formel : supérieur"
+ },
+ {
+  "id": "AN-CM2-103",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Accord avec 'neither' : lycée"
+ },
+ {
+  "id": "AN-CM2-104",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "enonce": "What does 'to be bound to' mean in 'It's bound to happen' ?",
+  "choix": [
+   "être lié à",
+   "être voué à / inévitablement",
+   "être obligé de faire quelque chose",
+   "être autorisé"
+  ],
+  "rep": "être voué à / inévitablement",
+  "hint": "Ici, la chose va forcément arriver.",
+  "note": "Locution : lycée ; « être lié à » aussi juste sans contexte"
+ },
+ {
+  "id": "AN-CM2-105",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Dérivation lexicale : lycée"
+ },
+ {
+  "id": "AN-CM2-106",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Locution formelle : supérieur"
+ },
+ {
+  "id": "AN-CM2-107",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Mind + -ing : lycée"
+ },
+ {
+  "id": "AN-CM2-108",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Expression : lycée"
+ },
+ {
+  "id": "AN-CM2-109",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Prétérit irrégulier : 4e"
+ },
+ {
+  "id": "AN-CM2-110",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Locution formelle : lycée"
+ },
+ {
+  "id": "AN-CM2-111",
+  "action": "supprimer",
+  "note": "Choix incohérent (« ... is wrong ») et structure de niveau supérieur"
+ },
+ {
+  "id": "AN-CM2-112",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Verbe à particule : lycée"
+ },
+ {
+  "id": "AN-CM2-113",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Dérivation lexicale : lycée"
+ },
+ {
+  "id": "LG-5E-007",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Un carré a un périmètre de 36 cm. Quelle est son aire ?",
+  "choix": [
+   "9 cm²",
+   "81 cm²",
+   "36 cm²"
+  ],
+  "rep": "81 cm²",
+  "hint": "Trouve d'abord la longueur d'un côté.",
+  "note": "Indice avec puissance (9²) : notion de collège ; L'indice donnait le calcul complet"
+ },
+ {
+  "id": "LG-5E-021",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Si je double mon argent et dépense 30 €, il me reste 70 €. Combien avais-je au départ ?",
+  "choix": [
+   "40 €",
+   "50 €",
+   "70 €"
+  ],
+  "rep": "50 €",
+  "hint": "Remonte à l'envers : 70 + 30 = 100, puis la moitié de 100.",
+  "note": "Indice avec équation : notion de collège"
+ },
+ {
+  "id": "FR-5E-022",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-4E-004",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "ES-CP-004",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "ES-CP-020",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "ES-CP-030",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "ES-CE1-011",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CE1-015",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "ES-CE1-024",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "ES-CM2-001",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Usted/tú : début de LV2, 5e"
+ },
+ {
+  "id": "ES-CM2-002",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Conditionnel : 4e"
+ },
+ {
+  "id": "ES-CM2-003",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Analyse littéraire : lycée"
+ },
+ {
+  "id": "ES-CM2-004",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "Lycée",
+  "note": "Subjonctif plus-que-parfait : lycée"
+ },
+ {
+  "id": "ES-CM2-005",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Variétés dialectales : lycée"
+ },
+ {
+  "id": "ES-CM2-006",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Institution linguistique : lycée"
+ },
+ {
+  "id": "ES-CM2-007",
+  "action": "supprimer",
+  "note": "Anecdote lexicale invérifiable et hors programme"
+ },
+ {
+  "id": "ES-CM2-008",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Culture hispanique (arts) : 4e"
+ },
+ {
+  "id": "ES-CM2-009",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "enonce": "'Ser' au passif : 'El libro fue escrito por Cervantes.' Quel sens ?",
+  "choix": [
+   "Le livre a été écrit par Cervantes",
+   "Cervantes a lu le livre",
+   "Le livre écrit Cervantes"
+  ],
+  "rep": "Le livre a été écrit par Cervantes",
+  "hint": "Passif en espagnol : ser + participe passé + por + agent.",
+  "note": "Passif : lycée ; deux choix avaient le même sens"
+ },
+ {
+  "id": "ES-CM2-010",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "Lycée",
+  "note": "Notion littéraire : lycée"
+ },
+ {
+  "id": "ES-CM2-011",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-012",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "ES-CM2-013",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-014",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-015",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-016",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "ES-CM2-017",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-018",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-019",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "ES-CM2-020",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-021",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "ES-CM2-022",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "ES-CM2-023",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-024",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-025",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "ES-CM2-026",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Passé simple (indefinido) : 4e"
+ },
+ {
+  "id": "ES-CM2-027",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Connecteur : 3e"
+ },
+ {
+  "id": "ES-CM2-028",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Pluriel invariable : lycée"
+ },
+ {
+  "id": "ES-CM2-029",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Gérondif irrégulier : 4e"
+ },
+ {
+  "id": "ES-CM2-030",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "Connecteur de concession : 3e"
+ },
+ {
+  "id": "ES-CM2-031",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Superlatif irrégulier : 4e"
+ },
+ {
+  "id": "ES-CM2-032",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur formel : lycée"
+ },
+ {
+  "id": "ES-CM2-033",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Imparfait irrégulier : 3e"
+ },
+ {
+  "id": "ES-CM2-034",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "enonce": "¿Qué significa 'sin duda' ?",
+  "choix": [
+   "avec doute",
+   "sans aucun doute",
+   "malheureusement",
+   "heureusement"
+  ],
+  "rep": "sans aucun doute",
+  "hint": "Exprime une certitude !",
+  "note": "Faux-ami : 'sin duda' exprime la certitude, pas « sans doute » (= probablement)"
+ },
+ {
+  "id": "ES-CM2-035",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "Conditionnel irrégulier : 3e"
+ },
+ {
+  "id": "ES-CM2-036",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Vocabulaire B1 : 3e"
+ },
+ {
+  "id": "ES-CM2-037",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Participe irrégulier : 4e"
+ },
+ {
+  "id": "ES-CM2-038",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "¿Qué significa 'no obstante' ?",
+  "choix": [
+   "en outre",
+   "néanmoins",
+   "donc",
+   "ensuite"
+  ],
+  "rep": "néanmoins",
+  "hint": "Formelle !",
+  "note": "Connecteur formel : lycée ; « pourtant » était un quasi-synonyme"
+ },
+ {
+  "id": "ES-CM2-039",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Futur irrégulier : 4e"
+ },
+ {
+  "id": "ES-CM2-040",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "Connecteur : 3e"
+ },
+ {
+  "id": "ES-CM2-041",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Passé simple irrégulier : 4e"
+ },
+ {
+  "id": "ES-CM2-042",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Locution formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-043",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Subjonctif présent : 3e"
+ },
+ {
+  "id": "ES-CM2-044",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Locution : lycée"
+ },
+ {
+  "id": "ES-CM2-045",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "4ème",
+  "note": "Participe irrégulier : 4e"
+ },
+ {
+  "id": "ES-CM2-046",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Connecteur logique : 3ème"
+ },
+ {
+  "id": "ES-CM2-047",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "enonce": "¿Cuál es el imperfecto de subjuntivo de 'ser' (yo) ?",
+  "choix": [
+   "sería",
+   "fuera",
+   "fue",
+   "era"
+  ],
+  "rep": "fuera",
+  "hint": "Forme en -ra, construite sur le passé simple « fueron ».",
+  "note": "Deux bonnes réponses (fuera/fuese) et indice donnant la réponse ; subjonctif imparfait : lycée"
+ },
+ {
+  "id": "ES-CM2-048",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "enonce": "¿Qué significa 'actualmente' ?",
+  "choix": [
+   "autrefois",
+   "actuellement",
+   "bientôt",
+   "parfois"
+  ],
+  "rep": "actuellement",
+  "hint": "Actualmente vivo en Madrid.",
+  "note": "Indice faux (actualmente n'est pas un faux ami) ; adverbe : 4ème"
+ },
+ {
+  "id": "ES-CM2-049",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Passé simple (indefinido) irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-050",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-051",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Conditionnel : 4ème"
+ },
+ {
+  "id": "ES-CM2-052",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-053",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Participe passé irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-054",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "¿Qué significa 'caber' ?",
+  "choix": [
+   "tomber",
+   "tenir (dans un espace)",
+   "se battre",
+   "courir"
+  ],
+  "rep": "tenir (dans un espace)",
+  "hint": "No cabe en la maleta !",
+  "note": "« contenir » trop proche de la réponse ; verbe rare : lycée"
+ },
+ {
+  "id": "ES-CM2-055",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Futur irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-056",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Connecteur : 3ème"
+ },
+ {
+  "id": "ES-CM2-057",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Passé simple (indefinido) irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-058",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "¿Qué significa 'e incluso' ?",
+  "choix": [
+   "et/ou",
+   "et même",
+   "et après",
+   "ou bien"
+  ],
+  "rep": "et même",
+  "hint": "« y » devient « e » devant un mot en i- ; gradation !",
+  "note": "Réponse alambiquée, « ou même » trop proche ; lycée"
+ },
+ {
+  "id": "ES-CM2-059",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Participe passé irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-060",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-061",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Imparfait irrégulier : 3ème"
+ },
+ {
+  "id": "ES-CM2-062",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-063",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "enonce": "¿Cuál es el subjuntivo de 'ir' (yo) ?",
+  "choix": [
+   "voy",
+   "fue",
+   "vaya",
+   "iré"
+  ],
+  "rep": "vaya",
+  "hint": "Pense à « ¡Ojalá yo … a la playa! »",
+  "note": "Indice donnant la réponse ; subjonctif présent : 3ème"
+ },
+ {
+  "id": "ES-CM2-064",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "enonce": "¿Qué significa 'de hecho' ?",
+  "choix": [
+   "pourtant",
+   "en fait / de fait",
+   "ensuite",
+   "par conséquent"
+  ],
+  "rep": "en fait / de fait",
+  "hint": "Confirmation !",
+  "note": "« en effet » pouvait aussi traduire de hecho ; choix revus ; 3ème"
+ },
+ {
+  "id": "ES-CM2-065",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Futur irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-066",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-067",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Participe passé irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-068",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Connecteur de but : 3ème"
+ },
+ {
+  "id": "ES-CM2-069",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Passé simple (indefinido) irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-070",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-071",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Subjonctif présent : 3ème"
+ },
+ {
+  "id": "ES-CM2-072",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-073",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Imparfait irrégulier : 3ème"
+ },
+ {
+  "id": "ES-CM2-074",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-075",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Futur irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-076",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-077",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Passé simple (indefinido) irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-078",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-079",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Participe passé irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-080",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "¿Qué significa 'no cabe duda' ?",
+  "choix": [
+   "il y a un doute",
+   "il n'y a aucun doute",
+   "c'est possible",
+   "c'est nécessaire"
+  ],
+  "rep": "il n'y a aucun doute",
+  "hint": "Caber = tenir dans un espace : le doute n'a pas de place !",
+  "note": "Expression inexistante seule (on dit « no cabe duda ») ; lycée"
+ },
+ {
+  "id": "ES-CM2-081",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Conditionnel : 4ème"
+ },
+ {
+  "id": "ES-CM2-082",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-083",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Participe passé irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-084",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-085",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Passé simple (indefinido) irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-086",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "¿Qué significa 'a fin de cuentas' ?",
+  "choix": [
+   "pour commencer",
+   "en fin de compte",
+   "en plus",
+   "d'un côté"
+  ],
+  "rep": "en fin de compte",
+  "hint": "Conclusion !",
+  "note": "« à tout prendre » quasi synonyme de la réponse ; lycée"
+ },
+ {
+  "id": "ES-CM2-087",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Futur irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-088",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Négation renforcée : 3ème"
+ },
+ {
+  "id": "ES-CM2-089",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Subjonctif présent : 3ème"
+ },
+ {
+  "id": "ES-CM2-090",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-091",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Indefinido irrégulier rare : lycée"
+ },
+ {
+  "id": "ES-CM2-092",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-093",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Participe passé irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-094",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-095",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "enonce": "¿Cuál es el futuro de 'haber' (impersonal) ?",
+  "choix": [
+   "haberá",
+   "habrá",
+   "habría",
+   "haya"
+  ],
+  "rep": "habrá",
+  "hint": "Futur irrégulier, comme « saber » → « sabrá ».",
+  "note": "Indice donnant la réponse ; futur irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-096",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Sup",
+  "note": "Expression juridique : supérieur"
+ },
+ {
+  "id": "ES-CM2-097",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Conditionnel : 4ème"
+ },
+ {
+  "id": "ES-CM2-098",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-099",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Indefinido irrégulier rare : lycée"
+ },
+ {
+  "id": "ES-CM2-100",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-101",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "note": "Subjonctif présent : 3ème"
+ },
+ {
+  "id": "ES-CM2-102",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-103",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Futur irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-104",
+  "action": "supprimer",
+  "note": "Troisième expression pour « en ce qui concerne » (doublon de 050 et 098)"
+ },
+ {
+  "id": "ES-CM2-105",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Participe passé irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-106",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "¿Qué significa 'en adelante' ?",
+  "choix": [
+   "autrefois",
+   "dorénavant / désormais",
+   "auparavant",
+   "parfois"
+  ],
+  "rep": "dorénavant / désormais",
+  "hint": "Tourné vers l'avenir !",
+  "note": "Indice en anglais ; lycée"
+ },
+ {
+  "id": "ES-CM2-107",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Passé simple (indefinido) irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-108",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-109",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Futur irrégulier : 4ème"
+ },
+ {
+  "id": "ES-CM2-110",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-111",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "enonce": "¿Cuál es el subjuntivo de 'ver' (yo) ?",
+  "choix": [
+   "veo",
+   "vi",
+   "vea",
+   "veré"
+  ],
+  "rep": "vea",
+  "hint": "Subjonctif présent : on part de « yo veo ».",
+  "note": "Indice donnant la réponse ; subjonctif présent : 3ème"
+ },
+ {
+  "id": "ES-CM2-112",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "note": "Connecteur / expression formelle : lycée"
+ },
+ {
+  "id": "ES-CM2-113",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Passé simple (indefinido) irrégulier : 4ème"
+ },
+ {
+  "id": "FR-CM2-001",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Accord du PP avec avoir (COD antéposé) : cycle 4"
+ },
+ {
+  "id": "FR-CM2-002",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-003",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Proposition subordonnée relative : 6ème"
+ },
+ {
+  "id": "FR-CM2-004",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Versification : 6ème"
+ },
+ {
+  "id": "FR-CM2-005",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-006",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Métaphore : 6ème"
+ },
+ {
+  "id": "FR-CM2-007",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Oxymore : 4ème"
+ },
+ {
+  "id": "FR-CM2-008",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Subjonctif après « bien que » : 4ème"
+ },
+ {
+  "id": "FR-CM2-009",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-010",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-011",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-012",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Préfixe 'bi-' signifie ?",
+  "choix": [
+   "Un",
+   "Deux",
+   "Trois"
+  ],
+  "rep": "Deux",
+  "hint": "Bicyclette, binôme...",
+  "note": "Indice en anglais (bicycle)"
+ },
+ {
+  "id": "FR-CM2-013",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-014",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-015",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-016",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-017",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Anaphore (figure) : 4ème"
+ },
+ {
+  "id": "FR-CM2-018",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "CC de cause : 6ème"
+ },
+ {
+  "id": "FR-CM2-019",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-020",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Voix passive : 5ème"
+ },
+ {
+  "id": "FR-CM2-021",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "CE2",
+  "note": "Présent de vouloir : CE2"
+ },
+ {
+  "id": "FR-CM2-022",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM2-023",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Subordonnée conjonctive : 4ème"
+ },
+ {
+  "id": "FR-CM2-024",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-025",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-026",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "FR-CM2-027",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-010 (COD)"
+ },
+ {
+  "id": "FR-CM2-028",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-029",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est le pluriel de 'bal' ?",
+  "choix": [
+   "baux",
+   "bales",
+   "bals",
+   "balles"
+  ],
+  "rep": "bals",
+  "hint": "Comme carnaval et festival, c'est une exception.",
+  "note": "Indice donnant la réponse"
+ },
+ {
+  "id": "FR-CM2-030",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-006 (métaphore)"
+ },
+ {
+  "id": "FR-CM2-031",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-032",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-017 (anaphore)"
+ },
+ {
+  "id": "FR-CM2-033",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est le pluriel de 'bail' ?",
+  "choix": [
+   "bails",
+   "bales",
+   "baux",
+   "bauds"
+  ],
+  "rep": "baux",
+  "hint": "Comme travail → travaux.",
+  "note": "Indice donnant la réponse"
+ },
+ {
+  "id": "FR-CM2-034",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-035",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-036",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Comment appelle-t-on le mot qui remplace un nom ou un groupe nominal ?",
+  "choix": [
+   "un adverbe",
+   "un pronom",
+   "un adjectif",
+   "une conjonction"
+  ],
+  "rep": "un pronom",
+  "hint": "Il, elle, le, la, lui...",
+  "note": "Un pronom est un mot, pas un groupe de mots"
+ },
+ {
+  "id": "FR-CM2-037",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-038",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Hyperbole : 4ème"
+ },
+ {
+  "id": "FR-CM2-039",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-040",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-041",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM2-042",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le pluriel de 'pou' ?",
+  "choix": [
+   "pous",
+   "poux",
+   "poues",
+   "poubs"
+  ],
+  "rep": "poux",
+  "hint": "Il fait partie des 7 noms en -ou qui prennent un x !",
+  "note": "Indice donnant la réponse"
+ },
+ {
+  "id": "FR-CM2-043",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "enonce": "Quelle est la figure qui dit le contraire de ce qu'on pense ?",
+  "choix": [
+   "la litote",
+   "l'ironie",
+   "l'euphémisme",
+   "l'hyperbole"
+  ],
+  "rep": "l'ironie",
+  "hint": "'C'est vraiment malin !' !",
+  "note": "« antiphrase » était aussi une bonne réponse ; ironie : 4ème"
+ },
+ {
+  "id": "FR-CM2-044",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-001 (accord du PP avec avoir)"
+ },
+ {
+  "id": "FR-CM2-045",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-046",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Notion de narratologie : 4ème"
+ },
+ {
+  "id": "FR-CM2-047",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le pluriel de 'œil' ?",
+  "choix": [
+   "œils",
+   "yeux",
+   "œilles",
+   "œufs"
+  ],
+  "rep": "yeux",
+  "hint": "Irrégulier !",
+  "note": "Orthographe : œil"
+ },
+ {
+  "id": "FR-CM2-048",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Personnification : 6ème"
+ },
+ {
+  "id": "FR-CM2-049",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "FR-CM2-050",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-051",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est le pluriel de 'travail' ?",
+  "choix": [
+   "travails",
+   "travauxs",
+   "travaux",
+   "travaille"
+  ],
+  "rep": "travaux",
+  "hint": "Comme un vitrail → des vitraux !",
+  "note": "Indice donnant la réponse"
+ },
+ {
+  "id": "FR-CM2-052",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-053",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Subjonctif : 5ème"
+ },
+ {
+  "id": "FR-CM2-054",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Allégorie (Platon) : lycée"
+ },
+ {
+  "id": "FR-CM2-055",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-056",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Discours direct / indirect : 6ème"
+ },
+ {
+  "id": "FR-CM2-057",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "5ème",
+  "note": "Complément d'agent : 5ème"
+ },
+ {
+  "id": "FR-CM2-058",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Comment appelle-t-on la reprise d'un nom par un pronom ?",
+  "choix": [
+   "l'ellipse",
+   "la substitution pronominale",
+   "la comparaison",
+   "l'énumération"
+  ],
+  "rep": "la substitution pronominale",
+  "hint": "Cohérence du texte : « Le chat… il… »",
+  "note": "« l'anaphore » était aussi juste (reprise anaphorique)"
+ },
+ {
+  "id": "FR-CM2-059",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM2-060",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Euphémisme : 4ème"
+ },
+ {
+  "id": "FR-CM2-061",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Futur dans le passé : 4ème"
+ },
+ {
+  "id": "FR-CM2-062",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Comment appelle-t-on l'ensemble des mots de même famille ?",
+  "choix": [
+   "une famille de mots",
+   "un champ lexical",
+   "un champ sémantique",
+   "un réseau de sens"
+  ],
+  "rep": "une famille de mots",
+  "hint": "Terre, terrain, enterrer : même radical !",
+  "note": "Réponse fausse : des mots de même famille forment une famille de mots"
+ },
+ {
+  "id": "FR-CM2-063",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-064",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "note": "Litote : 3ème"
+ },
+ {
+  "id": "FR-CM2-065",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM2-066",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Accord des adjectifs de couleur composés : 5ème"
+ },
+ {
+  "id": "FR-CM2-067",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-068",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "enonce": "Quelle est la différence entre 'davantage' et 'd'avantage' ?",
+  "choix": [
+   "ils sont synonymes",
+   "davantage = plus ; d'avantage = bénéfice",
+   "davantage s'écrit toujours en deux mots",
+   "ils n'existent pas tous deux"
+  ],
+  "rep": "davantage = plus ; d'avantage = bénéfice",
+  "hint": "'J'en veux davantage' vs 'profiter d'avantages' !",
+  "note": "« l'un est adverbe l'autre non » était aussi vrai ; 5ème"
+ },
+ {
+  "id": "FR-CM2-069",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "enonce": "Comment appelle-t-on le passage d'un récit où l'on revient en arrière ?",
+  "choix": [
+   "une prolepse",
+   "une analepse",
+   "une ellipse",
+   "un épilogue"
+  ],
+  "rep": "une analepse",
+  "hint": "Retour en arrière !",
+  "note": "Analepse est féminin ; notion de lycée"
+ },
+ {
+  "id": "FR-CM2-070",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est le pluriel de 'festival' ?",
+  "choix": [
+   "festivaux",
+   "festivales",
+   "festivals",
+   "festives"
+  ],
+  "rep": "festivals",
+  "hint": "Comme bal et carnaval, il échappe au pluriel en -aux.",
+  "note": "Indice contradictoire"
+ },
+ {
+  "id": "FR-CM2-071",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "6ème",
+  "note": "Homophones quand/quant : 6ème"
+ },
+ {
+  "id": "FR-CM2-072",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Texte argumentatif : 4ème"
+ },
+ {
+  "id": "FR-CM2-073",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Comment s'appelle la partie d'un récit qui présente le cadre et les personnages ?",
+  "choix": [
+   "la situation finale",
+   "la situation initiale",
+   "le dénouement",
+   "les péripéties"
+  ],
+  "rep": "la situation initiale",
+  "hint": "Il était une fois…",
+  "note": "L'incipit = premières lignes, pas la présentation du cadre ; reformulé en situation initiale (CM2)"
+ },
+ {
+  "id": "FR-CM2-074",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-059 (corail)"
+ },
+ {
+  "id": "FR-CM2-075",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "enonce": "Quelle est la différence entre 'quelque' et 'quel que' ?",
+  "choix": [
+   "synonymes",
+   "quelque = déterminant ; quel que = concession",
+   "quel que s'écrit toujours en un mot",
+   "quel que est incorrect"
+  ],
+  "rep": "quelque = déterminant ; quel que = concession",
+  "hint": "'Quel que soit' !",
+  "note": "« quelques est toujours pluriel » ambigu (vrai) ; 4ème"
+ },
+ {
+  "id": "FR-CM2-076",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Schéma narratif détaillé : 6ème"
+ },
+ {
+  "id": "FR-CM2-077",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-033 (bail)"
+ },
+ {
+  "id": "FR-CM2-078",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-007 (oxymore)"
+ },
+ {
+  "id": "FR-CM2-079",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Comment appelle-t-on les mots qui permettent de passer d'une phrase à l'autre ?",
+  "choix": [
+   "les pronoms",
+   "les connecteurs logiques",
+   "les adjectifs",
+   "les déterminants"
+  ],
+  "rep": "les connecteurs logiques",
+  "hint": "Donc, mais, cependant, ensuite...",
+  "note": "« les conjonctions » pouvait aussi convenir"
+ },
+ {
+  "id": "FR-CM2-080",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM2-081",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quelle est la différence entre « sans », « cent » et « s'en » ?",
+  "choix": [
+   "ils s'écrivent pareil",
+   "sans = privation ; cent = 100 ; s'en = se + en",
+   "il n'y a que sans et cent",
+   "s'en n'existe pas"
+  ],
+  "rep": "sans = privation ; cent = 100 ; s'en = se + en",
+  "hint": "Sans sucre, cent euros, il s'en va.",
+  "note": "« s-en » n'existe pas (s'en) ; distracteur « homophones » vrai"
+ },
+ {
+  "id": "FR-CM2-082",
+  "action": "supprimer",
+  "note": "Même notion que FR-CM1-045 (arrivant : champ lexical)"
+ },
+ {
+  "id": "FR-CM2-083",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM2-084",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "6ème",
+  "note": "Homophones ni/n'y : 6ème"
+ },
+ {
+  "id": "FR-CM2-085",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Comment appelle-t-on un texte qui donne des informations de manière objective ?",
+  "choix": [
+   "un texte argumentatif",
+   "un texte narratif",
+   "un texte informatif",
+   "un texte prescriptif"
+  ],
+  "rep": "un texte informatif",
+  "hint": "Encyclopédie, article de journal !",
+  "note": "« décrire » prêtait à confusion avec descriptif"
+ },
+ {
+  "id": "FR-CM2-086",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-051 (travail)"
+ },
+ {
+  "id": "FR-CM2-087",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-088",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-089",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est le pluriel de 'soupirail' ?",
+  "choix": [
+   "soupirails",
+   "soupiraux",
+   "soupirailes",
+   "soupirailx"
+  ],
+  "rep": "soupiraux",
+  "hint": "Comme travail → travaux.",
+  "note": "« aspiraux » n'existe pas"
+ },
+ {
+  "id": "FR-CM2-090",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quelle est la différence entre 'vers', 'vert' et 'ver' ?",
+  "choix": [
+   "ils s'écrivent pareil",
+   "vers=direction; vert=couleur; ver=animal",
+   "vert=pluriel de vers",
+   "ver n'existe pas seul"
+  ],
+  "rep": "vers=direction; vert=couleur; ver=animal",
+  "hint": "Il va vers le pré vert où vit le ver de terre.",
+  "note": "Distracteur « homophones » vrai"
+ },
+ {
+  "id": "FR-CM2-091",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Point de vue narratif : 5ème"
+ },
+ {
+  "id": "FR-CM2-092",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM2-093",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "4ème",
+  "note": "Accord de « tout » : 4ème"
+ },
+ {
+  "id": "FR-CM2-094",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-095",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM2-096",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "Quoique / quoi que : 3ème"
+ },
+ {
+  "id": "FR-CM2-097",
+  "action": "supprimer",
+  "note": "Notion floue, plusieurs réponses défendables"
+ },
+ {
+  "id": "FR-CM2-098",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le pluriel de 'bijou' ?",
+  "choix": [
+   "bijous",
+   "bijoux",
+   "bijoues",
+   "bijoup"
+  ],
+  "rep": "bijoux",
+  "hint": "Il fait partie des 7 noms en -ou qui prennent un x !",
+  "note": "Indice donnant la réponse"
+ },
+ {
+  "id": "FR-CM2-099",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-100",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-101",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-102",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quelle est la différence entre 'ni' (conjonction) et 'nid' (nom) ?",
+  "choix": [
+   "ils s'écrivent pareil",
+   "ni=négation coordonnant; nid=logis d'oiseau",
+   "ni et nid sont synonymes",
+   "nid peut s'écrire ni"
+  ],
+  "rep": "ni=négation coordonnant; nid=logis d'oiseau",
+  "hint": "'Ni l'un ni l'autre' vs 'le nid de l'oiseau' !",
+  "note": "Distracteur « homophones seulement » vrai"
+ },
+ {
+  "id": "FR-CM2-103",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Vocabulaire d'analyse (antagoniste) : 5ème"
+ },
+ {
+  "id": "FR-CM2-104",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-105",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "FR-CM2-106",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Comment appelle-t-on le moment où l'intrigue se résout, à la fin du récit ?",
+  "choix": [
+   "le nœud",
+   "l'exposition",
+   "le dénouement",
+   "les péripéties"
+  ],
+  "rep": "le dénouement",
+  "hint": "Les nœuds se défont !",
+  "note": "« l'épilogue » est aussi une fin de récit"
+ },
+ {
+  "id": "FR-CM2-107",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le pluriel de 'caillou' ?",
+  "choix": [
+   "caillous",
+   "cailloux",
+   "cailloues",
+   "caillouds"
+  ],
+  "rep": "cailloux",
+  "hint": "Il fait partie des 7 noms en -ou qui prennent un x !",
+  "note": "Indice donnant la réponse"
+ },
+ {
+  "id": "FR-CM2-108",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "CE2",
+  "note": "Homophones est/et : CE2"
+ },
+ {
+  "id": "FR-CM2-109",
+  "action": "supprimer",
+  "note": "« Style sensoriel » : notion inventée"
+ },
+ {
+  "id": "FR-CM2-110",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le pluriel de 'eau' ?",
+  "choix": [
+   "eaus",
+   "eaux",
+   "eaues",
+   "eauds"
+  ],
+  "rep": "eaux",
+  "hint": "Comme peau → peaux, gâteau → gâteaux.",
+  "note": "Indice donnant la réponse"
+ },
+ {
+  "id": "FR-CM2-111",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM2-112",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Narrateur omniscient : 4ème"
+ },
+ {
+  "id": "FR-CM2-113",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-037 (genou)"
+ },
+ {
+  "id": "PR-EN-021",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "PR-EN-022",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "6ème",
+  "note": "Proverbe : 6ème"
+ },
+ {
+  "id": "PR-EN-124",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "mot": "How much wood would a woodchuck chuck?",
+  "trad": "Combien de bois une marmotte lancerait-elle ?",
+  "phonetique": "/haʊ mʌtʃ wʊd wʊd ə ˈwʊdtʃʌk tʃʌk/",
+  "hint": "'wood'/'would' se prononcent pareil !",
+  "note": "Traduction absente ; modal would : 5ème"
+ },
+ {
+  "id": "PR-EN-058",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Proverbe avec comparatif : 4ème"
+ },
+ {
+  "id": "PR-EN-059",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "note": "Proverbe idiomatique : 4ème"
+ },
+ {
+  "id": "PR-EN-060e",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Present perfect : 4ème"
+ },
+ {
+  "id": "PR-EN-060f",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "Conditionnel (If I were) : 3ème"
+ },
+ {
+  "id": "PR-EN-060g",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Present perfect + ever : 4ème"
+ },
+ {
+  "id": "PR-EN-060h",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "note": "I wish + could : 3ème"
+ },
+ {
+  "id": "PR-EN-060i",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Futur en will : 5ème"
+ },
+ {
+  "id": "PR-EN-060j",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "6ème",
+  "note": "Expression A2 : 6ème"
+ },
+ {
+  "id": "PR-ES-035",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Proverbe : espagnol LV2"
+ },
+ {
+  "id": "PR-ES-036e",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Passé composé espagnol : 4ème"
+ },
+ {
+  "id": "PR-ES-036f",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "Lycée",
+  "note": "Subjonctif imparfait : lycée"
+ },
+ {
+  "id": "PR-ES-036g",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Passé composé espagnol : 4ème"
+ },
+ {
+  "id": "PR-ES-036h",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Impératif négatif (subjonctif) : 4ème"
+ },
+ {
+  "id": "PR-ES-068",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "note": "Proverbe : espagnol LV2"
+ },
+ {
+  "id": "PR-DE-035",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "note": "Proverbe : collège"
+ },
+ {
+  "id": "PR-DE-036",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "mot": "Ende gut, alles gut",
+  "trad": "Tout est bien qui finit bien",
+  "phonetique": "/ˈɛndə ɡuːt ˈaləs ɡuːt/",
+  "hint": "'gut' = bien ; le 'g' final se prononce 'k'",
+  "note": "Indice inexact (proverbe antérieur, pas un calque) ; collège"
+ },
+ {
+  "id": "PR-DE-037",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "4ème",
+  "mot": "Brautkleid bleibt Brautkleid und Blaukraut bleibt Blaukraut",
+  "trad": "Une robe de mariée reste une robe de mariée et le chou rouge reste du chou rouge",
+  "phonetique": "/ˈbʁaʊtklaɪt blaɪpt ˈbʁaʊtklaɪt ʊnt ˈblaʊkʁaʊt blaɪpt ˈblaʊkʁaʊt/",
+  "hint": "Virelangue : bien distinguer 'bl' et 'br'",
+  "note": "Traduction absente ; virelangue difficile : 4ème"
+ },
+ {
+  "id": "PR-DE-038e",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Parfait : 4ème"
+ },
+ {
+  "id": "PR-DE-038f",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "note": "Subjonctif II (würde) : 3ème"
+ },
+ {
+  "id": "PR-DE-038g",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Prétérit de sein : 4ème"
+ },
+ {
+  "id": "PR-DE-038h",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "4ème",
+  "note": "Impératif + expression : 4ème"
+ },
+ {
+  "id": "LG-CE2-061",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-031 (aire du rectangle 6 × 4)"
+ },
+ {
+  "id": "LG-CM1-011",
+  "action": "ok",
+  "periode": 4,
+  "note": "période harmonisée (proportionnalité, p4)"
+ },
+ {
+  "id": "LG-CM1-012",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Dans une classe de 30 élèves, 3/5 sont des filles. Combien y a-t-il de garçons ?",
+  "choix": [
+   "10",
+   "12",
+   "18",
+   "20"
+  ],
+  "rep": "12",
+  "hint": "Calcule d'abord le nombre de filles : 1/5 de 30, puis 3/5 de 30.",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "LG-CM1-014",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Un marchand achète des stylos 2€ pièce et les revend 3,50€. Quel est son bénéfice sur 20 stylos ?",
+  "choix": [
+   "20€",
+   "25€",
+   "30€",
+   "35€"
+  ],
+  "rep": "30€",
+  "hint": "Combien gagne-t-il sur un seul stylo ?",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "LG-CM1-015",
+  "action": "ok",
+  "periode": 4,
+  "note": "période harmonisée (proportionnalité, p4)"
+ },
+ {
+  "id": "LG-CM1-017",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "LG-CM1-021",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Un carré a un périmètre de 48 cm. Quelle est son aire ?",
+  "choix": [
+   "96 cm²",
+   "100 cm²",
+   "144 cm²",
+   "192 cm²"
+  ],
+  "rep": "144 cm²",
+  "hint": "Trouve d'abord la longueur d'un côté.",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "LG-CM1-023",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "Si un vêtement coûte 80€ et est soldé à −25%, quel est son prix après réduction ?",
+  "choix": [
+   "55€",
+   "60€",
+   "65€",
+   "75€"
+  ],
+  "rep": "60€",
+  "hint": "25 %, c'est le quart du prix.",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "LG-CM1-026",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Deux trains partent en même temps dans la même direction : l'un roule à 80 km/h, l'autre à 120 km/h. Au bout de 3 h, quel est leur écart ?",
+  "choix": [
+   "60 km",
+   "90 km",
+   "120 km",
+   "150 km"
+  ],
+  "rep": "120 km",
+  "hint": "Chaque heure, combien de kilomètres d'avance prend le train le plus rapide ?",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "LG-CM1-029",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM1-031",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Une voiture consomme 7L/100km. Combien de litres pour 350 km ?",
+  "choix": [
+   "21 L",
+   "24,5 L",
+   "28 L",
+   "35 L"
+  ],
+  "rep": "24,5 L",
+  "hint": "Pour 100 km : 7 L. Combien de fois 100 km dans 350 km ?",
+  "note": "L'indice donnait le calcul ; période des problèmes de proportionnalité"
+ },
+ {
+  "id": "LG-CM1-033",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Un tas de sable pèse 2,5 tonnes. On en retire 800 kg. Combien reste-t-il en kg ?",
+  "choix": [
+   "1500 kg",
+   "1700 kg",
+   "1800 kg",
+   "2200 kg"
+  ],
+  "rep": "1700 kg",
+  "hint": "Convertis d'abord en kilogrammes : 1 t = 1 000 kg.",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "LG-CM1-047",
+  "action": "ok",
+  "periode": 4,
+  "note": "période harmonisée (proportionnalité, p4)"
+ },
+ {
+  "id": "LG-CM1-051",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-CM1-055",
+  "action": "ok",
+  "periode": 4,
+  "note": "période harmonisée (proportionnalité, p4)"
+ },
+ {
+  "id": "LG-CM1-059",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "note": "Nombres premiers : 5ème, comme LG-CM2-062 et LG-CM2-112"
+ },
+ {
+  "id": "LG-CM1-062",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 5 poules pondent 5 œufs en 5 jours, combien 100 poules pondent-elles en 100 jours ?",
+  "choix": [
+   "100",
+   "2000",
+   "500"
+  ],
+  "rep": "2000",
+  "hint": "Cherche d'abord combien d'œufs pond une seule poule en 5 jours.",
+  "note": "L'indice donnait toute la solution"
+ },
+ {
+  "id": "LG-CM1-085",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "LG-CM1-090",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-CM1-091",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Si un carré a un périmètre de 40 cm, quelle est son aire ?",
+  "choix": [
+   "80 cm²",
+   "100 cm²",
+   "160 cm²"
+  ],
+  "rep": "100 cm²",
+  "hint": "Trouve d'abord la longueur d'un côté.",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "LG-CM1-096",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "LG-CM1-098",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 2 peintres peignent 2 murs en 2 heures, combien de murs 6 peintres peignent-ils en 6 heures ?",
+  "choix": [
+   "6",
+   "12",
+   "18"
+  ],
+  "rep": "18",
+  "hint": "Cherche d'abord combien de murs peint un seul peintre en 2 heures.",
+  "note": "L'indice donnait toute la solution"
+ },
+ {
+  "id": "LG-CM1-114",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-6-073",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-028 (aire du carré de 7 cm)"
+ },
+ {
+  "id": "LG-6-082",
+  "action": "ok",
+  "periode": 4,
+  "note": "période harmonisée (proportionnalité, p4)"
+ },
+ {
+  "id": "LG-6-085",
+  "action": "ok",
+  "periode": 4,
+  "note": "période harmonisée (proportionnalité, p4)"
+ },
+ {
+  "id": "MA-CE2-005",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CE2-025",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CE2-062",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quelle fraction est la plus grande : 7/10 ou 3/5 ?",
+  "choix": [
+   "3/5",
+   "7/10",
+   "Elles sont égales"
+  ],
+  "rep": "7/10",
+  "hint": "Écris les deux fractions en dixièmes.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CE2-076",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-016 (aire du carré de 6 cm)"
+ },
+ {
+  "id": "MA-CE2-096",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CE2-099",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Si un crayon coûte 2,50 € et un cahier 3,80 €, combien coûtent 3 crayons et 1 cahier ?",
+  "choix": [
+   "11,00 €",
+   "11,30 €",
+   "11,50 €"
+  ],
+  "rep": "11,30 €",
+  "hint": "Calcule d'abord le prix des 3 crayons.",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "MA-CE2-110",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-003",
+  "action": "supprimer",
+  "note": "15 % (pourcentage non usuel) : 6ème, où il ferait doublon avec MA-CM2-021 (15 % de 200)"
+ },
+ {
+  "id": "MA-CM1-005",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-008",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "(3 + 5) × 2 = ? (Attention à l'ordre des opérations !)",
+  "choix": [
+   "11",
+   "16",
+   "13"
+  ],
+  "rep": "16",
+  "hint": "Calcule d'abord ce qui est entre parenthèses.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM1-009",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-027 (3/4 + 1/4)"
+ },
+ {
+  "id": "MA-CM1-010",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CM1-015",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-017",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-019",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-027",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-029",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-030",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-031",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-035",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-043",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-049",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-051",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-055",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-057",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-063",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-067",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-073",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-076",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-077",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-081",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "6ème",
+  "note": "Pourcentage de 20 % : 6ème, comme MA-CM2-039 et les autres pourcentages non usuels"
+ },
+ {
+  "id": "MA-CM1-090",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-092",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-CM1-095",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-CM1-096",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-097",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Combien valent 6/7 de 63 ?",
+  "choix": [
+   "45",
+   "54",
+   "56"
+  ],
+  "rep": "54",
+  "hint": "Cherche d'abord 1/7 de 63.",
+  "note": "L'indice donnait la réponse ; période des fractions d'une quantité"
+ },
+ {
+  "id": "MA-CM1-100",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-108",
+  "action": "ok",
+  "periode": 4,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-109",
+  "action": "ok",
+  "periode": 5,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-CM1-113",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-114",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-6E-025",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "0,001 = combien de millièmes ?",
+  "choix": [
+   "1",
+   "10",
+   "100"
+  ],
+  "rep": "1",
+  "hint": "Regarde à quel rang se trouve le chiffre 1 après la virgule.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-6E-026",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-5E-017",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6-007",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-031 (aire du rectangle 6 × 4)"
+ },
+ {
+  "id": "MA-6-013",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6-014",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6-015",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6-017",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-017 (2,5 × 4)"
+ },
+ {
+  "id": "MA-6-021",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Si 1 kg de pommes coûte 2,40€, combien coûtent 500 g ?",
+  "choix": [
+   "1,20€",
+   "1€",
+   "2€"
+  ],
+  "rep": "1,20€",
+  "hint": "500 g, c'est la moitié d'un kilo.",
+  "note": "L'indice donnait la réponse ; période proportionnalité"
+ },
+ {
+  "id": "MA-6-025",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6-027",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-016 (aire du carré de 6 cm)"
+ },
+ {
+  "id": "MA-6-029",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-6-031",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-6-034",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-076 (3,14 × 2)"
+ },
+ {
+  "id": "MA-6-042",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6-047",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6-050",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-6-052",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "MA-6-060",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6-064",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6-066",
+  "action": "supprimer",
+  "note": "Doublon de MA-CE2-110 (même énoncé : mètres → centimètres)"
+ },
+ {
+  "id": "MA-6-075",
+  "action": "ok",
+  "periode": 5,
+  "note": "période harmonisée avec la banque CM2 (même notion)"
+ },
+ {
+  "id": "MA-6-081",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "GE-CE2-033",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-060 (capitale du Japon)"
+ },
+ {
+  "id": "GE-CE2-039",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-093 (Buenos Aires, Argentine)"
+ },
+ {
+  "id": "GE-CE2-047",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE2-051",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "GE-CE2-061",
+  "action": "supprimer",
+  "note": "Doublon de GE-CM2-074 (capitale de l'Égypte)"
+ },
+ {
+  "id": "GE-CE2-066",
+  "action": "supprimer",
+  "note": "Doublon de GE-CM2-082 (capitale de la Grèce)"
+ },
+ {
+  "id": "GE-CE2-069",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-032 (capitale de la Russie)"
+ },
+ {
+  "id": "GE-CE2-076",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-036 (capitale du Mexique)"
+ },
+ {
+  "id": "GE-CE2-079",
+  "action": "supprimer",
+  "note": "Doublon de GE-CP-072 (capitale de la Pologne)"
+ },
+ {
+  "id": "GE-CE2-081",
+  "action": "supprimer",
+  "note": "Doublon de GE-CP-082 (capitale de la Suède)"
+ },
+ {
+  "id": "GE-CE2-087",
+  "action": "supprimer",
+  "note": "Doublon de GE-CM2-111 (capitale du Portugal)"
+ },
+ {
+  "id": "GE-CE2-089",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE2-097",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-CE2-099",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-106 (Séoul, Corée du Sud)"
+ },
+ {
+  "id": "GE-CE2-103",
+  "action": "supprimer",
+  "note": "Doublon de GE-CE1-026 (capitale de la Chine)"
+ },
+ {
+  "id": "GE-CE2-107",
+  "action": "supprimer",
+  "note": "Doublon de GE-CP-085 (capitale de la Norvège)"
+ },
+ {
+  "id": "SC-CP-067",
+  "action": "ok",
+  "periode": 2,
+  "note": "période harmonisée avec la banque CM2 (même thème)"
+ },
+ {
+  "id": "SC-CE2-001",
+  "action": "ok",
+  "periode": 2,
+  "note": "période harmonisée avec la banque CM2 (même thème)"
+ },
+ {
+  "id": "SC-CE2-006",
+  "action": "ok",
+  "periode": 2,
+  "note": "période harmonisée avec la banque CM2 (même thème)"
+ },
+ {
+  "id": "SC-CE2-008",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-023 (écosystème)"
+ },
+ {
+  "id": "SC-CE2-022",
+  "action": "supprimer",
+  "note": "Doublon de SC-CP-036 (gravité)"
+ },
+ {
+  "id": "SC-CE2-026",
+  "action": "supprimer",
+  "note": "Doublon de SC-CE1-018 (atmosphère)"
+ },
+ {
+  "id": "SC-CE2-027",
+  "action": "ok",
+  "periode": 2,
+  "note": "période harmonisée avec la banque CM2 (même thème)"
+ },
+ {
+  "id": "SC-CE2-029",
+  "action": "ok",
+  "periode": 2,
+  "note": "période harmonisée avec la banque CM2 (même thème)"
+ },
+ {
+  "id": "SC-CE2-034",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-037 (révolution de la Terre)"
+ },
+ {
+  "id": "SC-CE2-037",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-027 (le cerveau commande le corps)"
+ },
+ {
+  "id": "SC-CE2-040",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même thème)"
+ },
+ {
+  "id": "SC-CE2-048",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-106 (365 jours)"
+ },
+ {
+  "id": "SC-CE2-049",
+  "action": "ok",
+  "periode": 4,
+  "note": "période harmonisée avec la banque CM2 (même thème)"
+ },
+ {
+  "id": "SC-CE2-054",
+  "action": "ok",
+  "periode": 2,
+  "note": "période harmonisée avec la banque CM2 (même thème)"
+ },
+ {
+  "id": "SC-CE2-056",
+  "action": "ok",
+  "periode": 3,
+  "note": "période harmonisée avec la banque CM2 (même thème)"
+ },
+ {
+  "id": "SC-CE2-057",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Qu'est-ce qu'une espèce en voie de disparition ?",
+  "choix": [
+   "Une espèce très rare par nature",
+   "Une espèce dont le nombre d'individus diminue dangereusement",
+   "Une espèce nouvellement découverte"
+  ],
+  "rep": "Une espèce dont le nombre d'individus diminue dangereusement",
+  "hint": "Le tigre, le rhinocéros, l'orang-outan…",
+  "note": "Une espèce n'est pas forcément un animal ; période de la biodiversité"
+ },
+ {
+  "id": "SC-CE2-069",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-017 (biodiversité)"
+ },
+ {
+  "id": "SC-CM1-034",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE1-022 (Fleming, pénicilline)"
+ },
+ {
+  "id": "SC-CM1-063",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM1-092",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-018 (reins)"
+ },
+ {
+  "id": "HI-CM1-012",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-CM1-017",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE1-018 (débarquement de 1944)"
+ },
+ {
+  "id": "HI-CM1-021",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-CM1-028",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-015 (Première Guerre mondiale, 1914-1918)"
+ },
+ {
+  "id": "HI-CM1-031",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "HI-CM1-032",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-CM1-053",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-022 (abolition de l'esclavage, 1848)"
+ },
+ {
+  "id": "HI-CM1-055",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-093 (Shoah)"
+ },
+ {
+  "id": "HI-CM1-062",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-CM1-065",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM1-103 (traité de Rome, 1957)"
+ },
+ {
+  "id": "HI-CM1-066",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE1-080 (Edison, ampoule électrique)"
+ },
+ {
+  "id": "HI-CM1-071",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-091 (vote des femmes, 1944)"
+ },
+ {
+  "id": "HI-CM1-103",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-6-080",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-015 (Première Guerre mondiale, 1914-1918)"
+ },
+ {
+  "id": "HI-CE2-023",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-037 (guerre franco-prussienne, 1870)"
+ },
+ {
+  "id": "HI-CE2-028",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-CE2-039",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-CE2-042",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-019 (fin de la Seconde Guerre mondiale, 1945)"
+ },
+ {
+  "id": "HI-CE2-045",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE1-009 (11 novembre)"
+ },
+ {
+  "id": "HI-CE2-051",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-093 (Shoah / génocide des Juifs)"
+ },
+ {
+  "id": "HI-CE2-073",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-015 (Première Guerre mondiale, 1914-1918)"
+ },
+ {
+  "id": "HI-CE2-074",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-CE2-075",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM2-091 (vote des femmes, 1944)"
+ },
+ {
+  "id": "HI-CE2-077",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "Quel camp nazi, situé en Pologne, est devenu le symbole de la Shoah ?",
+  "choix": [
+   "Dachau",
+   "Auschwitz",
+   "Buchenwald"
+  ],
+  "rep": "Auschwitz",
+  "hint": "Plus d'un million de personnes y ont été assassinées.",
+  "note": "Indice répétant l'énoncé"
+ },
+ {
+  "id": "HI-CE2-079",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM1-045",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM1-053",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM1-055",
+  "action": "supprimer",
+  "note": "Doublon de FR-CM2-022 (leur / leurs)"
+ },
+ {
+  "id": "FR-CM1-064",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Qu'est-ce que le conditionnel présent ?",
+  "choix": [
+   "Un temps du passé",
+   "Une forme du verbe qui exprime une condition, un souhait ou une demande polie",
+   "Le futur simple"
+  ],
+  "rep": "Une forme du verbe qui exprime une condition, un souhait ou une demande polie",
+  "hint": "Si j'avais le temps, je viendrais",
+  "note": "Le conditionnel est aujourd'hui classé parmi les temps de l'indicatif : « mode » retiré"
+ },
+ {
+  "id": "FR-CM1-069",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "FR-CM1-075",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM1-101",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM1-102",
+  "action": "supprimer",
+  "note": "ni / n'y : envoyé en 6ème dans la banque CM2 (FR-CM2-084), ce serait un doublon"
+ },
+ {
+  "id": "FR-CM1-113",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE1-005",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE2-039",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE2-045",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CE2-075",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CE2-077",
+  "action": "supprimer",
+  "note": "Comparatif de good : envoyé en 5ème dans la banque CM2 (AN-CM2-031), ce serait un doublon"
+ },
+ {
+  "id": "AN-CE2-078",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE2-082",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CM1-014",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CM1-020",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CM1-024",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM2-029 (doesn't like)"
+ },
+ {
+  "id": "AN-CM1-044",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM2-016 (pluriel de child)"
+ },
+ {
+  "id": "ES-CM1-017",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "ES-CM1-025",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "ES-CM1-029",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "ES-CM1-034",
+  "action": "supprimer",
+  "note": "Doublon de ES-CM2-012 (yo hablo)"
+ },
+ {
+  "id": "ES-CM1-063",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "ES-CM1-078",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "ES-CM1-083",
+  "action": "supprimer",
+  "note": "La réponse (usted) figure dans l'énoncé ; usted/tú est vu en 5ème (ES-CM2-001)"
+ },
+ {
+  "id": "ES-CM1-088",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "ES-CM1-098",
+  "action": "supprimer",
+  "note": "Doublon de ES-CM2-021 (tú eres)"
+ },
+ {
+  "id": "ES-CM1-103",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "PR-EN-060b",
+  "action": "ok",
+  "periode": 2
+ }
+]
