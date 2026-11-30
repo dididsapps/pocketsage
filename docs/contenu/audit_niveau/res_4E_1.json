@@ -1,0 +1,2163 @@
+[
+ {
+  "id": "LG-CP-029",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Règle : « Si A est vrai, alors B est vrai. » On sait que B est faux. Alors A est...",
+  "choix": [
+   "faux",
+   "vrai",
+   "peut-être vrai"
+  ],
+  "rep": "faux",
+  "hint": "Imagine que A soit vrai : que deviendrait B ? Est-ce possible ?",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CE2-002",
+  "action": "supprimer",
+  "note": "Trop simple pour la 4ème ; probabilité d'un dé déjà en 6ème (MA-6E-029, programme 2025)"
+ },
+ {
+  "id": "LG-CE2-091",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Un sac contient 5 billes rouges et 3 bleues. Quelle est la probabilité de tirer une rouge ?",
+  "choix": [
+   "3/8",
+   "5/8",
+   "1/2"
+  ],
+  "rep": "5/8",
+  "hint": "Compte les billes rouges, puis toutes les billes du sac.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-CM1-018",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "LG-CM2-110",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 3x+2=14, alors x=",
+  "choix": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "rep": "4",
+  "hint": "Enlève 2 des deux côtés, puis divise par 3.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "LG-6-010",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "On tord une bande de papier d'un demi-tour et on colle ses deux bouts (ruban de Möbius). Combien de faces a cette surface ?",
+  "choix": [
+   "Une seule",
+   "Deux",
+   "Trois"
+  ],
+  "rep": "Une seule",
+  "hint": "Trace un trait au crayon au milieu de la bande sans lever le crayon : où reviens-tu ?",
+  "note": "« Nœud de Möbius » faux (c'est un ruban) ; réponse philosophique remplacée par une question vérifiable"
+ },
+ {
+  "id": "LG-6-014",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "La 'dissonance cognitive' (Festinger) : que se passe-t-il quand deux croyances se contredisent ?",
+  "choix": [
+   "Malaise psychologique → tendance à rationaliser pour réduire la contradiction",
+   "Acceptation paisible de la contradiction",
+   "Oubli immédiat"
+  ],
+  "rep": "Malaise psychologique → tendance à rationaliser pour réduire la contradiction",
+  "hint": "Fumeur qui sait que fumer tue → soit arrêter, soit minimiser le risque.",
+  "note": "Psychologie sociale (Festinger) : hors programme du collège"
+ },
+ {
+  "id": "LG-6-016",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "LG-6-023",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Wittgenstein : 'Les limites de mon langage sont les limites de mon monde.' Qu'implique cela pour la logique ?",
+  "choix": [
+   "La pensée est structurée par le langage — sans mots, pas de concepts",
+   "Le monde est petit",
+   "La logique est inutile"
+  ],
+  "rep": "La pensée est structurée par le langage — sans mots, pas de concepts",
+  "hint": "Tractatus : ce qu'on ne peut pas dire, on ne peut pas le penser clairement.",
+  "note": "Philosophie (Wittgenstein) : niveau terminale"
+ },
+ {
+  "id": "LG-6-079",
+  "action": "supprimer",
+  "note": "Doublon de LG-CP-029 (contraposée, même réponse) ; indice « Modus tollens » trop savant"
+ },
+ {
+  "id": "LG-6-097",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "enonce": "Si tu lances deux pièces, quelle est la probabilité d'avoir deux faces ?",
+  "choix": [
+   "1/4",
+   "1/2",
+   "1/3"
+  ],
+  "rep": "1/4",
+  "hint": "Écris toutes les issues possibles : PP, PF, FP, FF.",
+  "note": "Expérience à deux épreuves : 3ème ; l'indice donnait le calcul"
+ },
+ {
+  "id": "LG-6-101",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "LG-6-102",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Dans un paquet de 52 cartes, probabilité de tirer un as ?",
+  "choix": [
+   "1/13",
+   "1/4",
+   "1/52"
+  ],
+  "rep": "1/13",
+  "hint": "Combien y a-t-il d'as dans un jeu de 52 cartes ? Simplifie ensuite la fraction.",
+  "note": "Deux bonnes réponses (4/52 = 1/13) : choix rectifiés ; l'indice donnait la réponse"
+ },
+ {
+  "id": "LG-6-111",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Si 6 personnes se serrent la main avec tout le monde, combien de poignées ?",
+  "choix": [
+   "15",
+   "12",
+   "18"
+  ],
+  "rep": "15",
+  "hint": "Chaque personne serre la main des 5 autres, mais attention : chaque poignée est comptée deux fois.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM1-016",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-018",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le résultat de 1/2 + 1/3 ?",
+  "choix": [
+   "2/5",
+   "2/6",
+   "5/6",
+   "1"
+  ],
+  "rep": "5/6",
+  "hint": "Mets les deux fractions sur le même dénominateur : 6.",
+  "note": "Période harmonisée (fractions quelconques = début de 4ème)"
+ },
+ {
+  "id": "MA-CM1-023",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-025",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-028",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-CM1-032",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-033",
+  "action": "supprimer",
+  "note": "Doublon de MA-5E-004 (équation ax + b = c, réponse 6)"
+ },
+ {
+  "id": "MA-CM1-037",
+  "action": "supprimer",
+  "note": "Doublon de MA-6E-023 (3² + 4² = 25)"
+ },
+ {
+  "id": "MA-CM1-080",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM1-093",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Combien font 3/4 + 1/3 ?",
+  "choix": [
+   "4/7",
+   "13/12",
+   "4/12"
+  ],
+  "rep": "13/12",
+  "hint": "Mets les deux fractions sur le même dénominateur : 12.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM1-115",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-CM2-003",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "√144 = ? (Racine carrée de 144)",
+  "choix": [
+   "11",
+   "12",
+   "14"
+  ],
+  "rep": "12",
+  "hint": "Quel nombre multiplié par lui-même donne 144 ?",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-007",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "3/5 + 1/4 = ? (Attention : dénominateurs différents !)",
+  "choix": [
+   "4/9",
+   "17/20",
+   "4/20"
+  ],
+  "rep": "17/20",
+  "hint": "Réduis au même dénominateur : 20.",
+  "note": "L'indice donnait presque la réponse"
+ },
+ {
+  "id": "MA-CM2-024",
+  "action": "supprimer",
+  "note": "Doublon de MA-6E-002 (2³ = 8)"
+ },
+ {
+  "id": "MA-CM2-034",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Combien font 3/5 × 5/9 ?",
+  "choix": [
+   "1/5",
+   "1/3",
+   "1/2",
+   "3/5"
+  ],
+  "rep": "1/3",
+  "hint": "Multiplie les numérateurs entre eux, les dénominateurs entre eux, puis simplifie.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-045",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-018 (1/2 + 1/3)"
+ },
+ {
+  "id": "MA-CM2-046",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 2x-3=11, x=",
+  "choix": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "rep": "7",
+  "hint": "Ajoute 3 des deux côtés, puis divise par 2.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-051",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 4x+5=25, x=",
+  "choix": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "rep": "5",
+  "hint": "Enlève 5 des deux côtés, puis divise par 4.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-054",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-023 (2/3 × 3/4)"
+ },
+ {
+  "id": "MA-CM2-056",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 5(x-2)=15, x=",
+  "choix": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "rep": "5",
+  "hint": "Divise d'abord les deux membres par 5.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-058",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Combien font 3/4 ÷ 1/2 ?",
+  "choix": [
+   "3/8",
+   "3/4",
+   "3/2",
+   "6"
+  ],
+  "rep": "3/2",
+  "hint": "Diviser par une fraction, c'est multiplier par son inverse.",
+  "note": "L'indice donnait le calcul"
+ },
+ {
+  "id": "MA-CM2-062",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Combien font 1/4 + 1/6 ?",
+  "choix": [
+   "2/10",
+   "1/4",
+   "5/12",
+   "1/3"
+  ],
+  "rep": "5/12",
+  "hint": "Mets les deux fractions sur le même dénominateur : 12.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-064",
+  "action": "supprimer",
+  "note": "Doublon de MA-6E-022 (équation ax + b = c, réponse 3)"
+ },
+ {
+  "id": "MA-CM2-069",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 2(3x+1)=20, x=",
+  "choix": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "rep": "3",
+  "hint": "Développe 2(3x + 1), puis isole x.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-075",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est √225 ?",
+  "choix": [
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "rep": "15",
+  "hint": "Quel nombre multiplié par lui-même donne 225 ? Il se termine par 5.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-076",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 4x=3x+9, x=",
+  "choix": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "rep": "9",
+  "hint": "Enlève 3x des deux côtés.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-081",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-069 (équation avec parenthèses, réponse 3)"
+ },
+ {
+  "id": "MA-CM2-083",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-023 (produit de fractions, réponse 1/2)"
+ },
+ {
+  "id": "MA-CM2-086",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quelle est l'aire latérale d'un cylindre r=2, h=5 ? (π≈3)",
+  "choix": [
+   "30",
+   "50",
+   "60",
+   "120"
+  ],
+  "rep": "60",
+  "hint": "Déroule la surface : un rectangle de longueur 2 × π × r et de largeur h.",
+  "note": "L'indice ne parlait pas de π≈3 ; réponse vérifiée (2×3×2×5 = 60)"
+ },
+ {
+  "id": "MA-CM2-087",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Combien font 1/3 ÷ 2/3 ?",
+  "choix": [
+   "1/4",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "rep": "1/2",
+  "hint": "Diviser par une fraction, c'est multiplier par son inverse.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-088",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est √81 ?",
+  "choix": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "rep": "9",
+  "hint": "Quel nombre multiplié par lui-même donne 81 ?",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-089",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-051 (équation ax + b = c, réponse 5)"
+ },
+ {
+  "id": "MA-CM2-093",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 2x+3=4x-7, x=",
+  "choix": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "rep": "5",
+  "hint": "Regroupe les x d'un côté et les nombres de l'autre.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-094",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "Quel est le volume (en cm³) d'une pyramide à base carrée de 6 cm de côté et de 4 cm de hauteur ?",
+  "choix": [
+   "36",
+   "48",
+   "72",
+   "144"
+  ],
+  "rep": "48",
+  "hint": "Volume d'une pyramide = aire de la base × hauteur ÷ 3.",
+  "note": "L'indice donnait le calcul ; unités ajoutées"
+ },
+ {
+  "id": "MA-CM2-104",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-112 (produit d'une fraction par son inverse = 1)"
+ },
+ {
+  "id": "MA-CM2-105",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est √400 ?",
+  "choix": [
+   "18",
+   "19",
+   "20",
+   "22"
+  ],
+  "rep": "20",
+  "hint": "Quel nombre multiplié par lui-même donne 400 ? Pense à 2 × 2 = 4.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-106",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 4(x+2)=24, x=",
+  "choix": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "rep": "4",
+  "hint": "Divise d'abord les deux membres par 4.",
+  "note": "L'indice donnait une étape clé"
+ },
+ {
+  "id": "MA-CM2-110",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Si 7x-14=0, x=",
+  "choix": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "rep": "2",
+  "hint": "Ajoute 14 des deux côtés, puis divise par 7.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-CM2-112",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Combien font 3/7 × 7/3 ?",
+  "choix": [
+   "3/7",
+   "7/3",
+   "1",
+   "9/49"
+  ],
+  "rep": "1",
+  "hint": "Les deux fractions sont inverses l'une de l'autre.",
+  "note": "Indice trop sec"
+ },
+ {
+  "id": "MA-CM2-113",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quel est √169 ?",
+  "choix": [
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "rep": "13",
+  "hint": "Quel nombre multiplié par lui-même donne 169 ?",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "MA-6E-001",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-6E-002",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-6E-007",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-6E-009",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-6E-015",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-6E-019",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le plus petit multiple commun de 4 et de 6 ?",
+  "choix": [
+   "8",
+   "12",
+   "24"
+  ],
+  "rep": "12",
+  "hint": "Multiples de 4 : 4,8,12… Multiples de 6 : 6,12… Le premier commun ?",
+  "note": "Sigle PPCM retiré (hors programme) ; reste utile pour le dénominateur commun"
+ },
+ {
+  "id": "MA-6E-020",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6E-021",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-6E-022",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6E-023",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-6E-024",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-5E-001",
+  "action": "ok",
+  "periode": 3,
+  "note": "Double distributivité : 4ème"
+ },
+ {
+  "id": "MA-5E-002",
+  "action": "supprimer",
+  "note": "Doublon de MA-4E-014 (Pythagore 3-4-5) ; ne précisait pas que c est l'hypoténuse"
+ },
+ {
+  "id": "MA-5E-004",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-5E-007",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "MA-5E-016",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "MA-4E-003",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "3ème",
+  "enonce": "Résoudre l'équation produit (x − 2)(x − 3) = 0",
+  "choix": [
+   "x=1 ou x=6",
+   "x=2 ou x=3",
+   "x=-2 ou x=-3"
+  ],
+  "rep": "x=2 ou x=3",
+  "hint": "Un produit est nul si l'un de ses facteurs est nul.",
+  "note": "Factoriser un trinôme = lycée ; transformé en équation produit (3ème)"
+ },
+ {
+  "id": "MA-4E-011",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-4E-012",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Développe et réduis : (x + 3)(x - 2)",
+  "choix": [
+   "x² + x - 6",
+   "x² - x - 6",
+   "x² + 5x - 6"
+  ],
+  "rep": "x² + x - 6",
+  "hint": "Multiplie chaque terme de la première parenthèse par chaque terme de la seconde, puis réduis.",
+  "note": "Indice « FOIL » (sigle anglais) remplacé"
+ },
+ {
+  "id": "MA-4E-013",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-003 (√144)"
+ },
+ {
+  "id": "MA-4E-014",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-4E-016",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "enonce": "Simplifie : (3x²y) × (2xy³)",
+  "choix": [
+   "6x³y⁴",
+   "5x³y⁴",
+   "6x²y³"
+  ],
+  "rep": "6x³y⁴",
+  "hint": "Multiplie coefficients et additionne exposants.",
+  "note": "Produit de monômes à deux lettres avec exposants : plutôt 3ème"
+ },
+ {
+  "id": "MA-4E-017",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Résous le système : x + y = 5 et x - y = 1",
+  "choix": [
+   "x=3, y=2",
+   "x=2, y=3",
+   "x=4, y=1"
+  ],
+  "rep": "x=3, y=2",
+  "hint": "Additionne les deux équations.",
+  "note": "Systèmes d'équations : retirés du collège, vus en 2nde"
+ },
+ {
+  "id": "MA-4E-018",
+  "action": "corriger",
+  "periode": 5,
+  "enonce": "Quel est le volume d'un cylindre de rayon 3 cm et de hauteur 4 cm ? (π≈3,14)",
+  "choix": [
+   "≈ 75 cm³",
+   "≈ 113 cm³",
+   "≈ 150 cm³"
+  ],
+  "rep": "≈ 113 cm³",
+  "hint": "V = πr²h.",
+  "note": "Unités manquantes dans l'énoncé"
+ },
+ {
+  "id": "MA-4E-019",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "enonce": "Donne la valeur de tan(45°).",
+  "choix": [
+   "0",
+   "1",
+   "√2"
+  ],
+  "rep": "1",
+  "hint": "Dans un triangle rectangle isocèle, les deux côtés de l'angle droit sont égaux ; tan = opposé ÷ adjacent.",
+  "note": "Trigonométrie = 3ème ; choix « indéfini » remplacé, indice adapté au collège"
+ },
+ {
+  "id": "MA-4E-020",
+  "action": "corriger",
+  "periode": 4,
+  "classe": "5ème",
+  "enonce": "Développe : 3(x + 4)",
+  "choix": [
+   "3x + 12",
+   "3x + 4",
+   "x + 12"
+  ],
+  "rep": "3x + 12",
+  "hint": "Distributivité : k(a + b) = ka + kb.",
+  "note": "Simple distributivité : 5ème"
+ },
+ {
+  "id": "MA-4E-021",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "MA-4E-023",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "MA-4E-025",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Résous l'inéquation : 2x + 1 > 7",
+  "choix": [
+   "x > 3",
+   "x < 3",
+   "x = 3"
+  ],
+  "rep": "x > 3",
+  "hint": "Même méthode qu'une équation, mais attention au sens.",
+  "note": "Inéquations : retirées du collège, vues en 2nde"
+ },
+ {
+  "id": "MA-6-065",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM1-032 (3/4 ÷ 3)"
+ },
+ {
+  "id": "MA-6-069",
+  "action": "supprimer",
+  "note": "Doublon de MA-CM2-034 (produit de fractions, réponse 1/3)"
+ },
+ {
+  "id": "MA-LY-044",
+  "action": "supprimer",
+  "note": "Doublon de notion avec MA-6E-002 (2³ = 8) ; « résoudre 2ˣ = 8 » relève du lycée"
+ },
+ {
+  "id": "GE-CE1-123",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-CM2-093",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Par quel détroit passent les pétroliers du golfe Persique vers l'Asie ?",
+  "choix": [
+   "le Bosphore",
+   "le détroit d'Ormuz",
+   "le détroit de Malacca",
+   "le canal de Suez"
+  ],
+  "rep": "le détroit d'Ormuz",
+  "hint": "Un passage étroit entre l'Iran et la péninsule Arabique.",
+  "note": "Chiffre de l'indice inexact (~20 % du pétrole consommé)"
+ },
+ {
+  "id": "GE-5E-009",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-4E-003",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Pourquoi le concept de 'résilience territoriale' est-il central dans la géographie des risques ?",
+  "choix": [
+   "La résilience = absence de risques",
+   "Mesure la capacité à absorber un choc et se réorganiser malgré lui",
+   "La résilience territoriale est une notion militaire"
+  ],
+  "rep": "Mesure la capacité à absorber un choc et se réorganiser malgré lui",
+  "hint": "Nouvelle-Orléans après Katrina (2005) : 15 ans de reconstruction. Kobe après le séisme (1995) : reconstruit en 2 ans. Résiliences différentes.",
+  "note": "Résilience territoriale : notion savante (2nde, sociétés face aux risques)"
+ },
+ {
+  "id": "GE-4E-004",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Pourquoi tous les habitants du monde ne peuvent-ils pas voyager aussi librement ?",
+  "choix": [
+   "Tout le monde peut voyager partout sans visa",
+   "La nationalité détermine la liberté de mouvement — certains passeports ouvrent plus de 190 pays sans visa, d'autres moins de 30",
+   "Les flux migratoires sont uniquement économiques"
+  ],
+  "rep": "La nationalité détermine la liberté de mouvement — certains passeports ouvrent plus de 190 pays sans visa, d'autres moins de 30",
+  "hint": "Compare ce que peut faire, avec son seul passeport, un voyageur japonais et un voyageur afghan.",
+  "note": "Formulation savante simplifiée (mobilités = 4ème)"
+ },
+ {
+  "id": "GE-4E-005",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Pourquoi la 'géographie des ressources' est-elle inséparable de la 'géographie de la conflictualité' ?",
+  "choix": [
+   "Les conflits ont des causes uniquement idéologiques",
+   "L'accès aux ressources rares est au cœur de nombreux conflits contemporains",
+   "Les ressources seront toujours partagées pacifiquement"
+  ],
+  "rep": "L'accès aux ressources rares est au cœur de nombreux conflits contemporains",
+  "hint": "Cobalt du Congo (smartphones), lithium bolivien (batteries), eau du Nil (Éthiopie vs Égypte) : les ressources = conflits.",
+  "note": "Géopolitique des ressources : niveau lycée"
+ },
+ {
+  "id": "GE-4E-006",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Pourquoi la 'géographie des religions' explique-t-elle certaines frontières politiques ?",
+  "choix": [
+   "Les religions sont indépendantes des frontières",
+   "Des frontières suivent des lignes de fracture religieuses : Inde/Pakistan, Irlande du Nord, Liban",
+   "La géographie des religions est uniquement culturelle"
+  ],
+  "rep": "Des frontières suivent des lignes de fracture religieuses : Inde/Pakistan, Irlande du Nord, Liban",
+  "hint": "Partition de l'Inde (1947) : régions à majorité musulmane à l'Ouest et à l'Est → Pakistan, le reste → Inde. Des centaines de milliers à plus d'un million de morts.",
+  "note": "Géopolitique savante (religions et frontières)"
+ },
+ {
+  "id": "GE-4E-007",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Pourquoi la 'déforestation tropicale' est-elle un problème de géographie politique autant qu'écologique ?",
+  "choix": [
+   "C'est uniquement un problème écologique",
+   "Elle implique acteurs locaux, nationaux et multinationaux avec intérêts contradictoires",
+   "Seuls les pays pauvres déforestent"
+  ],
+  "rep": "Elle implique acteurs locaux, nationaux et multinationaux avec intérêts contradictoires",
+  "hint": "Amazonie : fazendeiros brésiliens, multinationales du soja, peuples indigènes, ONG mondiales, gouvernement Bolsonaro : géopolitique.",
+  "note": "Géographie politique savante ; indice daté (Bolsonaro)"
+ },
+ {
+  "id": "GE-4E-009",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Pourquoi la 'géographie de la pauvreté' est-elle multidimensionnelle ?",
+  "choix": [
+   "La pauvreté est uniquement monétaire",
+   "La pauvreté combine revenus, eau, éducation, santé, espace vert — dimensions spatiales",
+   "La géographie ne peut mesurer la pauvreté"
+  ],
+  "rep": "La pauvreté combine revenus, eau, éducation, santé, espace vert — dimensions spatiales",
+  "hint": "L'Indice de Développement Humain (IDH) combine revenus + espérance de vie + éducation. La pauvreté est toujours géographiquement concentrée.",
+  "note": "Approche savante de la pauvreté multidimensionnelle"
+ },
+ {
+  "id": "GE-4E-010",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Pourquoi la 'big data' révolutionne-t-elle la géographie contemporaine ?",
+  "choix": [
+   "La big data améliore la précision des cartes",
+   "Des milliards de données géolocalisées permettent d'analyser les comportements spatiaux en temps réel",
+   "La big data ne concerne que les villes"
+  ],
+  "rep": "Des milliards de données géolocalisées permettent d'analyser les comportements spatiaux en temps réel",
+  "hint": "Les téléphones portables de 5 milliards de personnes tracent leurs déplacements. La géographie des mobilités = big data.",
+  "note": "Big data et géographie : niveau lycée"
+ },
+ {
+  "id": "GE-4E-011",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-4E-014",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-4E-015",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-4E-016",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel continent est le moins urbanisé ?",
+  "choix": [
+   "L'Europe",
+   "L'Afrique",
+   "L'Asie"
+  ],
+  "rep": "L'Afrique",
+  "hint": "Ce continent est encore majoritairement rural, mais ses villes grandissent très vite.",
+  "note": "La bonne réponse se repérait à sa parenthèse"
+ },
+ {
+  "id": "GE-4E-017",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "5ème",
+  "enonce": "Qu'est-ce que le développement durable ?",
+  "choix": [
+   "Croissance économique maximale",
+   "Développement qui répond aux besoins présents sans compromettre ceux des générations futures",
+   "Protection de la nature uniquement"
+  ],
+  "rep": "Développement qui répond aux besoins présents sans compromettre ceux des générations futures",
+  "hint": "Brundtland, 1987.",
+  "note": "Développement durable : programme de 5ème"
+ },
+ {
+  "id": "GE-4E-019",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-4E-020",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-4E-022",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-4E-023",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "GE-4E-024",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Qu'est-ce qu'un pays émergent (BRICS) ?",
+  "choix": [
+   "Pays très riche",
+   "Pays en développement rapide avec une économie en forte croissance",
+   "Pays en guerre"
+  ],
+  "rep": "Pays en développement rapide avec une économie en forte croissance",
+  "hint": "À l'origine : Brésil, Russie, Inde, Chine, Afrique du Sud.",
+  "note": "Les BRICS se sont élargis depuis 2024"
+ },
+ {
+  "id": "GE-6-066",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Quel est le plus petit pays d'Europe ?",
+  "choix": [
+   "le Vatican",
+   "Monaco",
+   "le Liechtenstein"
+  ],
+  "rep": "le Vatican",
+  "hint": "Il se trouve entièrement à l'intérieur de la ville de Rome.",
+  "note": "Réponse fausse : le Liechtenstein n'est pas le plus petit pays d'Europe (Vatican, puis Monaco)"
+ },
+ {
+  "id": "GE-6-071",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-6-082",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Dans quelle ville siège le gouvernement des Pays-Bas ?",
+  "choix": [
+   "La Haye",
+   "Amsterdam",
+   "Rotterdam"
+  ],
+  "rep": "La Haye",
+  "hint": "Amsterdam est la capitale officielle, mais le gouvernement et le Parlement siègent ailleurs.",
+  "note": "Énoncé erroné : la capitale constitutionnelle est Amsterdam"
+ },
+ {
+  "id": "GE-LY-011",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "La mondialisation est caractérisée par l'intensification des flux de ?",
+  "choix": [
+   "capitaux, biens, personnes et informations",
+   "ressources naturelles",
+   "migrations uniquement",
+   "échanges culturels uniquement"
+  ],
+  "rep": "capitaux, biens, personnes et informations",
+  "hint": "Pense à tout ce qui circule entre les pays : argent, marchandises, gens, données.",
+  "note": "Indice hors sujet (Triade)"
+ },
+ {
+  "id": "GE-LY-017",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "enonce": "Le Sahel est une zone de transition entre le Sahara et ?",
+  "choix": [
+   "la savane tropicale",
+   "la forêt équatoriale",
+   "la méditerranée",
+   "la steppe tempérée"
+  ],
+  "rep": "la savane tropicale",
+  "hint": "Du Sénégal à l'Éthiopie : région aux défis climatiques",
+  "note": "Sahel, aridité et ressources : plutôt programme de 5ème"
+ },
+ {
+  "id": "GE-LY-020",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "GE-LY-026",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-LY-046",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "GE-LY-054",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "enonce": "Le Bangladesh est extrêmement vulnérable aux inondations à cause de ?",
+  "choix": [
+   "son delta et sa densité de population",
+   "ses reliefs montagneux",
+   "ses cyclones uniquement",
+   "son aridité"
+  ],
+  "rep": "son delta et sa densité de population",
+  "hint": "Plus de 170 millions d'habitants dans le delta du Gange et du Brahmapoutre.",
+  "note": "Risques et changement global : thème 3 de 5ème"
+ },
+ {
+  "id": "GE-LY-063",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "La notion de 'ville durable' inclut la mobilité douce, la mixité sociale et ?",
+  "choix": [
+   "l'efficacité énergétique",
+   "la croissance économique forte",
+   "l'expansion spatiale",
+   "la privatisation des services"
+  ],
+  "rep": "l'efficacité énergétique",
+  "hint": "Une ville durable cherche à consommer moins d'énergie.",
+  "note": "Indice peu parlant"
+ },
+ {
+  "id": "GE-LY-070",
+  "action": "corriger",
+  "periode": 5,
+  "classe": "5ème",
+  "enonce": "L'archipel des Maldives est le pays le plus menacé par ?",
+  "choix": [
+   "la montée du niveau des mers",
+   "les tsunamis",
+   "la déforestation",
+   "les séismes"
+  ],
+  "rep": "la montée du niveau des mers",
+  "hint": "Point culminant : 2,4 m au-dessus du niveau de la mer",
+  "note": "Risques et changement global : thème 3 de 5ème"
+ },
+ {
+  "id": "GE-LY-074",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "La géopolitique étudie les interactions entre ?",
+  "choix": [
+   "espace géographique et pouvoir politique",
+   "économie et culture",
+   "histoire et religion",
+   "environnement et démographie"
+  ],
+  "rep": "espace géographique et pouvoir politique",
+  "hint": "Ratzel, Mackinder, Lacoste : l'espace au service des nations",
+  "note": "Définition de la géopolitique (Ratzel, Mackinder) : niveau lycée"
+ },
+ {
+  "id": "GE-LY-078",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "GE-LY-081",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "GE-LY-102",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "SC-GS-035",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CE1-040",
+  "action": "supprimer",
+  "note": "Doublon de SC-4E-019 (définition de la tectonique des plaques)"
+ },
+ {
+  "id": "SC-CE1-086",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CE1-121",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CE2-055",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CE2-059",
+  "action": "supprimer",
+  "note": "Doublon de SC-6-048 (composition de l'eau)"
+ },
+ {
+  "id": "SC-CE2-070",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CE2-072",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CE2-074",
+  "action": "supprimer",
+  "note": "Doublon de SC-5E-016 (définition de l'atome)"
+ },
+ {
+  "id": "SC-CE2-077",
+  "action": "supprimer",
+  "note": "Doublon de SC-4E-016 (vitesse de la lumière)"
+ },
+ {
+  "id": "SC-CE2-079",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "enonce": "Quel est le pH de l'eau pure ?",
+  "choix": [
+   "0 (acide)",
+   "7 (neutre)",
+   "14 (basique)"
+  ],
+  "rep": "7 (neutre)",
+  "hint": "Ni acide ni basique",
+  "note": "pH, acides et bases : 3ème"
+ },
+ {
+  "id": "SC-CE2-092",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM1-026",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM1-033",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM1-041",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM1-047",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM1-056",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM1-067",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM1-088",
+  "action": "supprimer",
+  "note": "Doublon de SC-4E-016 (vitesse de la lumière)"
+ },
+ {
+  "id": "SC-CM1-094",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM1-096",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-CM1-098",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM1-103",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Qu'est-ce qu'une plaque tectonique ?",
+  "choix": [
+   "Une couche de l'atmosphère",
+   "Un fragment rigide de la lithosphère qui se déplace lentement",
+   "Un magma solidifié"
+  ],
+  "rep": "Un fragment rigide de la lithosphère qui se déplace lentement",
+  "hint": "Dérive des continents",
+  "note": "Une plaque est un fragment de lithosphère (croûte + manteau supérieur), pas seulement de croûte"
+ },
+ {
+  "id": "SC-CM1-110",
+  "action": "supprimer",
+  "note": "Doublon de SC-4E-017 (neurone)"
+ },
+ {
+  "id": "SC-CM2-025",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM2-026",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quelle est la formule chimique de l'eau ?",
+  "choix": [
+   "HO",
+   "H₂O",
+   "H₂O₂",
+   "OH₂"
+  ],
+  "rep": "H₂O",
+  "hint": "H est le symbole de l'hydrogène, O celui de l'oxygène ; le petit chiffre compte les atomes.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "SC-CM2-040",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-CM2-046",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "enonce": "Comment s'appelle la partie d'un atome chargée négativement ?",
+  "choix": [
+   "le proton",
+   "le neutron",
+   "l'électron",
+   "le noyau"
+  ],
+  "rep": "l'électron",
+  "hint": "Il tourne autour du noyau !",
+  "note": "Structure de l'atome (électrons, noyau) : 3ème"
+ },
+ {
+  "id": "SC-CM2-051",
+  "action": "supprimer",
+  "note": "Doublon de SC-4E-016 (vitesse de la lumière)"
+ },
+ {
+  "id": "SC-CM2-056",
+  "action": "supprimer",
+  "note": "Doublon de SC-4E-019 (tectonique des plaques)"
+ },
+ {
+  "id": "SC-CM2-067",
+  "action": "supprimer",
+  "note": "Doublon de SC-5E-016 (définition de l'atome)"
+ },
+ {
+  "id": "SC-CM2-080",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM2-082",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-CM2-090",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Comment s'appellent les actions qui s'opposent au glissement d'une surface sur une autre ?",
+  "choix": [
+   "la gravité",
+   "la tension",
+   "les frottements",
+   "la pression"
+  ],
+  "rep": "les frottements",
+  "hint": "Ils ralentissent un objet qui glisse.",
+  "note": "Accord de l'indice (« les frottements » : ils)"
+ },
+ {
+  "id": "SC-CM2-093",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM1-056 (le son est une vibration qui se propage dans un milieu)"
+ },
+ {
+  "id": "SC-CM2-095",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM1-033 (décomposition de la lumière par un prisme)"
+ },
+ {
+  "id": "SC-CM2-107",
+  "action": "supprimer",
+  "note": "Doublon de SC-4E-011 (résistance électrique)"
+ },
+ {
+  "id": "SC-6E-007",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "enonce": "Qu'est-ce que le microbiome humain ?",
+  "choix": [
+   "Nos cellules immunitaires",
+   "Les bactéries pathogènes",
+   "Billions de micro-organismes en symbiose dans notre corps"
+  ],
+  "rep": "Billions de micro-organismes en symbiose dans notre corps",
+  "hint": "Tu as ~38 billions de bactéries pour ~30 billions de cellules humaines. Tu es autant bactérie qu'humain !",
+  "note": "Microbiote et micro-organismes : 3ème"
+ },
+ {
+  "id": "SC-5E-015",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM2-026 (formule de l'eau)"
+ },
+ {
+  "id": "SC-5E-016",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-5E-019",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-4E-003",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Qu'est-ce que la magnétosphère terrestre et son rôle ?",
+  "choix": [
+   "Une couche atmosphérique",
+   "Le champ gravitationnel",
+   "Champ magnétique déviant le vent solaire et protégeant la vie"
+  ],
+  "rep": "Champ magnétique déviant le vent solaire et protégeant la vie",
+  "hint": "Sans magnétosphère, le vent solaire aurait arraché l'atmosphère terrestre (comme sur Mars).",
+  "note": "Magnétosphère et vent solaire : hors programme du collège"
+ },
+ {
+  "id": "SC-4E-005",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Qu'est-ce que la chronobiologie ?",
+  "choix": [
+   "La biologie du vieillissement",
+   "L'étude du temps de réaction",
+   "Étude des rythmes biologiques régulant les organismes"
+  ],
+  "rep": "Étude des rythmes biologiques régulant les organismes",
+  "hint": "Le rythme circadien = horloge interne de 24h. Le décalage horaire le perturbe. Nobel 2017.",
+  "note": "Chronobiologie : hors programme du collège"
+ },
+ {
+  "id": "SC-4E-007",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Qu'est-ce que le cycle du carbone et son déséquilibre actuel ?",
+  "choix": [
+   "La photosynthèse uniquement",
+   "La décomposition des organismes",
+   "Circulation du C entre sphères — perturbée par les émissions fossiles"
+  ],
+  "rep": "Circulation du C entre sphères — perturbée par les émissions fossiles",
+  "hint": "Avant l'industrialisation : CO₂ ~280 ppm. Aujourd'hui : ~420 ppm. L'augmentation vient des fossiles.",
+  "note": "Cycle du carbone : enseignement scientifique de lycée"
+ },
+ {
+  "id": "SC-4E-009",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Qu'est-ce que la coévolution (exemple des orchidées et papillons) ?",
+  "choix": [
+   "L'évolution parallèle indépendante",
+   "L'adaptation à un milieu commun",
+   "Deux espèces évoluent ensemble en réponse aux pressions mutuelles"
+  ],
+  "rep": "Deux espèces évoluent ensemble en réponse aux pressions mutuelles",
+  "hint": "Darwin a prédit un papillon avec une trompe de 30 cm pour une orchidée de Madagascar. Trouvé 40 ans après.",
+  "note": "Coévolution : niveau lycée"
+ },
+ {
+  "id": "SC-4E-011",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-4E-012",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-4E-013",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "SC-4E-016",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Quelle est la vitesse de la lumière dans le vide ?",
+  "choix": [
+   "3 000 km/s",
+   "300 000 km/s",
+   "3 000 000 km/s"
+  ],
+  "rep": "300 000 km/s",
+  "hint": "C'est la vitesse la plus grande possible : la lumière du Soleil met environ 8 minutes à nous parvenir.",
+  "note": "L'indice donnait la réponse sous une autre forme"
+ },
+ {
+  "id": "SC-4E-017",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-4E-018",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "enonce": "Que mesure le pH ?",
+  "choix": [
+   "La température",
+   "Le caractère acide ou basique d'une solution",
+   "La densité"
+  ],
+  "rep": "Le caractère acide ou basique d'une solution",
+  "hint": "pH < 7 = acide, pH > 7 = basique.",
+  "note": "pH, acides et bases : 3ème"
+ },
+ {
+  "id": "SC-4E-019",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Qu'est-ce que la tectonique des plaques ?",
+  "choix": [
+   "Formation des volcans uniquement",
+   "Le déplacement lent des plaques lithosphériques à la surface de la Terre",
+   "Étude des séismes uniquement"
+  ],
+  "rep": "Le déplacement lent des plaques lithosphériques à la surface de la Terre",
+  "hint": "Les plaques bougent de quelques cm par an.",
+  "note": "Les plaques sont lithosphériques (croûte + manteau supérieur), pas seulement la croûte"
+ },
+ {
+  "id": "SC-4E-020",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-4E-021",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "enonce": "Quelle est la différence entre virus et bactérie ?",
+  "choix": [
+   "Aucune différence",
+   "Le virus n'est pas une cellule ; la bactérie est un organisme unicellulaire",
+   "La bactérie est plus dangereuse"
+  ],
+  "rep": "Le virus n'est pas une cellule ; la bactérie est un organisme unicellulaire",
+  "hint": "Virus = parasite intracellulaire.",
+  "note": "Micro-organismes et immunité : 3ème"
+ },
+ {
+  "id": "SC-4E-022",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-4E-024",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Qu'est-ce que l'inertie ?",
+  "choix": [
+   "Force de gravitation",
+   "Tendance d'un objet à résister à tout changement de son mouvement",
+   "Énergie cinétique"
+  ],
+  "rep": "Tendance d'un objet à résister à tout changement de son mouvement",
+  "hint": "Newton : un objet au repos reste au repos.",
+  "note": "Principe d'inertie : 2nde"
+ },
+ {
+  "id": "SC-4E-025",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "3ème",
+  "enonce": "Quel est le numéro atomique de l'oxygène ?",
+  "choix": [
+   "6",
+   "8",
+   "16"
+  ],
+  "rep": "8",
+  "hint": "Le numéro atomique, c'est le nombre de protons du noyau. Pense au tableau périodique : H = 1, C = 6…",
+  "note": "Numéro atomique, protons : 3ème ; l'indice donnait la réponse"
+ },
+ {
+  "id": "SC-LY-003",
+  "action": "corriger",
+  "periode": 1,
+  "classe": "Lycée",
+  "enonce": "Qu'est-ce que le problème de l'origine de la vie (abiogenèse) ?",
+  "choix": [
+   "Comment les dinosaures sont apparus",
+   "Comment la vie vient de l'espace",
+   "Comment des molécules ont formé les premières cellules autoréplicantes ?"
+  ],
+  "rep": "Comment des molécules ont formé les premières cellules autoréplicantes ?",
+  "hint": "Hypothèses : monde ARN, cheminées hydrothermales, panspermie dirigée. Non résolue.",
+  "note": "Origine de la vie : niveau lycée (classe d'origine Lycée)"
+ },
+ {
+  "id": "SC-6-020",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "enonce": "Qu'est-ce que la mitose ?",
+  "choix": [
+   "Division d'une cellule en deux cellules filles identiques",
+   "Fusion de deux cellules",
+   "Mort cellulaire"
+  ],
+  "rep": "Division d'une cellule en deux cellules filles identiques",
+  "hint": "Mitose = croissance et renouvellement",
+  "note": "Division cellulaire : génétique de 3ème"
+ },
+ {
+  "id": "SC-6-025",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "SC-6-033",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "SC-6-043",
+  "action": "supprimer",
+  "note": "Doublon de SC-CM1-094 (roches magmatiques)"
+ },
+ {
+  "id": "SC-6-048",
+  "action": "corriger",
+  "periode": 2,
+  "enonce": "Quelle est la composition de l'eau ?",
+  "choix": [
+   "2 atomes d'hydrogène + 1 atome d'oxygène",
+   "1 hydrogène + 1 oxygène",
+   "3 oxygène + 2 hydrogène"
+  ],
+  "rep": "2 atomes d'hydrogène + 1 atome d'oxygène",
+  "hint": "Pense à la formule chimique de l'eau et lis les petits chiffres.",
+  "note": "L'indice donnait la réponse"
+ },
+ {
+  "id": "SC-LY-021",
+  "action": "supprimer",
+  "note": "Doublon de SC-4E-012 (loi d'Ohm)"
+ },
+ {
+  "id": "SC-LY-038",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "enonce": "La loi de Mendel sur la dominance dit que le caractère récessif est masqué par ?",
+  "choix": [
+   "le caractère dominant",
+   "un second allèle récessif",
+   "l'environnement",
+   "la méiose"
+  ],
+  "rep": "le caractère dominant",
+  "hint": "Aa → phénotype A dominant",
+  "note": "Allèles dominants et récessifs : génétique de 3ème"
+ },
+ {
+  "id": "SC-LY-071",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "SC-LY-088",
+  "action": "corriger",
+  "periode": 1,
+  "enonce": "Un écosystème comprend les êtres vivants (la biocénose) et leur ?",
+  "choix": [
+   "milieu de vie (biotope)",
+   "génome",
+   "comportement",
+   "évolution"
+  ],
+  "rep": "milieu de vie (biotope)",
+  "hint": "Biocénose + biotope = écosystème",
+  "note": "Énoncé faux : les êtres vivants forment la biocénose, pas le biotope"
+ },
+ {
+  "id": "HI-CM1-057",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-CM1-058",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-CM1-070",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-CM1-100",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-CM1-101",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-CM1-110",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-CM2-004",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Pourquoi la révolution technologique du XIXe siècle a-t-elle créé la question sociale ?",
+  "choix": [
+   "La technologie a amélioré immédiatement les conditions",
+   "Prolétarisation massive et misère ont créé une classe ouvrière revendicatrice",
+   "Les syndicats existaient avant la révolution industrielle"
+  ],
+  "rep": "Prolétarisation massive et misère ont créé une classe ouvrière revendicatrice",
+  "hint": "Usines, bas salaires, journées de 14 heures, travail des enfants : les ouvriers commencent à s'organiser.",
+  "note": "Indice inexact (Engels observe Manchester en 1845 ; Marx publie le Manifeste en 1848)"
+ },
+ {
+  "id": "HI-CM2-038",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-CM2-056",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-CM2-064",
+  "action": "supprimer",
+  "note": "Doublon de HI-4E-019 (date de la Commune de Paris)"
+ },
+ {
+  "id": "HI-CM2-065",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-CM2-066",
+  "action": "ok",
+  "periode": 2,
+  "note": "Période corrigée : Empire = période 2"
+ },
+ {
+  "id": "HI-CM2-068",
+  "action": "ok",
+  "periode": 2,
+  "note": "Période corrigée : Empire = période 2"
+ },
+ {
+  "id": "HI-CM2-070",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-CM2-087",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-CM2-089",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-CM2-100",
+  "action": "ok",
+  "periode": 2,
+  "note": "Période corrigée : Révolution = période 2"
+ },
+ {
+  "id": "HI-5E-021",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-4E-008",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "enonce": "Pourquoi la guerre d'Espagne (1936-1939) a-t-elle été appelée la « répétition générale » de la Seconde Guerre mondiale ?",
+  "choix": [
+   "C'était une guerre civile sans lien avec la Seconde Guerre mondiale",
+   "Les futures forces de la Seconde Guerre mondiale s'y affrontaient déjà, avec les mêmes méthodes",
+   "La guerre d'Espagne a directement déclenché la Seconde Guerre mondiale"
+  ],
+  "rep": "Les futures forces de la Seconde Guerre mondiale s'y affrontaient déjà, avec les mêmes méthodes",
+  "hint": "L'aviation allemande bombarde Guernica en 1937 ; l'URSS et les Brigades internationales aident les républicains.",
+  "note": "Guerre d'Espagne (1936-1939) : programme de 3ème ; « WW2 » remplacé"
+ },
+ {
+  "id": "HI-4E-015",
+  "action": "supprimer",
+  "note": "Doublon de HI-CE2-068 (abolition de l'esclavage en 1848) ; énoncé ambigu (1re abolition en 1794)"
+ },
+ {
+  "id": "HI-4E-018",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-4E-019",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-4E-020",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-4E-022",
+  "action": "ok",
+  "periode": 5
+ },
+ {
+  "id": "HI-4E-024",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-4E-025",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "Qui a peint 'Le Radeau de la Méduse' (1819) ?",
+  "choix": [
+   "Eugène Delacroix",
+   "Théodore Géricault",
+   "Jacques-Louis David"
+  ],
+  "rep": "Théodore Géricault",
+  "hint": "Tableau romantique sur le naufrage de la frégate la Méduse.",
+  "note": "Faute dans l'indice (« la Méduse », frégate)"
+ },
+ {
+  "id": "HI-6-067",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "5ème",
+  "enonce": "Quel document garantit les libertés des nobles anglais en 1215 ?",
+  "choix": [
+   "La Magna Carta",
+   "La Déclaration des droits",
+   "Le Code Napoléon"
+  ],
+  "rep": "La Magna Carta",
+  "hint": "Premier texte limitant le pouvoir royal",
+  "note": "Moyen Âge (1215) : programme de 5ème"
+ },
+ {
+  "id": "HI-6-072",
+  "action": "supprimer",
+  "note": "Doublon de HI-5E-021 (traite négrière)"
+ },
+ {
+  "id": "HI-6-076",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "HI-6-079",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM1-057 (définition de la colonisation)"
+ },
+ {
+  "id": "HI-6-082",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "HI-CE2-024",
+  "action": "supprimer",
+  "note": "Trop simple et même notion que HI-5E-021 (traite et esclavage)"
+ },
+ {
+  "id": "HI-CE2-067",
+  "action": "supprimer",
+  "note": "Doublon de HI-5E-021 (traite négrière)"
+ },
+ {
+  "id": "HI-CE2-068",
+  "action": "corriger",
+  "periode": 4,
+  "enonce": "En quelle année la France a-t-elle définitivement aboli l'esclavage ?",
+  "choix": [
+   "1789",
+   "1815",
+   "1848"
+  ],
+  "rep": "1848",
+  "hint": "Victor Schœlcher, au début de la IIe République.",
+  "note": "Indice précisé"
+ },
+ {
+  "id": "HI-CE2-070",
+  "action": "supprimer",
+  "note": "Doublon de HI-CM1-100 (indépendance des États-Unis, 1776) ; trop simple"
+ },
+ {
+  "id": "HI-CE2-080",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "HI-LY-049",
+  "action": "ok",
+  "periode": 4
+ },
+ {
+  "id": "HI-LY-072",
+  "action": "supprimer",
+  "note": "Doublon de HI-4E-020 (affaire Dreyfus) ; réponse réductrice"
+ },
+ {
+  "id": "FR-CM1-031",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM1-042",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM1-047",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM1-070",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM1-072",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM1-074",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM1-079",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM1-082",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "FR-CM1-092",
+  "action": "corriger",
+  "periode": 3,
+  "enonce": "Quelle est la règle d'accord pour 'tout' adverbe ?",
+  "choix": [
+   "Toujours invariable",
+   "'Tout' adverbe est invariable (sauf devant un adjectif féminin commençant par une consonne ou un h aspiré)",
+   "Toujours variable"
+  ],
+  "rep": "'Tout' adverbe est invariable (sauf devant un adjectif féminin commençant par une consonne ou un h aspiré)",
+  "hint": "Tout petits, toute petite",
+  "note": "Règle complétée (h aspiré)"
+ },
+ {
+  "id": "FR-CM1-099",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "FR-CM1-103",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CE1-010",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE1-011",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE1-015",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE1-020",
+  "action": "supprimer",
+  "note": "Doublon de AN-CM1-045 (conditionnel réel « if… will »)"
+ },
+ {
+  "id": "AN-CE1-028",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE1-029",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CE2-001",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CE2-002",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CE2-009",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CE2-073",
+  "action": "corriger",
+  "periode": 3,
+  "classe": "3ème",
+  "enonce": "Complete: 'I ___ French for two years.'",
+  "choix": [
+   "learn",
+   "am learning",
+   "have been learning"
+  ],
+  "rep": "have been learning",
+  "hint": "L'action a commencé dans le passé et continue encore aujourd'hui.",
+  "note": "Present perfect continu (B1) : 3ème"
+ },
+ {
+  "id": "AN-CM1-010",
+  "action": "ok",
+  "periode": 3
+ },
+ {
+  "id": "AN-CM1-023",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CM1-045",
+  "action": "corriger",
+  "periode": 2,
+  "classe": "3ème",
+  "enonce": "Complete: 'If it rains, we ___ (stay) at home.'",
+  "choix": [
+   "stayed",
+   "will stay",
+   "would stay"
+  ],
+  "rep": "will stay",
+  "hint": "Real condition → will",
+  "note": "Conditionnels : 3ème"
+ },
+ {
+  "id": "AN-CM1-046",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CM1-048",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CM1-050",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CM1-058",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CM1-070",
+  "action": "ok",
+  "periode": 2
+ },
+ {
+  "id": "AN-CM1-077",
+  "action": "ok",
+  "periode": 1
+ },
+ {
+  "id": "AN-CM1-079",
+  "action": "ok",
+  "periode": 2
+ }
+]
