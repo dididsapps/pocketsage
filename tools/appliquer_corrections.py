@@ -42,7 +42,7 @@ for fic in sys.argv[1:]:
         s = src[f]; l = m.group(0)
         if a == 'supprimer': src[f] = s[:m.start()] + s[m.end():]; n['supprimer'] += 1; continue
         if a == 'corriger':
-            for k in ('enonce', 'choix', 'rep', 'hint', 'classe'):
+            for k in ('enonce', 'choix', 'rep', 'hint', 'classe', 'expl'):
                 if c.get(k) not in (None, ''): l = champ(l, k, c[k])
             n['corriger'] += 1
         else: n['ok'] += 1
