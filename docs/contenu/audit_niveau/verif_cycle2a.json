@@ -1,0 +1,1454 @@
+[
+ {
+  "id": "HI-CE1-701",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Demain, ce sera samedi. Quel jour sommes-nous aujourd'hui ?",
+  "rep": "Vendredi",
+  "choix": [
+   "Jeudi",
+   "Vendredi",
+   "Dimanche"
+  ],
+  "diff": 1,
+  "hint": "Recule d'un jour dans la semaine.",
+  "expl": "Le jour qui vient juste avant samedi est vendredi.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-702",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Comment appelle-t-on tout ce qui s'est déjà passé avant aujourd'hui ?",
+  "rep": "Le passé",
+  "choix": [
+   "Le passé",
+   "Le présent",
+   "Le futur"
+  ],
+  "diff": 1,
+  "hint": "Pense à hier, à l'année dernière, à quand tu étais bébé.",
+  "expl": "Ce qui est déjà arrivé appartient au passé.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-703",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "« Demain, j'irai à la piscine. » Cette phrase parle de quel moment ?",
+  "rep": "Du futur",
+  "choix": [
+   "Du passé",
+   "Du présent",
+   "Du futur"
+  ],
+  "diff": 1,
+  "hint": "Demande-toi : est-ce que c'est déjà arrivé, ou pas encore ?",
+  "expl": "« Demain » annonce quelque chose qui va arriver : c'est le futur.",
+  "periode": 1,
+  "verif": "corrigé",
+  "note": "Indice trop explicite (disait que demain n'est pas encore arrivé)."
+ },
+ {
+  "id": "HI-CE1-704",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Combien de jours y a-t-il dans le mois de septembre ?",
+  "rep": "30",
+  "choix": [
+   "28",
+   "30",
+   "31"
+  ],
+  "diff": 2,
+  "hint": "Septembre fait partie des mois courts, mais ce n'est pas février.",
+  "expl": "Septembre compte 30 jours, comme avril, juin et novembre.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-705",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Quel mois vient juste après octobre ?",
+  "rep": "Novembre",
+  "choix": [
+   "Septembre",
+   "Novembre",
+   "Décembre"
+  ],
+  "diff": 1,
+  "hint": "Récite les mois dans l'ordre à partir de la rentrée.",
+  "expl": "Dans l'ordre : septembre, octobre, novembre, décembre.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-706",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Comment appelle-t-on une durée de 7 jours, du lundi au dimanche ?",
+  "rep": "Une semaine",
+  "choix": [
+   "Un mois",
+   "Une semaine",
+   "Une saison"
+  ],
+  "diff": 1,
+  "hint": "Il y en a environ 4 dans un mois.",
+  "expl": "Une semaine dure 7 jours.",
+  "periode": 1,
+  "verif": "corrigé",
+  "note": "Indice qui répétait l'énoncé sans aider."
+ },
+ {
+  "id": "HI-CE1-707",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Quelle saison commence vers le 22 septembre, peu après la rentrée ?",
+  "rep": "L'automne",
+  "choix": [
+   "L'été",
+   "L'automne",
+   "L'hiver"
+  ],
+  "diff": 2,
+  "hint": "C'est la saison où les feuilles changent de couleur.",
+  "expl": "L'automne commence vers le 22 septembre et finit vers le 21 décembre.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-708",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Dans quel ordre viennent les moments d'une journée ?",
+  "rep": "Matin, midi, soir",
+  "choix": [
+   "Soir, matin, midi",
+   "Matin, midi, soir",
+   "Midi, soir, matin"
+  ],
+  "diff": 1,
+  "hint": "Pense à ce que tu fais en te levant, puis au déjeuner, puis avant de dormir.",
+  "expl": "La journée commence le matin, passe par midi et se termine le soir.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-709",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "À quoi sert un calendrier ?",
+  "rep": "À repérer les jours, les semaines et les mois",
+  "choix": [
+   "À mesurer la température",
+   "À repérer les jours, les semaines et les mois",
+   "À trouver son chemin"
+  ],
+  "diff": 1,
+  "hint": "On l'accroche souvent au mur pour noter les anniversaires.",
+  "expl": "Un calendrier montre les jours, les semaines et les mois de l'année.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-710",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Sur une frise chronologique, où place-t-on les événements les plus anciens ?",
+  "rep": "Au début de la frise, à gauche",
+  "choix": [
+   "Au début de la frise, à gauche",
+   "À la fin de la frise, à droite",
+   "Au milieu de la frise"
+  ],
+  "diff": 2,
+  "hint": "Une frise se lit comme une ligne d'écriture.",
+  "expl": "On lit une frise de gauche à droite, du plus ancien au plus récent.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-711",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Combien de mois dure une saison, à peu près ?",
+  "rep": "3",
+  "choix": [
+   "2",
+   "3",
+   "6"
+  ],
+  "diff": 2,
+  "hint": "Il y a 4 saisons et 12 mois dans une année.",
+  "expl": "12 mois partagés en 4 saisons, cela fait environ 3 mois par saison.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-712",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Combien de jours y a-t-il dans une année bissextile ?",
+  "rep": "366",
+  "choix": [
+   "360",
+   "365",
+   "366"
+  ],
+  "diff": 3,
+  "hint": "Tous les 4 ans, février gagne un jour de plus.",
+  "expl": "Une année bissextile a un 29 février en plus, donc 366 jours.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-713",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Laquelle de ces durées est la plus longue ?",
+  "rep": "Une année",
+  "choix": [
+   "Une semaine",
+   "Un mois",
+   "Une année"
+  ],
+  "diff": 1,
+  "hint": "Cherche celle qui contient les deux autres.",
+  "expl": "Une année contient 12 mois et environ 52 semaines.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-714",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Quel jour vient deux jours après jeudi ?",
+  "rep": "Samedi",
+  "choix": [
+   "Vendredi",
+   "Samedi",
+   "Dimanche"
+  ],
+  "diff": 1,
+  "hint": "Avance d'un jour, puis encore d'un jour.",
+  "expl": "Jeudi, vendredi, puis samedi.",
+  "periode": 2,
+  "verif": "corrigé",
+  "note": "Doublon de LG-CP-015 (lundi + 2 jours = mercredi) : jour de départ changé."
+ },
+ {
+  "id": "HI-CE1-715",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Qui est le frère de ton papa ?",
+  "rep": "Ton oncle",
+  "choix": [
+   "Ton oncle",
+   "Ton grand-père",
+   "Ton cousin"
+  ],
+  "diff": 1,
+  "hint": "Il est de la même génération que ton papa.",
+  "expl": "Le frère de ton père (ou de ta mère) est ton oncle.",
+  "periode": 3,
+  "verif": "corrigé",
+  "note": "Doublon de LG-CP-099 (le papa de papa = grand-père) : remplacé par l'oncle."
+ },
+ {
+  "id": "HI-CE1-716",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Comment appelle-t-on les enfants de ton oncle et de ta tante ?",
+  "rep": "Tes cousins",
+  "choix": [
+   "Tes cousins",
+   "Tes frères",
+   "Tes neveux"
+  ],
+  "diff": 1,
+  "hint": "Ils ont les mêmes grands-parents que toi, mais pas les mêmes parents.",
+  "expl": "Les enfants de ton oncle et de ta tante sont tes cousins.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-717",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Dans une famille, qui est né en premier ?",
+  "rep": "Les grands-parents",
+  "choix": [
+   "Les enfants",
+   "Les parents",
+   "Les grands-parents"
+  ],
+  "diff": 1,
+  "hint": "Cherche la génération la plus ancienne.",
+  "expl": "Les grands-parents sont nés avant les parents, qui sont nés avant les enfants.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-718",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Ta maman est la fille de ta grand-mère. Qui est ta grand-mère pour ta maman ?",
+  "rep": "Sa mère",
+  "choix": [
+   "Sa sœur",
+   "Sa mère",
+   "Sa tante"
+  ],
+  "diff": 2,
+  "hint": "Si ta maman est sa fille, elle a donc une maman elle aussi…",
+  "expl": "Ta grand-mère est la mère de ta maman.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-719",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Comment s'appelle le schéma qui montre les membres d'une famille et leurs liens ?",
+  "rep": "Un arbre généalogique",
+  "choix": [
+   "Une carte routière",
+   "Un arbre généalogique",
+   "Un calendrier"
+  ],
+  "diff": 2,
+  "hint": "Il a des branches, comme une plante, mais avec des noms de personnes.",
+  "expl": "L'arbre généalogique montre les parents, grands-parents, enfants… d'une famille.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-720",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Qu'est-ce qu'une génération ?",
+  "rep": "Des personnes nées à peu près à la même époque",
+  "choix": [
+   "Des personnes nées à peu près à la même époque",
+   "Des personnes qui habitent la même rue",
+   "Des personnes qui ont le même prénom"
+  ],
+  "diff": 3,
+  "hint": "Tes parents et ton oncle en forment une, tes grands-parents en forment une autre.",
+  "expl": "Une génération regroupe des personnes nées à peu près au même moment.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-721",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Autrefois, avec quoi les écoliers écrivaient-ils dans leur cahier ?",
+  "rep": "Avec une plume et de l'encre",
+  "choix": [
+   "Avec une tablette",
+   "Avec une plume et de l'encre",
+   "Avec un stylo à bille"
+  ],
+  "diff": 2,
+  "hint": "Il fallait la tremper dans un petit pot posé sur le pupitre.",
+  "expl": "Les élèves trempaient une plume dans un encrier pour écrire.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-722",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Avant l'électricité, comment s'éclairait-on le soir à la maison ?",
+  "rep": "Avec des bougies et des lampes à huile",
+  "choix": [
+   "Avec des ampoules",
+   "Avec des bougies et des lampes à huile",
+   "Avec des lampes de poche"
+  ],
+  "diff": 1,
+  "hint": "Il fallait allumer une petite flamme.",
+  "expl": "Sans électricité, on utilisait des flammes : bougies et lampes à huile.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-723",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Autrefois, comment lavait-on souvent le linge ?",
+  "rep": "À la main, au lavoir",
+  "choix": [
+   "Dans une machine à laver",
+   "À la main, au lavoir",
+   "Au pressing"
+  ],
+  "diff": 2,
+  "hint": "On frottait et on battait le linge dans un bassin d'eau, avec les voisines.",
+  "expl": "Avant les machines, on lavait le linge à la main, souvent au lavoir du village.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-724",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Lequel de ces objets n'existait pas quand tes arrière-grands-parents étaient enfants ?",
+  "rep": "La tablette tactile",
+  "choix": [
+   "Le vélo",
+   "La tablette tactile",
+   "Le livre"
+  ],
+  "diff": 2,
+  "hint": "Cherche l'objet qui a un écran et qui est très récent.",
+  "expl": "La tablette tactile est une invention récente ; le vélo et le livre sont bien plus anciens.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-725",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Autrefois, comment chauffait-on souvent les maisons ?",
+  "rep": "Avec un poêle ou une cheminée à bois",
+  "choix": [
+   "Avec une pompe à chaleur",
+   "Avec un poêle ou une cheminée à bois",
+   "Avec un climatiseur"
+  ],
+  "diff": 1,
+  "hint": "Il fallait aller chercher des bûches.",
+  "expl": "On brûlait du bois dans un poêle ou une cheminée pour se chauffer.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-726",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Autrefois, en classe, sur quoi les élèves écrivaient-ils à la craie ?",
+  "rep": "Sur une ardoise",
+  "choix": [
+   "Sur une ardoise",
+   "Sur un écran",
+   "Sur un cahier"
+  ],
+  "diff": 1,
+  "hint": "C'est une petite plaque noire qu'on efface avec un chiffon.",
+  "expl": "Les élèves écrivaient à la craie sur une ardoise, qu'ils pouvaient effacer.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-727",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Avant les CD et les téléphones, avec quoi écoutait-on de la musique à la maison ?",
+  "rep": "Avec un tourne-disque",
+  "choix": [
+   "Avec un tourne-disque",
+   "Avec un ordinateur portable",
+   "Avec une enceinte connectée"
+  ],
+  "diff": 2,
+  "hint": "On y posait de grands disques noirs qui tournaient.",
+  "expl": "Le tourne-disque lisait des disques vinyles, bien avant les CD.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-728",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "À quelle période les humains ont-ils peint des animaux sur les murs des grottes ?",
+  "rep": "À la Préhistoire",
+  "choix": [
+   "À la Préhistoire",
+   "Au Moyen Âge",
+   "Aujourd'hui"
+  ],
+  "diff": 2,
+  "hint": "C'est la période la plus ancienne de l'histoire des humains.",
+  "expl": "À la Préhistoire, les humains peignaient des chevaux, des bisons ou des cerfs sur les parois des grottes.",
+  "periode": 5,
+  "verif": "corrigé",
+  "note": "Doublon de HI-CE1-023 (Préhistoire = avant l'écriture) : autre fait sur la Préhistoire."
+ },
+ {
+  "id": "HI-CE1-729",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "À quelle période construisait-on des châteaux forts avec des chevaliers ?",
+  "rep": "Au Moyen Âge",
+  "choix": [
+   "À la Préhistoire",
+   "Au Moyen Âge",
+   "Aujourd'hui"
+  ],
+  "diff": 2,
+  "hint": "C'est l'époque des seigneurs et des tournois.",
+  "expl": "Les châteaux forts et les chevaliers appartiennent au Moyen Âge.",
+  "periode": 5,
+  "verif": "ok"
+ },
+ {
+  "id": "HI-CE1-730",
+  "classe": "CE1",
+  "cat": "📅",
+  "type": "Histoire",
+  "enonce": "Range ces périodes de la plus ancienne à la plus récente.",
+  "rep": "Préhistoire, Antiquité, Moyen Âge",
+  "choix": [
+   "Préhistoire, Moyen Âge, Antiquité",
+   "Préhistoire, Antiquité, Moyen Âge",
+   "Antiquité, Préhistoire, Moyen Âge"
+  ],
+  "diff": 3,
+  "hint": "Les chevaliers et les châteaux forts sont arrivés après les Romains.",
+  "expl": "On a d'abord la Préhistoire, puis l'Antiquité, puis le Moyen Âge.",
+  "periode": 5,
+  "verif": "corrigé",
+  "note": "Une seule proposition commençait par la Préhistoire et l'indice la désignait : distracteurs et indice revus."
+ },
+ {
+  "id": "GE-CE1-701",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Dans quel sens lit-on une ligne écrite en français ?",
+  "rep": "De gauche à droite",
+  "choix": [
+   "De gauche à droite",
+   "De droite à gauche",
+   "De bas en haut"
+  ],
+  "diff": 1,
+  "hint": "Regarde où commence la première ligne de ton livre.",
+  "expl": "En français, on lit et on écrit de gauche à droite.",
+  "periode": 1,
+  "verif": "corrigé",
+  "note": "Question trop facile (réponse dans le mot « droitier ») et redondante avec GE-CP-719 : remplacée par le sens de lecture."
+ },
+ {
+  "id": "GE-CE1-702",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Qu'est-ce qu'un plan ?",
+  "rep": "Un dessin d'un lieu vu de dessus",
+  "choix": [
+   "Une photo prise de côté",
+   "Un dessin d'un lieu vu de dessus",
+   "Un tableau de peinture"
+  ],
+  "diff": 1,
+  "hint": "Imagine que tu regardes ta classe depuis le plafond.",
+  "expl": "Un plan représente un lieu vu d'en haut, comme un oiseau le verrait.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-703",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Sur un plan, à quoi sert la légende ?",
+  "rep": "À expliquer les couleurs et les symboles",
+  "choix": [
+   "À raconter une histoire",
+   "À expliquer les couleurs et les symboles",
+   "À donner la date"
+  ],
+  "diff": 2,
+  "hint": "C'est le petit cadre, souvent dans un coin, avec des petits dessins.",
+  "expl": "La légende dit ce que signifie chaque couleur ou chaque symbole du plan.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-704",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Ton ami est assis face à toi. Il lève sa main droite. De quel côté la vois-tu ?",
+  "rep": "À ma gauche",
+  "choix": [
+   "À ma gauche",
+   "À ma droite",
+   "Au-dessus de moi"
+  ],
+  "diff": 3,
+  "hint": "Quand on est face à face, les côtés sont inversés.",
+  "expl": "Face à face, la droite de ton ami se trouve de ton côté gauche.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-705",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Le chat est en dessous de la table. On dit qu'il est…",
+  "rep": "sous la table",
+  "choix": [
+   "sur la table",
+   "sous la table",
+   "derrière la table"
+  ],
+  "diff": 1,
+  "hint": "Le contraire de « sur ».",
+  "expl": "« En dessous », cela se dit « sous ».",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-706",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Dans le rang, l'élève qui marche juste avant toi est…",
+  "rep": "devant toi",
+  "choix": [
+   "devant toi",
+   "derrière toi",
+   "à côté de toi"
+  ],
+  "diff": 1,
+  "hint": "Tu vois son dos quand tu marches.",
+  "expl": "Celui qui est avant toi dans le rang se trouve devant toi.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-707",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Sur une carte, quel point cardinal est en général en haut ?",
+  "rep": "Le nord",
+  "choix": [
+   "Le nord",
+   "Le sud",
+   "L'est"
+  ],
+  "diff": 2,
+  "hint": "C'est la direction indiquée par l'aiguille d'une boussole.",
+  "expl": "Sur la plupart des cartes, le nord est en haut.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-708",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Quel paysage voit-on avec des champs, des fermes et des petits villages ?",
+  "rep": "La campagne",
+  "choix": [
+   "La ville",
+   "La campagne",
+   "La montagne"
+  ],
+  "diff": 1,
+  "hint": "On y croise des vaches et des tracteurs.",
+  "expl": "Les champs et les fermes sont typiques de la campagne.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-709",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Dans quel paysage trouve-t-on des immeubles, beaucoup de rues et de magasins ?",
+  "rep": "La ville",
+  "choix": [
+   "La ville",
+   "La campagne",
+   "Le désert"
+  ],
+  "diff": 1,
+  "hint": "Il y a beaucoup d'habitants, de bus et de voitures.",
+  "expl": "Les immeubles et les nombreux magasins sont typiques de la ville.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-710",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Comment appelle-t-on le bord de mer, là où la terre rencontre la mer ?",
+  "rep": "Le littoral",
+  "choix": [
+   "Le littoral",
+   "La vallée",
+   "Le sommet"
+  ],
+  "diff": 2,
+  "hint": "On y trouve des plages, des ports et parfois des falaises.",
+  "expl": "Le littoral est la zone au bord de la mer.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-711",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Comment s'appelle le creux entre deux montagnes, souvent avec une rivière au fond ?",
+  "rep": "Une vallée",
+  "choix": [
+   "Une vallée",
+   "Une colline",
+   "Une falaise"
+  ],
+  "diff": 2,
+  "hint": "C'est la partie basse, entre les pentes.",
+  "expl": "Une vallée est un creux allongé entre des montagnes ou des collines.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-712",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Comment s'appelle le point le plus haut d'une montagne ?",
+  "rep": "Le sommet",
+  "choix": [
+   "Le sommet",
+   "La plaine",
+   "Le port"
+  ],
+  "diff": 1,
+  "hint": "Les alpinistes veulent l'atteindre.",
+  "expl": "Le sommet est le haut de la montagne.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-713",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où s'arrêtent les bateaux pour charger et décharger ?",
+  "rep": "Dans un port",
+  "choix": [
+   "Dans une gare",
+   "Dans un port",
+   "Dans un aéroport"
+  ],
+  "diff": 1,
+  "hint": "Cet endroit est au bord de l'eau.",
+  "expl": "Les bateaux accostent dans un port.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-714",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Comment s'appelle un grand paysage très plat, sans montagnes ?",
+  "rep": "Une plaine",
+  "choix": [
+   "Une plaine",
+   "Une montagne",
+   "Une falaise"
+  ],
+  "diff": 2,
+  "hint": "On peut y voir très loin car il n'y a pas de bosses.",
+  "expl": "Une plaine est une grande étendue plate.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-715",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Qu'est-ce qu'un globe terrestre ?",
+  "rep": "Une boule qui représente la Terre",
+  "choix": [
+   "Une boule qui représente la Terre",
+   "Une lampe ronde",
+   "Un ballon de football"
+  ],
+  "diff": 1,
+  "hint": "On peut le faire tourner pour trouver les pays.",
+  "expl": "Le globe est une maquette ronde de notre planète.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-716",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Sur un globe ou une carte, de quelle couleur sont en général les mers et les océans ?",
+  "rep": "En bleu",
+  "choix": [
+   "En bleu",
+   "En vert",
+   "En marron"
+  ],
+  "diff": 1,
+  "hint": "C'est la couleur qu'on utilise pour l'eau.",
+  "expl": "On colorie l'eau en bleu sur les cartes et les globes.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-717",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Pourquoi y a-t-il le jour et la nuit ?",
+  "rep": "Parce que la Terre tourne sur elle-même",
+  "choix": [
+   "Parce que le Soleil s'éteint",
+   "Parce que la Terre tourne sur elle-même",
+   "Parce que les nuages cachent le Soleil"
+  ],
+  "diff": 2,
+  "hint": "Le Soleil brille toujours : c'est notre planète qui bouge.",
+  "expl": "En tournant sur elle-même, la Terre nous place tantôt face au Soleil, tantôt à l'opposé.",
+  "periode": 3,
+  "verif": "corrigé",
+  "note": "Formulation ambiguë (la nuit présentée comme une partie de la « journée »)."
+ },
+ {
+  "id": "GE-CE1-718",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Combien de temps met la Terre pour faire un tour complet sur elle-même ?",
+  "rep": "Un jour",
+  "choix": [
+   "Une heure",
+   "Un jour",
+   "Une semaine"
+  ],
+  "diff": 2,
+  "hint": "Pendant ce tour, on a un matin, un après-midi et une nuit.",
+  "expl": "La Terre fait un tour sur elle-même en un jour, soit environ 24 heures.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-719",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "De quel côté le Soleil se lève-t-il ?",
+  "rep": "À l'est",
+  "choix": [
+   "À l'est",
+   "À l'ouest",
+   "Au nord"
+  ],
+  "diff": 2,
+  "hint": "Sur une carte, ce point cardinal est à droite.",
+  "expl": "Le Soleil se lève à l'est et se couche à l'ouest.",
+  "periode": 3,
+  "verif": "corrigé",
+  "note": "Indice circulaire (renvoyait au coucher du Soleil sans aider)."
+ },
+ {
+  "id": "GE-CE1-720",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Autour de quel astre la Terre tourne-t-elle ?",
+  "rep": "Le Soleil",
+  "choix": [
+   "La Lune",
+   "Le Soleil",
+   "Mars"
+  ],
+  "diff": 1,
+  "hint": "C'est une étoile qui nous éclaire et nous chauffe.",
+  "expl": "La Terre tourne autour du Soleil en un an.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-721",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Sur quel continent se trouve la Chine ?",
+  "rep": "L'Asie",
+  "choix": [
+   "L'Asie",
+   "L'Afrique",
+   "L'Europe"
+  ],
+  "diff": 2,
+  "hint": "C'est le plus grand continent : on y trouve aussi l'Inde et le Japon.",
+  "expl": "La Chine est en Asie.",
+  "periode": 4,
+  "verif": "corrigé",
+  "note": "Indice ambigu (« les Indiens » peut évoquer les Amérindiens)."
+ },
+ {
+  "id": "GE-CE1-722",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Sur quel continent se trouve le Canada ?",
+  "rep": "L'Amérique",
+  "choix": [
+   "L'Europe",
+   "L'Amérique",
+   "L'Océanie"
+  ],
+  "diff": 2,
+  "hint": "Il faut traverser l'océan Atlantique pour y aller depuis la France.",
+  "expl": "Le Canada se trouve en Amérique du Nord.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-723",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Quel continent est formé de l'Australie et de nombreuses îles ?",
+  "rep": "L'Océanie",
+  "choix": [
+   "L'Océanie",
+   "L'Asie",
+   "L'Antarctique"
+  ],
+  "diff": 2,
+  "hint": "C'est là que vivent les kangourous.",
+  "expl": "L'Océanie regroupe l'Australie et de nombreuses îles du Pacifique.",
+  "periode": 4,
+  "verif": "corrigé",
+  "note": "Indice qui donnait la réponse (« ressemble au mot océan »)."
+ },
+ {
+  "id": "GE-CE1-724",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Quel océan se trouve entre l'Afrique, l'Asie et l'Australie ?",
+  "rep": "L'océan Indien",
+  "choix": [
+   "L'océan Atlantique",
+   "L'océan Indien",
+   "L'océan Arctique"
+  ],
+  "diff": 2,
+  "hint": "Il porte le nom d'un grand pays d'Asie.",
+  "expl": "L'océan Indien baigne l'Afrique de l'Est, le sud de l'Asie et l'Australie.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-725",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Quelle grande ville française se trouve au bord de la mer Méditerranée ?",
+  "rep": "Marseille",
+  "choix": [
+   "Lille",
+   "Marseille",
+   "Strasbourg"
+  ],
+  "diff": 2,
+  "hint": "Cette ville est dans le sud de la France et possède un grand port.",
+  "expl": "Marseille est un grand port sur la Méditerranée.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-726",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Quel fleuve traverse la ville de Lyon et se jette dans la Méditerranée ?",
+  "rep": "Le Rhône",
+  "choix": [
+   "La Seine",
+   "Le Rhône",
+   "La Garonne"
+  ],
+  "diff": 2,
+  "hint": "Il descend des Alpes suisses vers le sud.",
+  "expl": "Le Rhône passe à Lyon puis se jette dans la Méditerranée.",
+  "periode": 5,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-727",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Quel fleuve traverse la ville de Bordeaux ?",
+  "rep": "La Garonne",
+  "choix": [
+   "La Loire",
+   "La Garonne",
+   "Le Rhin"
+  ],
+  "diff": 3,
+  "hint": "Il prend sa source dans les Pyrénées, dans le sud-ouest.",
+  "expl": "La Garonne coule dans le sud-ouest et passe à Bordeaux.",
+  "periode": 5,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-728",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Dans quel océan se jette la Loire ?",
+  "rep": "L'océan Atlantique",
+  "choix": [
+   "L'océan Atlantique",
+   "L'océan Pacifique",
+   "L'océan Indien"
+  ],
+  "diff": 2,
+  "hint": "C'est l'océan qui borde l'ouest de la France.",
+  "expl": "La Loire se jette dans l'Atlantique, près de Saint-Nazaire.",
+  "periode": 5,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CE1-729",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Quelle grande île de la mer Méditerranée est française ?",
+  "rep": "La Corse",
+  "choix": [
+   "La Corse",
+   "La Sicile",
+   "La Sardaigne"
+  ],
+  "diff": 2,
+  "hint": "On la surnomme « l'île de Beauté ».",
+  "expl": "La Corse est une grande île française de la Méditerranée.",
+  "periode": 5,
+  "verif": "corrigé",
+  "note": "Inexact : la Corse n'est pas la seule île française de Méditerranée (îles d'Hyères…) ; indice Napoléon peu adapté à 7 ans."
+ },
+ {
+  "id": "GE-CE1-730",
+  "classe": "CE1",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Sur une carte de France, où se trouve la Bretagne ?",
+  "rep": "À l'ouest",
+  "choix": [
+   "À l'ouest",
+   "À l'est",
+   "Au sud"
+  ],
+  "diff": 2,
+  "hint": "Elle avance dans l'océan Atlantique.",
+  "expl": "La Bretagne est la pointe ouest de la France.",
+  "periode": 5,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-701",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Quand le Soleil brille dans le ciel, c'est…",
+  "rep": "le jour",
+  "choix": [
+   "le jour",
+   "la nuit",
+   "minuit"
+  ],
+  "diff": 1,
+  "hint": "On voit bien dehors sans lampe.",
+  "expl": "Quand le Soleil éclaire, il fait jour.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-702",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Le ballon est posé tout en haut, au-dessus de l'armoire. Il est…",
+  "rep": "sur l'armoire",
+  "choix": [
+   "sur l'armoire",
+   "sous l'armoire",
+   "dans l'armoire"
+  ],
+  "diff": 1,
+  "hint": "On le voit quand on lève la tête.",
+  "expl": "Posé au-dessus, le ballon est sur l'armoire.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-703",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Le maître parle face à la classe. Les élèves le voient…",
+  "rep": "devant eux",
+  "choix": [
+   "devant eux",
+   "derrière eux",
+   "au-dessus d'eux"
+  ],
+  "diff": 1,
+  "hint": "Ils n'ont pas besoin de se retourner.",
+  "expl": "Ce qu'on voit en regardant droit devant soi est devant nous.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-704",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où joue-t-on à la récréation ?",
+  "rep": "dans la cour",
+  "choix": [
+   "dans la cour",
+   "à la cantine",
+   "au bureau"
+  ],
+  "diff": 1,
+  "hint": "C'est dehors, dans l'école.",
+  "expl": "À la récréation, on joue dans la cour.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-705",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où dort-on, dans la maison ?",
+  "rep": "dans la chambre",
+  "choix": [
+   "dans la chambre",
+   "dans la cuisine",
+   "dans le garage"
+  ],
+  "diff": 1,
+  "hint": "Il y a un lit dans cette pièce.",
+  "expl": "On dort dans la chambre, dans son lit.",
+  "periode": 1,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-706",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où trouve-t-on du sable et des vagues ?",
+  "rep": "à la plage",
+  "choix": [
+   "à la plage",
+   "en forêt",
+   "en ville"
+  ],
+  "diff": 1,
+  "hint": "On y fait des châteaux de sable.",
+  "expl": "La plage est au bord de la mer, avec du sable et des vagues.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-707",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où trouve-t-on beaucoup d'arbres ?",
+  "rep": "dans la forêt",
+  "choix": [
+   "dans la forêt",
+   "dans le désert",
+   "sur la plage"
+  ],
+  "diff": 1,
+  "hint": "Les écureuils y vivent.",
+  "expl": "Une forêt est un lieu plein d'arbres.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-708",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où voit-on des vaches, des champs et des tracteurs ?",
+  "rep": "à la campagne",
+  "choix": [
+   "à la campagne",
+   "en ville",
+   "à la plage"
+  ],
+  "diff": 1,
+  "hint": "C'est là que travaillent les agriculteurs.",
+  "expl": "Les champs et les fermes sont à la campagne.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-709",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où y a-t-il beaucoup d'immeubles et de voitures ?",
+  "rep": "en ville",
+  "choix": [
+   "en ville",
+   "à la ferme",
+   "en forêt"
+  ],
+  "diff": 1,
+  "hint": "Beaucoup de gens y habitent, les uns au-dessus des autres.",
+  "expl": "La ville a beaucoup d'immeubles, de rues et de voitures.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-710",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où peut-on faire du ski en hiver ?",
+  "rep": "à la montagne",
+  "choix": [
+   "à la montagne",
+   "à la plage",
+   "en ville"
+  ],
+  "diff": 1,
+  "hint": "Il faut de la neige et des pentes.",
+  "expl": "On skie sur les pentes enneigées de la montagne.",
+  "periode": 2,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-711",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "La nuit, que voit-on souvent dans le ciel ?",
+  "rep": "la Lune et les étoiles",
+  "choix": [
+   "la Lune et les étoiles",
+   "un arc-en-ciel",
+   "le Soleil"
+  ],
+  "diff": 1,
+  "hint": "Elles brillent quand il fait noir.",
+  "expl": "La nuit, on peut voir la Lune et les étoiles.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-712",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Comment s'appelle le dessin d'un lieu vu d'en haut ?",
+  "rep": "un plan",
+  "choix": [
+   "un plan",
+   "un portrait",
+   "une photo"
+  ],
+  "diff": 2,
+  "hint": "Il aide à trouver son chemin.",
+  "expl": "Un plan montre un lieu comme si on le regardait du dessus.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-713",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Le matin, le Soleil apparaît. On dit qu'il…",
+  "rep": "se lève",
+  "choix": [
+   "se lève",
+   "se couche",
+   "s'éteint"
+  ],
+  "diff": 1,
+  "hint": "Toi aussi, tu fais ça le matin en sortant du lit.",
+  "expl": "Le matin, le Soleil se lève.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-714",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Le soir, le Soleil disparaît. On dit qu'il…",
+  "rep": "se couche",
+  "choix": [
+   "se couche",
+   "se lève",
+   "s'allume"
+  ],
+  "diff": 1,
+  "hint": "Toi aussi, tu fais ça le soir dans ton lit.",
+  "expl": "Le soir, le Soleil se couche et la nuit arrive.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-715",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Que fait-on la nuit, en général ?",
+  "rep": "on dort",
+  "choix": [
+   "on dort",
+   "on va à l'école",
+   "on déjeune"
+  ],
+  "diff": 1,
+  "hint": "On est dans son lit, les yeux fermés.",
+  "expl": "La nuit, c'est le moment de dormir.",
+  "periode": 3,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-716",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Quelle forme a la Terre ?",
+  "rep": "ronde",
+  "choix": [
+   "ronde",
+   "plate",
+   "carrée"
+  ],
+  "diff": 1,
+  "hint": "Pense à un ballon ou à un globe.",
+  "expl": "La Terre est ronde comme une boule.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-717",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Comment s'appelle une immense étendue d'eau salée ?",
+  "rep": "un océan",
+  "choix": [
+   "un océan",
+   "une flaque",
+   "une piscine"
+  ],
+  "diff": 2,
+  "hint": "Il est bien plus grand qu'une mer.",
+  "expl": "Un océan est une immense étendue d'eau salée.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-718",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où roulent les voitures et les camions ?",
+  "rep": "sur la route",
+  "choix": [
+   "sur la route",
+   "sur les rails",
+   "sur l'eau"
+  ],
+  "diff": 1,
+  "hint": "Il y a des panneaux et des feux.",
+  "expl": "Les voitures et les camions roulent sur la route.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-719",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Léo est droitier. Il tourne du côté de la main qui écrit. Il tourne…",
+  "rep": "à droite",
+  "choix": [
+   "à droite",
+   "à gauche",
+   "en arrière"
+  ],
+  "diff": 2,
+  "hint": "Droitier : écoute bien ce mot.",
+  "expl": "Un droitier écrit avec la main droite, donc il tourne à droite.",
+  "periode": 4,
+  "verif": "ok"
+ },
+ {
+  "id": "GE-CP-720",
+  "classe": "CP",
+  "cat": "🌍",
+  "type": "Géographie",
+  "enonce": "Où va-t-on pour prendre le train ?",
+  "rep": "à la gare",
+  "choix": [
+   "à la gare",
+   "au port",
+   "à la poste"
+  ],
+  "diff": 1,
+  "hint": "On y attend sur un quai.",
+  "expl": "On prend le train à la gare.",
+  "periode": 5,
+  "verif": "ok"
+ }
+]
