@@ -15,6 +15,7 @@ from qparse import texte_questions, field  # noqa: E402
 from nuit_tts import items as nuit_items, CDN  # noqa: E402
 
 PETITS = ('GS', 'CP', 'CE1', 'CE2')
+from fiches_build import VOIX  # noqa: E402
 
 
 def mots(t):
@@ -37,7 +38,7 @@ def cibles_fiches():
     out = []
     for f in sorted((ROOT / 'docs/contenu/fiches/FR').glob('REV-*.json')):
         _, code, cl = f.stem.split('-')
-        if cl not in PETITS or code in ('AN', 'ES'): continue
+        if cl not in VOIX or code in ('AN', 'ES'): continue
         for x in json.loads(f.read_text(encoding='utf-8'))['fiches']:
             out.append((f"fiches/{x['id']}", f"{CDN}/audio/fiches/{x['id']}.mp3", ' '.join(fiche_lue(x)), 'fr'))
     return out

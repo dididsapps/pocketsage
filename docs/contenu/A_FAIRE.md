@@ -38,7 +38,8 @@ pour orienter : « En cas de doute, parlez-en à l'enseignant ou au médecin. »
 Constat novembre (1-21) : 74,67 € — Translate 42,99 € (ateliers + flashcards, 6-10/11), Text-to-Speech 31,68 € (voyages du sommeil surtout ; gratuit Neural2 dépassé).
 - [ ] **Côté utilisateur :** alerte budget Google Cloud (Facturation → Budgets et alertes) : 80 € pour novembre, puis 10 €/mois dès décembre
 - [ ] **Aucune nouvelle voix avant le 1er décembre** (Neural2 payant ce mois-ci)
-- [ ] **1er décembre :** MP3 français de TOUTES les fiches de révision (GS → Terminale, ~1 M caractères, Neural2-D, dans le gratuit) + surlignage
+- [x] **1er décembre :** MP3 français des fiches GS → 3e lancés (≈ 770 000 caractères facturés avec le SSML, dans le gratuit Neural2) + surlignage
+- [ ] **Janvier :** MP3 des fiches de Seconde (≈ 190 000 car.) ; **février-mars :** Première puis Terminale (≈ 1 M car. chacune ⇒ à étaler, ou WaveNet gratuit 4 M)
 - [ ] Fiches de révision traduites dans les 9 langues **par Claude** (pas d'API Translate), relues par un agent ; bouton « FR / ma langue » sur chaque fiche
 - [ ] MP3 des autres langues en **WaveNet** (4 M gratuits/mois, puis 4 $/M), étalés sur ~3 mois ; d'abord les langues les plus utilisées (statistiques)
 - [ ] Décider : couper l'appel Google Translate du workflow flashcards (flash-tts.yml)

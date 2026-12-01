@@ -1,4 +1,4 @@
-"""Voix des fiches de révision GS → CE2 (hors anglais) → R2 audio/fiches/<id>.mp3, + envoi des PDF fiches/**/REV-*.pdf.
+"""Voix des fiches de révision GS → 3e (fiches_build.VOIX, GS → 3e, hors anglais/espagnol) → R2 audio/fiches/<id>.mp3, + envoi des PDF fiches/**/REV-*.pdf.
 Google TTS fr-FR-Neural2-D. Texte lu = fiche_lue() (même ordre que l'affichage, pour le surlignage).
 Ne refait que le nouveau / modifié (empreinte en métadonnée).
   python3 tools/fiches_tts.py
@@ -12,10 +12,10 @@ CDN = 'https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev'
 
 def textes():
     sys.path.insert(0, str(ROOT / 'tools'))
-    from fiches_build import fiche_lue, PETITS
+    from fiches_build import fiche_lue, VOIX
     for f in sorted((ROOT / 'docs/contenu/fiches/FR').glob('REV-*.json')):
         _, code, cl = f.stem.split('-')
-        if cl not in PETITS or code in ('AN', 'ES'): continue
+        if cl not in VOIX or code in ('AN', 'ES'): continue
         for x in json.loads(f.read_text(encoding='utf-8'))['fiches']:
             yield x['id'], ' [P1] '.join(m if re.search(r'[.!?…:]$', m) else m + '.' for m in fiche_lue(x))
 

@@ -1,6 +1,6 @@
 // ═══ 📄 Fiches de révision — par classe, matière et grand axe du programme ═══
 // Données : data/fiches/<LANG>/<CL>.json (générées par tools/fiches_build.py depuis docs/contenu/fiches/FR/*.json, vérifiés).
-// Chargement à la demande (une classe à la fois). Voix : MP3 audio/fiches/<id>.mp3 (GS→CE2), sinon voix du téléphone.
+// Chargement à la demande (une classe à la fois). Voix : MP3 audio/fiches/<id>.mp3 (GS→3e), sinon voix du téléphone.
 (function(){
   const V=((document.currentScript&&document.currentScript.src.match(/[?&]v=(\d+)/))||[])[1]||'';
   const CDN=()=>(window.AUDIO_CDN||'https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev');
@@ -11,6 +11,7 @@
   const APP2FI={'GS':['GS'],'CP':['CP'],'CE1':['CE1'],'CE2':['CE2'],'CM1':['CM1'],'CM2':['CM2'],'6ème':['6E'],'5ème':['5E'],'4ème':['4E'],'3ème':['3E'],'Lycée':['2DE','1RE','TLE'],'Sup':['TLE']};
   const NOMCL={GS:'Grande section',CP:'CP',CE1:'CE1',CE2:'CE2',CM1:'CM1',CM2:'CM2','6E':'6e','5E':'5e','4E':'4e','3E':'3e','2DE':'Seconde','1RE':'Première',TLE:'Terminale'};
   const PETITS=['GS','CP','CE1','CE2'];
+  const VOIX=['GS','CP','CE1','CE2','CM1','CM2','6E','5E','4E','3E']; // fiches avec MP3 (tools/fiches_build.py VOIX)
   const cache={};let index=null,cl=null,mat=null,fiche=null,audio=null;
   const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const lang=()=>{try{return String(APP.lang||'FR').toUpperCase();}catch(e){return 'FR';}};
@@ -27,7 +28,7 @@
     const fin=()=>{btn.classList.remove('on');try{_hlStop();}catch(e){}},L=lang();
     const txt=morceaux(f).map(x=>/[.!?…:]$/.test(x.trim())?x:x+'.').join(' ');
     const device=()=>{audio=null;try{ttsSpeak(txt,L);}catch(e){}setTimeout(fin,1500);};
-    if(L==='FR'&&PETITS.includes(cl)&&mat!=='AN'){const a=new Audio(`${CDN()}/audio/fiches/${f.id}.mp3`);audio=a;a.onended=fin;
+    if(L==='FR'&&VOIX.includes(cl)&&mat!=='AN'&&mat!=='ES'){const a=new Audio(`${CDN()}/audio/fiches/${f.id}.mp3`);audio=a;a.onended=fin;
       a.play().then(()=>{try{if(_hlWanted('FR'))_hlGet('fiches/'+f.id).then(st=>{if(audio===a&&st)_hlStart([...document.querySelectorAll('#fiches-c .fi-lu')],st,()=>(audio===a&&!a.ended)?a.currentTime:null,true);});}catch(e){}}).catch(device);}
     else device();}
 

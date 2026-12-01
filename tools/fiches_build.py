@@ -10,6 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / 'docs/contenu/fiches'
 PETITS = ('GS', 'CP', 'CE1', 'CE2')
+# classes dont les fiches ont une voix MP3 (Google Neural2, quota gratuit)  (les balises SSML comptent aussi) ; lycée : mois suivants
+VOIX = ('GS', 'CP', 'CE1', 'CE2', 'CM1', 'CM2', '6E', '5E', '4E', '3E')
 NOMCL = {'GS': 'Grande section', 'CP': 'CP', 'CE1': 'CE1', 'CE2': 'CE2', 'CM1': 'CM1', 'CM2': 'CM2', '6E': '6e', '5E': '5e', '4E': '4e',
          '3E': '3e', '2DE': 'Seconde', '1RE': 'Première', 'TLE': 'Terminale'}
 COUL = {'FR': '#E8590C', 'MA': '#3B82F6', 'QM': '#10B981', 'SC': '#10B981', 'SVT': '#16A34A', 'PC': '#0EA5E9', 'TE': '#64748B', 'HI': '#B45309',
