@@ -17,6 +17,7 @@ for f in sys.argv[1:]:
         parts = [f'{k}:{json.dumps(q[k], ensure_ascii=False)}' for k in CLES if k in q and q[k] not in (None, '')]
         lignes.append('{' + ','.join(parts) + '},'); deja.add(q['id']); n += 1
 s = open(F, encoding='utf-8').read()
-s = s.rstrip().rstrip('];').rstrip() + '\n' + '\n'.join(lignes) + '\n];\n'
+fin = s.index('\n];', s.index('window.QUESTIONS_PLUS'))  # fin du tableau QUESTIONS_PLUS (d'autres tableaux suivent)
+s = s[:fin] + '\n' + '\n'.join(lignes) + s[fin:]
 open(F, 'w', encoding='utf-8').write(s)
 print(f'{n} ajoutées, {sup} supprimées par la relecture, {dbl} déjà présentes')
