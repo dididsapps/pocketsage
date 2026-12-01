@@ -1,6 +1,6 @@
 // ═══ 🌿 Relaxation — méditations guidées par âge, respirations, ambiances sonores ═══
 // Données : data/relax.json (généré par tools/relax_build.py depuis docs/contenu/relaxation/meditations.json, vérifié).
-// Voix : voix du téléphone, pauses réglables ; MP3 audio/relax/<id>.mp3 prévu (Google, à partir du 1er décembre).
+// Voix : MP3 Google par étape (data/relax_audio.json, tools/relax_tts.py), sinon voix du téléphone ; pauses réglables.
 // Ambiances : sons générés par le téléphone (Web Audio) : aucun fichier, aucun coût, marche hors ligne.
 // Règle : aucune promesse de santé ; les tonalités sont seulement nommées par leur fréquence.
 (function(){
@@ -57,16 +57,23 @@
 
   // ───────── Voix ─────────
   let wake=null;
+  // MP3 enregistré (tools/relax_tts.py, voix posée Google) si l'étape existe dans data/relax_audio.json, sinon voix du téléphone
+  let RXA=null,rxAudio=null;
   function dire(t,cb){if(APP&&APP.silent){setTimeout(cb,600);return;}
+    try{const k=RXA&&RXA[_atxHash(_atxNorm(t))];
+      if(k){const a=new Audio(`${AUDIO_CDN}/audio/${k}.mp3`);rxAudio=a;let fini=false;const f=()=>{if(fini)return;fini=true;if(rxAudio===a)rxAudio=null;cb();};
+        a.onended=f;a.onerror=()=>{if(fini)return;fini=true;rxAudio=null;direTel(t,cb);};a.play().catch(()=>{if(fini)return;fini=true;rxAudio=null;direTel(t,cb);});return;}}catch(e){}
+    direTel(t,cb);}
+  function direTel(t,cb){
     try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(typeof _ttsParle==='function'?_ttsParle(t,'FR'):t);u.lang='fr-FR';
       u.rate=Math.max(0.7,(typeof _ttsRate!=='undefined'?_ttsRate:1)*0.85);u.pitch=1;try{if(_ttsVoices&&_ttsVoices.FR)u.voice=_ttsVoices.FR;}catch(e){}
       let fini=false;const f=()=>{if(fini)return;fini=true;cb();};u.onend=f;u.onerror=e=>{if(e.error==='interrupted'||e.error==='canceled')return;f();};
       speechSynthesis.speak(u);}catch(e){setTimeout(cb,t.length*70);}}
-  function arreter(){if(session){session.stop=true;clearTimeout(session.to);session=null;}try{speechSynthesis.cancel();}catch(e){}try{if(wake){wake.release();wake=null;}}catch(e){}}
+  function arreter(){if(session){session.stop=true;clearTimeout(session.to);session=null;}try{if(rxAudio){rxAudio.onended=rxAudio.onerror=null;rxAudio.pause();rxAudio=null;}}catch(e){}try{speechSynthesis.cancel();}catch(e){}try{if(wake){wake.release();wake=null;}}catch(e){}}
   window.relaxArreter=arreter;
 
   // ───────── Écrans ─────────
-  async function charger(){if(DATA_RX)return DATA_RX;try{DATA_RX=await (await fetch('data/relax.json?v='+V)).json();}catch(e){DATA_RX={meditations:[],ambiances:[]};}return DATA_RX;}
+  async function charger(){if(!RXA)fetch('data/relax_audio.json?v='+V).then(r=>r.ok?r.json():{}).then(j=>{RXA=j;}).catch(()=>{RXA={};});if(DATA_RX)return DATA_RX;try{DATA_RX=await (await fetch('data/relax.json?v='+V)).json();}catch(e){DATA_RX={meditations:[],ambiances:[]};}return DATA_RX;}
   const ageP=()=>{try{return typeof _getSliderAge==='function'?_getSliderAge():parseInt(P().age)||8;}catch(e){return 8;}};
   const ok=a=>ageTout||(typeof _ageMatch==='function'?_ageMatch(a,ageP(),false):true);
   const minutes=m=>Math.max(1,Math.round(m.etapes.reduce((s,e)=>s+e.p*dureeK+(e.t==='[CLOCHE]'?0:e.t.length/13),0)/60));
