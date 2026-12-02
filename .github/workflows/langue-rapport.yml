@@ -1,6 +1,9 @@
 name: Voix — rapport langue des textes AN-/ES-
 on:
   workflow_dispatch: {}
+permissions:
+  contents: write
+
 jobs:
   rapport:
     runs-on: ubuntu-latest
@@ -11,7 +14,12 @@ jobs:
           python-version: "3.12"
       - run: pip install lingua-language-detector
       - run: python3 tools/langue_rapport.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: langue-rapport
-          path: langue_rapport.txt
+      - name: Publier le rapport (branche langue-rapport)
+        run: |
+          cp langue_rapport.txt /tmp/r.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan langue-rapport
+          git rm -rq --cached . && git clean -fdq
+          cp /tmp/r.txt langue_rapport.txt && git add langue_rapport.txt
+          git commit -qm "Rapport langue" && git push -f origin langue-rapport
