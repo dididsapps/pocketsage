@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 from parle import parle, empreinte, REDIRE as SYMB  # noqa: E402
 from qparse import texte_questions  # noqa: E402
-from langue_texte import langue  # noqa: E402
+from langue_texte import langue, segments  # noqa: E402
 
 _env = ROOT / '.env'
 if _env.exists():
@@ -67,11 +67,14 @@ def questions():
         etr = etrangere(iid)
         choix = [t for p, t in parts if p.startswith('choix_')]
         for p, t in parts:
-            # langue du TEXTE (une question d'espagnol peut avoir des choix en français)
-            lang = langue(t, etr, choix if p.startswith('choix_') else ()) if etr else 'fr'
+            if not t: continue
+            # langue du TEXTE (une question d'espagnol peut avoir des choix en français),
+            # et mots cités dans une autre langue lus avec leur propre voix (« Que veut dire 'cake' ? »)
+            segs = segments(t, etr, choix if p.startswith('choix_') else ()) if etr else [(t, 'fr')]
+            lang = segs[0][1] if len(segs) == 1 else langue(t, etr)
             # à enregistrer : texte avec symboles (lu en mots) OU texte sans aucun enregistrement
-            if t and (SYMB.search(t) or empreinte(t) not in deja):
-                yield iid, p, t, lang
+            if SYMB.search(t) or empreinte(t) not in deja:
+                yield iid, p, t, lang, segs
 
 
 def etrangere(iid):
@@ -101,7 +104,7 @@ def purge_textes():
         for h, k in list(d[f].items()):
             if re.match(r'(AN|ES)-', k) and h in txt:
                 t, etr, ch = txt[h]
-                if langue(t, etr, ch) == 'fr':
+                if langue(t, etr, ch) == 'fr' or len(segments(t, etr, ch)) > 1:
                     del d[f][h]; n += 1
     p.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     return n
@@ -127,6 +130,27 @@ def tts(text, lang, out):
     print('  ✗', r.status_code, r.text[:120]); return False
 
 
+MIX = '~mix1'
+
+
+def tts_segments(segs, out, tmp):
+    """Un MP3 par morceau (chacun avec la voix de sa langue), puis assemblés en un seul fichier."""
+    if len(segs) == 1:
+        t, l = segs[0]
+        return tts(parle(t, l.upper()), l, out)
+    import subprocess
+    parts = []
+    for j, (t, l) in enumerate(segs):
+        pj = tmp / f'_seg{j}.mp3'
+        if not tts(parle(t.strip(), l.upper()), l, pj): return False
+        parts.append(pj)
+    inputs = sum((['-i', str(x)] for x in parts), [])
+    flt = ''.join(f'[{j}:a]' for j in range(len(parts))) + f'concat=n={len(parts)}:v=0:a=1[a]'
+    r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', *inputs, '-filter_complex', flt, '-map', '[a]',
+                        '-ar', '24000', '-ac', '1', '-b:a', '48k', str(out)])
+    return r.returncode == 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--dry-run', action='store_true')
@@ -137,17 +161,18 @@ def main():
     if not a.dry_run:
         print(purge_textes(), 'anciens MP3 de textes français lus avec une voix étrangère, retirés')
     todo, man = [], {}
-    for iid, part, txt, lang in questions():
+    for iid, part, txt, lang, segs in questions():
         key = f'm/{iid}_{part}'
         h = empreinte(txt)
+        sig = h + (MIX if len(segs) > 1 else '')  # les phrases mixtes ont une signature à part → réenregistrées
         man.setdefault(lang, {})[h] = key
-        if etat.get(f'{lang}/{key}') != h:
-            todo.append((iid, part, txt, lang, key, h))
+        if etat.get(f'{lang}/{key}') != sig:
+            todo.append((iid, part, txt, lang, key, sig, segs))
     print(f'{sum(len(v) for v in man.values())} textes suivis, {len(todo)} à (ré)enregistrer (max {a.max} par passage)')
     todo = todo[:a.max]
     if a.dry_run:
         for t in todo[:20]:
-            print(' ', t[0], t[1], '→', parle(t[2], t[3].upper()))
+            print(' ', t[0], t[1], '→', t[6])
         return
     if todo and not GOOGLE_KEY:
         sys.exit('❌ GOOGLE_TTS_API_KEY manquante')
@@ -160,10 +185,10 @@ def main():
                           config=Config(region_name='auto', retries={'max_attempts': 3, 'mode': 'adaptive'}))
     tmp = Path(tempfile.mkdtemp())
     ok = 0
-    for i, (iid, part, txt, lang, key, h) in enumerate(todo):
+    for i, (iid, part, txt, lang, key, h, segs) in enumerate(todo):
         out = tmp / f'{iid}_{part}.mp3'
-        if not tts(parle(txt, lang.upper()), lang, out):
-            man[lang].pop(h, None); continue
+        if not tts_segments(segs, out, tmp):
+            man[lang].pop(h.split('~')[0], None); continue
         if s3:
             s3.upload_file(str(out), R2_BUCKET, f'audio/{lang}/{key}.mp3',
                            ExtraArgs={'ContentType': 'audio/mpeg', 'CacheControl': 'public, max-age=31536000'})
@@ -172,10 +197,43 @@ def main():
             print(f'  {i + 1}/{len(todo)}')
     # ne publier dans le manifeste que ce qui est réellement enregistré
     for lang in man:
-        man[lang] = {h: k for h, k in man[lang].items() if etat.get(f'{lang}/{k}') == h}
+        man[lang] = {h: k for h, k in man[lang].items() if etat.get(f'{lang}/{k}', '').split('~')[0] == h}
     MAN.write_text(json.dumps(man, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     ETAT.write_text(json.dumps(etat, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
     print(f'✅ {ok} enregistrés')
+    print(construire_qmap(man), 'textes ambigus rattachés à leur question (data/audio_qmap.json)')
+
+
+def construire_qmap(man_maths):
+    """Un même texte peut avoir deux voix (« la radio » en histoire = voix française, en espagnol = voix espagnole).
+    data/audio_qmap.json : {"ID|empreinte": "chemin du MP3"} pour ces textes-là : l'appli joue alors
+    l'enregistrement de LA question affichée, sans deviner la langue."""
+    from qparse import arr as _arr
+    cand = {}  # empreinte -> {voix: chemin}
+    old = json.loads((ROOT / 'data' / 'audio_textes.json').read_text())
+    for f, d in old.items():
+        for h, k in d.items():
+            m = re.match(r'([A-Z]+-[A-Za-z0-9]+-\w+?)_(enonce|choix_\d|expl)$', k)
+            v = (etrangere(m.group(1)) if m else None) or f  # anciens MP3 AN-/ES- : voix de la question
+            cand.setdefault(h, {}).setdefault(v, f'{f}/{k}')
+    for f, d in man_maths.items():
+        for h, k in d.items():
+            cand.setdefault(h, {})[f] = f'{f}/{k}'
+    q = {}
+    for m in re.finditer(r'\{id:["\']([A-Z0-9]+(?:-[A-Za-z0-9]+)+)["\'],[^\n]*', texte_questions()):
+        iid, line = m.group(1), m.group(0)
+        etr = etrangere(iid)
+        ch = _arr(line, 'choix') or []
+        e = re.search(r'enonce:"((?:[^"\\]|\\.)*)"', line)
+        for t, ctx in ([(js_str(e.group(1)), ())] if e else []) + [(c, ch) for c in ch]:
+            h = empreinte(t)
+            c = cand.get(h, {})
+            if len(c) < 2: continue
+            segs = segments(t, etr, ctx) if etr else [(t, 'fr')]
+            l = segs[0][1] if len(segs) == 1 else langue(t, etr)
+            if l in c: q[f'{iid}|{h}'] = c[l]
+    (ROOT / 'data' / 'audio_qmap.json').write_text(json.dumps(q, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    return len(q)
 
 
 if __name__ == '__main__':

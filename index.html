@@ -1091,7 +1091,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=128">
+<link rel="stylesheet" href="css/jeux.css?v=129">
 </head>
 <body>
 
@@ -1660,11 +1660,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=128"></script>
-<script src="js/jeux-cerveau.js?v=128"></script>
-<script src="js/coach-voix.js?v=128"></script>
-<script src="js/monde-interieur.js?v=128"></script>
-<script src="js/monde-plus.js?v=128"></script>
+<script src="js/jeux.js?v=129"></script>
+<script src="js/jeux-cerveau.js?v=129"></script>
+<script src="js/coach-voix.js?v=129"></script>
+<script src="js/monde-interieur.js?v=129"></script>
+<script src="js/monde-plus.js?v=129"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -9519,12 +9519,15 @@ function _ttsUnlock(){
 // modifié depuis l'enregistrement, l'empreinte ne correspond plus → voix du téléphone.
 let _atxP=null,_atxTok=0;const _atxBuf=new Map();
 function _atxMan(){if(!_atxP){const g=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
-  _atxP=Promise.all([g('data/audio_textes.json'),g('data/audio_maths.json')]).then(([a,m])=>{for(const f in (m||{})){a[f]=Object.assign(a[f]||{},m[f]);}return a;});}return _atxP;}
+  _atxP=Promise.all([g('data/audio_textes.json'),g('data/audio_maths.json'),g('data/audio_qmap.json')]).then(([a,m,q])=>{for(const f in (m||{})){a[f]=Object.assign(a[f]||{},m[f]);}Object.defineProperty(a,'_q',{value:q||{}});return a;});}return _atxP;}
+// question affichée : un texte qui existe dans deux langues (« la radio ») est lu avec la voix choisie pour CETTE question
+let _ttsQid=null;
 setTimeout(()=>{try{_atxMan();}catch(e){}},4000);
 function _atxNorm(t){return String(t||'').normalize('NFC').toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();}
 function _atxHash(t){let a=0x811c9dc5,b=5381;for(const ch of t){const c=ch.codePointAt(0);a=Math.imul(a^c,0x01000193)>>>0;b=((Math.imul(b,33)>>>0)^c)>>>0;}return a.toString(16)+b.toString(16);}
 function _atxFind(man,txt,lang){
   const h=_atxHash(_atxNorm(txt));const L=String(lang||'').slice(0,2).toUpperCase();
+  if(_ttsQid&&man&&man._q){const k=man._q[_ttsQid+'|'+h];if(k)return k;}
   const order=L==='EN'?['en','fr','es']:L==='ES'?['es','fr','en']:['fr','en','es'];
   for(const f of order){const k=man&&man[f]&&man[f][h];if(k)return f+'/'+k;}
   return null;
@@ -14082,7 +14085,7 @@ function startEx(item,mod,idx,list){
   document.getElementById('ex-hsc').textContent='⭐ '+(P()?P().score:0);
   document.getElementById('ex-prog').style.width=Math.round((idx+1)/list.length*100)+'%';
   _ttsText=item.enonce||item.situation||'';
-  _ttsCurrentId=item.id||null;
+  _ttsCurrentId=item.id||null;_ttsQid=item.id||null;
   renderEx(item,mod);
   show('ex');
   // mode voiture : lit automatiquement (MP3 CDN en priorité, fallback Web Speech)
@@ -15442,7 +15445,7 @@ function renderAdvQCM(c, typeCfg, typeId){
   card.style.background=typeCfg.bg;
   const _qTxt=item.enonce||item.situation||'';
   const _qLang=_detectLang(_qTxt);
-  const _qId=item.id||'';
+  const _qId=item.id||'';_ttsQid=_qId||null;
   card.innerHTML=`<div style="font-size:11px;font-weight:700;opacity:.8;margin-bottom:6px">${item.type||typeCfg.label} ${item.cat?'· '+item.cat:''}</div>
     <button id="adv-tts-q" style="background:rgba(255,255,255,.35);border:2px solid rgba(255,255,255,.5);color:#fff;border-radius:14px;padding:11px 20px;font-family:var(--f);font-size:15px;font-weight:800;cursor:pointer;margin-bottom:10px;min-height:48px;letter-spacing:.2px;touch-action:manipulation">🔊 Écouter la question</button>
     <div style="font-size:18px;font-weight:800;line-height:1.4">${item.enonce||item.situation||''}</div>
@@ -18920,14 +18923,14 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=128"></script>
-<script src="js/questions-plus.js?v=128"></script>
-<script src="js/parcours-data.js?v=128"></script>
-<script src="js/parcours.js?v=128"></script>
-<script src="js/fiches.js?v=128"></script>
-<script src="js/relax.js?v=128"></script>
-<script src="js/ccm.js?v=128"></script>
-<script src="js/sport-illus.js?v=128"></script>
+<script src="js/questions-plus-data.js?v=129"></script>
+<script src="js/questions-plus.js?v=129"></script>
+<script src="js/parcours-data.js?v=129"></script>
+<script src="js/parcours.js?v=129"></script>
+<script src="js/fiches.js?v=129"></script>
+<script src="js/relax.js?v=129"></script>
+<script src="js/ccm.js?v=129"></script>
+<script src="js/sport-illus.js?v=129"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
