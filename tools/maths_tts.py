@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 from parle import parle, empreinte, REDIRE as SYMB  # noqa: E402
 from qparse import texte_questions  # noqa: E402
+from langue_texte import langue  # noqa: E402
 
 _env = ROOT / '.env'
 if _env.exists():
@@ -63,11 +64,47 @@ def questions():
         x = re.search(r'expl:"((?:[^"\\]|\\.)*)"', line)
         if x:
             parts.append(('expl', js_str(x.group(1))))
-        lang = 'en' if iid.startswith('AN-') else 'es' if re.match(r'ES-(GS|CP|CE|CM|\d|LY)', iid) else 'fr'
+        etr = etrangere(iid)
+        choix = [t for p, t in parts if p.startswith('choix_')]
         for p, t in parts:
+            # langue du TEXTE (une question d'espagnol peut avoir des choix en français)
+            lang = langue(t, etr, choix if p.startswith('choix_') else ()) if etr else 'fr'
             # à enregistrer : texte avec symboles (lu en mots) OU texte sans aucun enregistrement
             if t and (SYMB.search(t) or empreinte(t) not in deja):
                 yield iid, p, t, lang
+
+
+def etrangere(iid):
+    return 'en' if iid.startswith('AN-') else 'es' if re.match(r'ES-(GS|CP|CE|CM|\d|LY)', iid) else None
+
+
+def purge_textes():
+    """Anciens MP3 (data/audio_textes.json) des questions AN-/ES- : tout y était lu avec la voix étrangère,
+    y compris les textes en français. On retire ceux dont le texte est français : ils sont réenregistrés
+    ci-dessous avec la voix française."""
+    p = ROOT / 'data' / 'audio_textes.json'
+    if not p.exists(): return 0
+    d = json.loads(p.read_text())
+    from qparse import arr as _arr
+    txt = {}
+    for m in re.finditer(r'\{id:["\']([A-Z0-9]+(?:-[A-Za-z0-9]+)+)["\'],[^\n]*', texte_questions()):
+        iid, line = m.group(1), m.group(0)
+        etr = etrangere(iid)
+        if not etr: continue
+        ch = _arr(line, 'choix') or []
+        for t in ch: txt.setdefault(empreinte(t), (t, etr, ch))
+        for k in ('enonce', 'expl'):
+            e = re.search(k + r':"((?:[^"\\]|\\.)*)"', line)
+            if e: txt.setdefault(empreinte(js_str(e.group(1))), (js_str(e.group(1)), etr, ()))
+    n = 0
+    for f in d:
+        for h, k in list(d[f].items()):
+            if re.match(r'(AN|ES)-', k) and h in txt:
+                t, etr, ch = txt[h]
+                if langue(t, etr, ch) == 'fr':
+                    del d[f][h]; n += 1
+    p.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    return n
 
 
 def tts(text, lang, out):
@@ -97,6 +134,8 @@ def main():
     ap.add_argument('--max', type=int, default=6000)
     a = ap.parse_args()
     etat = json.loads(ETAT.read_text()) if ETAT.exists() else {}
+    if not a.dry_run:
+        print(purge_textes(), 'anciens MP3 de textes français lus avec une voix étrangère, retirés')
     todo, man = [], {}
     for iid, part, txt, lang in questions():
         key = f'm/{iid}_{part}'
