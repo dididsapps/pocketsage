@@ -1,0 +1,25 @@
+name: Voix — essai phrases mixtes
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install requests boto3 lingua-language-detector
+      - run: python3 tools/essai_voix.py
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+      - name: Publier (branche voix-essais)
+        run: |
+          mkdir /tmp/e && cp essais/*.mp3 /tmp/e/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan voix-essais && git rm -rq --cached . && git clean -fdq
+          cp /tmp/e/*.mp3 . && git add *.mp3 && git commit -qm "Essais voix" && git push -f origin voix-essais
