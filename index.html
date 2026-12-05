@@ -1091,7 +1091,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=132">
+<link rel="stylesheet" href="css/jeux.css?v=133">
 </head>
 <body>
 
@@ -1660,11 +1660,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=132"></script>
-<script src="js/jeux-cerveau.js?v=132"></script>
-<script src="js/coach-voix.js?v=132"></script>
-<script src="js/monde-interieur.js?v=132"></script>
-<script src="js/monde-plus.js?v=132"></script>
+<script src="js/jeux.js?v=133"></script>
+<script src="js/jeux-cerveau.js?v=133"></script>
+<script src="js/coach-voix.js?v=133"></script>
+<script src="js/monde-interieur.js?v=133"></script>
+<script src="js/monde-plus.js?v=133"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -8860,7 +8860,7 @@ ateliers:[
 // LAZY-LOAD LANGUES VIVANTES depuis R2
 // DE, IT, PT, RU, UK, AR, ZH — chargées à la demande
 // ════════════════════════════════════════════
-const _LANG_CDN="https://audio.pocketsage.org/data/langues";
+const _LANG_CDN="data/langues";  // fichiers versionnés dans le dépôt (avant : R2)
 const _LANG_KEYS=["DE","IT","PT","RU","UK","AR","ZH"];
 const _langLoadState={};
 async function loadLangData(langCode){
@@ -8880,7 +8880,8 @@ async function loadLangData(langCode){
     const resp=await fetch(url);
     if(!resp.ok)throw new Error("HTTP "+resp.status);
     const questions=await resp.json();
-    DATA.langues[langCode]=questions;
+    // garde-fou : une question dont la réponse n'est pas parmi les choix serait comptée fausse → écartée
+    DATA.langues[langCode]=questions.filter(q=>!Array.isArray(q.choix)||!q.choix.length||q.choix.includes(q.rep));
     _langLoadState[langCode]="loaded";
     console.log("[PocketSage] "+langCode+" chargé: "+questions.length+" questions");
   }catch(e){
@@ -18987,14 +18988,14 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=132"></script>
-<script src="js/questions-plus.js?v=132"></script>
-<script src="js/parcours-data.js?v=132"></script>
-<script src="js/parcours.js?v=132"></script>
-<script src="js/fiches.js?v=132"></script>
-<script src="js/relax.js?v=132"></script>
-<script src="js/ccm.js?v=132"></script>
-<script src="js/sport-illus.js?v=132"></script>
+<script src="js/questions-plus-data.js?v=133"></script>
+<script src="js/questions-plus.js?v=133"></script>
+<script src="js/parcours-data.js?v=133"></script>
+<script src="js/parcours.js?v=133"></script>
+<script src="js/fiches.js?v=133"></script>
+<script src="js/relax.js?v=133"></script>
+<script src="js/ccm.js?v=133"></script>
+<script src="js/sport-illus.js?v=133"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
