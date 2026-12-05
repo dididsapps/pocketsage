@@ -1,0 +1,21 @@
+name: Voix — crédits restants
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  credits:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Crédits ElevenLabs
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          curl -s -H "xi-api-key: $ELEVENLABS_API_KEY" https://api.elevenlabs.io/v1/user/subscription \
+            | python3 -c "import json,sys,datetime;d=json.load(sys.stdin);print('ELEVEN', d.get('tier'), d.get('character_count'), '/', d.get('character_limit'), 'reset', datetime.datetime.fromtimestamp(d.get('next_character_count_reset_unix') or 0).date())" | tee credits.txt
+      - name: Publier (branche credits-tts)
+        run: |
+          git init -q r && cd r && cp ../credits.txt . && git checkout -q -b credits-tts
+          git config user.name "github-actions[bot]" && git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add credits.txt && git commit -qm credits
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" credits-tts
