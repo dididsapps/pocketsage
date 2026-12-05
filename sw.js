@@ -1,5 +1,5 @@
 // PocketSage Academy — Service Worker v2
-const CACHE = 'pocketsage-v130';
+const CACHE = 'pocketsage-v131';
 const ASSETS = [
   '/',
   '/index.html',
