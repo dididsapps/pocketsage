@@ -12210,6 +12210,7 @@ function getActivePronoLangs(){
 // avec une réaction enregistrée pour chacune. Relance → aide → on continue : jamais bloqué.
 // Voir docs/langues/dialogue_sensei.md
 // ════════════════════════════════════════════════════════════════════════════
+const _DLG_LG={EN:{f:'🇬🇧',n:'anglais',b:'Anglais'},ES:{f:'🇪🇸',n:'espagnol',b:'Espagnol'}};
 const _DLG={data:null,audio:{},lang:'EN',sc:null,node:null,miss:0,stars:0,turns:0,last:{},busy:false,src:null,listening:null};
 const _DLG_GIF={talk:'avatars/Sensei_heureux.gif',listen:'avatars/Sensei_reflexion-main-au-menton.gif',bravo:'avatars/Sensei_bravo.gif',oops:'avatars/Sensei_desole-main-au-front.gif',idle:'avatars/Sensei_neutre.gif'};
 
@@ -12323,9 +12324,14 @@ function _dlgChips(node,force){
 async function openDialogueHome(){
   const el=document.getElementById('elist');if(!el)return;
   const st=document.getElementById('stabs');if(st)st.innerHTML='';
-  const lang='EN';
+  // Langue de la conversation : anglais ou espagnol, d'après les langues du profil (boutons si les deux)
+  const _pp=P();const _dispo=['EN','ES'].filter(l=>!(APP.dlgSans||[]).includes(l));
+  const _mes=((_pp&&_pp.langs)||_dispo).filter(l=>_dispo.includes(l));const _choix=_mes.length?_mes:_dispo;
+  if(!APP.dlgLang||!_choix.includes(APP.dlgLang))APP.dlgLang=_choix[0];
+  const lang=APP.dlgLang;
   el.innerHTML='<div style="text-align:center;padding:40px;color:var(--tl)">Chargement…</div>';
   const ok=await _dlgLoad(lang);
+  if(!ok&&lang!=='EN'&&navigator.onLine){(APP.dlgSans=APP.dlgSans||[]).push(lang);APP.dlgLang='EN';return openDialogueHome();}  // langue pas encore disponible
   if(!ok){el.innerHTML='<div style="text-align:center;padding:40px;color:var(--tl)">Connexion nécessaire pour charger les dialogues.</div>';return;}
   // Conversations choisies par NIVEAU (comme le reste du module Langues)
   const _p=P();const niv=(_p&&_p.langNiveau)||APP.langNiveau||'debutant';
@@ -12335,9 +12341,10 @@ async function openDialogueHome(){
    <div style="padding:0 4px 90px">
     <div style="display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#6C63FF,#8F5BFF);border-radius:20px;padding:14px 16px;color:#fff;margin-bottom:14px">
       <img src="${_DLG_GIF.idle}" alt="Sensei" style="width:64px;height:64px;object-fit:contain">
-      <div><div style="font-weight:900;font-size:16px">Parle avec Sensei 🇬🇧</div>
-      <div style="font-size:12.5px;opacity:.9;line-height:1.4">Une vraie petite conversation en anglais. Sensei t'écoute et te répond !</div></div>
+      <div><div style="font-weight:900;font-size:16px">Parle avec Sensei ${_DLG_LG[lang].f}</div>
+      <div style="font-size:12.5px;opacity:.9;line-height:1.4">Une vraie petite conversation en ${_DLG_LG[lang].n}. Sensei t'écoute et te répond !</div></div>
     </div>
+    ${_choix.length>1?`<div style="display:flex;gap:8px;margin-bottom:12px">${_choix.map(l=>`<button class="ltab${l===lang?' on':''}" onclick="sndTap();APP.dlgLang='${l}';openDialogueHome()">${_DLG_LG[l].f} ${_DLG_LG[l].b}</button>`).join('')}</div>`:''}
     <div id="dlg-sc-list" style="display:flex;flex-direction:column;gap:10px"></div>
    </div>`;
   const box=_dlgEl('dlg-sc-list');
@@ -12484,7 +12491,7 @@ function _dlgEnd(){
   if(log){
     const c=document.createElement('div');
     c.style.cssText='align-self:center;text-align:center;background:linear-gradient(135deg,#6C63FF,#FF8A3D);color:#fff;border-radius:20px;padding:16px 18px;margin-top:8px;font-weight:800';
-    c.innerHTML=`<div style="font-size:30px">🎉</div><div style="font-size:16px">Bravo ! Tu as parlé ${_DLG.turns} fois en anglais avec Sensei.</div><div style="font-size:14px;margin-top:4px">⭐ ${_DLG.stars} étoiles gagnées</div>`;
+    c.innerHTML=`<div style="font-size:30px">🎉</div><div style="font-size:16px">Bravo ! Tu as parlé ${_DLG.turns} fois en ${(_DLG_LG[_DLG.lang]||_DLG_LG.EN).n} avec Sensei.</div><div style="font-size:14px;margin-top:4px">⭐ ${_DLG.stars} étoiles gagnées</div>`;
     const again=document.createElement('button');
     again.style.cssText='margin-top:10px;background:#fff;color:#6C63FF;border:none;border-radius:14px;padding:10px 16px;font-weight:900;font-family:var(--f);cursor:pointer';
     again.textContent='Autre dialogue →';again.onclick=()=>{sndTap();_dlgStop();openDialogueHome();};
