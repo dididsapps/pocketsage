@@ -38,16 +38,16 @@ MANIFEST = ROOT / "data" / "prono_audio_manifest.json"
 
 EL_VOICE  = {"EN": "uDsPstFWFBUXjIBimV7s", "DE": "CP1kYQLB8eBoe8TavZvQ"}       # voix natives
 EL_CLASSES = {"GS", "CP", "CE1", "CE2"}
-G_VOICE   = {"EN": ("en-GB", "en-GB-Neural2-B"), "ES": ("es-ES", "es-ES-Neural2-B"), "DE": ("de-DE", "de-DE-Neural2-B")}
-DIR       = {"EN": "en", "ES": "es", "DE": "de"}
+G_VOICE   = {"EN": ("en-GB", "en-GB-Neural2-B"), "ES": ("es-ES", "es-ES-Neural2-B"), "DE": ("de-DE", "de-DE-Neural2-B"), "IT": ("it-IT", "it-IT-Neural2-C")}
+DIR       = {"EN": "en", "ES": "es", "DE": "de", "IT": "it"}
 
-ITEM_RE = re.compile(r'\{id:"(PR-(?:EN|ES|DE)-\d+)",classe:"([^"]+)",niveau:(\d+),mot:"((?:[^"\\]|\\.)+)"[^}]*?lang:"(EN|ES|DE)"')
+ITEM_RE = re.compile(r'\{id:"(PR-(?:EN|ES|DE|IT)-\d+)",classe:"([^"]+)",niveau:(\d+),mot:"((?:[^"\\]|\\.)+)"[^}]*?lang:"(EN|ES|DE|IT)"')
 
 
 def items():
     s = INDEX.read_text(encoding="utf-8")
     out = [{"id": m[0], "classe": m[1], "mot": m[3].replace('\\"', '"'), "lang": m[4]} for m in ITEM_RE.findall(s)]
-    all_ids = re.findall(r'\{id:"(PR-(?:EN|ES|DE)-\d+)"', s)
+    all_ids = re.findall(r'\{id:"(PR-(?:EN|ES|DE|IT)-\d+)"', s)
     dup = {i for i in all_ids if all_ids.count(i) > 1}
     if dup:
         sys.exit(f"❌ IDs en double (un même son servirait deux phrases) : {sorted(dup)}")

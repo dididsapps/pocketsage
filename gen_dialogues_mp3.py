@@ -33,7 +33,7 @@ DLG_DIR    = ROOT / "data" / "dialogues"
 
 # Voix de Sensei par langue (même voix pour tout le scénario = un vrai personnage)
 SENSEI_EL  = {"EN": "uDsPstFWFBUXjIBimV7s", "DE": "CP1kYQLB8eBoe8TavZvQ"}
-SENSEI_G   = {"EN": ("en-GB", "en-GB-Neural2-B"), "ES": ("es-ES", "es-ES-Neural2-B"), "DE": ("de-DE", "de-DE-Neural2-B")}
+SENSEI_G   = {"EN": ("en-GB", "en-GB-Neural2-B"), "ES": ("es-ES", "es-ES-Neural2-B"), "DE": ("de-DE", "de-DE-Neural2-B"), "IT": ("it-IT", "it-IT-Neural2-C")}
 
 
 def check(d):
