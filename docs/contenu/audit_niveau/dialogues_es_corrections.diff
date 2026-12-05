@@ -1,0 +1,628 @@
+--- /tmp/claude-0/-home-claude/a8977e66-ea58-56a5-906f-95854358b7d4/scratchpad/es_brouillon.json	2026-12-05 14:25:35.953863763 +0000
++++ /home/claude/pocketsage/data/dialogues/es.json	2026-12-05 14:24:49.782669036 +0000
+@@ -129,7 +129,11 @@
+         "mal",
+         "no muy bien",
+         "regular",
+-        "fatal"
++        "fatal",
++        "más o menos",
++        "mas o menos",
++        "enfadado",
++        "enfadada"
+        ],
+        "reply": [
+         "¡Oh! No pasa nada, estoy aquí contigo. ¡Vamos a jugar!",
+@@ -272,6 +276,25 @@
+         "¡Blanco! Como la nieve en invierno."
+        ],
+        "next": "n4"
++      },
++      {
++       "keys": [
++        "marrón",
++        "marron"
++       ],
++       "reply": [
++        "¡Marrón! Como el chocolate. ¡Mmm!"
++       ],
++       "next": "n4"
++      },
++      {
++       "keys": [
++        "gris"
++       ],
++       "reply": [
++        "¡Gris! Como un elefante."
++       ],
++       "next": "n4"
+       }
+      ],
+      "any": {
+@@ -378,7 +401,7 @@
+         "tortuga"
+        ],
+        "reply": [
+-        "¡Una tortuga! ¡Como yo! Yo también tengo una."
++        "¡Una tortuga! ¡Yo también tengo una!"
+        ],
+        "next": "n5"
+       },
+@@ -400,7 +423,8 @@
+         "si",
+         "claro",
+         "vale",
+-        "pues sí"
++        "pues sí",
++        "tengo"
+        ],
+        "reply": [
+         "¡Qué bien! Yo tengo una tortuguita."
+@@ -408,7 +432,13 @@
+        "next": "n5"
+       }
+      ],
+-     "help": "Puedes decir: Sí, tengo un perro. O: No."
++     "help": "Puedes decir: Sí, tengo un perro. O: No.",
++     "any": {
++      "reply": [
++       "¡Qué bien! Yo tengo una tortuguita."
++      ],
++      "next": "n5"
++     }
+     },
+     "n5": {
+      "say": [
+@@ -489,7 +519,9 @@
+         "vale",
+         "pues sí",
+         "hambre",
+-        "mucha"
++        "mucha",
++        "un poco",
++        "tengo"
+        ],
+        "reply": [
+         "¡Yo también! Vamos a la cocina.",
+@@ -605,7 +637,7 @@
+         "naranja"
+        ],
+        "reply": [
+-        "¡Zumo de naranja! ¡Qué rico!"
++        "¡Un zumo! ¡Qué rico!"
+        ],
+        "next": "n4"
+       }
+@@ -730,6 +762,20 @@
+      "intents": [
+       {
+        "keys": [
++        "no estuvo mal",
++        "no ha estado mal",
++        "no está mal",
++        "no esta mal",
++        "nada mal"
++       ],
++       "reply": [
++        "¡Me alegro!",
++        "¡Qué bien!"
++       ],
++       "next": "n2"
++      },
++      {
++       "keys": [
+         "aburrido",
+         "mal",
+         "fatal",
+@@ -803,9 +849,10 @@
+         "baile",
+         "corrí",
+         "corri",
+-        "jugué",
+-        "jugue",
+-        "partido"
++        "partido",
++        "patiné",
++        "patine",
++        "patinar"
+        ],
+        "reply": [
+         "¡Deporte! ¡Qué bien!",
+@@ -847,7 +894,9 @@
+         "serie",
+         "videojuegos",
+         "consola",
+-        "dibujos"
++        "dibujos",
++        "videojuego",
++        "play"
+        ],
+        "reply": [
+         "¡Qué bien! Descansar también es importante."
+@@ -985,7 +1034,7 @@
+         "chulo"
+        ],
+        "reply": [
+-        "¡Yo también quiero verla!",
++        "¡Me alegro mucho!",
+         "¡Qué bien!"
+        ],
+        "next": "n4"
+@@ -1127,6 +1176,18 @@
+       },
+       {
+        "keys": [
++        "tecnología",
++        "tecnologia",
++        "informática",
++        "informatica"
++       ],
++       "reply": [
++        "¡Tecnología! Te gustan los ordenadores."
++       ],
++       "next": "n5"
++      },
++      {
++       "keys": [
+         "recreo",
+         "comedor"
+        ],
+@@ -1228,21 +1289,6 @@
+       },
+       {
+        "keys": [
+-        "café",
+-        "cafe",
+-        "cortado",
+-        "té",
+-        "te",
+-        "infusión",
+-        "infusion"
+-       ],
+-       "reply": [
+-        "Vale, ¡marchando!"
+-       ],
+-       "next": "n2"
+-      },
+-      {
+-       "keys": [
+         "zumo",
+         "jugo",
+         "naranja"
+@@ -1260,6 +1306,21 @@
+         "Una botella de agua, claro."
+        ],
+        "next": "n3"
++      },
++      {
++       "keys": [
++        "café",
++        "cafe",
++        "cortado",
++        "té",
++        "te",
++        "infusión",
++        "infusion"
++       ],
++       "reply": [
++        "Vale, ¡marchando!"
++       ],
++       "next": "n2"
+       }
+      ],
+      "any": {
+@@ -1370,7 +1431,7 @@
+         "napolitana"
+        ],
+        "reply": [
+-        "Claro, ahora mismo te la preparo."
++        "Claro, ahora mismo te lo preparo."
+        ],
+        "next": "n4"
+       },
+@@ -1461,7 +1522,7 @@
+         "telefono"
+        ],
+        "reply": [
+-        "Acerca la tarjeta aquí. ¡Gracias!"
++        "Acerca la tarjeta o el móvil aquí. ¡Gracias!"
+        ],
+        "next": "n6"
+       },
+@@ -1559,7 +1620,8 @@
+       ],
+       "next": "n2"
+      },
+-     "help": "Puedes decir: Me llamo..."
++     "help": "Puedes decir: Me llamo...",
++     "open": true
+     },
+     "n2": {
+      "say": [
+@@ -1675,7 +1737,8 @@
+       ],
+       "next": "n4"
+      },
+-     "help": "Puedes decir: Vivo en Francia."
++     "help": "Puedes decir: Vivo en Francia.",
++     "open": true
+     },
+     "n4": {
+      "say": [
+@@ -1717,7 +1780,8 @@
+       ],
+       "next": "n5"
+      },
+-     "help": "Puedes decir: Me gusta el fútbol."
++     "help": "Puedes decir: Me gusta el fútbol.",
++     "open": true
+     },
+     "n5": {
+      "say": [
+@@ -2126,7 +2190,20 @@
+         "encanta",
+         "encantan",
+         "gusta",
+-        "gustan"
++        "gustan",
++        "perros",
++        "gatos",
++        "tigres",
++        "monos",
++        "pandas",
++        "delfines",
++        "jirafas",
++        "elefante",
++        "elefantes",
++        "lobo",
++        "lobos",
++        "oso",
++        "osos"
+        ],
+        "reply": [
+         "¡Muy buena elección! ¡Adiós y hasta pronto!"
+@@ -2140,7 +2217,8 @@
+       ],
+       "end": true
+      },
+-     "help": "Puedes decir: Me encantan los leones."
++     "help": "Puedes decir: Me encantan los leones.",
++     "open": true
+     }
+    }
+   },
+@@ -2300,7 +2378,8 @@
+       ],
+       "next": "n4"
+      },
+-     "help": "Puedes decir: Porque es divertida."
++     "help": "Puedes decir: Porque es divertida.",
++     "open": true
+     },
+     "n4": {
+      "say": [
+@@ -2343,7 +2422,8 @@
+       ],
+       "next": "n5"
+      },
+-     "help": "Puedes decir: Juego con mis amigos."
++     "help": "Puedes decir: Juego con mis amigos.",
++     "open": true
+     },
+     "n5": {
+      "say": [
+@@ -2451,10 +2531,10 @@
+     },
+     "n2": {
+      "say": [
+-      "¿Cuántos quieres?",
+-      "¿Cuántos te pongo?"
++      "¿Cuánto te pongo?",
++      "¿Y cuánto quieres?"
+      ],
+-     "fr": "Combien en veux-tu ?",
++     "fr": "Je t'en mets combien ?",
+      "choices": [
+       "Seis, por favor",
+       "Dos, por favor",
+@@ -2678,10 +2758,10 @@
+    "nodes": {
+     "n1": {
+      "say": [
+-      "¡Hola! ¿Necesitas ayuda?",
+-      "¡Hola! ¿Te puedo ayudar?"
++      "¡Hola! ¿Necesitas ayuda? ¿Adónde quieres ir?",
++      "¡Hola! ¿Te puedo ayudar? ¿Qué buscas?"
+      ],
+-     "fr": "Bonjour ! Tu as besoin d'aide ?",
++     "fr": "Bonjour ! Tu as besoin d'aide ? Où veux-tu aller ?",
+      "choices": [
+       "Sí, por favor. ¿Dónde está la estación?",
+       "¿Dónde está el museo?"
+@@ -2709,7 +2789,16 @@
+       },
+       {
+        "keys": [
+-        "plaza",
++        "la playa"
++       ],
++       "reply": [
++        "¿La playa? Sigue todo recto y luego gira a la izquierda."
++       ],
++       "next": "n2"
++      },
++      {
++       "keys": [
++        "la plaza",
+         "plaza mayor"
+        ],
+        "reply": [
+@@ -2724,7 +2813,8 @@
+       ],
+       "next": "n2"
+      },
+-     "help": "Puedes decir: ¿Dónde está la estación?"
++     "help": "Puedes decir: ¿Dónde está la estación?",
++     "open": true
+     },
+     "n2": {
+      "say": [
+@@ -2743,7 +2833,9 @@
+         "repite",
+         "otra vez",
+         "perdón",
+-        "perdon"
++        "perdon",
++        "no",
++        "no lo he entendido"
+        ],
+        "reply": [
+         "Claro: todo recto y luego a la izquierda."
+@@ -2887,7 +2979,8 @@
+         "resfriado",
+         "resfriada",
+         "constipado",
+-        "constipada"
++        "constipada",
++        "catarro"
+        ],
+        "reply": [
+         "Vaya, lo siento. Vamos a ver.",
+@@ -2909,9 +3002,18 @@
+       },
+       {
+        "keys": [
+-        "garganta",
++        "garganta"
++       ],
++       "reply": [
++        "Te duele un poco la garganta, ¿eh? Vamos a ver."
++       ],
++       "next": "n2"
++      },
++      {
++       "keys": [
+         "tos",
+-        "toso"
++        "toso",
++        "tosiendo"
+        ],
+        "reply": [
+         "Un poco de tos. Vamos a ver."
+@@ -2925,7 +3027,8 @@
+       ],
+       "next": "n2"
+      },
+-     "help": "Puedes decir: Estoy un poco resfriado."
++     "help": "Puedes decir: Estoy un poco resfriado.",
++     "open": true
+     },
+     "n2": {
+      "say": [
+@@ -3043,7 +3146,6 @@
+         "vale",
+         "pues sí",
+         "gracias",
+-        "claro",
+         "entendido"
+        ],
+        "reply": [
+@@ -3122,7 +3224,6 @@
+         "claro",
+         "vale",
+         "pues sí",
+-        "claro",
+         "por supuesto",
+         "necesitas",
+         "ayudo",
+@@ -3314,6 +3415,18 @@
+      "intents": [
+       {
+        "keys": [
++        "no me lo pierdo",
++        "no me la pierdo",
++        "no faltaré",
++        "no faltare"
++       ],
++       "reply": [
++        "¡Fantástico! ¡Nos vemos el sábado!"
++       ],
++       "end": true
++      },
++      {
++       "keys": [
+         "no",
+         "no puedo",
+         "lo siento"
+@@ -3332,7 +3445,6 @@
+         "pues sí",
+         "encantaría",
+         "encantaria",
+-        "claro",
+         "voy",
+         "iré",
+         "ire"
+@@ -3369,7 +3481,7 @@
+       "Buenas tardes, Hotel Sensei Playa, en Málaga. ¿En qué puedo ayudarle?",
+       "Hotel Sensei Playa, buenas tardes. ¿Dígame?"
+      ],
+-     "fr": "Bonsoir, hôtel Sensei Playa, à Málaga. Comment puis-je vous aider ?",
++     "fr": "Bonjour, hôtel Sensei Playa, à Málaga. Comment puis-je vous aider ?",
+      "choices": [
+       "Quería reservar una habitación, por favor"
+      ],
+@@ -3622,7 +3734,8 @@
+       ],
+       "end": true
+      },
+-     "help": "Puedes decir: Me llamo…"
++     "help": "Puedes decir: Me llamo…",
++     "open": true
+     }
+    }
+   },
+@@ -3670,7 +3783,8 @@
+       ],
+       "next": "n2"
+      },
+-     "help": "Puedes decir: Me llamo… y tengo dieciséis años."
++     "help": "Puedes decir: Me llamo… y tengo dieciséis años.",
++     "open": true
+     },
+     "n2": {
+      "say": [
+@@ -3738,7 +3852,19 @@
+         "motivado",
+         "motivada",
+         "paciente",
+-        "amable"
++        "amable",
++        "creativo",
++        "creativa",
++        "educado",
++        "educada",
++        "serio",
++        "seria",
++        "honesto",
++        "honesta",
++        "flexible",
++        "atento",
++        "atenta",
++        "trabajo bien"
+        ],
+        "reply": [
+         "Excelentes cualidades.",
+@@ -3818,7 +3944,11 @@
+         "horas",
+         "sueldo",
+         "formación",
+-        "formacion"
++        "formacion",
++        "cuánto",
++        "cuanto",
++        "salario",
++        "uniforme"
+        ],
+        "reply": [
+         "¡Buena pregunta! Le enviaremos los detalles por correo. ¡Gracias por su tiempo!"
+@@ -4140,10 +4270,10 @@
+     },
+     "n3": {
+      "say": [
+-      "¿Cómo viajaste hasta allí?",
++      "¿Cómo viajaste hasta allí, o cómo irías?",
+       "¿Y cómo fuiste, o cómo irías?"
+      ],
+-     "fr": "Comment y es-tu allé ?",
++     "fr": "Comment y es-tu allé, ou comment irais-tu ?",
+      "choices": [
+       "En avión",
+       "En tren",
+@@ -4178,10 +4308,10 @@
+     },
+     "n4": {
+      "say": [
+-      "¿Qué hiciste allí? Cuéntame algo que te gustó.",
+-      "¿Y qué hiciste allí? ¿Qué es lo que más te gustó?"
++      "¿Qué hiciste allí, o qué te gustaría hacer? Cuéntame.",
++      "¿Y qué hiciste allí, o qué harías?"
+      ],
+-     "fr": "Qu'as-tu fait là-bas ? Raconte-moi quelque chose qui t'a plu.",
++     "fr": "Qu'as-tu fait là-bas, ou qu'aimerais-tu y faire ? Raconte-moi.",
+      "choices": [
+       "Visitamos museos y probamos la comida típica",
+       "Me bañé en el mar todos los días"
+@@ -4208,7 +4338,17 @@
+         "paseamos",
+         "compras",
+         "gustó",
+-        "gusto"
++        "gusto",
++        "visitar",
++        "ver",
++        "comer",
++        "nadar",
++        "bañarme",
++        "banarme",
++        "gustaría",
++        "gustaria",
++        "encantaría",
++        "encantaria"
+        ],
+        "reply": [
+         "¡Suena increíble!",
+@@ -4227,10 +4367,10 @@
+     },
+     "n5": {
+      "say": [
+-      "¿Volverías algún día?",
+-      "¿Te gustaría volver algún día?"
++      "¿Te gustaría ir allí algún día, o volver?",
++      "Y dime, ¿irías allí algún día, o volverías?"
+      ],
+-     "fr": "Y retournerais-tu un jour ?",
++     "fr": "Aimerais-tu y aller un jour, ou y retourner ?",
+      "choices": [
+       "¡Claro que sí!",
+       "Quizás, pero me gustaría descubrir sitios nuevos"
+@@ -4243,7 +4383,6 @@
+         "claro",
+         "vale",
+         "pues sí",
+-        "claro",
+         "quizás",
+         "quizas",
+         "a lo mejor",
+@@ -4252,12 +4391,31 @@
+         "volvería",
+         "volveria",
+         "por supuesto",
+-        "seguro"
++        "seguro",
++        "iría",
++        "iria",
++        "otra vez",
++        "gustaría",
++        "gustaria",
++        "me encantaría",
++        "encantaría",
++        "encantaria"
+        ],
+        "reply": [
+         "Viajar abre la mente. ¡Gracias por contarme tu historia!"
+        ],
+        "end": true
++      },
++      {
++       "keys": [
++        "no",
++        "nunca",
++        "prefiero"
++       ],
++       "reply": [
++        "¡Entiendo! Hay muchos sitios por descubrir. ¡Gracias por contarme tu historia!"
++       ],
++       "end": true
+       }
+      ],
+      "any": {

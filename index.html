@@ -12501,7 +12501,9 @@ async function _dlgHandle(alts,tapped){
   const A=_dlgNormAll(alts);
   // Demandes universelles : répéter / je ne sais pas / en français
   if(!tapped&&_dlgHas(A,g.repeat_keys)&&!(n.intents||[]).some(i=>_dlgHas(A,i.keys))){return _dlgAsk(true);}
-  if(_dlgHas(A,g.dontknow_keys)){await _dlgSay(_dlgPick(g.dontknow,'dk'));return _dlgHelp();}
+  // « je ne sais pas » : seulement pour une réponse courte qui ne correspond à rien de prévu
+  // (en espagnol « no sé » sans accent = « no se » : « creo que no se deberían… » n'est pas un « je ne sais pas »)
+  if(_dlgHas(A,g.dontknow_keys)&&said.split(/\s+/).length<=4&&!(n.intents||[]).some(i=>_dlgHas(A,i.keys))){await _dlgSay(_dlgPick(g.dontknow,'dk'));return _dlgHelp();}
   if(_dlgHas(A,g.french_keys)){_DLG.showFr=true;document.querySelectorAll('.dlg-fr').forEach(x=>x.style.display='block');_dlgStatus('🇫🇷 '+(n.fr||''));return _dlgHelp();}
   // Réponses anticipées
   const hit=(n.intents||[]).find(i=>_dlgHas(A,i.keys));
