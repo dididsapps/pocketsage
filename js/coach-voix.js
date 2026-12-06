@@ -96,8 +96,8 @@ function coachSayList(list,done){const l=list.filter(Boolean);let i=0;const nx=(
 const HF_WORDS={
   go:['go','gogo','gau','gaux','goh','gogh','ego','got','gaud','partez','c est parti','cest parti','top depart','vas y','vasy','on y va','allez'],
   next:['next','nexte','nest','neste','necks','nex','nexe','nexus','suivant','suivante','continue','continuer','exercice suivant'],
-  repeat:['repete','repeter','repetes','encore une fois','redis'],
-  skip:['saute','sauter','sautes','je saute','passe','passer']
+  repeat:['repete','repeter','repetes','encore une fois','redis','repeat','again','say it again','one more time'],
+  skip:['saute','sauter','sautes','je saute','passe','passer','skip','skip it']
 };
 function hfMatch(t){
   const s=' '+String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim()+' ';
