@@ -50,6 +50,7 @@
     const fr = ORIG.has(n) ? ORIG.get(n) : n.nodeValue;
     if (langue === 'FR') { if (ORIG.has(n) && n.nodeValue !== fr) n.nodeValue = fr; return; }
     const tr = traduire(fr);
+    if (!tr && window.__i18nMiss) window.__i18nMiss.add(fr.replace(/\s+/g, ' ').trim());
     if (tr) {
       if (!ORIG.has(n)) ORIG.set(n, fr);
       const lead = fr.match(/^\s*/)[0], trail = fr.match(/\s*$/)[0];
