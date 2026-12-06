@@ -1,0 +1,527 @@
+--- /tmp/claude-0/-home-claude/a8977e66-ea58-56a5-906f-95854358b7d4/scratchpad/verif_dlg_it/it_brouillon.json	2026-12-05 15:25:39.546905517 +0000
++++ /home/claude/pocketsage/data/dialogues/it.json	2026-12-06 21:26:48.308022446 +0000
+@@ -210,7 +210,8 @@
+      "intents": [
+       {
+        "keys": [
+-        "rosa"
++        "rosa",
++        "fucsia"
+        ],
+        "reply": [
+         "Rosa! Come un fenicottero. Bellissimo!"
+@@ -353,7 +354,9 @@
+         "cane",
+         "cagnolino",
+         "cagnolina",
+-        "cucciolo"
++        "cucciolo",
++        "cani",
++        "cagnolini"
+        ],
+        "reply": [
+         "Un cane! Bau bau! I cani sono ottimi amici."
+@@ -366,7 +369,8 @@
+         "gatta",
+         "gattino",
+         "gattina",
+-        "micio"
++        "micio",
++        "gattini"
+        ],
+        "reply": [
+         "Un gatto! Miao! I gatti sono così morbidi."
+@@ -498,7 +502,9 @@
+         "a dopo",
+         "alla prossima",
+         "a domani",
+-        "buona giornata"
++        "buona giornata",
++        "grazie",
++        "ciao ciao"
+        ],
+        "reply": [
+         "Ciao! A prestissimo!",
+@@ -543,7 +549,11 @@
+        "keys": [
+         "no",
+         "non mi va",
+-        "non voglio"
++        "non voglio",
++        "no grazie",
++        "non lo voglio",
++        "non ho fame",
++        "non mi piace"
+        ],
+        "reply": [
+         "No? Allora un bel bicchiere d'acqua fresca!"
+@@ -563,7 +573,9 @@
+         "dai",
+         "voglio",
+         "mi va",
+-        "gelato"
++        "gelato",
++        "per favore",
++        "sì grazie"
+        ],
+        "reply": [
+         "Evviva! Andiamo in gelateria!",
+@@ -744,7 +756,11 @@
+         "non è buono",
+         "non e buono",
+         "no",
+-        "bleah"
++        "bleah",
++        "non tanto",
++        "non molto",
++        "così così",
++        "cosi cosi"
+        ],
+        "reply": [
+         "Oh no! La prossima volta proviamo un'altra cosa."
+@@ -770,15 +786,15 @@
+         "mmm"
+        ],
+        "reply": [
+-        "Che bello! Buon appetito!",
+-        "Evviva! Buon appetito!"
++        "Che bello! Sono proprio contento!",
++        "Evviva! Che bello!"
+        ],
+        "end": true
+       }
+      ],
+      "any": {
+       "reply": [
+-       "Buon appetito!"
++       "Che bello!"
+       ],
+       "end": true
+      },
+@@ -833,7 +849,15 @@
+         "orribile",
+         "brutto",
+         "così così",
+-        "cosi cosi"
++        "cosi cosi",
++        "non è andato bene",
++        "non e andato bene",
++        "non è stato bello",
++        "non e stato bello",
++        "non molto bene",
++        "noiosissimo",
++        "non mi è piaciuto",
++        "non mi e piaciuto"
+        ],
+        "reply": [
+         "Mi dispiace. Il prossimo andrà meglio!",
+@@ -1069,7 +1093,11 @@
+         "noioso",
+         "noiosa",
+         "brutto",
+-        "brutta"
++        "brutta",
++        "non tanto",
++        "non molto",
++        "così così",
++        "cosi cosi"
+        ],
+        "reply": [
+         "Peccato! La prossima volta andrà meglio!"
+@@ -1125,6 +1153,17 @@
+      "intents": [
+       {
+        "keys": [
++        "nessuna",
++        "nessuno",
++        "non mi piace niente"
++       ],
++       "reply": [
++        "Nessuna? Ah ah! Forse la ricreazione, allora!"
++       ],
++       "next": "n5"
++      },
++      {
++       "keys": [
+         "educazione fisica",
+         "l'educazione fisica",
+         "ginnastica",
+@@ -1333,6 +1372,19 @@
+      "intents": [
+       {
+        "keys": [
++        "cornetto",
++        "cornetti",
++        "brioche",
++        "maritozzo",
++        "croissant"
++       ],
++       "reply": [
++        "Il cornetto dopo! Prima da bere: ti preparo una cioccolata calda."
++       ],
++       "next": "n2"
++      },
++      {
++       "keys": [
+         "cioccolata",
+         "cioccolato",
+         "cioccolata calda"
+@@ -1347,8 +1399,7 @@
+        "keys": [
+         "spremuta",
+         "arancia",
+-        "d'arancia",
+-        "succo"
++        "d'arancia"
+        ],
+        "reply": [
+         "Una spremuta d'arancia fresca, subito!"
+@@ -1357,6 +1408,17 @@
+       },
+       {
+        "keys": [
++        "succo",
++        "succo di frutta",
++        "un succo"
++       ],
++       "reply": [
++        "Un succo di frutta, subito!"
++       ],
++       "next": "n2"
++      },
++      {
++       "keys": [
+         "frullato",
+         "frappè",
+         "frappe"
+@@ -1368,7 +1430,12 @@
+       },
+       {
+        "keys": [
+-        "acqua"
++        "acqua",
++        "un'acqua",
++        "d'acqua",
++        "dell'acqua",
++        "acqua naturale",
++        "acqua frizzante"
+        ],
+        "reply": [
+         "Una bottiglietta d'acqua, certo."
+@@ -1386,7 +1453,11 @@
+         "tè caldo",
+         "tè freddo",
+         "camomilla",
+-        "orzo"
++        "orzo",
++        "del tè",
++        "il tè",
++        "una tisana",
++        "cioccolata fredda"
+        ],
+        "reply": [
+         "Va bene, subito!"
+@@ -1417,7 +1488,8 @@
+        "keys": [
+         "banco",
+         "bancone",
+-        "in piedi"
++        "in piedi",
++        "al banco"
+        ],
+        "reply": [
+         "Al banco, come i romani! Perfetto."
+@@ -1527,7 +1599,13 @@
+        "next": "n3c"
+       }
+      ],
+-     "help": "Puoi dire: Un cornetto, per favore. Oppure: No, grazie."
++     "help": "Puoi dire: Un cornetto, per favore. Oppure: No, grazie.",
++     "any": {
++      "reply": [
++       "Mi dispiace, è finito. Allora niente da mangiare per oggi."
++      ],
++      "next": "n4"
++     }
+     },
+     "n3c": {
+      "say": [
+@@ -1583,6 +1661,15 @@
+       },
+       {
+        "keys": [
++        "pistacchio"
++       ],
++       "reply": [
++        "Al pistacchio, buonissimo!"
++       ],
++       "next": "n4"
++      },
++      {
++       "keys": [
+         "vuoto",
+         "semplice",
+         "normale",
+@@ -2371,7 +2458,10 @@
+         "non mi piace",
+         "così così",
+         "cosi cosi",
+-        "poco"
++        "poco",
++        "odio",
++        "per niente",
++        "non mi piace tanto"
+        ],
+        "reply": [
+         "A volte la scuola è difficile. Parliamone un po'."
+@@ -2422,6 +2512,17 @@
+      "intents": [
+       {
+        "keys": [
++        "nessuna",
++        "nessuno",
++        "non mi piace niente"
++       ],
++       "reply": [
++        "Nessuna? Capisco. Allora parliamo della ricreazione!"
++       ],
++       "next": "n4"
++      },
++      {
++       "keys": [
+         "matematica",
+         "la matematica",
+         "arte",
+@@ -2567,7 +2668,11 @@
+         "non molti",
+         "pochi",
+         "poco",
+-        "quasi niente"
++        "quasi niente",
++        "non molto",
++        "non tanto",
++        "non troppi",
++        "non tantissimi"
+        ],
+        "reply": [
+         "Che fortuna! Goditi il tempo libero. Ciao!"
+@@ -2765,7 +2870,10 @@
+         "basta cosi",
+         "nient'altro",
+         "niente",
+-        "è tutto"
++        "è tutto",
++        "basta",
++        "no grazie",
++        "nient altro"
+        ],
+        "reply": [
+         "Perfetto. Andiamo a pagare."
+@@ -2788,7 +2896,16 @@
+         "fragole",
+         "basilico",
+         "pane",
+-        "uova"
++        "uova",
++        "anche",
++        "mele",
++        "arance",
++        "pomodori",
++        "pesche",
++        "banane",
++        "insalata",
++        "zucchine",
++        "limoni"
+        ],
+        "reply": [
+         "Buona idea! Ora paghiamo."
+@@ -2863,7 +2980,11 @@
+         "ho la mia",
+         "la mia borsa",
+         "ho già",
+-        "ho gia"
++        "ho gia",
++        "non serve",
++        "non mi serve",
++        "no grazie",
++        "non ne ho bisogno"
+        ],
+        "reply": [
+         "Ottimo, meglio per il pianeta! Buona giornata!"
+@@ -3070,12 +3191,24 @@
+        "keys": [
+         "piedi",
+         "cammino",
+-        "camminando"
++        "camminando",
++        "a piedi"
+        ],
+        "reply": [
+         "Una bella passeggiata!"
+        ],
+        "next": "n4"
++      },
++      {
++       "keys": [
++        "bici",
++        "bicicletta",
++        "monopattino"
++       ],
++       "reply": [
++        "In bici! Fai attenzione alle macchine."
++       ],
++       "next": "n4"
+       }
+      ],
+      "any": {
+@@ -3304,7 +3437,11 @@
+        "keys": [
+         "non ho capito",
+         "non è chiaro",
+-        "non e chiaro"
++        "non e chiaro",
++        "no",
++        "non molto",
++        "non tanto",
++        "puoi ripetere"
+        ],
+        "reply": [
+         "Allora lo ripeto: riposati, bevi acqua e copriti bene."
+@@ -3411,6 +3548,17 @@
+      "intents": [
+       {
+        "keys": [
++        "no",
++        "non posso",
++        "non ho tempo"
++       ],
++       "reply": [
++        "Peccato! Ma mi basta qualche idea. Dai!"
++       ],
++       "next": "n2"
++      },
++      {
++       "keys": [
+         "sì",
+         "si",
+         "certo",
+@@ -3632,7 +3780,13 @@
+         "no",
+         "non posso",
+         "mi dispiace",
+-        "purtroppo"
++        "purtroppo",
++        "non vengo",
++        "non verrò",
++        "non verro",
++        "non ci sarò",
++        "non ci saro",
++        "non mi piacerebbe"
+        ],
+        "reply": [
+         "Oh, peccato! Magari l'anno prossimo."
+@@ -3641,6 +3795,18 @@
+       },
+       {
+        "keys": [
++        "forse",
++        "magari",
++        "spero",
++        "devo chiedere"
++       ],
++       "reply": [
++        "Spero proprio di sì! Chiedi ai tuoi genitori."
++       ],
++       "end": true
++      },
++      {
++       "keys": [
+         "sì",
+         "si",
+         "certo",
+@@ -3927,8 +4093,8 @@
+      ],
+      "fr": "Pouvez-vous me dire votre nom, s'il vous plaît ?",
+      "choices": [
+-      "Mi chiamo…",
+-      "A nome di…"
++      "Mi chiamo {name}",
++      "A nome di {name}"
+      ],
+      "intents": [
+       {
+@@ -3972,7 +4138,7 @@
+      ],
+      "fr": "Bonjour, merci d'être là. Présentez-vous, s'il vous plaît.",
+      "choices": [
+-      "Mi chiamo… e ho sedici anni",
++      "Mi chiamo {name} e ho sedici anni",
+       "Studio al liceo e mi piace lavorare con le persone"
+      ],
+      "intents": [
+@@ -4005,7 +4171,7 @@
+     "n2": {
+      "say": [
+       "Perché vuole questo lavoro estivo?",
+-      "Perché le interessa questo lavoro per l'estate?"
++      "Perché Le interessa questo lavoro per l'estate?"
+      ],
+      "fr": "Pourquoi voulez-vous ce travail d'été ?",
+      "choices": [
+@@ -4174,7 +4340,12 @@
+        "keys": [
+         "no",
+         "nessuna",
+-        "niente"
++        "niente",
++        "non ho domande",
++        "nessuna domanda",
++        "va bene così",
++        "va bene cosi",
++        "no grazie"
+        ],
+        "reply": [
+         "D'accordo. Grazie per il Suo tempo, la richiameremo presto!"
+@@ -4236,7 +4407,13 @@
+         "giusto",
+         "riposare",
+         "famiglia",
+-        "tempo libero"
++        "tempo libero",
++        "dipende",
++        "penso di sì",
++        "credo di sì",
++        "penso di no",
++        "credo di no",
++        "secondo me"
+        ],
+        "reply": [
+         "Capisco il tuo punto di vista.",
+@@ -4475,7 +4652,26 @@
+         "cina",
+         "paese",
+         "città",
+-        "citta"
++        "citta",
++        "italia",
++        "roma",
++        "venezia",
++        "firenze",
++        "napoli",
++        "germania",
++        "portogallo",
++        "svizzera",
++        "belgio",
++        "canada",
++        "brasile",
++        "africa",
++        "thailandia",
++        "corea",
++        "irlanda",
++        "scozia",
++        "berlino",
++        "madrid",
++        "barcellona"
+        ],
+        "reply": [
+         "Che posto incredibile!"
