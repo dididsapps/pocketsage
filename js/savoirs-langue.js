@@ -1,0 +1,61 @@
+// Contenus des Savoirs dans la langue maternelle du profil (anglais pour commencer).
+// data/savoirs/<lg>.json = {"<id>": {enonce, choix, rep, hint, expl}} — versions adaptées et vérifiées.
+// Quand la langue du profil a un fichier : les questions traduites s'affichent dans cette langue,
+// et les questions des Savoirs pas encore adaptées sont masquées (on ne mélange pas les langues).
+(function () {
+  'use strict';
+  const SAVOIRS = /^(MA|LG|SC|HI|GE|FR|CG)-/;   // matières des Savoirs (pas les langues vivantes)
+  const CHAMPS = ['enonce', 'choix', 'rep', 'hint', 'expl'];
+  let applique = null; const absent = {};   // langues sans fichier : on ne redemande pas sans arrêt
+
+  function langue() {
+    try { return String((window.APP && APP.lang) || window._uiLang || 'FR').slice(0, 2).toUpperCase(); } catch (e) { return 'FR'; }
+  }
+  function tableaux(o, out, prof) {   // tous les tableaux de questions de DATA
+    if (!o || prof > 3) return out;
+    if (Array.isArray(o)) { if (o.length && o[0] && typeof o[0] === 'object' && 'id' in o[0]) out.push(o); return out; }
+    if (typeof o === 'object') for (const k in o) tableaux(o[k], out, prof + 1);
+    return out;
+  }
+
+  function retablir() {   // retour au français (changement de langue du profil)
+    for (const arr of tableaux(window.DATA, [], 0)) for (const q of arr) {
+      if (q && q._fr) { for (const c in q._fr) q[c] = q._fr[c]; delete q._fr; delete q._lg; }
+      if (q && q._masque) delete q._masque;
+    }
+    applique = null; window._savoirsLangue = null;
+  }
+
+  async function appliquer() {
+    const lg = langue();
+    if (applique === lg) return;
+    if (applique) retablir();
+    if (lg === 'FR' || absent[lg]) return;
+    let tr = null;
+    try { const r = await fetch('data/savoirs/' + lg.toLowerCase() + '.json'); if (r.ok) tr = await r.json(); } catch (e) { }
+    if (!tr) { absent[lg] = 1; return; }   // pas encore de contenu dans cette langue : on garde le français
+    applique = lg;
+    window._savoirsLangue = lg;
+    for (const arr of tableaux(window.DATA, [], 0)) {
+      for (const q of arr) {
+        if (!q || !q.id || !SAVOIRS.test(q.id)) continue;
+        const t = tr[q.id];
+        if (t && !t.omettre && Array.isArray(t.choix) && t.choix.includes(t.rep)) {
+          if (!q._fr) q._fr = {};
+          for (const c of CHAMPS) if (t[c] != null) { if (!(c in q._fr)) q._fr[c] = q[c]; q[c] = t[c]; }
+          q._lg = lg;
+        } else q._masque = lg;
+      }
+    }
+  }
+
+  // filtre : à appeler sur une liste de questions des Savoirs avant de les proposer
+  window.savoirsVisibles = function (items) {
+    if (!window._savoirsLangue || !Array.isArray(items)) return items;
+    return items.filter(q => !q || !q._masque);
+  };
+  window.savoirsLangue = { appliquer };
+  setInterval(() => { const lg = langue(); if (lg !== (applique || 'FR')) appliquer(); }, 2000);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(appliquer, 300));
+  else setTimeout(appliquer, 300);
+})();

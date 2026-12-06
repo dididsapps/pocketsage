@@ -11597,6 +11597,7 @@ function ageDistFromProfile(item, profileAge){
 function ageLbl(a){if(a===undefined||a===null||a==='')return '';const t=String(a).trim();return /(^|-)18\+?$/.test(t)?t.replace(/\+$/,'')+' ans et +':t+' ans';}
 function filterByAge(items, profileAge, mini){
   mini=mini||40;
+  if(window.savoirsVisibles)items=savoirsVisibles(items);  // langue maternelle : questions pas encore adaptées masquées
   if(!items || !items.length) return items;
   const n = typeof profileAge === 'string' ? ageNum(profileAge) : (profileAge||6);
   // Sa classe + la précédente (révision) ; on remonte plus bas seulement s'il y a trop peu de questions.
@@ -19138,6 +19139,7 @@ window.transferCoinsToWorld=function(n){
 <script src="js/relax.js?v=137"></script>
 <script src="js/ccm.js?v=137"></script>
 <script src="js/sport-illus.js?v=137"></script>
+<script src="js/savoirs-langue.js?v=137"></script>
 <script src="js/i18n-ui.js?v=137"></script>
 <script>
 if ('serviceWorker' in navigator) {
