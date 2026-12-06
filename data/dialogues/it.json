@@ -1,0 +1,4862 @@
+{
+ "version": 1,
+ "lang": "IT",
+ "stt": "it-IT",
+ "fillers": [
+  "Ah!",
+  "Oh!",
+  "Bene!",
+  "Ecco!"
+ ],
+ "global": {
+  "retry": [
+   "Scusa? Puoi ripetere?",
+   "Mmm, non ho capito bene. Di nuovo?",
+   "Come? Ripetilo, per favore!"
+  ],
+  "silence": [
+   "Non ti sento. Parla un po' più forte!",
+   "Ci sei? Parlami!"
+  ],
+  "move_on": [
+   "Bel tentativo! Andiamo avanti.",
+   "Hai fatto bene a provarci! Continuiamo."
+  ],
+  "dontknow": [
+   "Non fa niente! Ti aiuto io.",
+   "Nessun problema! Ti aiuto io."
+  ],
+  "repeat_keys": [
+   "ripeti",
+   "ripetere",
+   "ripetilo",
+   "puoi ripetere",
+   "di nuovo",
+   "un'altra volta",
+   "ancora una volta",
+   "scusa",
+   "scusi",
+   "come hai detto",
+   "cosa hai detto",
+   "che cosa hai detto",
+   "come dici",
+   "encore",
+   "répète",
+   "repete",
+   "pardon"
+  ],
+  "dontknow_keys": [
+   "non lo so",
+   "non so",
+   "non saprei",
+   "boh",
+   "je sais pas",
+   "je ne sais pas",
+   "sais pas"
+  ],
+  "french_keys": [
+   "in francese",
+   "français",
+   "francais",
+   "non capisco",
+   "non lo capisco",
+   "non ci capisco niente",
+   "comprends pas",
+   "je comprends pas",
+   "pas compris"
+  ]
+ },
+ "scenarios": [
+  {
+   "id": "IT-D01",
+   "emoji": "👋",
+   "titre": "Bonjour Sensei !",
+   "desc": "Se présenter, dire comment on va, sa couleur et son animal préférés.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 8,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Ciao! Sono Sensei. Come ti chiami?",
+      "Ciao ciao! Io sono Sensei. E tu, come ti chiami?"
+     ],
+     "fr": "Bonjour ! Je suis Sensei. Comment tu t'appelles ?",
+     "choices": [
+      "Mi chiamo {name}"
+     ],
+     "any": {
+      "reply": [
+       "Piacere!",
+       "Che bel nome! Piacere!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Mi chiamo... e il tuo nome.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Come stai oggi?",
+      "Allora, come stai oggi?"
+     ],
+     "fr": "Comment vas-tu aujourd'hui ?",
+     "choices": [
+      "Benissimo!",
+      "Bene, grazie",
+      "Ho sonno"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non male",
+        "niente male"
+       ],
+       "reply": [
+        "Bene! Allora giochiamo!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "ho sonno",
+        "che sonno",
+        "un po' di sonno",
+        "stanco",
+        "stanca",
+        "stanchino",
+        "stanchina"
+       ],
+       "reply": [
+        "Hai sonno? Giochiamo, così ti svegli!",
+        "Un po' di sonno... Giocare ti sveglierà!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "triste",
+        "male",
+        "non bene",
+        "non sto bene",
+        "non tanto",
+        "non molto",
+        "così così",
+        "cosi cosi",
+        "insomma",
+        "arrabbiato",
+        "arrabbiata"
+       ],
+       "reply": [
+        "Oh! Non ti preoccupare, sono qui con te. Giochiamo!",
+        "Su, coraggio! Giochiamo insieme."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "fame"
+       ],
+       "reply": [
+        "Fame? Anch'io! Mangiamo dopo."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "bene",
+        "benissimo",
+        "molto bene",
+        "benone",
+        "felice",
+        "contento",
+        "contenta",
+        "alla grande",
+        "super",
+        "ok",
+        "okay"
+       ],
+       "reply": [
+        "Fantastico! Anch'io sono contento!",
+        "Che bello! Anch'io sto benissimo."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ah, capisco! Giochiamo!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Benissimo, grazie!"
+    },
+    "n3": {
+     "say": [
+      "Qual è il tuo colore preferito?",
+      "Dimmi, che colore ti piace di più?"
+     ],
+     "fr": "Quelle est ta couleur préférée ?",
+     "choices": [
+      "Blu",
+      "Rosso",
+      "Verde",
+      "Giallo",
+      "Rosa",
+      "Viola"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "rosa",
+        "fucsia"
+       ],
+       "reply": [
+        "Rosa! Come un fenicottero. Bellissimo!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "azzurro",
+        "azzurra",
+        "celeste"
+       ],
+       "reply": [
+        "Azzurro! Come il cielo. Che bello!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "blu"
+       ],
+       "reply": [
+        "Blu! Come il mare. Mi piace tanto!",
+        "Blu! Come il mare profondo. Che bello!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "rosso",
+        "rossa"
+       ],
+       "reply": [
+        "Rosso! Come una fragola. Mmm!",
+        "Rosso! Come un pomodoro. Ah ah!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "verde"
+       ],
+       "reply": [
+        "Verde! Come gli alberi del mio giardino."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "giallo",
+        "gialla"
+       ],
+       "reply": [
+        "Giallo! Come il sole. Che allegria!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "viola",
+        "lilla"
+       ],
+       "reply": [
+        "Viola! Come un mago!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "arancione",
+        "arancio"
+       ],
+       "reply": [
+        "Arancione! Come un'arancia. Ah ah!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "nero",
+        "nera"
+       ],
+       "reply": [
+        "Nero! Come la notte con le stelle."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "bianco",
+        "bianca"
+       ],
+       "reply": [
+        "Bianco! Come la neve d'inverno."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "marrone"
+       ],
+       "reply": [
+        "Marrone! Come il cioccolato. Mmm!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "grigio",
+        "grigia"
+       ],
+       "reply": [
+        "Grigio! Come un elefante."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Oh, che bel colore!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Il mio colore preferito è il blu."
+    },
+    "n4": {
+     "say": [
+      "Hai un animale a casa?",
+      "Hai un animaletto a casa?"
+     ],
+     "fr": "As-tu un animal à la maison ?",
+     "choices": [
+      "Sì, un cane",
+      "Sì, un gatto",
+      "No"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cane",
+        "cagnolino",
+        "cagnolina",
+        "cucciolo",
+        "cani",
+        "cagnolini"
+       ],
+       "reply": [
+        "Un cane! Bau bau! I cani sono ottimi amici."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "gatto",
+        "gatta",
+        "gattino",
+        "gattina",
+        "micio",
+        "gattini"
+       ],
+       "reply": [
+        "Un gatto! Miao! I gatti sono così morbidi."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "pesce",
+        "pesci",
+        "pesciolino",
+        "pesciolini"
+       ],
+       "reply": [
+        "Un pesce! Blub, blub, blub!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "coniglio",
+        "coniglietto"
+       ],
+       "reply": [
+        "Un coniglio! Salta, salta!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "uccello",
+        "uccellino",
+        "pappagallo",
+        "canarino",
+        "cocorita"
+       ],
+       "reply": [
+        "Un uccellino! Cip, cip!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "criceto",
+        "porcellino d'india",
+        "topolino"
+       ],
+       "reply": [
+        "Che piccolo e che carino!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "cavallo",
+        "pony"
+       ],
+       "reply": [
+        "Un cavallo! Che fortuna!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "tartaruga",
+        "tartarughina"
+       ],
+       "reply": [
+        "Una tartaruga! Anch'io ne ho una!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "no",
+        "niente",
+        "nessuno",
+        "non ho",
+        "non ce l'ho"
+       ],
+       "reply": [
+        "No? Non importa. Io ho una tartarughina!",
+        "Va bene. Io ho una piccola tartaruga!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "ce l'ho",
+        "ho"
+       ],
+       "reply": [
+        "Che bello! Io ho una tartarughina."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che bello! Io ho una tartarughina."
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: Sì, ho un cane. Oppure: No."
+    },
+    "n5": {
+     "say": [
+      "Mi sono divertito tanto con te! Mi dici ciao?",
+      "Che divertente! Mi saluti?"
+     ],
+     "fr": "Je me suis bien amusé avec toi ! Tu me dis au revoir ?",
+     "choices": [
+      "Ciao!",
+      "Arrivederci!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "ciao",
+        "arrivederci",
+        "a presto",
+        "a dopo",
+        "alla prossima",
+        "a domani",
+        "buona giornata",
+        "grazie",
+        "ciao ciao"
+       ],
+       "reply": [
+        "Ciao! A prestissimo!",
+        "Arrivederci! A presto!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ciao! A prestissimo!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Ciao, Sensei!"
+    }
+   }
+  },
+  {
+   "id": "IT-D02",
+   "emoji": "🍦",
+   "titre": "Une glace à la gelateria",
+   "desc": "Dire si on veut une glace, choisir le parfum et le cornet, dire merci.",
+   "niveau": "debutant",
+   "age_min": 5,
+   "age_max": 10,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Ciao! Che caldo oggi! Vuoi un gelato?",
+      "Fa caldo! Ti va un gelato?"
+     ],
+     "fr": "Salut ! Qu'il fait chaud aujourd'hui ! Tu veux une glace ?",
+     "choices": [
+      "Sì!",
+      "No"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non mi va",
+        "non voglio",
+        "no grazie",
+        "non lo voglio",
+        "non ho fame",
+        "non mi piace"
+       ],
+       "reply": [
+        "No? Allora un bel bicchiere d'acqua fresca!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "volentieri",
+        "dai",
+        "voglio",
+        "mi va",
+        "gelato",
+        "per favore",
+        "sì grazie"
+       ],
+       "reply": [
+        "Evviva! Andiamo in gelateria!",
+        "Che bello! Andiamo a prendere un gelato!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "help": "Puoi dire: Sì, grazie! Oppure: No."
+    },
+    "n2": {
+     "say": [
+      "Che gusto vuoi? C'è cioccolato, fragola, limone e pistacchio.",
+      "Guarda: cioccolato, fragola, limone e pistacchio. Quale ti piace?"
+     ],
+     "fr": "Quel parfum veux-tu ? Il y a chocolat, fraise, citron et pistache.",
+     "choices": [
+      "Cioccolato, per favore",
+      "Fragola, per favore",
+      "Limone, per favore",
+      "Pistacchio, per favore"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cioccolato",
+        "cioccolata",
+        "cacao"
+       ],
+       "reply": [
+        "Cioccolato! Mmm, il mio preferito!",
+        "Cioccolato! Buonissimo!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "fragola",
+        "fragole"
+       ],
+       "reply": [
+        "Fragola! Rosa e dolce. Che buona!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "limone"
+       ],
+       "reply": [
+        "Limone! Fresco fresco!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "pistacchio"
+       ],
+       "reply": [
+        "Pistacchio! Verde e buonissimo!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "vaniglia",
+        "crema",
+        "fiordilatte",
+        "stracciatella",
+        "nocciola",
+        "banana",
+        "cocco"
+       ],
+       "reply": [
+        "Ottima scelta! Buonissimo!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Mmm, che buono!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Cioccolato, per favore."
+    },
+    "n3": {
+     "say": [
+      "Nel cono o nella coppetta?",
+      "Lo vuoi nel cono o nella coppetta?"
+     ],
+     "fr": "Dans un cornet ou dans un petit pot ?",
+     "choices": [
+      "Nel cono!",
+      "Nella coppetta!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cono",
+        "cialda"
+       ],
+       "reply": [
+        "Il cono! Croccante!",
+        "Nel cono, perfetto!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "coppetta",
+        "coppa",
+        "bicchiere"
+       ],
+       "reply": [
+        "La coppetta, con il cucchiaino!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ecco qui!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Nel cono, per favore."
+    },
+    "n4": {
+     "say": [
+      "Ecco qui! Cosa si dice?",
+      "Tieni! E cosa si dice?"
+     ],
+     "fr": "Voilà ! Qu'est-ce qu'on dit ?",
+     "choices": [
+      "Grazie!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "grazie mille",
+        "molte grazie"
+       ],
+       "reply": [
+        "Prego! Che gentile!",
+        "Prego! Sei proprio gentile!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "per favore"
+       ],
+       "reply": [
+        "Ah ah! Adesso si dice grazie. Ma va benissimo!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "help": "Puoi dire: Grazie!"
+    },
+    "n5": {
+     "say": [
+      "Mmm! Ti piace?",
+      "Allora? È buono?"
+     ],
+     "fr": "Mmm ! Ça te plaît ?",
+     "choices": [
+      "Sì, buonissimo!",
+      "No"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non mi piace",
+        "non è buono",
+        "non e buono",
+        "no",
+        "bleah",
+        "non tanto",
+        "non molto",
+        "così così",
+        "cosi cosi"
+       ],
+       "reply": [
+        "Oh no! La prossima volta proviamo un'altra cosa."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "buono",
+        "buona",
+        "buonissimo",
+        "buonissima",
+        "delizioso",
+        "squisito",
+        "mi piace",
+        "mmm"
+       ],
+       "reply": [
+        "Che bello! Sono proprio contento!",
+        "Evviva! Che bello!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che bello!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Sì, è buonissimo!"
+    }
+   }
+  },
+  {
+   "id": "IT-D03",
+   "emoji": "⚽",
+   "titre": "Mon week-end",
+   "desc": "Raconter son week-end, parler de ses loisirs et de l'école.",
+   "niveau": "intermediaire",
+   "age_min": 9,
+   "age_max": 15,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Ciao! Com'è andato il fine settimana?",
+      "Ciao! Allora, com'è andato il tuo weekend?"
+     ],
+     "fr": "Salut ! Comment s'est passé ton week-end ?",
+     "choices": [
+      "Benissimo!",
+      "Normale, bene.",
+      "Un po' noioso."
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non male",
+        "niente male",
+        "non è andato male",
+        "non e andato male"
+       ],
+       "reply": [
+        "Mi fa piacere!",
+        "Che bello!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "noioso",
+        "noiosa",
+        "una noia",
+        "male",
+        "non bene",
+        "non tanto bene",
+        "orribile",
+        "brutto",
+        "così così",
+        "cosi cosi",
+        "non è andato bene",
+        "non e andato bene",
+        "non è stato bello",
+        "non e stato bello",
+        "non molto bene",
+        "noiosissimo",
+        "non mi è piaciuto",
+        "non mi e piaciuto"
+       ],
+       "reply": [
+        "Mi dispiace. Il prossimo andrà meglio!",
+        "Dai! Il prossimo weekend sarà migliore."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "bene",
+        "benissimo",
+        "fantastico",
+        "divertente",
+        "normale",
+        "bello",
+        "bellissimo",
+        "alla grande",
+        "stupendo",
+        "super"
+       ],
+       "reply": [
+        "Mi fa piacere!",
+        "Che bello!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Capisco!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Benissimo, grazie.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Che cosa hai fatto?",
+      "Raccontami, che cosa hai fatto?"
+     ],
+     "fr": "Qu'est-ce que tu as fait ?",
+     "choices": [
+      "Ho giocato a calcio",
+      "Ho visto i nonni",
+      "Ho guardato un film",
+      "Ho riposato a casa"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "calcio",
+        "pallacanestro",
+        "basket",
+        "tennis",
+        "pallavolo",
+        "nuotare",
+        "nuotato",
+        "piscina",
+        "sport",
+        "bici",
+        "bicicletta",
+        "ballato",
+        "danza",
+        "partita",
+        "pattinato",
+        "pattinaggio",
+        "allenamento",
+        "palestra"
+       ],
+       "reply": [
+        "Sport! Ottimo!",
+        "Che energia! Mi piace."
+       ],
+       "next": "n3s"
+      },
+      {
+       "keys": [
+        "nonni",
+        "nonna",
+        "nonno",
+        "famiglia",
+        "cugino",
+        "cugina",
+        "cugini",
+        "zia",
+        "zio",
+        "zii",
+        "parenti"
+       ],
+       "reply": [
+        "Il tempo in famiglia è il migliore!",
+        "Che bello, con la famiglia!"
+       ],
+       "next": "n3f"
+      },
+      {
+       "keys": [
+        "film",
+        "cinema",
+        "televisione",
+        "tv",
+        "serie",
+        "videogiochi",
+        "videogioco",
+        "playstation",
+        "cartoni",
+        "console",
+        "tablet"
+       ],
+       "reply": [
+        "Che bello! Anche riposarsi è importante."
+       ],
+       "next": "n3m"
+      },
+      {
+       "keys": [
+        "niente",
+        "non ho fatto nulla",
+        "rimasto",
+        "rimasta",
+        "casa",
+        "dormito",
+        "riposato"
+       ],
+       "reply": [
+        "Anche un weekend tranquillo va benissimo."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Sembra interessante!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Ho giocato a calcio con i miei amici.",
+     "open": true
+    },
+    "n3s": {
+     "say": [
+      "Giochi in una squadra?",
+      "Sei in una squadra o in un club?"
+     ],
+     "fr": "Tu joues dans une équipe ?",
+     "choices": [
+      "Sì, gioco in una squadra",
+      "No, gioco per divertimento"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non gioco",
+        "divertimento",
+        "per divertirmi"
+       ],
+       "reply": [
+        "Anche giocare solo per divertimento è fantastico."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "squadra",
+        "club",
+        "società",
+        "societa",
+        "gioco"
+       ],
+       "reply": [
+        "Una squadra! Insieme si va più lontano.",
+        "Che bello, una squadra! Forza!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ah, capisco!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Sì, gioco in una squadra. Oppure: No."
+    },
+    "n3f": {
+     "say": [
+      "E che cosa avete fatto insieme?",
+      "Che cosa avete fatto con loro?"
+     ],
+     "fr": "Qu'avez-vous fait ensemble ?",
+     "choices": [
+      "Abbiamo mangiato insieme",
+      "Abbiamo fatto una passeggiata",
+      "Abbiamo giocato a carte"
+     ],
+     "any": {
+      "reply": [
+       "Che bel programma!",
+       "Che bello!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Abbiamo mangiato insieme.",
+     "open": true
+    },
+    "n3m": {
+     "say": [
+      "Ti è piaciuto?",
+      "Ed era bello?"
+     ],
+     "fr": "Ça t'a plu ?",
+     "choices": [
+      "Sì, mi è piaciuto tantissimo!",
+      "No, era noioso."
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non mi è piaciuto",
+        "non mi e piaciuto",
+        "non mi è piaciuta",
+        "non mi e piaciuta",
+        "no",
+        "noioso",
+        "noiosa",
+        "brutto",
+        "brutta",
+        "non tanto",
+        "non molto",
+        "così così",
+        "cosi cosi"
+       ],
+       "reply": [
+        "Peccato! La prossima volta andrà meglio!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "piaciuto",
+        "piaciuta",
+        "bello",
+        "bellissimo",
+        "fantastico",
+        "divertente",
+        "tantissimo"
+       ],
+       "reply": [
+        "Mi fa molto piacere!",
+        "Che bello!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Interessante!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Sì, mi è piaciuto tantissimo!"
+    },
+    "n4": {
+     "say": [
+      "E la scuola? Qual è la tua materia preferita?",
+      "A proposito di scuola, quale materia ti piace di più?"
+     ],
+     "fr": "Et l'école ? Quelle est ta matière préférée ?",
+     "choices": [
+      "Matematica",
+      "Inglese",
+      "Educazione fisica",
+      "Arte",
+      "Scienze",
+      "Storia"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "nessuna",
+        "nessuno",
+        "non mi piace niente"
+       ],
+       "reply": [
+        "Nessuna? Ah ah! Forse la ricreazione, allora!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "educazione fisica",
+        "l'educazione fisica",
+        "ginnastica",
+        "motoria",
+        "scienze motorie"
+       ],
+       "reply": [
+        "Educazione fisica! Ti piace muoverti."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "matematica",
+        "la matematica"
+       ],
+       "reply": [
+        "Matematica! I numeri sono come dei puzzle."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "inglese",
+        "l'inglese"
+       ],
+       "reply": [
+        "Inglese! Un'altra lingua!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "italiano",
+        "l'italiano"
+       ],
+       "reply": [
+        "Italiano! Ecco perché parliamo così bene!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "arte",
+        "l'arte",
+        "disegno",
+        "educazione artistica"
+       ],
+       "reply": [
+        "Arte! Che creatività!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "scienze",
+        "biologia",
+        "fisica",
+        "chimica"
+       ],
+       "reply": [
+        "Scienze! Ti fai grandi domande."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "storia"
+       ],
+       "reply": [
+        "Storia! Storie incredibili del passato."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "musica"
+       ],
+       "reply": [
+        "Musica! Suoni uno strumento? Che bello!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "geografia"
+       ],
+       "reply": [
+        "Geografia! Ti piace scoprire il mondo."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "francese"
+       ],
+       "reply": [
+        "Francese! La tua lingua. Molto importante!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "spagnolo",
+        "tedesco"
+       ],
+       "reply": [
+        "Un'altra lingua ancora! Complimenti!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "tecnologia",
+        "informatica",
+        "l'informatica"
+       ],
+       "reply": [
+        "Tecnologia! Ti piacciono i computer."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "ricreazione",
+        "intervallo",
+        "mensa"
+       ],
+       "reply": [
+        "Ah ah! La ricreazione piace a tutti!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ottima scelta!"
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: La mia materia preferita è la matematica."
+    },
+    "n5": {
+     "say": [
+      "Mi è piaciuto tanto parlare con te. Buona settimana!",
+      "Che bello chiacchierare con te! Buona settimana!"
+     ],
+     "fr": "J'ai adoré parler avec toi. Bonne semaine !",
+     "choices": [
+      "Grazie, anche a te!",
+      "Ciao!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "anche a te",
+        "altrettanto",
+        "ciao",
+        "arrivederci",
+        "a presto",
+        "a dopo",
+        "alla prossima",
+        "a domani",
+        "buona giornata"
+       ],
+       "reply": [
+        "Grazie! A presto!",
+        "Anche a te! Ciao!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "A presto!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Grazie, anche a te!"
+    }
+   }
+  },
+  {
+   "id": "IT-D04",
+   "emoji": "☕",
+   "titre": "Au bar à Rome",
+   "desc": "Commander une boisson et un cornetto, au comptoir ou en salle, payer en euros.",
+   "niveau": "avance",
+   "age_min": 11,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Buongiorno! Benvenuti al Bar Sensei. Che cosa ti preparo?",
+      "Ciao, buongiorno! Che cosa prendi?"
+     ],
+     "fr": "Bonjour ! Bienvenue au Bar Sensei. Qu'est-ce que je te prépare ?",
+     "choices": [
+      "Una cioccolata calda, per favore",
+      "Una spremuta d'arancia, per favore",
+      "Un frullato, per favore"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cioccolata fredda"
+       ],
+       "reply": [
+        "Una cioccolata fredda, subito!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "cioccolata",
+        "cioccolato",
+        "cioccolata calda"
+       ],
+       "reply": [
+        "Una cioccolata calda, perfetto!",
+        "Una cioccolata, ottima scelta!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "spremuta",
+        "arancia",
+        "d'arancia"
+       ],
+       "reply": [
+        "Una spremuta d'arancia fresca, subito!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "succo",
+        "succo di frutta",
+        "un succo"
+       ],
+       "reply": [
+        "Un succo di frutta, subito!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "frullato",
+        "frappè",
+        "frappe"
+       ],
+       "reply": [
+        "Un frullato alla fragola, arriva subito!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "acqua",
+        "un'acqua",
+        "d'acqua",
+        "dell'acqua",
+        "acqua naturale",
+        "acqua frizzante"
+       ],
+       "reply": [
+        "Una bottiglietta d'acqua, certo."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "caffè",
+        "caffe",
+        "cappuccino",
+        "latte",
+        "latte macchiato",
+        "un tè",
+        "tè caldo",
+        "tè freddo",
+        "camomilla",
+        "orzo",
+        "del tè",
+        "il tè",
+        "una tisana"
+       ],
+       "reply": [
+        "Va bene, subito!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "cornetto",
+        "cornetti",
+        "brioche",
+        "maritozzo",
+        "croissant"
+       ],
+       "reply": [
+        "Da mangiare, dopo! Prima qualcosa da bere: ti preparo una cioccolata calda."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Mi dispiace, oggi non ce l'abbiamo. Una cioccolata calda?"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Una cioccolata calda, per favore."
+    },
+    "n2": {
+     "say": [
+      "Al banco o al tavolo?",
+      "Lo prendi al banco o ti siedi al tavolo?"
+     ],
+     "fr": "Au comptoir ou à table ?",
+     "choices": [
+      "Al banco, per favore",
+      "Al tavolo, per favore"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "banco",
+        "bancone",
+        "in piedi",
+        "al banco"
+       ],
+       "reply": [
+        "Al banco, come i romani! Perfetto."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "tavolo",
+        "tavolino",
+        "sedermi",
+        "seduto",
+        "seduta",
+        "fuori",
+        "dentro",
+        "terrazza"
+       ],
+       "reply": [
+        "Siediti dove vuoi, te lo porto io.",
+        "Scegli un tavolino, arrivo subito."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene."
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Al banco, per favore."
+    },
+    "n3": {
+     "say": [
+      "Vuoi qualcosa da mangiare? Abbiamo cornetti, maritozzi e tramezzini.",
+      "E da mangiare? Ci sono cornetti, maritozzi e tramezzini."
+     ],
+     "fr": "Tu veux quelque chose à manger ? On a des cornetti (croissants), des maritozzi (brioches à la crème) et des tramezzini (petits sandwichs).",
+     "choices": [
+      "Sì, un cornetto, per favore",
+      "Un maritozzo, per favore",
+      "No, grazie"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cornetto",
+        "cornetti",
+        "brioche",
+        "croissant"
+       ],
+       "reply": [
+        "Un cornetto, ottima scelta!"
+       ],
+       "next": "n3c"
+      },
+      {
+       "keys": [
+        "maritozzo",
+        "maritozzi"
+       ],
+       "reply": [
+        "Un maritozzo con la panna! È una specialità di Roma."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "tramezzino",
+        "tramezzini",
+        "panino",
+        "toast",
+        "pizzetta"
+       ],
+       "reply": [
+        "Certo, te lo preparo subito."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "no",
+        "niente",
+        "nient'altro",
+        "basta così",
+        "basta cosi"
+       ],
+       "reply": [
+        "Nessun problema."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "volentieri"
+       ],
+       "reply": [
+        "Perfetto, ti do un cornetto."
+       ],
+       "next": "n3c"
+      }
+     ],
+     "help": "Puoi dire: Un cornetto, per favore. Oppure: No, grazie.",
+     "any": {
+      "reply": [
+       "Mi dispiace, non ce l'abbiamo. Allora niente da mangiare per oggi."
+      ],
+      "next": "n4"
+     }
+    },
+    "n3c": {
+     "say": [
+      "Lo vuoi vuoto, alla crema, alla marmellata o al cioccolato?",
+      "Come lo vuoi: vuoto, alla crema, alla marmellata o al cioccolato?"
+     ],
+     "fr": "Tu le veux nature, à la crème, à la confiture ou au chocolat ?",
+     "choices": [
+      "Alla crema, per favore",
+      "Al cioccolato",
+      "Vuoto, grazie"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pistacchio"
+       ],
+       "reply": [
+        "Al pistacchio, buonissimo!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "crema"
+       ],
+       "reply": [
+        "Alla crema, il più classico!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "marmellata",
+        "albicocca",
+        "confettura"
+       ],
+       "reply": [
+        "Alla marmellata, buonissimo!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "cioccolato",
+        "cioccolata",
+        "nutella"
+       ],
+       "reply": [
+        "Al cioccolato, una vera delizia!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "miele"
+       ],
+       "reply": [
+        "Al miele, che buono!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "vuoto",
+        "semplice",
+        "normale",
+        "niente dentro"
+       ],
+       "reply": [
+        "Vuoto, semplice e buono."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ecco qui!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Alla crema, per favore."
+    },
+    "n4": {
+     "say": [
+      "Sono tre euro e cinquanta. Paghi con la carta o in contanti?",
+      "Fanno tre euro e cinquanta. Carta o contanti?"
+     ],
+     "fr": "Ça fait trois euros cinquante. Tu paies par carte ou en espèces ?",
+     "choices": [
+      "Con la carta, per favore",
+      "In contanti"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "carta",
+        "bancomat",
+        "telefono",
+        "cellulare",
+        "telefonino",
+        "smartphone"
+       ],
+       "reply": [
+        "Avvicina la carta o il telefono qui. Grazie!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "contanti",
+        "soldi",
+        "monete",
+        "moneta",
+        "banconota",
+        "euro",
+        "spiccioli"
+       ],
+       "reply": [
+        "Grazie! Ecco il resto."
+       ],
+       "next": "n5"
+      }
+     ],
+     "help": "Puoi dire: Con la carta, per favore."
+    },
+    "n5": {
+     "say": [
+      "Ecco a te. Buona giornata!",
+      "Tieni. Buona colazione e buona giornata!"
+     ],
+     "fr": "Voilà. Bonne journée !",
+     "choices": [
+      "Grazie, altrettanto!",
+      "Grazie, arrivederci!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "altrettanto",
+        "anche a te",
+        "ciao",
+        "arrivederci",
+        "a presto",
+        "a dopo",
+        "alla prossima",
+        "a domani",
+        "buona giornata"
+       ],
+       "reply": [
+        "Grazie a te! Torna presto al Bar Sensei!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Torna presto al Bar Sensei!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Grazie, altrettanto!"
+    }
+   }
+  },
+  {
+   "id": "IT-D05",
+   "emoji": "🙋",
+   "titre": "Je me présente",
+   "desc": "Dire son prénom, son âge, où on habite et ce qu'on aime.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Ciao! Sono Sensei. Come ti chiami?",
+      "Ciao! Io sono Sensei. E tu?"
+     ],
+     "fr": "Bonjour ! Je suis Sensei. Comment tu t'appelles ?",
+     "choices": [
+      "Mi chiamo Léa",
+      "Sono Tom"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "chiamo",
+        "sono",
+        "nome"
+       ],
+       "reply": [
+        "Piacere!",
+        "Che bel nome! Piacere di conoscerti!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Piacere!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Mi chiamo... e il tuo nome.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Quanti anni hai?",
+      "E dimmi, quanti anni hai?"
+     ],
+     "fr": "Quel âge as-tu ?",
+     "choices": [
+      "Ho sei anni",
+      "Ho otto anni",
+      "Ho dieci anni"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "anni",
+        "anno",
+        "ho",
+        "una",
+        "uno",
+        "due",
+        "tre",
+        "quattro",
+        "cinque",
+        "sei",
+        "sette",
+        "otto",
+        "nove",
+        "dieci",
+        "undici",
+        "dodici",
+        "tredici",
+        "quattordici",
+        "quindici",
+        "sedici",
+        "diciassette",
+        "diciotto",
+        "diciannove",
+        "venti",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+       ],
+       "reply": [
+        "Che bella età!",
+        "Fantastico!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che bella età!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Ho otto anni."
+    },
+    "n3": {
+     "say": [
+      "Dove abiti?",
+      "E dove abiti?"
+     ],
+     "fr": "Où habites-tu ?",
+     "choices": [
+      "Abito in Francia",
+      "Abito a Monaco"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "abito",
+        "vivo",
+        "francia",
+        "monaco",
+        "città",
+        "citta",
+        "paese",
+        "casa",
+        "italia",
+        "belgio",
+        "svizzera",
+        "canada"
+       ],
+       "reply": [
+        "Che bel posto!",
+        "Ah, che bello!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che bel posto!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Abito in Francia.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "Che cosa ti piace?",
+      "E che cosa ti piace fare?"
+     ],
+     "fr": "Qu'est-ce que tu aimes ?",
+     "choices": [
+      "Mi piace il calcio",
+      "Mi piace disegnare",
+      "Mi piace la musica"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "piace",
+        "piacciono",
+        "adoro",
+        "calcio",
+        "disegnare",
+        "musica",
+        "giocare",
+        "ballare",
+        "leggere",
+        "nuotare",
+        "cantare"
+       ],
+       "reply": [
+        "Anche a me! Che divertente!",
+        "Che bello! Piace anche a me!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che bello!"
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: Mi piace disegnare.",
+     "open": true
+    },
+    "n5": {
+     "say": [
+      "Mi è piaciuto tanto parlare con te. Ciao!",
+      "Che bello parlare con te! Ciao!"
+     ],
+     "fr": "J'ai beaucoup aimé parler avec toi. Au revoir !",
+     "choices": [
+      "Ciao, Sensei!",
+      "Arrivederci!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "ciao",
+        "arrivederci",
+        "a presto",
+        "a dopo",
+        "alla prossima",
+        "a domani",
+        "buona giornata"
+       ],
+       "reply": [
+        "Ciao! A presto!",
+        "Arrivederci! A presto!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ciao! A presto!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Ciao, Sensei!"
+    }
+   }
+  },
+  {
+   "id": "IT-D06",
+   "emoji": "🎨",
+   "titre": "Les couleurs",
+   "desc": "Reconnaître et dire les couleurs.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Giochiamo con i colori! Di che colore è il cielo?",
+      "Gioco dei colori! Di che colore è il cielo?"
+     ],
+     "fr": "Jouons avec les couleurs ! De quelle couleur est le ciel ?",
+     "choices": [
+      "Azzurro!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "azzurro",
+        "azzurra",
+        "celeste",
+        "blu"
+       ],
+       "reply": [
+        "Sì! Il cielo è azzurro.",
+        "Benissimo! Azzurro!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Il cielo è azzurro. Azzurro!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Azzurro!"
+    },
+    "n2": {
+     "say": [
+      "Di che colore è una banana?",
+      "E una banana, di che colore è?"
+     ],
+     "fr": "De quelle couleur est une banane ?",
+     "choices": [
+      "Gialla!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "gialla",
+        "giallo"
+       ],
+       "reply": [
+        "Esatto! Gialla, come il sole.",
+        "Sì! Gialla!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Una banana è gialla!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Gialla!"
+    },
+    "n3": {
+     "say": [
+      "E l'erba?",
+      "E di che colore è l'erba?"
+     ],
+     "fr": "Et l'herbe ?",
+     "choices": [
+      "Verde!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "verde"
+       ],
+       "reply": [
+        "Super! L'erba è verde.",
+        "Proprio così! Verde!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "L'erba è verde!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Verde!"
+    },
+    "n4": {
+     "say": [
+      "Qual è il tuo colore preferito?",
+      "Che colore ti piace di più?"
+     ],
+     "fr": "Quelle est ta couleur préférée ?",
+     "choices": [
+      "Rosso",
+      "Rosa",
+      "Viola",
+      "Arancione"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "rosso",
+        "rossa",
+        "rosa",
+        "viola",
+        "lilla",
+        "arancione",
+        "blu",
+        "azzurro",
+        "azzurra",
+        "celeste",
+        "verde",
+        "giallo",
+        "gialla",
+        "nero",
+        "nera",
+        "bianco",
+        "bianca",
+        "marrone",
+        "grigio",
+        "grigia",
+        "arancio"
+       ],
+       "reply": [
+        "Che bel colore!",
+        "Adoro quel colore!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che bel colore!"
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: Rosso!"
+    },
+    "n5": {
+     "say": [
+      "Benissimo! Conosci i colori. Ciao!",
+      "Complimenti! Conosci i colori. Ciao!"
+     ],
+     "fr": "Bravo ! Tu connais les couleurs. Au revoir !",
+     "choices": [
+      "Ciao!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "ciao",
+        "arrivederci",
+        "a presto",
+        "a dopo",
+        "alla prossima",
+        "a domani",
+        "buona giornata"
+       ],
+       "reply": [
+        "A presto! Conosci benissimo i colori!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "A presto!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Ciao!"
+    }
+   }
+  },
+  {
+   "id": "IT-D07",
+   "emoji": "🐶",
+   "titre": "Les animaux",
+   "desc": "Dire le nom des animaux et parler de son animal.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Parliamo di animali! Chi fa bau bau?",
+      "Indovina! Chi fa bau bau?"
+     ],
+     "fr": "Parlons des animaux ! Qui fait ouaf ouaf ?",
+     "choices": [
+      "Il cane!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cane",
+        "cagnolino",
+        "cagnolina",
+        "cucciolo"
+       ],
+       "reply": [
+        "Sì, il cane!",
+        "Esatto! Il cane!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "È il cane! Bau bau!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Il cane!"
+    },
+    "n2": {
+     "say": [
+      "Chi fa miao?",
+      "E chi fa miao?"
+     ],
+     "fr": "Qui fait miaou ?",
+     "choices": [
+      "Il gatto!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "gatto",
+        "gatta",
+        "gattino",
+        "gattina",
+        "micio"
+       ],
+       "reply": [
+        "Sì, il gatto!",
+        "Esatto! Il gatto!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "È il gatto! Miao!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Il gatto!"
+    },
+    "n3": {
+     "say": [
+      "Quale animale è grandissimo e grigio, con un naso lunghissimo?",
+      "È enorme, è grigio e ha una proboscide lunga. Chi è?"
+     ],
+     "fr": "Quel animal est très grand et gris, avec un très long nez ?",
+     "choices": [
+      "L'elefante!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "elefante",
+        "l'elefante",
+        "elefanti"
+       ],
+       "reply": [
+        "Giusto! L'elefante!",
+        "Sì! È l'elefante!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "È l'elefante!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: L'elefante!"
+    },
+    "n4": {
+     "say": [
+      "Hai un animale a casa?",
+      "Hai un animaletto a casa?"
+     ],
+     "fr": "As-tu un animal à la maison ?",
+     "choices": [
+      "Sì, ho un cane",
+      "Sì, ho un gatto",
+      "No"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non ho",
+        "non ce l'ho",
+        "nessuno"
+       ],
+       "reply": [
+        "Forse un giorno!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "ho",
+        "ce l'ho",
+        "cane",
+        "gatto",
+        "pesce",
+        "coniglio",
+        "criceto",
+        "uccellino",
+        "tartaruga"
+       ],
+       "reply": [
+        "Che fortuna! Gli animali sono ottimi amici."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che bello!"
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: Sì, ho un gatto. Oppure: No."
+    },
+    "n5": {
+     "say": [
+      "Qual è il tuo animale preferito?",
+      "Quale animale ti piace di più?"
+     ],
+     "fr": "Quel est ton animal préféré ?",
+     "choices": [
+      "Adoro i leoni",
+      "Adoro i cavalli",
+      "Adoro i conigli"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "leone",
+        "leoni",
+        "cavallo",
+        "cavalli",
+        "coniglio",
+        "conigli",
+        "cane",
+        "cani",
+        "gatto",
+        "gatti",
+        "tigre",
+        "tigri",
+        "scimmia",
+        "scimmie",
+        "panda",
+        "delfino",
+        "delfini",
+        "giraffa",
+        "giraffe",
+        "elefante",
+        "elefanti",
+        "lupo",
+        "lupi",
+        "orso",
+        "orsi",
+        "adoro",
+        "piace",
+        "piacciono"
+       ],
+       "reply": [
+        "Ottima scelta! Ciao e a presto!",
+        "Che bella scelta! Ciao, a presto!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ottima scelta! Ciao e a presto!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Adoro i cavalli.",
+     "open": true
+    }
+   }
+  },
+  {
+   "id": "IT-D08",
+   "emoji": "🏫",
+   "titre": "À l'école",
+   "desc": "Parler de l'école, de sa matière préférée et de la récré.",
+   "niveau": "intermediaire",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Ciao! Ti piace la scuola?",
+      "Ciao! Dimmi, ti piace andare a scuola?"
+     ],
+     "fr": "Salut ! Tu aimes l'école ?",
+     "choices": [
+      "Sì, mi piace tanto!",
+      "Non tanto"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non tanto",
+        "non molto",
+        "non mi piace",
+        "così così",
+        "cosi cosi",
+        "poco",
+        "odio",
+        "per niente",
+        "non mi piace tanto"
+       ],
+       "reply": [
+        "A volte la scuola è difficile. Parliamone un po'."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "piace",
+        "tanto",
+        "tantissimo",
+        "moltissimo",
+        "adoro"
+       ],
+       "reply": [
+        "Fantastico!",
+        "Che bello!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Capisco."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Sì, mi piace tanto!"
+    },
+    "n2": {
+     "say": [
+      "Qual è la tua materia preferita?",
+      "Quale materia ti piace di più?"
+     ],
+     "fr": "Quelle est ta matière préférée ?",
+     "choices": [
+      "Mi piace la matematica",
+      "Mi piace l'arte",
+      "Mi piace l'educazione fisica"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "nessuna",
+        "nessuno",
+        "non mi piace niente"
+       ],
+       "reply": [
+        "Nessuna? Capisco. Allora parliamo della ricreazione!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "matematica",
+        "la matematica",
+        "arte",
+        "l'arte",
+        "educazione fisica",
+        "l'educazione fisica",
+        "fisica",
+        "ginnastica",
+        "inglese",
+        "l'inglese",
+        "scienze",
+        "storia",
+        "musica",
+        "italiano",
+        "l'italiano",
+        "lettura",
+        "geografia",
+        "francese",
+        "spagnolo",
+        "tedesco",
+        "informatica",
+        "tecnologia",
+        "disegno"
+       ],
+       "reply": [
+        "Che interessante!",
+        "Bella scelta!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che interessante!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Mi piace la matematica."
+    },
+    "n3": {
+     "say": [
+      "Perché ti piace?",
+      "E perché ti piace?"
+     ],
+     "fr": "Pourquoi tu aimes ça ?",
+     "choices": [
+      "Perché è divertente",
+      "Perché la maestra è gentile",
+      "Perché mi riesce bene"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "perché",
+        "perche",
+        "divertente",
+        "prof",
+        "professore",
+        "professoressa",
+        "maestra",
+        "maestro",
+        "insegnante",
+        "simpatico",
+        "simpatica",
+        "gentile",
+        "facile",
+        "interessante",
+        "riesce"
+       ],
+       "reply": [
+        "È un ottimo motivo!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Capisco!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Perché è divertente.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "Che cosa fai durante la ricreazione?",
+      "E all'intervallo, che cosa fai?"
+     ],
+     "fr": "Qu'est-ce que tu fais à la récré ?",
+     "choices": [
+      "Gioco con i miei amici",
+      "Parlo con le mie amiche",
+      "Mangio la merenda"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "gioco",
+        "giochiamo",
+        "parlo",
+        "parliamo",
+        "amici",
+        "amiche",
+        "mangio",
+        "merenda",
+        "corro",
+        "calcio",
+        "acchiapparella",
+        "nascondino",
+        "palla"
+       ],
+       "reply": [
+        "Che divertente!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che divertente!"
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: Gioco con i miei amici.",
+     "open": true
+    },
+    "n5": {
+     "say": [
+      "Hai tanti compiti?",
+      "Senti, hai tanti compiti?"
+     ],
+     "fr": "Tu as beaucoup de devoirs ?",
+     "choices": [
+      "Sì, tantissimi",
+      "No, pochi"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non tanti",
+        "non molti",
+        "pochi",
+        "poco",
+        "quasi niente",
+        "non molto",
+        "non tanto",
+        "non troppi",
+        "non tantissimi"
+       ],
+       "reply": [
+        "Che fortuna! Goditi il tempo libero. Ciao!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "tanti",
+        "tantissimi",
+        "troppi",
+        "molti",
+        "moltissimi"
+       ],
+       "reply": [
+        "Coraggio! Un pochino ogni giorno. Ciao!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ciao, a presto!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Sì, tantissimi. Oppure: No, pochi."
+    }
+   }
+  },
+  {
+   "id": "IT-D09",
+   "emoji": "🛒",
+   "titre": "Au marché",
+   "desc": "Demander des fruits et légumes au marché, dire combien, payer en euros.",
+   "niveau": "intermediaire",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Buongiorno! Benvenuti al mercato. Che cosa ti serve oggi?",
+      "Ciao, buongiorno! Che cosa ti do oggi?"
+     ],
+     "fr": "Bonjour ! Bienvenue au marché. De quoi as-tu besoin aujourd'hui ?",
+     "choices": [
+      "Vorrei delle arance, per favore",
+      "Vorrei dei pomodori, per favore"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "vorrei",
+        "voglio",
+        "mi serve",
+        "mi servono",
+        "mi dà",
+        "mi da",
+        "mi dia",
+        "arance",
+        "arancia",
+        "mele",
+        "mela",
+        "pomodori",
+        "pomodoro",
+        "pesche",
+        "fragole",
+        "limoni",
+        "banane",
+        "insalata",
+        "zucchine",
+        "basilico",
+        "pane",
+        "uova",
+        "formaggio"
+       ],
+       "reply": [
+        "Benissimo.",
+        "Certo!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Certo!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Vorrei delle arance, per favore."
+    },
+    "n2": {
+     "say": [
+      "Quanti ne vuoi?",
+      "E quanto ne vuoi?"
+     ],
+     "fr": "Combien en veux-tu ?",
+     "choices": [
+      "Sei, per favore",
+      "Un chilo, per favore",
+      "Mezzo chilo"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "una",
+        "uno",
+        "due",
+        "tre",
+        "quattro",
+        "cinque",
+        "sei",
+        "sette",
+        "otto",
+        "nove",
+        "dieci",
+        "undici",
+        "dodici",
+        "tredici",
+        "quattordici",
+        "quindici",
+        "sedici",
+        "diciassette",
+        "diciotto",
+        "diciannove",
+        "venti",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "chilo",
+        "chili",
+        "mezzo",
+        "etto",
+        "etti",
+        "dozzina",
+        "per favore",
+        "un po'"
+       ],
+       "reply": [
+        "Va bene!",
+        "Ecco qua!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Un chilo, per favore."
+    },
+    "n3": {
+     "say": [
+      "Qualcos'altro?",
+      "Ti serve altro?"
+     ],
+     "fr": "Autre chose ?",
+     "choices": [
+      "Sì, un po' di formaggio",
+      "No, grazie, basta così"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "basta così",
+        "basta cosi",
+        "nient'altro",
+        "niente",
+        "è tutto",
+        "basta",
+        "no grazie",
+        "nient altro"
+       ],
+       "reply": [
+        "Perfetto. Andiamo a pagare."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "formaggio",
+        "mozzarella",
+        "prosciutto",
+        "olive",
+        "fragole",
+        "basilico",
+        "pane",
+        "uova",
+        "anche",
+        "mele",
+        "arance",
+        "pomodori",
+        "pesche",
+        "banane",
+        "insalata",
+        "zucchine",
+        "limoni"
+       ],
+       "reply": [
+        "Buona idea! Ora paghiamo."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene."
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: No, grazie, basta così."
+    },
+    "n4": {
+     "say": [
+      "Sono otto euro. Come vuoi pagare?",
+      "Allora, sono otto euro. Carta o contanti?"
+     ],
+     "fr": "Ça fait huit euros. Comment veux-tu payer ?",
+     "choices": [
+      "Con la carta, per favore",
+      "In contanti"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "carta",
+        "bancomat",
+        "telefono",
+        "cellulare",
+        "telefonino",
+        "smartphone",
+        "contanti",
+        "soldi",
+        "monete",
+        "moneta",
+        "banconota",
+        "euro",
+        "spiccioli"
+       ],
+       "reply": [
+        "Grazie! Ecco lo scontrino."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Grazie! Ecco lo scontrino."
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: In contanti."
+    },
+    "n5": {
+     "say": [
+      "Ti serve una busta?",
+      "Vuoi un sacchetto?"
+     ],
+     "fr": "Tu as besoin d'un sac ?",
+     "choices": [
+      "Sì, per favore",
+      "No, grazie. Ce l'ho"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "ce l'ho",
+        "ho la mia",
+        "la mia borsa",
+        "ho già",
+        "ho gia",
+        "non serve",
+        "non mi serve",
+        "no grazie",
+        "non ne ho bisogno"
+       ],
+       "reply": [
+        "Ottimo, meglio per il pianeta! Buona giornata!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "per favore",
+        "volentieri"
+       ],
+       "reply": [
+        "Ecco a te. Buona giornata!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Buona giornata!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: No, grazie. Ce l'ho."
+    }
+   }
+  },
+  {
+   "id": "IT-D10",
+   "emoji": "🗺️",
+   "titre": "Demander son chemin",
+   "desc": "Demander où se trouve un lieu et comprendre la réponse.",
+   "niveau": "intermediaire",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Ciao! Hai bisogno di aiuto? Dove vuoi andare?",
+      "Ciao! Posso aiutarti? Che cosa cerchi?"
+     ],
+     "fr": "Salut ! Tu as besoin d'aide ? Où veux-tu aller ?",
+     "choices": [
+      "Sì, per favore. Dov'è la stazione?",
+      "Dov'è il museo?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "stazione",
+        "treno",
+        "treni"
+       ],
+       "reply": [
+        "La stazione? Vai sempre dritto e poi gira a sinistra."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "museo"
+       ],
+       "reply": [
+        "Il museo? Vai sempre dritto e poi gira a sinistra."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "colosseo"
+       ],
+       "reply": [
+        "Il Colosseo? Vai sempre dritto e poi gira a sinistra."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "piazza"
+       ],
+       "reply": [
+        "La piazza? Vai sempre dritto e poi gira a sinistra."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "spiaggia",
+        "mare"
+       ],
+       "reply": [
+        "La spiaggia? Vai sempre dritto e poi gira a sinistra."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Allora: vai sempre dritto e poi gira a sinistra."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Dov'è la stazione, per favore?",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Hai capito?",
+      "Mi hai capito?"
+     ],
+     "fr": "Tu as compris ?",
+     "choices": [
+      "Sì: sempre dritto e poi a sinistra",
+      "Puoi ripetere, per favore?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non ho capito",
+        "ripetere",
+        "ripeti",
+        "di nuovo",
+        "scusa",
+        "no"
+       ],
+       "reply": [
+        "Certo: sempre dritto e poi a sinistra."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "dritto",
+        "diritto",
+        "sinistra",
+        "capito",
+        "ho capito"
+       ],
+       "reply": [
+        "Perfetto!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene."
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Sì, sempre dritto e poi a sinistra."
+    },
+    "n3": {
+     "say": [
+      "È a circa cinque minuti a piedi. Vai a piedi o in autobus?",
+      "Sono circa cinque minuti a piedi. Vai a piedi o prendi l'autobus?"
+     ],
+     "fr": "C'est à environ cinq minutes à pied. Tu y vas à pied ou en bus ?",
+     "choices": [
+      "Vado a piedi",
+      "Prendo l'autobus"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "autobus",
+        "l'autobus",
+        "bus",
+        "pullman",
+        "tram"
+       ],
+       "reply": [
+        "La fermata è proprio lì."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "metro",
+        "metropolitana"
+       ],
+       "reply": [
+        "L'entrata della metro è all'angolo."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "piedi",
+        "cammino",
+        "camminando",
+        "a piedi"
+       ],
+       "reply": [
+        "Una bella passeggiata!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "bici",
+        "bicicletta",
+        "monopattino"
+       ],
+       "reply": [
+        "Bella idea! Fai attenzione alle macchine."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene."
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Vado a piedi."
+    },
+    "n4": {
+     "say": [
+      "Che cosa si dice quando qualcuno ti aiuta?",
+      "E quando qualcuno ti aiuta, cosa si dice?"
+     ],
+     "fr": "Qu'est-ce qu'on dit quand quelqu'un t'aide ?",
+     "choices": [
+      "Grazie mille!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "grazie mille",
+        "molte grazie"
+       ],
+       "reply": [
+        "Prego! Buona giornata!",
+        "Di niente! Buona giornata!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Prego! Buona giornata!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Grazie mille!"
+    }
+   }
+  },
+  {
+   "id": "IT-D11",
+   "emoji": "🩺",
+   "titre": "Chez le médecin",
+   "desc": "Expliquer qu'on est un peu enrhumé et comprendre les conseils simples du médecin.",
+   "niveau": "avance",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Buongiorno. Entra e siediti. Che cosa c'è che non va?",
+      "Ciao, buongiorno. Siediti pure. Raccontami, che cosa succede?"
+     ],
+     "fr": "Bonjour. Entre et assieds-toi. Qu'est-ce qui ne va pas ?",
+     "choices": [
+      "Ho un po' di raffreddore",
+      "Ho il naso chiuso",
+      "Mi fa un po' male la gola"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "raffreddore",
+        "raffreddato",
+        "raffreddata"
+       ],
+       "reply": [
+        "Oh, mi dispiace. Vediamo un po'.",
+        "Ahi! Allora, raccontami."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "naso",
+        "naso chiuso",
+        "starnuti",
+        "starnutisco",
+        "moccio"
+       ],
+       "reply": [
+        "Il naso chiuso, eh? Vediamo un po'."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "gola",
+        "mal di gola"
+       ],
+       "reply": [
+        "Ti fa un po' male la gola, eh? Vediamo."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "tosse",
+        "tossisco"
+       ],
+       "reply": [
+        "Un po' di tosse. Vediamo."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Capisco. Vediamo un po'."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Ho un po' di raffreddore.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Da quando ti senti così?",
+      "E da quanto tempo è così?"
+     ],
+     "fr": "Depuis quand te sens-tu comme ça ?",
+     "choices": [
+      "Da ieri",
+      "Da due giorni",
+      "Da stamattina"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "da",
+        "ieri",
+        "giorni",
+        "giorno",
+        "stamattina",
+        "mattina",
+        "stanotte",
+        "oggi",
+        "settimana"
+       ],
+       "reply": [
+        "Va bene, grazie.",
+        "D'accordo, grazie."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene, grazie."
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Da ieri."
+    },
+    "n3": {
+     "say": [
+      "Dormi bene la notte?",
+      "E la notte, dormi bene?"
+     ],
+     "fr": "Tu dors bien la nuit ?",
+     "choices": [
+      "Sì, dormo bene",
+      "Non tanto"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non tanto",
+        "non molto",
+        "non bene",
+        "non dormo",
+        "poco",
+        "male"
+       ],
+       "reply": [
+        "Va bene. Stasera, a letto un po' prima."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "bene",
+        "benissimo",
+        "dormo"
+       ],
+       "reply": [
+        "Benissimo!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene."
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Sì, dormo bene."
+    },
+    "n4": {
+     "say": [
+      "Il mio consiglio: riposati, bevi acqua e copriti bene. È chiaro?",
+      "Ascolta: riposati, bevi acqua e copriti bene. Hai capito?"
+     ],
+     "fr": "Mon conseil : repose-toi, bois de l'eau et couvre-toi bien. C'est clair ?",
+     "choices": [
+      "Sì, grazie, dottoressa",
+      "Posso andare a scuola?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non ho capito",
+        "non è chiaro",
+        "non e chiaro",
+        "no",
+        "non molto",
+        "non tanto",
+        "puoi ripetere"
+       ],
+       "reply": [
+        "Allora lo ripeto: riposati, bevi acqua e copriti bene."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "scuola",
+        "lezione",
+        "classe",
+        "asilo"
+       ],
+       "reply": [
+        "Chiedilo ai tuoi genitori. Prima di tutto, riposati!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "grazie",
+        "capito",
+        "chiaro"
+       ],
+       "reply": [
+        "Benissimo!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Molto bene."
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: Sì, grazie, dottoressa."
+    },
+    "n5": {
+     "say": [
+      "Ecco fatto, abbiamo finito. Rimettiti presto!",
+      "Bene, abbiamo finito. Riguardati!"
+     ],
+     "fr": "C'est fini. Remets-toi vite !",
+     "choices": [
+      "Grazie. Arrivederci!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "ciao",
+        "arrivederci",
+        "a presto",
+        "a dopo",
+        "alla prossima",
+        "a domani",
+        "buona giornata"
+       ],
+       "reply": [
+        "Arrivederci! Riguardati!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Riguardati!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Grazie. Arrivederci!"
+    }
+   }
+  },
+  {
+   "id": "IT-D12",
+   "emoji": "🎂",
+   "titre": "Organiser un anniversaire",
+   "desc": "Proposer des idées, choisir la nourriture et les jeux (la pentolaccia, la piñata italienne, comprise !).",
+   "niveau": "avance",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Sabato prossimo è il mio compleanno! Mi aiuti a organizzare la festa?",
+      "Sabato è il mio compleanno! Mi dai una mano con la festa?"
+     ],
+     "fr": "Samedi prochain, c'est mon anniversaire ! Tu m'aides à organiser la fête ?",
+     "choices": [
+      "Certo!",
+      "Va bene, che cosa ti serve?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non posso",
+        "non ho tempo"
+       ],
+       "reply": [
+        "Peccato! Ma mi basta qualche idea. Dai!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "volentieri",
+        "ti aiuto",
+        "serve",
+        "dai",
+        "con piacere"
+       ],
+       "reply": [
+        "Grazie mille!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Grazie!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Certo, ti aiuto!"
+    },
+    "n2": {
+     "say": [
+      "Quante persone invito?",
+      "Quanti amici dovrei invitare?"
+     ],
+     "fr": "Combien de personnes j'invite ?",
+     "choices": [
+      "Invita dieci amici",
+      "Una quindicina"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "una",
+        "uno",
+        "due",
+        "tre",
+        "quattro",
+        "cinque",
+        "sei",
+        "sette",
+        "otto",
+        "nove",
+        "dieci",
+        "undici",
+        "dodici",
+        "tredici",
+        "quattordici",
+        "quindici",
+        "sedici",
+        "diciassette",
+        "diciotto",
+        "diciannove",
+        "venti",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "invita",
+        "amici",
+        "amiche",
+        "persone",
+        "decina",
+        "quindicina",
+        "ventina",
+        "tutta la classe",
+        "tutti"
+       ],
+       "reply": [
+        "Buona idea."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Buona idea."
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Invita dieci amici."
+    },
+    "n3": {
+     "say": [
+      "Che cosa mangiamo?",
+      "E da mangiare, che cosa prepariamo?"
+     ],
+     "fr": "Qu'est-ce qu'on mange ?",
+     "choices": [
+      "Pizza e una torta al cioccolato",
+      "Panini e focaccia"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pizza",
+        "pizzette",
+        "torta",
+        "cioccolato",
+        "panini",
+        "panino",
+        "focaccia",
+        "tramezzini",
+        "frutta",
+        "patatine",
+        "gelato",
+        "caramelle",
+        "pasta",
+        "biscotti",
+        "lasagne"
+       ],
+       "reply": [
+        "Che buono!",
+        "Mmm, buonissimo!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che buono!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Pizza e una torta al cioccolato."
+    },
+    "n4": {
+     "say": [
+      "A che giochi possiamo giocare?",
+      "E che giochi facciamo?"
+     ],
+     "fr": "À quels jeux pouvons-nous jouer ?",
+     "choices": [
+      "La pentolaccia",
+      "La caccia al tesoro",
+      "Il karaoke"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pentolaccia",
+        "piñata",
+        "pinata",
+        "tesoro",
+        "caccia",
+        "karaoke",
+        "sedia",
+        "sedie",
+        "ballare",
+        "nascondino",
+        "mosca cieca",
+        "giochi",
+        "gara",
+        "quiz",
+        "musica"
+       ],
+       "reply": [
+        "Fantastico! Sarà la festa più bella del mondo."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Fantastico!"
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: La caccia al tesoro."
+    },
+    "n5": {
+     "say": [
+      "Verrai alla mia festa?",
+      "Allora, vieni alla mia festa?"
+     ],
+     "fr": "Tu viendras à ma fête ?",
+     "choices": [
+      "Sì, mi piacerebbe tanto!",
+      "Mi dispiace, non posso"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non mancherò",
+        "non manchero",
+        "non me la perdo",
+        "non vedo l'ora"
+       ],
+       "reply": [
+        "Fantastico! Ci vediamo sabato!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "no",
+        "non posso",
+        "mi dispiace",
+        "purtroppo",
+        "non vengo",
+        "non verrò",
+        "non verro",
+        "non ci sarò",
+        "non ci saro",
+        "non mi piacerebbe"
+       ],
+       "reply": [
+        "Oh, peccato! Magari l'anno prossimo."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "forse",
+        "magari",
+        "spero",
+        "devo chiedere"
+       ],
+       "reply": [
+        "Spero proprio di sì! Chiedi ai tuoi genitori."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "piacerebbe",
+        "vengo",
+        "verrò",
+        "verro",
+        "volentieri",
+        "ci sarò",
+        "ci saro"
+       ],
+       "reply": [
+        "Fantastico! Ci vediamo sabato!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ci vediamo sabato!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Sì, mi piacerebbe tanto!"
+    }
+   }
+  },
+  {
+   "id": "IT-D13",
+   "emoji": "🏨",
+   "titre": "Réserver un hôtel à Florence",
+   "desc": "Réserver une chambre au téléphone en vouvoyant : nuits, personnes, options.",
+   "niveau": "avance",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Buonasera, Hotel Sensei, Firenze. Come posso aiutarla?",
+      "Hotel Sensei, buonasera. Mi dica!"
+     ],
+     "fr": "Bonsoir, Hôtel Sensei, Florence. Comment puis-je vous aider ?",
+     "choices": [
+      "Vorrei prenotare una camera, per favore"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "prenotare",
+        "prenotazione",
+        "camera",
+        "stanza",
+        "vorrei"
+       ],
+       "reply": [
+        "Certamente."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Certamente."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Vorrei prenotare una camera, per favore."
+    },
+    "n2": {
+     "say": [
+      "Per quante notti?",
+      "Quante notti sarebbero?"
+     ],
+     "fr": "Pour combien de nuits ?",
+     "choices": [
+      "Per tre notti",
+      "Solo una notte"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "una",
+        "uno",
+        "due",
+        "tre",
+        "quattro",
+        "cinque",
+        "sei",
+        "sette",
+        "otto",
+        "nove",
+        "dieci",
+        "undici",
+        "dodici",
+        "tredici",
+        "quattordici",
+        "quindici",
+        "sedici",
+        "diciassette",
+        "diciotto",
+        "diciannove",
+        "venti",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "notte",
+        "notti",
+        "settimana",
+        "weekend",
+        "fine settimana"
+       ],
+       "reply": [
+        "Molto bene."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Molto bene."
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Per tre notti."
+    },
+    "n3": {
+     "say": [
+      "Per quante persone?",
+      "E per quante persone è?"
+     ],
+     "fr": "Pour combien de personnes ?",
+     "choices": [
+      "Due adulti e due bambini",
+      "Solo per me"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "una",
+        "uno",
+        "due",
+        "tre",
+        "quattro",
+        "cinque",
+        "sei",
+        "sette",
+        "otto",
+        "nove",
+        "dieci",
+        "undici",
+        "dodici",
+        "tredici",
+        "quattordici",
+        "quindici",
+        "sedici",
+        "diciassette",
+        "diciotto",
+        "diciannove",
+        "venti",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "adulti",
+        "adulto",
+        "bambini",
+        "bambino",
+        "bambina",
+        "ragazzi",
+        "persone",
+        "persona",
+        "me",
+        "famiglia"
+       ],
+       "reply": [
+        "Perfetto."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Perfetto."
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Due adulti e due bambini."
+    },
+    "n4": {
+     "say": [
+      "Desidera una camera con vista sull'Arno? Sono venti euro in più a notte.",
+      "Le piacerebbe una camera con vista sul fiume? Costa venti euro in più a notte."
+     ],
+     "fr": "Désirez-vous une chambre avec vue sur l'Arno (le fleuve) ? C'est vingt euros de plus par nuit.",
+     "choices": [
+      "Sì, per favore",
+      "No, grazie"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non serve",
+        "non importa"
+       ],
+       "reply": [
+        "Nessun problema, allora una camera standard."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "per favore",
+        "volentieri",
+        "vista",
+        "fiume",
+        "arno",
+        "sull'arno"
+       ],
+       "reply": [
+        "Ottima scelta, la vista è magnifica!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Molto bene."
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: Sì, per favore. Oppure: No, grazie."
+    },
+    "n5": {
+     "say": [
+      "Mi può dire il Suo nome, per favore?",
+      "A che nome faccio la prenotazione?"
+     ],
+     "fr": "Pouvez-vous me dire votre nom, s'il vous plaît ?",
+     "choices": [
+      "Mi chiamo {name}",
+      "A nome di {name}"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "chiamo",
+        "nome",
+        "sono"
+       ],
+       "reply": [
+        "Grazie. La Sua camera è prenotata. Buon soggiorno a Firenze!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Grazie. La Sua camera è prenotata. Buon soggiorno a Firenze!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Mi chiamo... e il tuo nome.",
+     "open": true
+    }
+   }
+  },
+  {
+   "id": "IT-D14",
+   "emoji": "💼",
+   "titre": "L'entretien",
+   "desc": "Se présenter et parler de ses qualités pour un petit boulot d'été dans une gelateria (en vouvoyant).",
+   "niveau": "courant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Buongiorno, grazie per essere qui. Si presenti, per favore.",
+      "Buongiorno, piacere. Mi parli un po' di Lei."
+     ],
+     "fr": "Bonjour, merci d'être là. Présentez-vous, s'il vous plaît.",
+     "choices": [
+      "Mi chiamo {name} e ho sedici anni",
+      "Studio al liceo e mi piace lavorare con le persone"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "chiamo",
+        "sono",
+        "studio",
+        "liceo",
+        "anni",
+        "scuola",
+        "studente",
+        "studentessa"
+       ],
+       "reply": [
+        "Piacere di conoscerla."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Piacere di conoscerla."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Mi chiamo... e ho sedici anni.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Perché vuole questo lavoro estivo?",
+      "Perché Le interessa questo lavoro per l'estate?"
+     ],
+     "fr": "Pourquoi voulez-vous ce travail d'été ?",
+     "choices": [
+      "Perché voglio fare esperienza",
+      "Perché mi piace aiutare i clienti"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "perché",
+        "perche",
+        "esperienza",
+        "imparare",
+        "piace",
+        "soldi",
+        "aiutare",
+        "clienti",
+        "persone",
+        "bambini",
+        "gelato"
+       ],
+       "reply": [
+        "È un buon motivo."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Capisco."
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Perché voglio fare esperienza."
+    },
+    "n3": {
+     "say": [
+      "Quali sono i Suoi punti di forza?",
+      "Che qualità ha?"
+     ],
+     "fr": "Quels sont vos points forts ?",
+     "choices": [
+      "Sono responsabile e affidabile",
+      "Lavoro bene in squadra"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "responsabile",
+        "affidabile",
+        "squadra",
+        "lavoro bene",
+        "organizzato",
+        "organizzata",
+        "puntuale",
+        "motivato",
+        "motivata",
+        "paziente",
+        "gentile",
+        "simpatico",
+        "simpatica",
+        "creativo",
+        "creativa",
+        "educato",
+        "educata",
+        "serio",
+        "seria",
+        "onesto",
+        "onesta",
+        "flessibile",
+        "attento",
+        "attenta",
+        "preciso",
+        "precisa",
+        "socievole",
+        "dinamico",
+        "dinamica"
+       ],
+       "reply": [
+        "Ottime qualità."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bene."
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Sono responsabile e affidabile."
+    },
+    "n4": {
+     "say": [
+      "Mi racconti una situazione difficile e come l'ha risolta.",
+      "Mi parli di un momento complicato e di che cosa ha fatto."
+     ],
+     "fr": "Racontez-moi une situation difficile et comment vous l'avez résolue.",
+     "choices": [
+      "Avevo molte verifiche, quindi ho fatto un piano",
+      "Ho mantenuto la calma e ho chiesto aiuto"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "piano",
+        "programma",
+        "calma",
+        "aiuto",
+        "organizzato",
+        "organizzata",
+        "risolto",
+        "squadra",
+        "lavorato",
+        "mantenuto",
+        "chiesto",
+        "parlato",
+        "fatto"
+       ],
+       "reply": [
+        "Mi piace come l'ha risolta."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Grazie per avermelo raccontato."
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: Ho mantenuto la calma e ho chiesto aiuto."
+    },
+    "n5": {
+     "say": [
+      "Ha qualche domanda per me?",
+      "Per finire, vuole chiedermi qualcosa?"
+     ],
+     "fr": "Avez-vous une question pour moi ?",
+     "choices": [
+      "Quando comincia il lavoro?",
+      "Qual è l'orario?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "quando",
+        "comincia",
+        "inizia",
+        "orario",
+        "l'orario",
+        "ore",
+        "stipendio",
+        "paga",
+        "formazione",
+        "quanto",
+        "divisa",
+        "uniforme"
+       ],
+       "reply": [
+        "Ottima domanda! Le manderemo i dettagli per email. Grazie per il Suo tempo!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "no",
+        "nessuna",
+        "niente",
+        "non ho domande",
+        "nessuna domanda",
+        "va bene così",
+        "va bene cosi",
+        "no grazie"
+       ],
+       "reply": [
+        "D'accordo. Grazie per il Suo tempo, la richiameremo presto!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Grazie per il Suo tempo!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Quando comincia il lavoro?"
+    }
+   }
+  },
+  {
+   "id": "IT-D15",
+   "emoji": "💬",
+   "titre": "Donner son avis",
+   "desc": "Dire si on est d'accord, donner des raisons, voir les deux côtés.",
+   "niveau": "courant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Alcune persone pensano che nel fine settimana non dovrebbero esserci compiti. Tu che ne pensi?",
+      "C'è chi dice che nel weekend non si dovrebbero dare compiti. Che cosa ne pensi?"
+     ],
+     "fr": "Certaines personnes pensent qu'il ne devrait pas y avoir de devoirs le week-end. Qu'en penses-tu ?",
+     "choices": [
+      "Sono d'accordo, perché abbiamo bisogno di riposare",
+      "Non sono d'accordo, i compiti aiutano a imparare"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non sono d'accordo",
+        "non sono daccordo",
+        "in disaccordo",
+        "no"
+       ],
+       "reply": [
+        "Capisco il tuo punto di vista."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "d'accordo",
+        "daccordo",
+        "sì",
+        "si",
+        "hai ragione",
+        "giusto",
+        "riposare",
+        "famiglia",
+        "tempo libero",
+        "dipende",
+        "penso di sì",
+        "credo di sì",
+        "penso di no",
+        "credo di no",
+        "secondo me"
+       ],
+       "reply": [
+        "Capisco il tuo punto di vista.",
+        "Interessante, capisco."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Capisco."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Sono d'accordo, perché abbiamo bisogno di riposare."
+    },
+    "n2": {
+     "say": [
+      "Mi puoi dare un motivo?",
+      "Perché la pensi così? Dammi un motivo."
+     ],
+     "fr": "Tu peux me donner une raison ?",
+     "choices": [
+      "Secondo me, il weekend è per la famiglia",
+      "Penso che esercitarsi un po' aiuti a ricordare"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "secondo me",
+        "penso",
+        "credo",
+        "perché",
+        "perche",
+        "motivo",
+        "aiuta",
+        "aiuti",
+        "famiglia",
+        "imparare",
+        "esercitarsi",
+        "riposare",
+        "ricordare",
+        "stanchi"
+       ],
+       "reply": [
+        "È un argomento solido."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bene."
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Secondo me, il weekend è per la famiglia."
+    },
+    "n3": {
+     "say": [
+      "E che cosa direbbe qualcuno che non è d'accordo con te?",
+      "Ora mettiti dall'altra parte: che cosa direbbe chi la pensa diversamente?"
+     ],
+     "fr": "Et que dirait quelqu'un qui n'est pas d'accord avec toi ?",
+     "choices": [
+      "Potrebbe dire che…",
+      "D'altra parte, …"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "potrebbe",
+        "d'altra parte",
+        "altra parte",
+        "però",
+        "pero",
+        "tuttavia",
+        "invece",
+        "direbbe",
+        "dire",
+        "anche se",
+        "ma"
+       ],
+       "reply": [
+        "Benissimo, sai vedere tutte e due le parti."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bella riflessione."
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Potrebbe dire che..."
+    },
+    "n4": {
+     "say": [
+      "Allora, qual è la tua opinione finale?",
+      "Per concludere, che cosa pensi alla fine?"
+     ],
+     "fr": "Alors, quel est ton avis final ?",
+     "choices": [
+      "In generale, penso che…",
+      "Insomma, …"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "generale",
+        "insomma",
+        "penso",
+        "credo",
+        "conclusione",
+        "concludere",
+        "opinione",
+        "finale",
+        "alla fine",
+        "secondo me",
+        "in sintesi"
+       ],
+       "reply": [
+        "Ben argomentato! Sei davvero forte nei dibattiti!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ben argomentato!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: In generale, penso che..."
+    }
+   }
+  },
+  {
+   "id": "IT-D16",
+   "emoji": "✈️",
+   "titre": "Raconter un voyage",
+   "desc": "Raconter un voyage au passé ou décrire un voyage de rêve.",
+   "niveau": "courant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Hai mai viaggiato all'estero?",
+      "Senti, hai mai fatto un viaggio in un altro paese?"
+     ],
+     "fr": "As-tu déjà voyagé à l'étranger ?",
+     "choices": [
+      "Sì, l'anno scorso ho visitato la Spagna",
+      "No, mai"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "mai",
+        "non ancora",
+        "non ho mai"
+       ],
+       "reply": [
+        "Allora raccontami un viaggio che ti piacerebbe fare!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "visitato",
+        "viaggiato",
+        "andato",
+        "andata",
+        "stato",
+        "stata",
+        "ci sono"
+       ],
+       "reply": [
+        "Che fortuna!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che interessante!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Sì, l'anno scorso ho visitato la Spagna."
+    },
+    "n2": {
+     "say": [
+      "Che posto hai visitato, o dove ti piacerebbe andare?",
+      "Dove hai viaggiato, o dove vorresti andare?"
+     ],
+     "fr": "Quel endroit as-tu visité, ou bien où aimerais-tu aller ?",
+     "choices": [
+      "Ho visitato Londra",
+      "Mi piacerebbe visitare il Giappone"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "visitato",
+        "visitare",
+        "andare",
+        "piacerebbe",
+        "vorrei",
+        "londra",
+        "giappone",
+        "spagna",
+        "francia",
+        "grecia",
+        "inghilterra",
+        "stati uniti",
+        "america",
+        "parigi",
+        "new york",
+        "australia",
+        "messico",
+        "marocco",
+        "egitto",
+        "cina",
+        "paese",
+        "città",
+        "citta",
+        "italia",
+        "roma",
+        "venezia",
+        "firenze",
+        "napoli",
+        "germania",
+        "portogallo",
+        "svizzera",
+        "belgio",
+        "canada",
+        "brasile",
+        "africa",
+        "thailandia",
+        "corea",
+        "irlanda",
+        "scozia",
+        "berlino",
+        "madrid",
+        "barcellona"
+       ],
+       "reply": [
+        "Che posto incredibile!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Che posto incredibile!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Mi piacerebbe visitare il Giappone."
+    },
+    "n3": {
+     "say": [
+      "Come hai viaggiato fin lì, o come ci andresti?",
+      "E con che mezzo hai viaggiato, o con quale ci andresti?"
+     ],
+     "fr": "Comment as-tu voyagé jusque-là, ou comment irais-tu ?",
+     "choices": [
+      "In aereo",
+      "In treno",
+      "In macchina"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "aereo",
+        "treno",
+        "macchina",
+        "auto",
+        "nave",
+        "traghetto",
+        "autobus",
+        "pullman",
+        "bici",
+        "bicicletta",
+        "camper"
+       ],
+       "reply": [
+        "Che bello!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Benissimo."
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: In aereo."
+    },
+    "n4": {
+     "say": [
+      "Che cosa hai fatto lì, o che cosa ti piacerebbe fare? Raccontami.",
+      "E che cosa hai fatto lì, o che cosa faresti?"
+     ],
+     "fr": "Qu'as-tu fait là-bas, ou qu'aimerais-tu y faire ? Raconte-moi.",
+     "choices": [
+      "Abbiamo visitato dei musei e assaggiato i piatti tipici",
+      "Ho fatto il bagno al mare tutti i giorni"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "visitato",
+        "visitare",
+        "abbiamo",
+        "assaggiato",
+        "mangiato",
+        "bagno",
+        "nuotato",
+        "visto",
+        "musei",
+        "museo",
+        "spiaggia",
+        "mare",
+        "montagna",
+        "monumenti",
+        "cibo",
+        "piatti",
+        "passeggiato",
+        "shopping",
+        "negozi",
+        "piaciuto",
+        "vedere",
+        "mangiare",
+        "nuotare",
+        "piacerebbe",
+        "vorrei"
+       ],
+       "reply": [
+        "Sembra fantastico!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Sembra fantastico!"
+      ],
+      "next": "n5"
+     },
+     "help": "Puoi dire: Abbiamo visitato dei musei e assaggiato i piatti tipici."
+    },
+    "n5": {
+     "say": [
+      "Ti piacerebbe andarci un giorno, o tornarci?",
+      "E dimmi, ci andresti un giorno, o ci torneresti?"
+     ],
+     "fr": "Aimerais-tu y aller un jour, ou y retourner ?",
+     "choices": [
+      "Certo che sì!",
+      "Forse, ma mi piacerebbe scoprire posti nuovi"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non mi piacerebbe",
+        "non ci tornerei",
+        "non ci andrei",
+        "non voglio",
+        "mai"
+       ],
+       "reply": [
+        "Capisco! Ci sono tanti posti da scoprire. Grazie per avermi raccontato la tua storia!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "certo",
+        "certamente",
+        "va bene",
+        "ok",
+        "okay",
+        "forse",
+        "magari",
+        "nuovi",
+        "posti",
+        "tornerei",
+        "andrei",
+        "volentieri",
+        "sicuramente",
+        "piacerebbe",
+        "di nuovo"
+       ],
+       "reply": [
+        "Viaggiare apre la mente. Grazie per avermi raccontato la tua storia!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "no",
+        "preferisco"
+       ],
+       "reply": [
+        "Capisco! Ci sono tanti posti da scoprire. Grazie per avermi raccontato la tua storia!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Grazie per avermi raccontato la tua storia!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Certo che sì!"
+    }
+   }
+  }
+ ]
+}
