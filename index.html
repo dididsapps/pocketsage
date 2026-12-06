@@ -18,7 +18,7 @@
   • Toutes les données (profils, scores) restent sur l'appareil (localStorage)
   • Les liens YouTube s'ouvrent dans le navigateur externe de l'utilisateur
   • Conformité RGPD (UE) et COPPA (USA)
-  • Contact : pocketsage@votredomaine.com
+  • Contact : contact@pocketsage.org
 -->
 <style>
 /* ── RESET & FONTS (système, zéro requête externe) ── */
@@ -1091,7 +1091,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=136">
+<link rel="stylesheet" href="css/jeux.css?v=137">
 </head>
 <body>
 
@@ -1121,7 +1121,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
     <li>⚠️ Les vidéos YouTube s'ouvrent dans votre navigateur et sont soumises à la politique de Google</li>
   </ul>
   <p>Les polices et sons sont 100% intégrés — aucune requête externe n'est effectuée par l'application elle-même.</p>
-  <p><strong>Contact :</strong> pocketsage@votredomaine.com</p>
+  <p><strong>Contact :</strong> contact@pocketsage.org</p>
   <button class="modal-close" onclick="closePrivacy()">Compris ✓</button>
 </div>
 </div>
@@ -1660,11 +1660,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=136"></script>
-<script src="js/jeux-cerveau.js?v=136"></script>
-<script src="js/coach-voix.js?v=136"></script>
-<script src="js/monde-interieur.js?v=136"></script>
-<script src="js/monde-plus.js?v=136"></script>
+<script src="js/jeux.js?v=137"></script>
+<script src="js/jeux-cerveau.js?v=137"></script>
+<script src="js/coach-voix.js?v=137"></script>
+<script src="js/monde-interieur.js?v=137"></script>
+<script src="js/monde-plus.js?v=137"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -11735,8 +11735,8 @@ function renderLangLevelBar(){
 }
 function getLangSubcats(){
   const p=P();
-  const codes={EN:DATA.langues.EN,ES:DATA.langues.ES,DE:DATA.langues.DE,AR:DATA.langues.AR,IT:DATA.langues.IT,ZH:DATA.langues.ZH,PT:DATA.langues.PT,RU:DATA.langues.RU||[],UK:DATA.langues.UK||[]};
-  const names={EN:'🇬🇧 Anglais',ES:'🇪🇸 Espagnol',DE:'🇩🇪 Allemand',AR:'🇸🇦 Arabe',IT:'🇮🇹 Italien',ZH:'🇨🇳 Chinois',FR:'🇫🇷 Français',PT:'🇧🇷 Portugais'};
+  const codes={EN:DATA.langues.EN,ES:DATA.langues.ES,DE:DATA.langues.DE,AR:DATA.langues.AR,IT:DATA.langues.IT,ZH:DATA.langues.ZH,PT:DATA.langues.PT,RU:DATA.langues.RU||[],UK:DATA.langues.UK||[],FR:DATA.langues.FR||[]};
+  const names={EN:'🇬🇧 Anglais',ES:'🇪🇸 Espagnol',DE:'🇩🇪 Allemand',AR:'🇸🇦 Arabe',IT:'🇮🇹 Italien',ZH:'🇨🇳 Chinois',FR:'🇫🇷 Français',PT:'🇧🇷 Portugais',RU:'🇷🇺 Russe',UK:'🇺🇦 Ukrainien'};
   const active=(p&&p.langs&&p.langs.length)?p.langs:Object.keys(codes);
   const activeCodes=active.filter(k=>codes[k]&&codes[k].length);
   // Récupérer le niveau choisi (stocké dans profil ou APP)
@@ -11770,7 +11770,7 @@ function getPronoSubcats(){
 // Retourne les tabs de NIVEAU pour la sélection dans le module langues
 function getLangNiveauTabs(currentLangKey){
   const p=P();
-  const codes={EN:DATA.langues.EN,ES:DATA.langues.ES,DE:DATA.langues.DE,AR:DATA.langues.AR,IT:DATA.langues.IT,ZH:DATA.langues.ZH,PT:DATA.langues.PT,RU:DATA.langues.RU||[],UK:DATA.langues.UK||[]};
+  const codes={EN:DATA.langues.EN,ES:DATA.langues.ES,DE:DATA.langues.DE,AR:DATA.langues.AR,IT:DATA.langues.IT,ZH:DATA.langues.ZH,PT:DATA.langues.PT,RU:DATA.langues.RU||[],UK:DATA.langues.UK||[],FR:DATA.langues.FR||[]};
   const active=(p&&p.langs&&p.langs.length)?p.langs:Object.keys(codes);
   const activeCodes=active.filter(k=>codes[k]&&codes[k].length);
   const curNiveau=(p&&p.langNiveau)||APP.langNiveau||'debutant';
@@ -19130,15 +19130,15 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=136"></script>
-<script src="js/questions-plus.js?v=136"></script>
-<script src="js/parcours-data.js?v=136"></script>
-<script src="js/parcours.js?v=136"></script>
-<script src="js/fiches.js?v=136"></script>
-<script src="js/relax.js?v=136"></script>
-<script src="js/ccm.js?v=136"></script>
-<script src="js/sport-illus.js?v=136"></script>
-<script src="js/i18n-ui.js?v=136"></script>
+<script src="js/questions-plus-data.js?v=137"></script>
+<script src="js/questions-plus.js?v=137"></script>
+<script src="js/parcours-data.js?v=137"></script>
+<script src="js/parcours.js?v=137"></script>
+<script src="js/fiches.js?v=137"></script>
+<script src="js/relax.js?v=137"></script>
+<script src="js/ccm.js?v=137"></script>
+<script src="js/sport-illus.js?v=137"></script>
+<script src="js/i18n-ui.js?v=137"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

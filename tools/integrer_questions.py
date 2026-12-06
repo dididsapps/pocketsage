@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from qparse import items, texte_questions
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F = os.path.join(ROOT, 'js/questions-plus-data.js')
-CLES = ['id', 'classe', 'cat', 'type', 'enonce', 'rep', 'choix', 'diff', 'hint', 'expl', 'periode']
+CLES = ['id', 'classe', 'cat', 'type', 'enonce', 'rep', 'choix', 'diff', 'hint', 'expl', 'lang', 'periode']
 deja = {i for i, *_ in items(texte_questions())}
 lignes, n, sup, dbl = [], 0, 0, 0
 for f in sys.argv[1:]:

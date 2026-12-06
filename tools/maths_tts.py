@@ -78,7 +78,8 @@ def questions():
 
 
 def etrangere(iid):
-    return 'en' if iid.startswith('AN-') else 'es' if re.match(r'ES-(GS|CP|CE|CM|\d|LY)', iid) else None
+    # FLE- : français langue étrangère pour anglophones → consignes en anglais, réponses en français
+    return 'en' if iid.startswith(('AN-', 'FLE-')) else 'es' if re.match(r'ES-(GS|CP|CE|CM|\d|LY)', iid) else None
 
 
 def purge_textes():
