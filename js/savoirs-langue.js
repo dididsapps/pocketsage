@@ -19,7 +19,7 @@
   }
 
   function retablir() {   // retour au français (changement de langue du profil)
-    for (const arr of tableaux(window.DATA, [], 0)) for (const q of arr) {
+    for (const arr of tableaux((typeof DATA !== 'undefined' ? DATA : window.DATA), [], 0)) for (const q of arr) {
       if (q && q._fr) { for (const c in q._fr) q[c] = q._fr[c]; delete q._fr; delete q._lg; }
       if (q && q._masque) delete q._masque;
     }
@@ -36,7 +36,7 @@
     if (!tr) { absent[lg] = 1; return; }   // pas encore de contenu dans cette langue : on garde le français
     applique = lg;
     window._savoirsLangue = lg;
-    for (const arr of tableaux(window.DATA, [], 0)) {
+    for (const arr of tableaux((typeof DATA !== 'undefined' ? DATA : window.DATA), [], 0)) {
       for (const q of arr) {
         if (!q || !q.id || !SAVOIRS.test(q.id)) continue;
         const t = tr[q.id];
