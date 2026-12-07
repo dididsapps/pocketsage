@@ -6,6 +6,9 @@
   'use strict';
   const SAVOIRS = /^(MA|LG|SC|HI|GE|FR|CG)-/;   // matières des Savoirs (pas les langues vivantes)
   const CHAMPS = ['enonce', 'choix', 'rep', 'hint', 'expl'];
+  // questions propres à une langue (ex. histoire du Royaume-Uni, grammaire anglaise) : "_nouvelles" du fichier
+  const MODULE_DE = { HI: 'histoire', GE: 'geo', EN: 'francais', SC: 'sciences', MA: 'maths', LG: 'suites' };
+  const D = () => (typeof DATA !== 'undefined' ? DATA : window.DATA);
   let applique = null; const absent = {};   // langues sans fichier : on ne redemande pas sans arrêt
 
   function langue() {
@@ -23,6 +26,7 @@
       if (q && q._fr) { for (const c in q._fr) q[c] = q._fr[c]; delete q._fr; delete q._lg; }
       if (q && q._masque) delete q._masque;
     }
+    for (const k in D()) if (Array.isArray(D()[k])) { const a = D()[k]; for (let i = a.length - 1; i >= 0; i--) if (a[i] && a[i]._ajout) a.splice(i, 1); }
     applique = null; window._savoirsLangue = null;
   }
 
@@ -46,6 +50,11 @@
           q._lg = lg;
         } else q._masque = lg;
       }
+    }
+    for (const q of (tr._nouvelles || [])) {
+      const mod = MODULE_DE[String(q.id).split('-')[0]];
+      if (!mod || !Array.isArray(D()[mod]) || !Array.isArray(q.choix) || !q.choix.includes(q.rep)) continue;
+      D()[mod].push(Object.assign({}, q, { _ajout: lg, _lg: lg }));
     }
   }
 
