@@ -1,0 +1,2075 @@
+{
+ "MA-LY-063": {
+  "enonce": "What is the area under f(x) = 2 between x = 0 and x = 3?",
+  "choix": [
+   "2",
+   "3",
+   "6",
+   "9"
+  ],
+  "rep": "6",
+  "hint": "It is the area of a rectangle."
+ },
+ "MA-LY-064": {
+  "enonce": "What is the period of sin(2x)?",
+  "choix": [
+   "π",
+   "2π",
+   "π/2",
+   "4π"
+  ],
+  "rep": "π",
+  "hint": "Period = 2π/ω, and here ω = 2."
+ },
+ "MA-LY-065": {
+  "enonce": "Complete: u⃗ · v⃗ = ‖u⃗‖ × ‖v⃗‖ × cos(θ) defines the…",
+  "choix": [
+   "scalar (dot) product",
+   "vector (cross) product",
+   "matrix product",
+   "tensor product"
+  ],
+  "rep": "scalar (dot) product",
+  "hint": "Its result is a number, and it is very useful for showing that two vectors are perpendicular."
+ },
+ "MA-LY-066": {
+  "enonce": "Which transformation maps z → 1/z̄ in ℂ?",
+  "choix": [
+   "inversion",
+   "translation",
+   "rotation",
+   "reflection"
+  ],
+  "rep": "inversion",
+  "hint": "It keeps the argument the same and turns the modulus upside down: |w| = 1/|z|."
+ },
+ "MA-LY-067": {
+  "enonce": "What is the maximum possible rank of a 2×3 matrix?",
+  "choix": [
+   "2",
+   "3",
+   "6",
+   "1"
+  ],
+  "rep": "2",
+  "hint": "Rank ≤ min(number of rows, number of columns)."
+ },
+ "MA-LY-070": {
+  "enonce": "What is the derivative of f(x) = 1/x?",
+  "choix": [
+   "-1/x²",
+   "1/x²",
+   "ln(x)",
+   "-x²"
+  ],
+  "rep": "-1/x²",
+  "hint": "Write f(x) = x⁻¹, then differentiate using the rule for xⁿ."
+ },
+ "MA-LY-071": {
+  "enonce": "What does a linear correlation coefficient of r = 1 mean?",
+  "choix": [
+   "perfect positive linear correlation",
+   "no correlation",
+   "perfect negative correlation",
+   "weak correlation"
+  ],
+  "rep": "perfect positive linear correlation",
+  "hint": "r lies between −1 and 1: the sign gives the direction, and |r| shows how well the line fits."
+ },
+ "MA-LY-072": {
+  "enonce": "∫ sin(x) dx = ?",
+  "choix": [
+   "-cos(x) + C",
+   "cos(x) + C",
+   "sin(x) + C",
+   "-sin(x) + C"
+  ],
+  "rep": "-cos(x) + C",
+  "hint": "Ask yourself: which function has sin(x) as its derivative? Watch the sign."
+ },
+ "MA-LY-073": {
+  "enonce": "What is the limit of n!/nⁿ as n → ∞?",
+  "choix": [
+   "0",
+   "1",
+   "e",
+   "∞"
+  ],
+  "rep": "0",
+  "hint": "nⁿ grows faster than n!"
+ },
+ "MA-LY-074": {
+  "enonce": "A continuous function on [a, b] reaches a maximum and a minimum value: which theorem is this?",
+  "choix": [
+   "the extreme value theorem",
+   "the intermediate value theorem",
+   "Rolle's theorem",
+   "the mean value theorem"
+  ],
+  "rep": "the extreme value theorem",
+  "hint": "Weierstrass guarantees a largest and a smallest value."
+ },
+ "MA-LY-075": {
+  "enonce": "On an orthonormal set of axes, what is the magnitude of the vector (3, 4)?",
+  "choix": [
+   "5",
+   "7",
+   "12",
+   "25"
+  ],
+  "rep": "5",
+  "hint": "Use Pythagoras: √(x² + y²)."
+ },
+ "MA-LY-076": {
+  "enonce": "Solve x² − 5x + 6 = 0.",
+  "choix": [
+   "x = 2 or x = 3",
+   "x = -2 or x = -3",
+   "x = 1 or x = 6",
+   "x = 5 or x = 1"
+  ],
+  "rep": "x = 2 or x = 3",
+  "hint": "Work out the discriminant b² − 4ac, or look for two numbers that add to 5 and multiply to 6."
+ },
+ "MA-LY-077": {
+  "enonce": "The line with equation y = mx + c is parallel to the x-axis when…",
+  "choix": [
+   "m = 0",
+   "m = 1",
+   "c = 0",
+   "m = c"
+  ],
+  "rep": "m = 0",
+  "hint": "A gradient of zero means the line is horizontal."
+ },
+ "MA-LY-078": {
+  "enonce": "What is the volume of a sphere with radius r?",
+  "choix": [
+   "(4/3)πr³",
+   "4πr²",
+   "πr²h",
+   "(2/3)πr³"
+  ],
+  "rep": "(4/3)πr³",
+  "hint": "A volume must use r cubed, not r squared."
+ },
+ "MA-LY-079": {
+  "enonce": "What is the derivative of a constant?",
+  "choix": [
+   "0",
+   "1",
+   "the constant itself",
+   "undefined"
+  ],
+  "rep": "0",
+  "hint": "A constant does not change."
+ },
+ "MA-LY-080": {
+  "enonce": "P(A') = 1 − P(A) is the rule for…",
+  "choix": [
+   "the complement of an event",
+   "the union of two events",
+   "the intersection of two events",
+   "Bayes' theorem"
+  ],
+  "rep": "the complement of an event",
+  "hint": "A' is the set of all outcomes that are not in A."
+ },
+ "MA-LY-081": {
+  "enonce": "Expand cos(a + b) = ?",
+  "choix": [
+   "cos(a)cos(b) - sin(a)sin(b)",
+   "cos(a)cos(b) + sin(a)sin(b)",
+   "sin(a)cos(b) - cos(a)sin(b)",
+   "cos(a) + cos(b)"
+  ],
+  "rep": "cos(a)cos(b) - sin(a)sin(b)",
+  "hint": "This is a trigonometric addition formula: check it with a = b = 0."
+ },
+ "MA-LY-082": {
+  "enonce": "The sequence defined by u₀ = 1 and uₙ₊₁ = uₙ + 3 is…",
+  "choix": [
+   "arithmetic with common difference 3",
+   "geometric with common ratio 3",
+   "constant",
+   "decreasing"
+  ],
+  "rep": "arithmetic with common difference 3",
+  "hint": "uₙ₊₁ − uₙ = 3, which stays the same every time."
+ },
+ "MA-LY-083": {
+  "enonce": "Where is a vertical asymptote of f(x) = 1/(x − 2)?",
+  "choix": [
+   "x = 2",
+   "y = 0",
+   "x = 0",
+   "y = 1"
+  ],
+  "rep": "x = 2",
+  "hint": "Find where the denominator equals 0."
+ },
+ "MA-LY-084": {
+  "enonce": "Factorise x² − 9.",
+  "choix": [
+   "(x-3)(x+3)",
+   "(x-9)(x+1)",
+   "(x+3)²",
+   "x(x-9)"
+  ],
+  "rep": "(x-3)(x+3)",
+  "hint": "Spot the difference of two squares: 9 = 3²."
+ },
+ "MA-LY-085": {
+  "enonce": "Solve sin(x) = 1/2 for 0 ≤ x ≤ 2π.",
+  "choix": [
+   "x = π/6 or x = 5π/6",
+   "x = π/3 or x = 2π/3",
+   "x = π/4 or x = 3π/4",
+   "x = π/2"
+  ],
+  "rep": "x = π/6 or x = 5π/6",
+  "hint": "sin is positive in the first and second quadrants."
+ },
+ "MA-LY-086": {
+  "enonce": "What is the improper integral ∫₁^∞ 1/x² dx?",
+  "choix": [
+   "1",
+   "∞",
+   "0",
+   "1/2"
+  ],
+  "rep": "1",
+  "hint": "An antiderivative of 1/x² is −1/x."
+ },
+ "MA-LY-087": {
+  "enonce": "Which method is used to prove that √2 is irrational?",
+  "choix": [
+   "proof by contradiction",
+   "proof by induction",
+   "direct proof",
+   "proof by contrapositive"
+  ],
+  "rep": "proof by contradiction",
+  "hint": "Suppose √2 = p/q in its simplest form, then show that p and q are both even."
+ },
+ "MA-LY-088": {
+  "enonce": "How is the number i defined?",
+  "choix": [
+   "i² = -1",
+   "i = -1",
+   "i = 1/√2",
+   "i = √2"
+  ],
+  "rep": "i² = -1",
+  "hint": "It is the imaginary unit."
+ },
+ "MA-LY-089": {
+  "enonce": "What is the Euclidean norm (magnitude) of a vector (a, b)?",
+  "choix": [
+   "√(a²+b²)",
+   "a+b",
+   "a²+b²",
+   "√(a+b)"
+  ],
+  "rep": "√(a²+b²)",
+  "hint": "Think of Pythagoras' theorem."
+ },
+ "MA-LY-090": {
+  "enonce": "For a binomial random variable X ~ B(n, p), E(X) = ?",
+  "choix": [
+   "np",
+   "n+p",
+   "n/p",
+   "p/n"
+  ],
+  "rep": "np",
+  "hint": "This is the mean (expected value) of the binomial distribution."
+ },
+ "MA-LY-091": {
+  "enonce": "Differentiate f(x) = e^(2x+1).",
+  "choix": [
+   "2e^(2x+1)",
+   "e^(2x+1)",
+   "2e^(2x)",
+   "e^(2x+1)+2"
+  ],
+  "rep": "2e^(2x+1)",
+  "hint": "(e^u)' = u' × e^u"
+ },
+ "MA-LY-092": {
+  "enonce": "A point of inflection is where f'' changes its…",
+  "choix": [
+   "sign",
+   "value",
+   "derivative",
+   "domain"
+  ],
+  "rep": "sign",
+  "hint": "Around this point the curve switches from convex to concave (or the other way round)."
+ },
+ "MA-LY-093": {
+  "enonce": "arcsin(1) = ?",
+  "choix": [
+   "π/2",
+   "π",
+   "0",
+   "1"
+  ],
+  "rep": "π/2",
+  "hint": "Which angle has a sine of 1?"
+ },
+ "MA-LY-094": {
+  "enonce": "Which symbol is used for the set of natural numbers?",
+  "choix": [
+   "ℕ",
+   "ℤ",
+   "ℚ",
+   "ℝ"
+  ],
+  "rep": "ℕ",
+  "hint": "These are the counting numbers, with no negatives."
+ },
+ "MA-LY-095": {
+  "enonce": "Solve |2x − 6| = 4.",
+  "choix": [
+   "x = 1 or x = 5",
+   "x = 5",
+   "x = -1 or x = 1",
+   "x = 4 or x = 6"
+  ],
+  "rep": "x = 1 or x = 5",
+  "hint": "2x − 6 = 4 or 2x − 6 = −4"
+ },
+ "MA-LY-096": {
+  "enonce": "What is the derivative of ln(u(x))?",
+  "choix": [
+   "u'(x)/u(x)",
+   "1/u(x)",
+   "u'(x)·ln(u(x))",
+   "ln(u'(x))"
+  ],
+  "rep": "u'(x)/u(x)",
+  "hint": "Apply the chain rule to ln."
+ },
+ "MA-LY-097": {
+  "enonce": "(2 + 3i)(2 − 3i) = ?",
+  "choix": [
+   "13",
+   "4-9i",
+   "4+9i",
+   "1"
+  ],
+  "rep": "13",
+  "hint": "(a + bi)(a − bi) = a² + b²"
+ },
+ "MA-LY-098": {
+  "enonce": "Rolle's theorem: if f is continuous on [a, b], differentiable on (a, b) and f(a) = f(b), then there is a c in (a, b) such that…",
+  "choix": [
+   "f'(c) = 0",
+   "f(c) = 0",
+   "f''(c) = 0",
+   "f(c) = f(a)"
+  ],
+  "rep": "f'(c) = 0",
+  "hint": "Somewhere, the tangent is horizontal."
+ },
+ "MA-LY-099": {
+  "enonce": "P(A∪B) = P(A) + P(B) − ?",
+  "choix": [
+   "P(A∩B)",
+   "P(A)·P(B)",
+   "P(A')",
+   "0"
+  ],
+  "rep": "P(A∩B)",
+  "hint": "This is the addition rule: don't count the overlap twice."
+ },
+ "MA-LY-100": {
+  "enonce": "What is the derivative of f(x) = √x?",
+  "choix": [
+   "1/(2√x)",
+   "√x/2",
+   "2√x",
+   "1/√x"
+  ],
+  "rep": "1/(2√x)",
+  "hint": "Write f(x) = x^(1/2), then differentiate using the rule for xⁿ."
+ },
+ "MA-LY-101": {
+  "enonce": "Solve e^(2x) = e^(x+3).",
+  "choix": [
+   "x = 3",
+   "x = 1",
+   "x = -3",
+   "x = 3/2"
+  ],
+  "rep": "x = 3",
+  "hint": "Same base, so set the powers equal."
+ },
+ "MA-LY-102": {
+  "enonce": "Converting polar coordinates (r, θ) to Cartesian coordinates: x = ?",
+  "choix": [
+   "r·cos(θ)",
+   "r·sin(θ)",
+   "θ·cos(r)",
+   "r/cos(θ)"
+  ],
+  "rep": "r·cos(θ)",
+  "hint": "Place the point on the circle of radius r: x is its projection onto the horizontal axis."
+ },
+ "MA-LY-103": {
+  "enonce": "What is the gradient of f(x, y) = x² + y²?",
+  "choix": [
+   "(2x, 2y)",
+   "(x², y²)",
+   "(2, 2)",
+   "(x, y)"
+  ],
+  "rep": "(2x, 2y)",
+  "hint": "∇f = (∂f/∂x, ∂f/∂y)"
+ },
+ "SC-GS-001": {
+  "enonce": "If you plant a seed and water it, what will happen?",
+  "choix": [
+   "It will rot straight away",
+   "It will grow into a plant",
+   "Nothing will happen"
+  ],
+  "rep": "It will grow into a plant",
+  "hint": "Water and light help seeds come to life."
+ },
+ "SC-GS-002": {
+  "enonce": "Why do we wear a coat in winter but not in summer?",
+  "choix": [
+   "Because it rains in winter",
+   "Because it is cold in winter",
+   "Because it is fashionable"
+  ],
+  "rep": "Because it is cold in winter",
+  "hint": "A coat keeps our body warm."
+ },
+ "SC-GS-004": {
+  "enonce": "If you leave an ice cube in the sun, what happens?",
+  "choix": [
+   "It gets bigger",
+   "It melts and turns into water",
+   "It goes as hard as a stone"
+  ],
+  "rep": "It melts and turns into water",
+  "hint": "Heat turns ice into liquid water."
+ },
+ "SC-GS-005": {
+  "enonce": "Why does it get dark at night?",
+  "choix": [
+   "Because the Sun switches off",
+   "Because the Earth spins and our side no longer faces the Sun",
+   "Because the Moon hides the Sun"
+  ],
+  "rep": "Because the Earth spins and our side no longer faces the Sun",
+  "hint": "The Earth turns: when our side faces the Sun it is day, when it faces space it is night."
+ },
+ "SC-GS-006": {
+  "enonce": "What do plants need to live?",
+  "choix": [
+   "Only soil",
+   "Light and water",
+   "Sugar and milk"
+  ],
+  "rep": "Light and water",
+  "hint": "Without water or sunshine, plants die."
+ },
+ "SC-GS-007": {
+  "enonce": "Which animal lays eggs?",
+  "choix": [
+   "The cow",
+   "The hen",
+   "The dog"
+  ],
+  "rep": "The hen",
+  "hint": "The eggs we buy at the supermarket come from this farm bird."
+ },
+ "SC-GS-008": {
+  "enonce": "Boiling water in a saucepan gives off…",
+  "choix": [
+   "ice",
+   "steam",
+   "rain"
+  ],
+  "rep": "steam",
+  "hint": "Look above a pan of boiling water: what rises into the air?"
+ },
+ "SC-GS-009": {
+  "enonce": "Why do leaves fall off trees in autumn?",
+  "choix": [
+   "Because it is windy",
+   "Because there is less warmth and less light",
+   "Because they are old"
+  ],
+  "rep": "Because there is less warmth and less light",
+  "hint": "Trees save their energy for the winter."
+ },
+ "SC-GS-010": {
+  "enonce": "What do we call an animal that eats meat?",
+  "choix": [
+   "A herbivore",
+   "A carnivore",
+   "A frugivore"
+  ],
+  "rep": "A carnivore",
+  "hint": "A herbivore eats plants. Which word is for meat-eaters like lions?"
+ },
+ "SC-GS-013": {
+  "enonce": "What is a baby cat called?",
+  "choix": [
+   "A kitten",
+   "A chick",
+   "A puppy"
+  ],
+  "rep": "A kitten",
+  "hint": "A baby dog is a puppy. A baby cat is a…?"
+ },
+ "SC-GS-014": {
+  "enonce": "Which animal makes honey?",
+  "choix": [
+   "The butterfly",
+   "The bee",
+   "The ant"
+  ],
+  "rep": "The bee",
+  "hint": "It visits flowers and lives in a hive."
+ },
+ "SC-GS-015": {
+  "enonce": "Which animal says 'Moo'?",
+  "choix": [
+   "The cow",
+   "The pig",
+   "The sheep"
+  ],
+  "rep": "The cow",
+  "hint": "We pour its milk on our cereal."
+ },
+ "SC-GS-016": {
+  "enonce": "Why do we wear a raincoat when it rains?",
+  "choix": [
+   "To keep warm",
+   "To look nice",
+   "To stay dry"
+  ],
+  "rep": "To stay dry",
+  "hint": "A raincoat doesn't let water through."
+ },
+ "SC-GS-017": {
+  "enonce": "Where do apples grow?",
+  "choix": [
+   "Under the ground",
+   "On trees",
+   "In the sea"
+  ],
+  "rep": "On trees",
+  "hint": "You reach up with your arms to pick apples."
+ },
+ "SC-GS-018": {
+  "enonce": "What colour are leaves in summer?",
+  "choix": [
+   "Yellow",
+   "Red",
+   "Green"
+  ],
+  "rep": "Green",
+  "hint": "In summer, trees look fresh and full of life."
+ },
+ "SC-GS-019": {
+  "enonce": "How do birds get around?",
+  "choix": [
+   "By crawling",
+   "By swimming",
+   "By flying"
+  ],
+  "rep": "By flying",
+  "hint": "Birds have wings so they can…"
+ },
+ "SC-GS-021": {
+  "enonce": "Which of these animals lives in water?",
+  "choix": [
+   "Cat",
+   "Fish",
+   "Horse"
+  ],
+  "rep": "Fish",
+  "hint": "It swims and has scales."
+ },
+ "SC-GS-022": {
+  "enonce": "Which organ beats inside our chest?",
+  "choix": [
+   "The liver",
+   "The heart",
+   "The lungs"
+  ],
+  "rep": "The heart",
+  "hint": "Put your hand on your chest and feel it beating."
+ },
+ "SC-GS-023": {
+  "enonce": "What do you get if you plant a bean seed?",
+  "choix": [
+   "A bean plant",
+   "A giant tree",
+   "A pink flower"
+  ],
+  "rep": "A bean plant",
+  "hint": "A seed grows into the same kind of plant it came from."
+ },
+ "SC-GS-024": {
+  "enonce": "Which one is a mammal?",
+  "choix": [
+   "The fish",
+   "The tortoise",
+   "The dog"
+  ],
+  "rep": "The dog",
+  "hint": "Mammals have fur or hair and feed their babies with milk."
+ },
+ "SC-GS-025": {
+  "enonce": "What do we use to measure temperature?",
+  "choix": [
+   "A ruler",
+   "A thermometer",
+   "Weighing scales"
+  ],
+  "rep": "A thermometer",
+  "hint": "The doctor puts it under your tongue or in your ear."
+ },
+ "SC-GS-026": {
+  "enonce": "What is a baby hen called?",
+  "choix": [
+   "A lamb",
+   "A chick",
+   "A kitten"
+  ],
+  "rep": "A chick",
+  "hint": "It hatches out of an egg and goes 'cheep cheep'."
+ },
+ "SC-GS-028": {
+  "enonce": "Which of these animals can fly?",
+  "choix": [
+   "The rabbit",
+   "The eagle",
+   "The fox"
+  ],
+  "rep": "The eagle",
+  "hint": "Look for the bird of prey."
+ },
+ "SC-GS-029": {
+  "enonce": "Where do vegetables in the garden grow?",
+  "choix": [
+   "In the soil",
+   "On stones",
+   "In the sky"
+  ],
+  "rep": "In the soil",
+  "hint": "Farmers grow their crops in rich, fertile ground."
+ },
+ "SC-GS-030": {
+  "enonce": "How many senses do we have (sight, hearing…)?",
+  "choix": [
+   "3",
+   "4",
+   "5"
+  ],
+  "rep": "5",
+  "hint": "Think of what your eyes, ears, nose, tongue and skin each do."
+ },
+ "SC-GS-031": {
+  "enonce": "Where do lions live?",
+  "choix": [
+   "In the forest",
+   "On the African savannah",
+   "In the sea"
+  ],
+  "rep": "On the African savannah",
+  "hint": "Lions live on wide, hot, grassy plains."
+ },
+ "SC-GS-033": {
+  "enonce": "What is the part of a plant under the ground called?",
+  "choix": [
+   "The leaf",
+   "The stem",
+   "The root"
+  ],
+  "rep": "The root",
+  "hint": "This part drinks water from the soil."
+ },
+ "SC-GS-034": {
+  "enonce": "Which animal can change colour?",
+  "choix": [
+   "The chameleon",
+   "The dog",
+   "The cat"
+  ],
+  "rep": "The chameleon",
+  "hint": "This little reptile has a very long tongue and eyes that swivel round!"
+ },
+ "SC-GS-035": {
+  "enonce": "Why is the sky blue?",
+  "choix": [
+   "Because it is painted blue",
+   "Because there is water in it",
+   "Sunlight is scattered by the air"
+  ],
+  "rep": "Sunlight is scattered by the air",
+  "hint": "Sunlight is made of many colours, and the air bounces some of them around more than others."
+ },
+ "SC-GS-036": {
+  "enonce": "What is a baby dog called?",
+  "choix": [
+   "Kitten",
+   "Puppy",
+   "Chick"
+  ],
+  "rep": "Puppy",
+  "hint": "A baby cat is a kitten. A baby dog is a…?"
+ },
+ "SC-GS-040": {
+  "enonce": "What is the coloured part of a flower called?",
+  "choix": [
+   "The leaf",
+   "The petal",
+   "The stem"
+  ],
+  "rep": "The petal",
+  "hint": "This part attracts bees and butterflies with its bright colours."
+ },
+ "SC-GS-043": {
+  "enonce": "What is bird migration?",
+  "choix": [
+   "Birds changing colour",
+   "Birds travelling to warmer countries for the winter",
+   "Birds learning to fly"
+  ],
+  "rep": "Birds travelling to warmer countries for the winter",
+  "hint": "Think about where swallows go in autumn, and why."
+ },
+ "SC-GS-045": {
+  "enonce": "Which part of a plant takes in light?",
+  "choix": [
+   "The root",
+   "The leaf",
+   "The stem"
+  ],
+  "rep": "The leaf",
+  "hint": "It is the green, flat part of the plant, turned towards the sun."
+ },
+ "SC-GS-046": {
+  "enonce": "What is a predator?",
+  "choix": [
+   "An animal that eats plants",
+   "An animal that hibernates",
+   "An animal that hunts other animals for food"
+  ],
+  "rep": "An animal that hunts other animals for food",
+  "hint": "A fox is a predator, and so is an owl."
+ },
+ "SC-GS-047": {
+  "enonce": "Why is seawater salty?",
+  "choix": [
+   "Because someone put salt in it",
+   "It contains dissolved minerals, including salt",
+   "Because it is far from rivers"
+  ],
+  "rep": "It contains dissolved minerals, including salt",
+  "hint": "For millions of years, rivers have carried minerals down to the sea."
+ },
+ "SC-GS-048": {
+  "enonce": "What is the place where a bear sleeps in winter called?",
+  "choix": [
+   "Its nest",
+   "Its den",
+   "Its burrow"
+  ],
+  "rep": "Its den",
+  "hint": "In winter, bears sleep for a long time, safely tucked away in a hole or a cave."
+ },
+ "SC-GS-050": {
+  "enonce": "What is a rainbow?",
+  "choix": [
+   "A bridge in the sky",
+   "Sunlight shining through drops of water",
+   "Paint in the sky"
+  ],
+  "rep": "Sunlight shining through drops of water",
+  "hint": "Sun + rain = a rainbow with 7 colours."
+ },
+ "SC-GS-052": {
+  "enonce": "What does a bee feed on?",
+  "choix": [
+   "meat",
+   "nectar from flowers",
+   "bread",
+   "cheese"
+  ],
+  "rep": "nectar from flowers",
+  "hint": "It visits flowers to get it!"
+ },
+ "SC-GS-055": {
+  "enonce": "What does a tadpole turn into?",
+  "choix": [
+   "a fish",
+   "a snake",
+   "a frog",
+   "a lizard"
+  ],
+  "rep": "a frog",
+  "hint": "It lives in water at first, then hops onto land!"
+ },
+ "SC-GS-056": {
+  "enonce": "Which sense do we use to listen to a bird singing?",
+  "choix": [
+   "sight",
+   "hearing",
+   "touch",
+   "taste"
+  ],
+  "rep": "hearing",
+  "hint": "We use our ears!"
+ },
+ "SC-GS-057": {
+  "enonce": "What is a baby cow called?",
+  "choix": [
+   "a foal",
+   "a calf",
+   "a kitten",
+   "a lamb"
+  ],
+  "rep": "a calf",
+  "hint": "It is born on the farm and drinks its mum's milk."
+ },
+ "SC-GS-058": {
+  "enonce": "Which animal hibernates in winter?",
+  "choix": [
+   "a dog",
+   "a bear",
+   "a cat",
+   "a rabbit"
+  ],
+  "rep": "a bear",
+  "hint": "It sleeps all winter in its den!"
+ },
+ "SC-GS-059": {
+  "enonce": "Which animal gives us the milk we drink?",
+  "choix": [
+   "the cow",
+   "the horse",
+   "the dog",
+   "the pig"
+  ],
+  "rep": "the cow",
+  "hint": "It lives on farms and says 'mooo'!"
+ },
+ "SC-GS-060": {
+  "enonce": "Which part of the body do we breathe with?",
+  "choix": [
+   "the heart",
+   "the lungs",
+   "the tummy",
+   "the arms"
+  ],
+  "rep": "the lungs",
+  "hint": "They fill up with air when we breathe in!"
+ },
+ "SC-GS-061": {
+  "enonce": "When it rains, what does the sky look like?",
+  "choix": [
+   "bright blue",
+   "full of grey clouds",
+   "full of stars"
+  ],
+  "rep": "full of grey clouds",
+  "hint": "Look up on a rainy day: can you see the sun?"
+ },
+ "SC-GS-062": {
+  "enonce": "Which animal has a trunk?",
+  "choix": [
+   "a giraffe",
+   "an elephant",
+   "a rhinoceros",
+   "a hippopotamus"
+  ],
+  "rep": "an elephant",
+  "hint": "It also has big, flappy ears!"
+ },
+ "SC-GS-063": {
+  "enonce": "What should we eat to get vitamins?",
+  "choix": [
+   "sweets",
+   "cakes",
+   "fruit and vegetables",
+   "crisps"
+  ],
+  "rep": "fruit and vegetables",
+  "hint": "Think of your '5 a day'!"
+ },
+ "SC-GS-064": {
+  "enonce": "Which animal carries its house on its back?",
+  "choix": [
+   "a dog",
+   "a snail",
+   "a butterfly",
+   "a cow"
+  ],
+  "rep": "a snail",
+  "hint": "It leaves a shiny trail behind it!"
+ },
+ "SC-GS-065": {
+  "enonce": "What is a baby sheep called?",
+  "choix": [
+   "a calf",
+   "a foal",
+   "a lamb",
+   "a kid"
+  ],
+  "rep": "a lamb",
+  "hint": "It says 'baa' and is often born in spring."
+ },
+ "SC-GS-066": {
+  "enonce": "What do we see with?",
+  "choix": [
+   "our eyes",
+   "our ears",
+   "our nose",
+   "our mouth"
+  ],
+  "rep": "our eyes",
+  "hint": "We open them in the morning and close them at night!"
+ },
+ "SC-GS-067": {
+  "enonce": "Which animal has black and white stripes?",
+  "choix": [
+   "a tiger",
+   "a zebra",
+   "a leopard",
+   "a jaguar"
+  ],
+  "rep": "a zebra",
+  "hint": "It looks like a stripy horse!"
+ },
+ "SC-GS-068": {
+  "enonce": "What does rain turn into when it is very cold?",
+  "choix": [
+   "sand",
+   "snow",
+   "leaves"
+  ],
+  "rep": "snow",
+  "hint": "It falls in white flakes!"
+ },
+ "SC-GS-069": {
+  "enonce": "Which bird cannot fly?",
+  "choix": [
+   "a sparrow",
+   "an eagle",
+   "an ostrich",
+   "a duck"
+  ],
+  "rep": "an ostrich",
+  "hint": "It is the biggest bird in the world!"
+ },
+ "SC-GS-070": {
+  "enonce": "What do we smell with?",
+  "choix": [
+   "our mouth",
+   "our nose",
+   "our eyes",
+   "our hands"
+  ],
+  "rep": "our nose",
+  "hint": "We sniff perfume and flowers with it!"
+ },
+ "SC-GS-071": {
+  "enonce": "Where does butter come from?",
+  "choix": [
+   "from wheat",
+   "from milk",
+   "from fruit",
+   "from vegetables"
+  ],
+  "rep": "from milk",
+  "hint": "It is made from cream!"
+ },
+ "SC-GS-072": {
+  "enonce": "Which animal carries its baby in a pouch on its tummy?",
+  "choix": [
+   "a frog",
+   "a kangaroo",
+   "a rabbit",
+   "a tiger"
+  ],
+  "rep": "a kangaroo",
+  "hint": "It makes huge jumps in Australia!"
+ },
+ "SC-GS-074": {
+  "enonce": "Which animal is known as 'man's best friend'?",
+  "choix": [
+   "the lion",
+   "the cat",
+   "the dog",
+   "the rabbit"
+  ],
+  "rep": "the dog",
+  "hint": "People say it is very loyal!"
+ },
+ "SC-GS-075": {
+  "enonce": "What falls from the trees in autumn?",
+  "choix": [
+   "flowers",
+   "leaves",
+   "stones",
+   "clouds"
+  ],
+  "rep": "leaves",
+  "hint": "They turn orange and red before they fall!"
+ },
+ "SC-GS-076": {
+  "enonce": "What do we taste food with?",
+  "choix": [
+   "our eyes",
+   "our ears",
+   "our tongue",
+   "our nose"
+  ],
+  "rep": "our tongue",
+  "hint": "It is inside your mouth and can tell sweet from salty!"
+ },
+ "SC-GS-077": {
+  "enonce": "Where does bread come from?",
+  "choix": [
+   "from milk",
+   "from wheat",
+   "from sugar",
+   "from fruit"
+  ],
+  "rep": "from wheat",
+  "hint": "It is made with flour!"
+ },
+ "SC-GS-081": {
+  "enonce": "During a thunderstorm, what do we see flashing in the sky?",
+  "choix": [
+   "snowflakes",
+   "lightning",
+   "butterflies"
+  ],
+  "rep": "lightning",
+  "hint": "After the flash, you hear thunder: boom!"
+ },
+ "SC-GS-083": {
+  "enonce": "What do we touch things with?",
+  "choix": [
+   "our eyes",
+   "our ears",
+   "our hands",
+   "our nose"
+  ],
+  "rep": "our hands",
+  "hint": "We have 10 fingers to feel with!"
+ },
+ "SC-GS-084": {
+  "enonce": "What is a baby horse called?",
+  "choix": [
+   "a calf",
+   "a foal",
+   "a kid",
+   "a lamb"
+  ],
+  "rep": "a foal",
+  "hint": "It stands up on its long, wobbly legs soon after it is born!"
+ },
+ "SC-GS-085": {
+  "enonce": "Which animal spins a web?",
+  "choix": [
+   "a fly",
+   "a spider",
+   "a butterfly",
+   "a bee"
+  ],
+  "rep": "a spider",
+  "hint": "It has eight legs!"
+ },
+ "SC-GS-086": {
+  "enonce": "What colour is healthy grass?",
+  "choix": [
+   "yellow",
+   "green",
+   "blue",
+   "red"
+  ],
+  "rep": "green",
+  "hint": "Fields and lawns are this colour!"
+ },
+ "SC-GS-087": {
+  "enonce": "What was a butterfly before it became a butterfly?",
+  "choix": [
+   "a fly",
+   "a caterpillar",
+   "a bee",
+   "a worm"
+  ],
+  "rep": "a caterpillar",
+  "hint": "It changes inside a chrysalis!"
+ },
+ "SC-GS-088": {
+  "enonce": "Which animal is called 'the king of the jungle'?",
+  "choix": [
+   "the fox",
+   "the bear",
+   "the lion",
+   "the wolf"
+  ],
+  "rep": "the lion",
+  "hint": "It has a big mane!"
+ },
+ "SC-GS-089": {
+  "enonce": "What do we use our teeth for?",
+  "choix": [
+   "breathing",
+   "chewing our food",
+   "seeing",
+   "hearing"
+  ],
+  "rep": "chewing our food",
+  "hint": "We use them at every meal!"
+ },
+ "SC-GS-090": {
+  "enonce": "Where does tap water come from?",
+  "choix": [
+   "straight from the sky",
+   "from rain and rivers",
+   "from factories",
+   "straight from the clouds"
+  ],
+  "rep": "from rain and rivers",
+  "hint": "It is collected, cleaned and then sent to our homes!"
+ },
+ "SC-GS-092": {
+  "enonce": "What do trees make that we breathe in?",
+  "choix": [
+   "water",
+   "oxygen",
+   "sugar",
+   "salt"
+  ],
+  "rep": "oxygen",
+  "hint": "It is what our lungs need!"
+ },
+ "SC-GS-094": {
+  "enonce": "How many legs does a bird have?",
+  "choix": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "rep": "2",
+  "hint": "Watch a pigeon walking: count its feet!"
+ },
+ "SC-GS-095": {
+  "enonce": "Where does the electricity in our homes come from?",
+  "choix": [
+   "the clouds",
+   "the electricity grid",
+   "the rain"
+  ],
+  "rep": "the electricity grid",
+  "hint": "It reaches us through cables in the walls!"
+ },
+ "SC-GS-097": {
+  "enonce": "What happens to a plant if you don't water it?",
+  "choix": [
+   "it grows even faster",
+   "it flowers",
+   "it dies",
+   "it sings"
+  ],
+  "rep": "it dies",
+  "hint": "Without water, it dries up!"
+ },
+ "SC-GS-098": {
+  "enonce": "Which little creature spins a cocoon of very fine thread that is made into soft, shiny cloth?",
+  "choix": [
+   "a bee",
+   "a silkworm",
+   "a butterfly",
+   "a ladybird"
+  ],
+  "rep": "a silkworm",
+  "hint": "It is a caterpillar that eats mulberry leaves."
+ },
+ "SC-GS-100": {
+  "enonce": "Which animal gives us wool?",
+  "choix": [
+   "a cow",
+   "a sheep",
+   "a pig",
+   "a hen"
+  ],
+  "rep": "a sheep",
+  "hint": "Its coat is sheared to make jumpers!"
+ },
+ "SC-GS-104": {
+  "enonce": "Which animal sleeps upside down, hanging in a cave?",
+  "choix": [
+   "the owl",
+   "the bat",
+   "the swallow"
+  ],
+  "rep": "the bat",
+  "hint": "It comes out at night and flies with wings made of skin!"
+ },
+ "SC-GS-105": {
+  "enonce": "Which fruit grows on a tree and falls in autumn?",
+  "choix": [
+   "the strawberry",
+   "the apple",
+   "the cherry"
+  ],
+  "rep": "the apple",
+  "hint": "It can be red or green, and it is great in a crumble!"
+ },
+ "SC-GS-109": {
+  "enonce": "Which animal slithers along and has no legs?",
+  "choix": [
+   "the cat",
+   "the snake",
+   "the hen"
+  ],
+  "rep": "the snake",
+  "hint": "It goes 'sssss'!"
+ },
+ "SC-GS-110": {
+  "enonce": "What does a cow eat in the field?",
+  "choix": [
+   "carrots",
+   "grass",
+   "hay"
+  ],
+  "rep": "grass",
+  "hint": "It munches all day with its head down!"
+ },
+ "SC-GS-112": {
+  "enonce": "What is a baby rabbit called?",
+  "choix": [
+   "a cub",
+   "a kit",
+   "a calf"
+  ],
+  "rep": "a kit",
+  "hint": "Its name sounds like the start of the word 'kitten'."
+ },
+ "SC-GS-113": {
+  "enonce": "Which sense does the nose give us?",
+  "choix": [
+   "taste",
+   "smell",
+   "touch"
+  ],
+  "rep": "smell",
+  "hint": "Flowers and perfume!"
+ },
+ "SC-GS-114": {
+  "enonce": "Which animal leaves its whole old skin behind as it grows?",
+  "choix": [
+   "the cat",
+   "the snake",
+   "the rabbit"
+  ],
+  "rep": "the snake",
+  "hint": "It has no legs and slides along the ground."
+ },
+ "SC-GS-115": {
+  "enonce": "Which tree loses its leaves in autumn?",
+  "choix": [
+   "the fir tree",
+   "the oak tree",
+   "the pine tree"
+  ],
+  "rep": "the oak tree",
+  "hint": "Its leaves turn brown and fall, and it grows acorns!"
+ },
+ "SC-GS-116": {
+  "enonce": "Which tree keeps its leaves all year round?",
+  "choix": [
+   "the oak tree",
+   "the fir tree",
+   "the birch tree"
+  ],
+  "rep": "the fir tree",
+  "hint": "It is the Christmas tree, always green!"
+ },
+ "SC-GS-118": {
+  "enonce": "Which plant gives you itchy bumps when you touch it?",
+  "choix": [
+   "the daisy",
+   "the nettle",
+   "the dandelion"
+  ],
+  "rep": "the nettle",
+  "hint": "Its hairy leaves are best touched with gloves on!"
+ },
+ "SC-GS-119": {
+  "enonce": "What is a baby frog called?",
+  "choix": [
+   "a chick",
+   "a tadpole",
+   "a kitten"
+  ],
+  "rep": "a tadpole",
+  "hint": "At first it has a tail!"
+ },
+ "SC-GS-121": {
+  "enonce": "Which flower smells sweet and has a stem covered in thorns?",
+  "choix": [
+   "the tulip",
+   "the rose",
+   "the daisy"
+  ],
+  "rep": "the rose",
+  "hint": "It is often given on Valentine's Day!"
+ },
+ "SC-GS-122": {
+  "enonce": "Which animal is the fastest runner on land?",
+  "choix": [
+   "the lion",
+   "the cheetah",
+   "the horse"
+  ],
+  "rep": "the cheetah",
+  "hint": "It has spots and can run faster than a car in town!"
+ },
+ "SC-GS-123": {
+  "enonce": "How many legs does a cat have?",
+  "choix": [
+   "2",
+   "4",
+   "6"
+  ],
+  "rep": "4",
+  "hint": "Watch it walk: how many paws touch the ground?"
+ },
+ "SC-GS-125": {
+  "enonce": "Which animal builds a dam out of branches?",
+  "choix": [
+   "the otter",
+   "the beaver",
+   "the muskrat"
+  ],
+  "rep": "the beaver",
+  "hint": "It has big teeth and a flat tail!"
+ },
+ "SC-GS-128": {
+  "enonce": "Which vegetable is orange and pointy?",
+  "choix": [
+   "the pepper",
+   "the carrot",
+   "the sweet potato"
+  ],
+  "rep": "the carrot",
+  "hint": "Bugs Bunny loves munching it!"
+ },
+ "SC-CP-002": {
+  "enonce": "What grows inside an egg that a hen is sitting on?",
+  "choix": [
+   "Only the white and the yolk",
+   "A baby chick",
+   "A seed"
+  ],
+  "rep": "A baby chick",
+  "hint": "The hen sits on the egg to keep it warm for 21 days."
+ },
+ "SC-CP-003": {
+  "enonce": "If you put an ice cube in a glass at room temperature, what happens?",
+  "choix": [
+   "It gets bigger",
+   "It melts and turns into water",
+   "It stays frozen"
+  ],
+  "rep": "It melts and turns into water",
+  "hint": "The warmth of the room makes the ice melt."
+ },
+ "SC-CP-004": {
+  "enonce": "Where does rain come from?",
+  "choix": [
+   "The stars",
+   "The mountains",
+   "The clouds"
+  ],
+  "rep": "The clouds",
+  "hint": "When it's about to rain, the sky turns grey."
+ },
+ "SC-CP-006": {
+  "enonce": "Which part of a plant takes in water from the soil?",
+  "choix": [
+   "The leaves",
+   "The flowers",
+   "The roots"
+  ],
+  "rep": "The roots",
+  "hint": "This part of the plant is hidden under the ground."
+ },
+ "SC-CP-007": {
+  "enonce": "What happens if you put salt in water and stir it?",
+  "choix": [
+   "The salt sinks to the bottom",
+   "Nothing happens",
+   "The salt disappears into the water and makes it salty"
+  ],
+  "rep": "The salt disappears into the water and makes it salty",
+  "hint": "Taste the water: you can still taste the salt, even if you can't see it."
+ },
+ "SC-CP-008": {
+  "enonce": "Why do birds build nests?",
+  "choix": [
+   "To sleep in during the summer",
+   "To hide food",
+   "To lay their eggs and keep their babies safe"
+  ],
+  "rep": "To lay their eggs and keep their babies safe",
+  "hint": "The nest is the bird family's home."
+ },
+ "SC-CP-009": {
+  "enonce": "Why do we put on sun cream in summer?",
+  "choix": [
+   "To get a tan faster",
+   "To protect our skin from the sun's rays",
+   "To smell nice"
+  ],
+  "rep": "To protect our skin from the sun's rays",
+  "hint": "The sun gives off invisible rays that can burn the skin."
+ },
+ "SC-CP-010": {
+  "enonce": "Why do bees visit flowers?",
+  "choix": [
+   "To sleep",
+   "To collect nectar and make honey",
+   "To eat the petals"
+  ],
+  "rep": "To collect nectar and make honey",
+  "hint": "In return, bees carry pollen from one flower to another."
+ },
+ "SC-CP-012": {
+  "enonce": "How many legs does a spider have?",
+  "choix": [
+   "6",
+   "8",
+   "10"
+  ],
+  "rep": "8",
+  "hint": "Spiders are not insects: insects have 6 legs, and spiders have more."
+ },
+ "SC-CP-013": {
+  "enonce": "Which gas in the air does our body use when we breathe?",
+  "choix": [
+   "Carbon dioxide",
+   "Hydrogen",
+   "Oxygen"
+  ],
+  "rep": "Oxygen",
+  "hint": "Our lungs take this gas from the air we breathe in."
+ },
+ "SC-CP-016": {
+  "enonce": "What is a baby lion called?",
+  "choix": [
+   "A cub",
+   "A foal",
+   "A calf"
+  ],
+  "rep": "A cub",
+  "hint": "Baby bears and baby tigers have the same name!"
+ },
+ "SC-CP-019": {
+  "enonce": "What do you need to see a rainbow?",
+  "choix": [
+   "Snow and wind",
+   "Sunshine and rain",
+   "Night-time and stars"
+  ],
+  "rep": "Sunshine and rain",
+  "hint": "Think of a day that is both bright and wet."
+ },
+ "SC-CP-020": {
+  "enonce": "Which one is a carnivore?",
+  "choix": [
+   "The cow",
+   "The rabbit",
+   "The lion"
+  ],
+  "rep": "The lion",
+  "hint": "Look for the animal that hunts other animals to eat them."
+ },
+ "SC-CP-022": {
+  "enonce": "Which planet is closest to the Sun?",
+  "choix": [
+   "Venus",
+   "Mercury",
+   "Mars"
+  ],
+  "rep": "Mercury",
+  "hint": "It is the smallest planet, and a year there lasts only 88 days."
+ },
+ "SC-CP-023": {
+  "enonce": "What is a microbe?",
+  "choix": [
+   "A tiny insect",
+   "A very small living thing that you can't see with your eyes alone",
+   "A plant cell"
+  ],
+  "rep": "A very small living thing that you can't see with your eyes alone",
+  "hint": "Microbes can make us ill, but some are useful (in yoghurt!)."
+ },
+ "SC-CP-024": {
+  "enonce": "Which animal hibernates in winter?",
+  "choix": [
+   "The eagle",
+   "The bear",
+   "The wolf"
+  ],
+  "rep": "The bear",
+  "hint": "This big animal sleeps all winter in its den."
+ },
+ "SC-CP-025": {
+  "enonce": "What does heat do to the wax of a candle?",
+  "choix": [
+   "It makes it harder",
+   "It makes it melt",
+   "It changes its colour"
+  ],
+  "rep": "It makes it melt",
+  "hint": "The candle gets smaller because the heat turns the wax into a liquid."
+ },
+ "SC-CP-027": {
+  "enonce": "What is migration?",
+  "choix": [
+   "A game animals play",
+   "Animals travelling to a warmer place",
+   "Animals being born"
+  ],
+  "rep": "Animals travelling to a warmer place",
+  "hint": "Swallows fly all the way to Africa for the winter."
+ },
+ "SC-CP-028": {
+  "enonce": "Which animal can change colour to camouflage itself?",
+  "choix": [
+   "The chameleon",
+   "The macaw",
+   "The ostrich"
+  ],
+  "rep": "The chameleon",
+  "hint": "This lizard has eyes that move in every direction and a very long tongue."
+ },
+ "SC-CP-031": {
+  "enonce": "What is a vegetarian?",
+  "choix": [
+   "Someone who eats very little",
+   "Someone who doesn't eat meat",
+   "Someone who only eats vegetables"
+  ],
+  "rep": "Someone who doesn't eat meat",
+  "hint": "Vegetarians can still eat eggs, cheese and pasta."
+ },
+ "SC-CP-032": {
+  "enonce": "What is a baby horse called?",
+  "choix": [
+   "Calf",
+   "Foal",
+   "Lamb"
+  ],
+  "rep": "Foal",
+  "hint": "A baby cow is a calf and a baby sheep is a lamb. What about a baby horse?"
+ },
+ "SC-CP-033": {
+  "enonce": "What is evaporation?",
+  "choix": [
+   "Rain falling",
+   "Water freezing",
+   "Water turning into vapour"
+  ],
+  "rep": "Water turning into vapour",
+  "hint": "Think of a puddle disappearing on a sunny day."
+ },
+ "SC-CP-035": {
+  "enonce": "Which one is an amphibian?",
+  "choix": [
+   "The snake",
+   "The frog",
+   "The crocodile"
+  ],
+  "rep": "The frog",
+  "hint": "Its skin is bare and damp with no scales, and its young hatch in water."
+ },
+ "SC-CP-036": {
+  "enonce": "Which force makes things fall?",
+  "choix": [
+   "The wind",
+   "Gravity",
+   "Electricity"
+  ],
+  "rep": "Gravity",
+  "hint": "It is the Earth's pull that draws everything downwards, like an apple falling from a tree."
+ },
+ "SC-CP-038": {
+  "enonce": "Which animal builds dams?",
+  "choix": [
+   "The beaver",
+   "The otter",
+   "The wolf"
+  ],
+  "rep": "The beaver",
+  "hint": "This animal with big teeth gnaws through trees and lives by rivers."
+ },
+ "SC-CP-039": {
+  "enonce": "What is compost?",
+  "choix": [
+   "A chemical product",
+   "Plant waste turned into natural fertiliser",
+   "Treated water"
+  ],
+  "rep": "Plant waste turned into natural fertiliser",
+  "hint": "Vegetable peelings and grass cuttings can go into a special bin in the garden."
+ },
+ "SC-CP-040": {
+  "enonce": "What is a star?",
+  "choix": [
+   "A lump of ice",
+   "A huge ball of very hot gas, like the Sun",
+   "A rock in space"
+  ],
+  "rep": "A huge ball of very hot gas, like the Sun",
+  "hint": "Stars make their own light."
+ },
+ "SC-CP-041": {
+  "enonce": "What is the digestive system for?",
+  "choix": [
+   "It pumps blood",
+   "It filters the air",
+   "It breaks down food so the body can use it"
+  ],
+  "rep": "It breaks down food so the body can use it",
+  "hint": "After you eat, your stomach and intestines work on your food."
+ },
+ "SC-CP-042": {
+  "enonce": "How many legs does an insect have?",
+  "choix": [
+   "4",
+   "6",
+   "8"
+  ],
+  "rep": "6",
+  "hint": "Count the legs of an ant or a ladybird."
+ },
+ "SC-CP-044": {
+  "enonce": "What is condensation?",
+  "choix": [
+   "Water evaporating",
+   "Water vapour turning back into liquid",
+   "Water freezing"
+  ],
+  "rep": "Water vapour turning back into liquid",
+  "hint": "Think of the misty drops on a bathroom mirror after a hot shower."
+ },
+ "SC-CP-045": {
+  "enonce": "Which one is a reptile?",
+  "choix": [
+   "The frog",
+   "The crocodile",
+   "The whale"
+  ],
+  "rep": "The crocodile",
+  "hint": "Reptiles have scales and are cold-blooded."
+ },
+ "SC-CP-046": {
+  "enonce": "What is recycling?",
+  "choix": [
+   "Throwing rubbish away",
+   "Burning rubbish",
+   "Turning rubbish into new things"
+  ],
+  "rep": "Turning rubbish into new things",
+  "hint": "We recycle glass, paper, plastic…"
+ },
+ "SC-CP-047": {
+  "enonce": "Which star is at the centre of our solar system?",
+  "choix": [
+   "The Moon",
+   "The North Star",
+   "The Sun"
+  ],
+  "rep": "The Sun",
+  "hint": "All the planets go round it, and it lights up our day."
+ },
+ "SC-CP-048": {
+  "enonce": "What is it called when a plant grows towards the light?",
+  "choix": [
+   "Phototropism",
+   "Gravitropism",
+   "Thigmotropism"
+  ],
+  "rep": "Phototropism",
+  "hint": "'Photo' means light and 'tropism' means a turning movement. Plants seek out the light."
+ },
+ "SC-CP-050": {
+  "enonce": "What is solar energy?",
+  "choix": [
+   "Energy from the wind",
+   "Energy from water",
+   "Energy produced by the Sun"
+  ],
+  "rep": "Energy produced by the Sun",
+  "hint": "Think of the panels you sometimes see on roofs."
+ },
+ "SC-CP-051": {
+  "enonce": "What does a hen eat?",
+  "choix": [
+   "meat",
+   "grain",
+   "fish"
+  ],
+  "rep": "grain",
+  "hint": "It scratches at the ground to find it!"
+ },
+ "SC-CP-052": {
+  "enonce": "What is a baby cow called?",
+  "choix": [
+   "a kid",
+   "a calf",
+   "a lamb"
+  ],
+  "rep": "a calf",
+  "hint": "It drinks its mum's milk!"
+ },
+ "SC-CP-053": {
+  "enonce": "Where do strawberries grow?",
+  "choix": [
+   "on a tall tree",
+   "on a small, low plant",
+   "on a climbing rose"
+  ],
+  "rep": "on a small, low plant",
+  "hint": "You have to bend down to pick them!"
+ },
+ "SC-CP-054": {
+  "enonce": "What does a butterfly feed on?",
+  "choix": [
+   "leaves",
+   "nectar from flowers",
+   "insects"
+  ],
+  "rep": "nectar from flowers",
+  "hint": "It flutters from flower to flower!"
+ },
+ "SC-CP-055": {
+  "enonce": "What happens to a plant without water?",
+  "choix": [
+   "it grows faster",
+   "it wilts",
+   "it flowers"
+  ],
+  "rep": "it wilts",
+  "hint": "It's thirsty!"
+ },
+ "SC-CP-056": {
+  "enonce": "Which animal is the fastest on land?",
+  "choix": [
+   "the lion",
+   "the cheetah",
+   "the elephant"
+  ],
+  "rep": "the cheetah",
+  "hint": "It reaches 100 km/h when it sprints!"
+ },
+ "SC-CP-057": {
+  "enonce": "What is a baby goat called?",
+  "choix": [
+   "a lamb",
+   "a kid",
+   "a foal"
+  ],
+  "rep": "a kid",
+  "hint": "Its mum has horns and a little beard!"
+ },
+ "SC-CP-058": {
+  "enonce": "Which sense do we use to listen to music?",
+  "choix": [
+   "sight",
+   "hearing",
+   "touch"
+  ],
+  "rep": "hearing",
+  "hint": "Your ears!"
+ },
+ "SC-CP-059": {
+  "enonce": "Which sense do we use to see colours?",
+  "choix": [
+   "hearing",
+   "sight",
+   "smell"
+  ],
+  "rep": "sight",
+  "hint": "Your eyes!"
+ },
+ "SC-CP-060": {
+  "enonce": "Which sense lets you enjoy the scent of a flower?",
+  "choix": [
+   "taste",
+   "smell",
+   "touch"
+  ],
+  "rep": "smell",
+  "hint": "Your nose!"
+ },
+ "SC-CP-061": {
+  "enonce": "Which sense tells you that a cake is sweet?",
+  "choix": [
+   "smell",
+   "taste",
+   "sight"
+  ],
+  "rep": "taste",
+  "hint": "Your tongue!"
+ },
+ "SC-CP-062": {
+  "enonce": "What does a plant need to live?",
+  "choix": [
+   "only water",
+   "water, light and soil",
+   "only light"
+  ],
+  "rep": "water, light and soil",
+  "hint": "Three important things!"
+ },
+ "SC-CP-063": {
+  "enonce": "Which animal spins a web?",
+  "choix": [
+   "the fly",
+   "the spider",
+   "the wasp"
+  ],
+  "rep": "the spider",
+  "hint": "It catches flies with it!"
+ },
+ "SC-CP-065": {
+  "enonce": "Which season comes after winter?",
+  "choix": [
+   "summer",
+   "spring",
+   "autumn"
+  ],
+  "rep": "spring",
+  "hint": "Flowers start to bloom!"
+ },
+ "SC-CP-067": {
+  "enonce": "Which gas does our body make and get rid of when we breathe out?",
+  "choix": [
+   "oxygen",
+   "carbon dioxide",
+   "nitrogen"
+  ],
+  "rep": "carbon dioxide",
+  "hint": "It is a waste product of our body, and plants love it!"
+ },
+ "SC-CP-069": {
+  "enonce": "What is a baby ewe called?",
+  "choix": [
+   "a kid",
+   "a lamb",
+   "a calf"
+  ],
+  "rep": "a lamb",
+  "hint": "You often see them in the fields in spring!"
+ },
+ "SC-CP-070": {
+  "enonce": "Which animal can live both in water and on land?",
+  "choix": [
+   "the fish",
+   "the frog",
+   "the snake"
+  ],
+  "rep": "the frog",
+  "hint": "It starts life as a tadpole in the pond, then hops into the grass."
+ },
+ "SC-CP-071": {
+  "enonce": "What does a bear eat?",
+  "choix": [
+   "only fish",
+   "a bit of everything (it is an omnivore)",
+   "only plants"
+  ],
+  "rep": "a bit of everything (it is an omnivore)",
+  "hint": "It eats berries, honey and fish!"
+ },
+ "SC-CP-074": {
+  "enonce": "How many bones does an adult human have?",
+  "choix": [
+   "100",
+   "206",
+   "300"
+  ],
+  "rep": "206",
+  "hint": "A baby has about 300, but some join together as we grow!"
+ },
+ "SC-CP-077": {
+  "enonce": "What is the biggest animal in the world?",
+  "choix": [
+   "the elephant",
+   "the blue whale",
+   "the whale shark"
+  ],
+  "rep": "the blue whale",
+  "hint": "30 metres long!"
+ },
+ "SC-CP-078": {
+  "enonce": "What is the change from a caterpillar into a butterfly called?",
+  "choix": [
+   "growth",
+   "metamorphosis",
+   "evolution"
+  ],
+  "rep": "metamorphosis",
+  "hint": "Caterpillar → chrysalis → butterfly!"
+ },
+ "SC-CP-079": {
+  "enonce": "What does a koala eat?",
+  "choix": [
+   "bamboo",
+   "eucalyptus leaves",
+   "fruit"
+  ],
+  "rep": "eucalyptus leaves",
+  "hint": "It lives in Australia!"
+ },
+ "SC-CP-080": {
+  "enonce": "Which bird cannot fly and lives in Antarctica?",
+  "choix": [
+   "the ostrich",
+   "the penguin",
+   "the kiwi"
+  ],
+  "rep": "the penguin",
+  "hint": "It is a brilliant swimmer!"
+ },
+ "SC-CP-081": {
+  "enonce": "Which metal do we use most in everyday life?",
+  "choix": [
+   "gold",
+   "iron",
+   "aluminium"
+  ],
+  "rep": "iron",
+  "hint": "It is used to make the steel in cars, bridges and tools."
+ },
+ "SC-CP-082": {
+  "enonce": "What does the Sun give out that plants use to grow?",
+  "choix": [
+   "water",
+   "light",
+   "wind"
+  ],
+  "rep": "light",
+  "hint": "Plants on a windowsill lean towards the window to get more of it."
+ },
+ "SC-CP-083": {
+  "enonce": "What is a baby bear called?",
+  "choix": [
+   "a cub",
+   "a kitten",
+   "a lamb"
+  ],
+  "rep": "a cub",
+  "hint": "Baby lions and baby foxes share the same name!"
+ },
+ "SC-CP-084": {
+  "enonce": "Which animal lays eggs and can fly?",
+  "choix": [
+   "the snake",
+   "the bird",
+   "the crocodile"
+  ],
+  "rep": "the bird",
+  "hint": "Feathers and wings!"
+ },
+ "SC-CP-085": {
+  "enonce": "What is sap?",
+  "choix": [
+   "rainwater",
+   "the liquid that flows through a plant",
+   "the wood of a tree"
+  ],
+  "rep": "the liquid that flows through a plant",
+  "hint": "It moves up and down the trunk to feed the tree."
+ },
+ "SC-CP-087": {
+  "enonce": "Which animal is nocturnal (active at night)?",
+  "choix": [
+   "the dog",
+   "the owl",
+   "the horse"
+  ],
+  "rep": "the owl",
+  "hint": "Twit-twoo!"
+ },
+ "SC-CP-094": {
+  "enonce": "What is wind?",
+  "choix": [
+   "rain",
+   "moving air",
+   "cold"
+  ],
+  "rep": "moving air",
+  "hint": "You can't see it, but it makes the leaves on the trees move."
+ },
+ "SC-CP-096": {
+  "enonce": "What are baby fish called?",
+  "choix": [
+   "larvae",
+   "fry",
+   "tadpoles"
+  ],
+  "rep": "fry",
+  "hint": "Tiny little fish!"
+ },
+ "SC-CP-099": {
+  "enonce": "What are clouds made of?",
+  "choix": [
+   "cotton wool",
+   "tiny droplets of water",
+   "smoke"
+  ],
+  "rep": "tiny droplets of water",
+  "hint": "When they get too heavy, rain falls from them."
+ },
+ "SC-CP-100": {
+  "enonce": "What are rocks from space that land on Earth called?",
+  "choix": [
+   "asteroids",
+   "meteorites",
+   "comets"
+  ],
+  "rep": "meteorites",
+  "hint": "They have reached the ground!"
+ },
+ "SC-CE1-001": {
+  "enonce": "What does the heart do?",
+  "choix": [
+   "It helps us breathe",
+   "It digests food",
+   "It pumps blood all around the body"
+  ],
+  "rep": "It pumps blood all around the body",
+  "hint": "Put your hand on your chest and you will feel your heart beating."
+ },
+ "SC-CE1-002": {
+  "enonce": "Why do we need to breathe?",
+  "choix": [
+   "To talk",
+   "To bring oxygen to the body",
+   "To eat"
+  ],
+  "rep": "To bring oxygen to the body",
+  "hint": "You can hold your breath for a few seconds, but your body needs oxygen to live."
+ }
+}
