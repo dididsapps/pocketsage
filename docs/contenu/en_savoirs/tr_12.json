@@ -1,0 +1,2397 @@
+{
+ "LG-5E-520": {
+  "enonce": "Which number is a multiple of 4 but not a multiple of 8?",
+  "choix": [
+   "12",
+   "16",
+   "24",
+   "32"
+  ],
+  "rep": "12",
+  "hint": "Divide each number by 8 and look at the remainder.",
+  "expl": "12 = 4 × 3, but 12 ÷ 8 does not divide exactly. 16, 24 and 32 are all multiples of 8."
+ },
+ "LG-5E-521": {
+  "enonce": "There are 8 identical-looking coins, and one of them is heavier than the others. What is the smallest number of weighings on a balance scale that will always find the heavy coin?",
+  "choix": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "rep": "2",
+  "hint": "Split the coins into groups of 3, 3 and 2.",
+  "expl": "Weigh 3 against 3. If they balance, the heavy coin is one of the other 2; if not, it is among the 3 on the heavier side. In both cases, one more weighing is enough."
+ },
+ "LG-5E-522": {
+  "enonce": "Two cyclists are 30 km apart and ride towards each other, one at 10 km/h and the other at 20 km/h. When do they meet?",
+  "choix": [
+   "After 30 minutes",
+   "After 1 hour",
+   "After 1½ hours",
+   "After 2 hours"
+  ],
+  "rep": "After 1 hour",
+  "hint": "How many kilometres closer do they get each hour?",
+  "expl": "Together they get 10 + 20 = 30 km closer every hour, so they cover the 30 km in 1 hour."
+ },
+ "LG-5E-523": {
+  "enonce": "How many squares of all sizes can you count in a 3 by 3 grid?",
+  "choix": [
+   "9",
+   "10",
+   "13",
+   "14"
+  ],
+  "rep": "14",
+  "hint": "Count the 1×1, 2×2 and 3×3 squares separately.",
+  "expl": "9 small squares + 4 squares of 2×2 + 1 big square = 14. You need to count every size without missing any."
+ },
+ "LG-5E-524": {
+  "enonce": "Using the digits 1, 2, 3 and 4 without repeating a digit, how many 2-digit numbers can you make?",
+  "choix": [
+   "6",
+   "8",
+   "12",
+   "16"
+  ],
+  "rep": "12",
+  "hint": "How many choices are there for the tens digit, then for the ones digit?",
+  "expl": "4 choices for the tens digit, then 3 left for the ones digit: 4 × 3 = 12."
+ },
+ "LG-5E-525": {
+  "enonce": "A padlock has 3 dials, each with the digits 0 to 9. How many different codes are there?",
+  "choix": [
+   "30",
+   "999",
+   "1,000",
+   "10,000"
+  ],
+  "rep": "1,000",
+  "hint": "Each dial has 10 possible positions.",
+  "expl": "10 × 10 × 10 = 1,000 codes, from 000 to 999. You multiply together the number of options for each dial."
+ },
+ "LG-5E-526": {
+  "enonce": "In a knockout tournament with 8 teams, the losing team in each match is out. How many matches are needed to find the winner?",
+  "choix": [
+   "7",
+   "8",
+   "14",
+   "28"
+  ],
+  "rep": "7",
+  "hint": "Each match knocks out exactly one team.",
+  "expl": "7 teams have to be knocked out, and each match knocks out one: 7 matches (4 + 2 + 1)."
+ },
+ "LG-5E-527": {
+  "enonce": "A drawer holds 10 white socks and 10 black socks. In the dark, what is the smallest number you must take out to be sure of getting 2 black socks?",
+  "choix": [
+   "3",
+   "11",
+   "12",
+   "20"
+  ],
+  "rep": "12",
+  "hint": "Think about the worst case: what if you pick all the white ones first?",
+  "expl": "In the worst case, you take all 10 white socks first. Then you need 2 black ones: 10 + 2 = 12."
+ },
+ "LG-5E-528": {
+  "enonce": "When you add two odd numbers, the answer is always…",
+  "choix": [
+   "even",
+   "odd",
+   "a multiple of 4",
+   "a prime number"
+  ],
+  "rep": "even",
+  "hint": "Try a few examples: 3 + 5, 7 + 9, 1 + 5…",
+  "expl": "Odd + odd = even (e.g. 3 + 5 = 8). It is not always a multiple of 4: 1 + 5 = 6."
+ },
+ "LG-5E-529": {
+  "enonce": "Ali, Bea and Cyril are sitting in a row. Ali is not on the far left. Cyril is on the far right. Who is in the middle?",
+  "choix": [
+   "Ali",
+   "Bea",
+   "Cyril"
+  ],
+  "rep": "Ali",
+  "hint": "Place Cyril first, then rule out the seats Ali can't have.",
+  "expl": "Cyril is on the right. Ali is not on the left, so he must be in the middle, and Bea is on the left."
+ },
+ "LG-5E-530": {
+  "enonce": "Mia, Noah and Zoe each have one pet: a cat, a dog or a rabbit. Mia does not have the dog, and Noah has the rabbit. Who has the dog?",
+  "choix": [
+   "Mia",
+   "Noah",
+   "Zoe"
+  ],
+  "rep": "Zoe",
+  "hint": "Start with the fact you know for certain about Noah.",
+  "expl": "Noah has the rabbit. The dog can't belong to Noah or to Mia, so Zoe must have it."
+ },
+ "LG-5E-531": {
+  "enonce": "\"If I am in London, then I am in England.\" You are in England. What can you conclude?",
+  "choix": [
+   "You are in London",
+   "You are not in London",
+   "Nothing certain about London",
+   "You are near London"
+  ],
+  "rep": "Nothing certain about London",
+  "hint": "Could you be in England without being in London?",
+  "expl": "The rule goes from London to England, not the other way round. Being in England doesn't mean you are in London, so you can't conclude anything."
+ },
+ "LG-5E-533": {
+  "enonce": "The mean of three test scores is 12. Two of the scores are 10 and 11. What is the third score?",
+  "choix": [
+   "12",
+   "13",
+   "14",
+   "15"
+  ],
+  "rep": "15",
+  "hint": "First work out the total of all 3 scores.",
+  "expl": "Total = 3 × 12 = 36. Third score: 36 − 10 − 11 = 15."
+ },
+ "LG-5E-534": {
+  "enonce": "A tank is a quarter full. After 30 litres are added, it is three quarters full. How much does the tank hold when full?",
+  "choix": [
+   "40 litres",
+   "60 litres",
+   "90 litres",
+   "120 litres"
+  ],
+  "rep": "60 litres",
+  "hint": "What fraction of the tank do the 30 litres fill?",
+  "expl": "3/4 − 1/4 = 1/2, so the 30 litres fill half the tank. Full tank: 2 × 30 = 60 litres."
+ },
+ "LG-5E-535": {
+  "enonce": "Only one of these three is telling the truth. A says: \"B is lying.\" B says: \"C is lying.\" C says: \"A and B are both lying.\" Who is telling the truth?",
+  "choix": [
+   "A",
+   "B",
+   "C"
+  ],
+  "rep": "B",
+  "hint": "Assume each person in turn is the truthful one and check that everything fits.",
+  "expl": "If B tells the truth, C is lying and A is lying too (because B isn't lying): exactly one truthful person, so it all fits. The other cases lead to a contradiction."
+ },
+ "LG-5E-536": {
+  "enonce": "A bag holds 5 green balls and 3 red balls. How many red balls must be added so that picking red is just as likely as picking green?",
+  "choix": [
+   "1",
+   "2",
+   "3",
+   "5"
+  ],
+  "rep": "2",
+  "hint": "The chances are equal when there are the same number of balls of each colour.",
+  "expl": "You need 5 red balls to match the 5 green ones: 5 − 3 = 2 red balls to add."
+ },
+ "LG-5E-537": {
+  "enonce": "\"At most 3 pupils are absent.\" Which situation is possible?",
+  "choix": [
+   "3 pupils absent",
+   "4 pupils absent",
+   "5 pupils absent",
+   "7 pupils absent"
+  ],
+  "rep": "3 pupils absent",
+  "hint": "\"At most 3\" means \"3 or fewer\".",
+  "expl": "\"At most 3\" means 0, 1, 2 or 3 absent. So 3 is allowed, but not 4 or more."
+ },
+ "LG-5E-538": {
+  "enonce": "A water lily doubles in area every day and covers the whole pond on day 20. On which day did it cover half the pond?",
+  "choix": [
+   "Day 10",
+   "Day 15",
+   "Day 18",
+   "Day 19"
+  ],
+  "rep": "Day 19",
+  "hint": "Work backwards: what was it like the day before day 20?",
+  "expl": "The area doubles every day, so the day before the pond was fully covered, it was half covered: day 19."
+ },
+ "LG-5E-539": {
+  "enonce": "In a queue, Sam is 7th from the front and 5th from the back. How many people are in the queue?",
+  "choix": [
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "rep": "11",
+  "hint": "Careful: Sam is counted from both ends.",
+  "expl": "6 people in front of Sam, 4 behind, plus Sam: 6 + 4 + 1 = 11. Or: 7 + 5 − 1 = 11."
+ },
+ "LG-5E-540": {
+  "enonce": "How many times do you write the digit 1 when you write all the numbers from 1 to 20?",
+  "choix": [
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "rep": "12",
+  "hint": "Don't forget that 11 has the digit 1 twice.",
+  "expl": "1 and 10: 2 times; 11: 2 times; 12 to 19: 8 times. Total: 2 + 2 + 8 = 12."
+ },
+ "LG-4E-501": {
+  "enonce": "What is the converse of \"If a number ends in 0, then it is even\"?",
+  "choix": [
+   "If a number is even, then it ends in 0",
+   "If a number is not even, then it does not end in 0",
+   "If a number does not end in 0, then it is odd",
+   "If a number ends in 0, then it is odd"
+  ],
+  "rep": "If a number is even, then it ends in 0",
+  "hint": "The converse swaps the condition and the conclusion.",
+  "expl": "The converse of \"If A, then B\" is \"If B, then A\". Here A = ending in 0 and B = being even."
+ },
+ "LG-4E-502": {
+  "enonce": "What is the contrapositive of \"If it is raining, then the ground is wet\"?",
+  "choix": [
+   "If the ground is wet, then it is raining",
+   "If it is not raining, then the ground is not wet",
+   "If the ground is not wet, then it is not raining",
+   "If it is raining, then the ground is not wet"
+  ],
+  "rep": "If the ground is not wet, then it is not raining",
+  "hint": "The contrapositive swaps both parts and makes them both negative.",
+  "expl": "The contrapositive of \"If A, then B\" is \"If not B, then not A\". It is always true when the original statement is true."
+ },
+ "LG-4E-503": {
+  "enonce": "\"If a number is a multiple of 4, then it is even.\" Is the converse true?",
+  "choix": [
+   "Yes, always",
+   "Yes, because 8 is even and a multiple of 4",
+   "No, 6 is a counterexample",
+   "No, 8 is a counterexample"
+  ],
+  "rep": "No, 6 is a counterexample",
+  "hint": "Write out the converse, then look for a particular even number.",
+  "expl": "Converse: \"every even number is a multiple of 4\". 6 is even but not a multiple of 4, so the converse is false."
+ },
+ "LG-4E-504": {
+  "enonce": "Sequence: 3, 6, 12, 24, … What is the 8th term?",
+  "choix": [
+   "48",
+   "192",
+   "384",
+   "768"
+  ],
+  "rep": "384",
+  "hint": "Each term is double the one before; count carefully up to the 8th.",
+  "expl": "You multiply by 2 each time: 3 × 2⁷ = 3 × 128 = 384."
+ },
+ "LG-4E-505": {
+  "enonce": "Sequence: 2, 4, 8, 16, … Which term is 1,024?",
+  "choix": [
+   "The 9th",
+   "The 10th",
+   "The 11th",
+   "The 12th"
+  ],
+  "rep": "The 10th",
+  "hint": "The nth term is 2 to the power n.",
+  "expl": "The nth term is 2ⁿ, and 2¹⁰ = 1,024, so it is the 10th term."
+ },
+ "LG-4E-506": {
+  "enonce": "Sequence: 0, 7, 26, 63, … What is the next term?",
+  "choix": [
+   "99",
+   "100",
+   "124",
+   "125"
+  ],
+  "rep": "124",
+  "hint": "Add 1 to each term: do you recognise these numbers?",
+  "expl": "The terms are n³ − 1: 1 − 1, 8 − 1, 27 − 1, 64 − 1. The next one is 5³ − 1 = 125 − 1 = 124."
+ },
+ "LG-4E-507": {
+  "enonce": "The 1st term is 2, and each term is double the previous term minus 1. What is the 4th term?",
+  "choix": [
+   "7",
+   "9",
+   "15",
+   "17"
+  ],
+  "rep": "9",
+  "hint": "Work out the terms one at a time without skipping any.",
+  "expl": "2 × 2 − 1 = 3, then 3 × 2 − 1 = 5, then 5 × 2 − 1 = 9. The 4th term is 9."
+ },
+ "LG-4E-509": {
+  "enonce": "The probability that an archer misses the target is 0.35. What is the probability that the archer hits it?",
+  "choix": [
+   "0.35",
+   "0.55",
+   "0.65",
+   "0.75"
+  ],
+  "rep": "0.65",
+  "hint": "Hitting and missing can't both happen, and one of them must happen.",
+  "expl": "P(not A) = 1 − P(A): 1 − 0.35 = 0.65."
+ },
+ "LG-4E-510": {
+  "enonce": "A fair dice is rolled. What is the probability of getting an even number or a 5?",
+  "choix": [
+   "1/6",
+   "1/2",
+   "2/3",
+   "5/6"
+  ],
+  "rep": "2/3",
+  "hint": "List all the faces that count.",
+  "expl": "The faces that count are 2, 4, 6 and 5: 4 out of 6 = 2/3."
+ },
+ "LG-4E-511": {
+  "enonce": "On a spinner, P(red) = 0.2 and P(blue) = 0.5. All the other sections are green. What is P(green)?",
+  "choix": [
+   "0.3",
+   "0.5",
+   "0.7",
+   "0.8"
+  ],
+  "rep": "0.3",
+  "hint": "The probabilities of all the possible outcomes add up to 1.",
+  "expl": "1 − 0.2 − 0.5 = 0.3. The probabilities of all the possible outcomes always add up to 1."
+ },
+ "LG-4E-512": {
+  "enonce": "A fair coin lands on heads 5 times in a row. What is the probability of heads on the 6th throw?",
+  "choix": [
+   "1/64",
+   "1/2",
+   "Less than 1/2",
+   "More than 1/2"
+  ],
+  "rep": "1/2",
+  "hint": "Does the coin remember the earlier throws?",
+  "expl": "The throws are independent: the coin has no memory. The probability stays 1/2 on every throw."
+ },
+ "LG-4E-513": {
+  "enonce": "Which statement is true?",
+  "choix": [
+   "Every even number is a multiple of 4",
+   "There is an even prime number",
+   "Every multiple of 3 is odd",
+   "No square number is even"
+  ],
+  "rep": "There is an even prime number",
+  "hint": "Look for a counterexample to each statement.",
+  "expl": "2 is prime and even. The others are false: 6 is not a multiple of 4, 6 is a multiple of 3 and even, and 4 is an even square number."
+ },
+ "LG-4E-514": {
+  "enonce": "What is the negation of \"Leo has a bike AND a skateboard\"?",
+  "choix": [
+   "Leo has neither a bike nor a skateboard",
+   "Leo has no bike or no skateboard",
+   "Leo has a bike but no skateboard",
+   "Leo has a skateboard but no bike"
+  ],
+  "rep": "Leo has no bike or no skateboard",
+  "hint": "Missing just one of the two is enough to make the sentence false.",
+  "expl": "\"A and B\" is false as soon as one of them is missing. The negation of \"A AND B\" is \"not A OR not B\"."
+ },
+ "LG-4E-515": {
+  "enonce": "Knights always tell the truth; knaves always lie. A says: \"B is a knave.\" B says: \"A and I are the same type.\" Who is a knight?",
+  "choix": [
+   "Only A",
+   "Only B",
+   "Both of them",
+   "Neither of them"
+  ],
+  "rep": "Only A",
+  "hint": "Assume A is a knave and look for a contradiction.",
+  "expl": "If A were a knave, B would be a knight and telling the truth, so they would be the same type: a contradiction. So A is a knight and B is a knave, and B's statement is indeed false."
+ },
+ "LG-4E-516": {
+  "enonce": "What is the smallest number of people needed to be sure that two of them were born in the same month?",
+  "choix": [
+   "12",
+   "13",
+   "24",
+   "25"
+  ],
+  "rep": "13",
+  "hint": "There are 12 months. Imagine the worst case.",
+  "expl": "In the worst case, 12 people are each born in a different month. The 13th person must share a month with someone."
+ },
+ "LG-4E-517": {
+  "enonce": "n is a whole number. What can you say about n × (n + 1)?",
+  "choix": [
+   "It is always even",
+   "It is always odd",
+   "It is even only if n is even",
+   "It is always a multiple of 3"
+  ],
+  "rep": "It is always even",
+  "hint": "n and n + 1 are consecutive whole numbers.",
+  "expl": "Of two consecutive whole numbers, one is even, so their product is always even."
+ },
+ "LG-4E-518": {
+  "enonce": "The sum of three consecutive whole numbers is always a multiple of…",
+  "choix": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "rep": "3",
+  "hint": "Write the numbers as n − 1, n and n + 1, then add them.",
+  "expl": "(n − 1) + n + (n + 1) = 3n, which is always a multiple of 3. Example: 4 + 5 + 6 = 15."
+ },
+ "LG-4E-519": {
+  "enonce": "How do you write the number 6 in binary (base 2)?",
+  "choix": [
+   "011",
+   "101",
+   "110",
+   "111"
+  ],
+  "rep": "110",
+  "hint": "Break 6 down using powers of 2: 4, 2, 1.",
+  "expl": "6 = 4 + 2 = 1 × 4 + 1 × 2 + 0 × 1, so it is 110 in binary."
+ },
+ "LG-4E-520": {
+  "enonce": "Program: x = 1, then repeat 4 times \"x = x × 3\". What is x at the end?",
+  "choix": [
+   "12",
+   "27",
+   "81",
+   "243"
+  ],
+  "rep": "81",
+  "hint": "Follow the value of x each time round the loop.",
+  "expl": "x becomes 3, then 9, then 27, then 81: it has been multiplied by 3 four times, so 3⁴ = 81."
+ },
+ "LG-4E-521": {
+  "enonce": "Think of a number, add 3, multiply by 2, then subtract 6. What do you always get?",
+  "choix": [
+   "The number you chose",
+   "Double the number you chose",
+   "The number you chose plus 6",
+   "Triple the number you chose"
+  ],
+  "rep": "Double the number you chose",
+  "hint": "Call the number x and expand the brackets.",
+  "expl": "(x + 3) × 2 − 6 = 2x + 6 − 6 = 2x: the result is always double the number you chose."
+ },
+ "LG-4E-522": {
+  "enonce": "Using the letters A, B, C and D (repeats allowed), how many 3-letter \"words\" can you make?",
+  "choix": [
+   "12",
+   "24",
+   "64",
+   "81"
+  ],
+  "rep": "64",
+  "hint": "How many choices are there for each of the 3 positions?",
+  "expl": "4 choices for each position: 4 × 4 × 4 = 64 words."
+ },
+ "LG-4E-523": {
+  "enonce": "8 runners take part in a race. How many different ways can the 1st, 2nd and 3rd places be filled?",
+  "choix": [
+   "24",
+   "56",
+   "336",
+   "512"
+  ],
+  "rep": "336",
+  "hint": "How many choices for 1st place, then 2nd, then 3rd?",
+  "expl": "8 choices for 1st, 7 for 2nd, 6 for 3rd: 8 × 7 × 6 = 336."
+ },
+ "LG-4E-524": {
+  "enonce": "How many triangles can be drawn using 3 of the 5 vertices of a pentagon as corners?",
+  "choix": [
+   "5",
+   "10",
+   "15",
+   "20"
+  ],
+  "rep": "10",
+  "hint": "Choosing 3 vertices is the same as leaving out 2.",
+  "expl": "Choosing 3 vertices out of 5 is the same as choosing the 2 left out: 5 × 4 ÷ 2 = 10 triangles."
+ },
+ "LG-4E-525": {
+  "enonce": "I am twice your age. 10 years ago, I was three times your age. How old am I?",
+  "choix": [
+   "30 years old",
+   "40 years old",
+   "50 years old",
+   "60 years old"
+  ],
+  "rep": "40 years old",
+  "hint": "Call your age x and write an equation, or test the answers.",
+  "expl": "With x as your age: 2x − 10 = 3(x − 10), so x = 20. I am 40; 10 years ago I was 30 = 3 × 10."
+ },
+ "LG-4E-526": {
+  "enonce": "A clock loses 3 minutes every hour. It is set correctly at noon. What time does it show at 8 pm?",
+  "choix": [
+   "7:24 pm",
+   "7:36 pm",
+   "7:57 pm",
+   "8:24 pm"
+  ],
+  "rep": "7:36 pm",
+  "hint": "How many hours have passed since noon?",
+  "expl": "From noon to 8 pm is 8 hours, so the clock is 8 × 3 = 24 minutes slow. It shows 8 pm − 24 minutes = 7:36 pm."
+ },
+ "LG-4E-527": {
+  "enonce": "A price goes up by 10%, then up by another 10%. What is the overall increase?",
+  "choix": [
+   "11%",
+   "20%",
+   "21%",
+   "22%"
+  ],
+  "rep": "21%",
+  "hint": "Start with a price of £100 and apply both increases.",
+  "expl": "£100 → £110 → £121. The 2nd increase is applied to the new price, so the overall increase is 21%."
+ },
+ "LG-4E-528": {
+  "enonce": "You assume the opposite of what you want to prove, then show that this leads to something impossible. What is this method called?",
+  "choix": [
+   "Proof by contradiction",
+   "Proof by analogy",
+   "Proof by counterexample",
+   "Proof by induction"
+  ],
+  "rep": "Proof by contradiction",
+  "hint": "Your assumption ends up clashing with something you know is true.",
+  "expl": "Proof by contradiction assumes the opposite, reaches an impossibility, and concludes that the original statement must be true."
+ },
+ "LG-4E-529": {
+  "enonce": "To show that a statement about \"every number\" is false, it is enough to find…",
+  "choix": [
+   "a single counterexample",
+   "two examples that work",
+   "one example that works",
+   "ten counterexamples"
+  ],
+  "rep": "a single counterexample",
+  "hint": "A general rule has to work for all numbers.",
+  "expl": "A general statement must be true in every case. Just one case where it fails (a counterexample) is enough to disprove it."
+ },
+ "LG-4E-530": {
+  "enonce": "Is every multiple of 6 a multiple of 3? Is every multiple of 3 a multiple of 6?",
+  "choix": [
+   "Yes; yes",
+   "Yes; no",
+   "No; yes",
+   "No; no"
+  ],
+  "rep": "Yes; no",
+  "hint": "Test with 6 and 12, then with 9 or 15.",
+  "expl": "6 = 2 × 3, so multiples of 6 are multiples of 3. But 9 is a multiple of 3 without being a multiple of 6."
+ },
+ "LG-4E-531": {
+  "enonce": "A red, a green and a blue house stand in a row. The green house is to the right of the red one. The blue house is neither on the left nor in the middle. Which house is in the middle?",
+  "choix": [
+   "The red one",
+   "The green one",
+   "The blue one"
+  ],
+  "rep": "The green one",
+  "hint": "Place the blue house first.",
+  "expl": "The blue house is on the right. As the green house is to the right of the red one, the red house is on the left and the green one is in the middle."
+ },
+ "LG-4E-532": {
+  "enonce": "A class has 12 girls and 18 boys. One pupil is picked at random. What is the probability that it is a girl?",
+  "choix": [
+   "1/2",
+   "2/5",
+   "3/5",
+   "2/3"
+  ],
+  "rep": "2/5",
+  "hint": "Divide by the total number of pupils, not by the number of boys.",
+  "expl": "12 girls out of 30 pupils: 12/30 = 2/5. The denominator is always the total number of outcomes."
+ },
+ "LG-4E-533": {
+  "enonce": "You flip a coin and then roll a 6-sided dice. How many possible outcomes are there altogether?",
+  "choix": [
+   "6",
+   "8",
+   "12",
+   "36"
+  ],
+  "rep": "12",
+  "hint": "For each side of the coin, how many dice results are there?",
+  "expl": "2 outcomes for the coin × 6 for the dice = 12 possible outcomes. You can show them on a tree diagram."
+ },
+ "LG-4E-534": {
+  "enonce": "The statement \"A OR B\" is false. What do you know?",
+  "choix": [
+   "A and B are both false",
+   "A is true and B is false",
+   "Only one of them is false",
+   "Nothing about A and B"
+  ],
+  "rep": "A and B are both false",
+  "hint": "When is an \"OR\" statement true?",
+  "expl": "\"A OR B\" is true as soon as one of them is true. If it is false, then A and B must both be false."
+ },
+ "LG-4E-535": {
+  "enonce": "Which of these implications is FALSE?",
+  "choix": [
+   "If x = 3, then x² = 9",
+   "If x² = 9, then x = 3",
+   "If x = −3, then x² = 9",
+   "If x = 3, then 2x = 6"
+  ],
+  "rep": "If x² = 9, then x = 3",
+  "hint": "Think about negative numbers.",
+  "expl": "x² = 9 has two solutions: 3 and −3. With x = −3, x² = 9 but x is not 3, so that implication is false."
+ },
+ "LG-4E-536": {
+  "enonce": "How many zeros are there at the end of the product 1 × 2 × 3 × … × 10?",
+  "choix": [
+   "1",
+   "2",
+   "3",
+   "10"
+  ],
+  "rep": "2",
+  "hint": "A final zero comes from a factor of 10 = 2 × 5. Count the 5s.",
+  "expl": "The factors of 5 come from 5 and 10: two 5s, and plenty of 2s. The product, 3,628,800, ends in 2 zeros."
+ },
+ "LG-3E-501": {
+  "enonce": "Sequence: 7, 11, 15, 19, … What is the 10th term?",
+  "choix": [
+   "43",
+   "47",
+   "39",
+   "40"
+  ],
+  "rep": "43",
+  "hint": "The same number is added each time: how many times from the 1st term to the 10th?",
+  "expl": "You add 4 each time. From the 1st to the 10th term there are 9 additions: 7 + 9 × 4 = 43."
+ },
+ "LG-3E-502": {
+  "enonce": "Sequence: 3, 6, 12, 24, … What is the 8th term?",
+  "choix": [
+   "384",
+   "192",
+   "768",
+   "256"
+  ],
+  "rep": "384",
+  "hint": "Each term is double the one before.",
+  "expl": "You multiply by 2 each time: 8th term = 3 × 2⁷ = 3 × 128 = 384."
+ },
+ "LG-3E-503": {
+  "enonce": "Sequence: 2, 5, 10, 17, 26, … What is the next term?",
+  "choix": [
+   "37",
+   "35",
+   "36",
+   "39"
+  ],
+  "rep": "37",
+  "hint": "Compare each term with the square numbers 1, 4, 9, 16, 25…",
+  "expl": "Each term is n² + 1: 1 + 1, 4 + 1, 9 + 1, 16 + 1, 25 + 1, then 36 + 1 = 37."
+ },
+ "LG-3E-504": {
+  "enonce": "Sequence: 1, 3, 7, 15, 31, … What is the next term?",
+  "choix": [
+   "63",
+   "62",
+   "47",
+   "61"
+  ],
+  "rep": "63",
+  "hint": "Compare each term with double the term before it.",
+  "expl": "Each term is double the previous term plus 1: 31 × 2 + 1 = 63."
+ },
+ "LG-3E-505": {
+  "enonce": "Sequence: 2, 3, 5, 7, 11, 13, … What is the next term?",
+  "choix": [
+   "17",
+   "15",
+   "19",
+   "16"
+  ],
+  "rep": "17",
+  "hint": "Each of these numbers has exactly two factors: 1 and itself.",
+  "expl": "These are the prime numbers. After 13, the numbers 14, 15 and 16 are not prime, so the next one is 17."
+ },
+ "LG-3E-506": {
+  "enonce": "Letter sequence: B, E, H, K, … Which letter comes next?",
+  "choix": [
+   "N",
+   "M",
+   "O",
+   "L"
+  ],
+  "rep": "N",
+  "hint": "Count how many letters you move forward each time.",
+  "expl": "You move forward 3 letters each time: K, L, M, N. The next letter is N."
+ },
+ "LG-3E-507": {
+  "enonce": "Sequence: 1, −2, 4, −8, … What is the next term?",
+  "choix": [
+   "16",
+   "−16",
+   "32",
+   "−32"
+  ],
+  "rep": "16",
+  "hint": "What do you multiply by at each step?",
+  "expl": "You multiply by −2 each time: −8 × (−2) = 16, which is positive because a negative times a negative is positive."
+ },
+ "LG-3E-508": {
+  "enonce": "How many terms are there in the sequence 5, 8, 11, …, 62?",
+  "choix": [
+   "20",
+   "19",
+   "21",
+   "18"
+  ],
+  "rep": "20",
+  "hint": "Work out how many steps of 3 there are from 5 to 62, then think about the first term.",
+  "expl": "(62 − 5) ÷ 3 = 19 steps of 3, so there are 19 + 1 = 20 terms: don't forget to count the first one."
+ },
+ "LG-3E-509": {
+  "enonce": "What is the sum 1 + 2 + 3 + … + 100?",
+  "choix": [
+   "5,050",
+   "5,000",
+   "10,100",
+   "5,100"
+  ],
+  "rep": "5,050",
+  "hint": "Pair up 1 and 100, 2 and 99, 3 and 98…",
+  "expl": "You get 50 pairs that each add up to 101 (1 + 100, 2 + 99…): 50 × 101 = 5,050. This is Gauss's trick."
+ },
+ "LG-3E-510": {
+  "enonce": "Matchsticks: 1 square uses 4, 2 squares in a row use 7, and 3 squares use 10. How many are needed for 10 squares in a row?",
+  "choix": [
+   "31",
+   "40",
+   "30",
+   "34"
+  ],
+  "rep": "31",
+  "hint": "How many matchsticks does each new square add?",
+  "expl": "Each extra square needs 3 matchsticks: 4 + 9 × 3 = 31. The rule is 3n + 1 matchsticks for n squares."
+ },
+ "LG-3E-511": {
+  "enonce": "A fair dice is rolled. What is the probability of getting a prime number?",
+  "choix": [
+   "1/2",
+   "1/3",
+   "2/3",
+   "1/6"
+  ],
+  "rep": "1/2",
+  "hint": "List the prime numbers from 1 to 6 (1 is not prime).",
+  "expl": "The prime numbers on a dice are 2, 3 and 5: 3 favourable outcomes out of 6, so 3/6 = 1/2."
+ },
+ "LG-3E-512": {
+  "enonce": "Two fair coins are flipped. What is the probability of getting two heads?",
+  "choix": [
+   "1/4",
+   "1/2",
+   "1/3",
+   "3/4"
+  ],
+  "rep": "1/4",
+  "hint": "Write out every possible outcome: HH, HT…",
+  "expl": "There are 4 equally likely outcomes (HH, HT, TH, TT) and only one of them is HH: probability 1/4."
+ },
+ "LG-3E-513": {
+  "enonce": "Two fair dice are rolled. What is the probability that the total is 7?",
+  "choix": [
+   "1/6",
+   "1/12",
+   "7/36",
+   "1/11"
+  ],
+  "rep": "1/6",
+  "hint": "Draw a 6 × 6 sample space diagram and count the totals of 7.",
+  "expl": "There are 36 outcomes and 6 of them give 7: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1). So 6/36 = 1/6."
+ },
+ "LG-3E-514": {
+  "enonce": "A bag contains 3 red balls and 5 blue balls. What is the probability of NOT picking a red one?",
+  "choix": [
+   "5/8",
+   "3/8",
+   "3/5",
+   "1/2"
+  ],
+  "rep": "5/8",
+  "hint": "How many balls are there altogether? How many are not red?",
+  "expl": "There are 8 balls, and 5 of them are not red: 5/8. It is also 1 − 3/8, the probability of the opposite event."
+ },
+ "LG-3E-515": {
+  "enonce": "A letter is picked at random from the word LOGICAL. What is the probability that it is a vowel?",
+  "choix": [
+   "3/7",
+   "4/7",
+   "2/7",
+   "1/2"
+  ],
+  "rep": "3/7",
+  "hint": "Count the letters in the word, then count the vowels.",
+  "expl": "LOGICAL has 7 letters, and 3 of them are vowels (O, I, A): the probability is 3/7."
+ },
+ "LG-3E-516": {
+  "enonce": "A coin is flipped twice. What is the probability of getting tails at least once?",
+  "choix": [
+   "3/4",
+   "1/2",
+   "1/4",
+   "2/3"
+  ],
+  "rep": "3/4",
+  "hint": "Think about the opposite event: no tails at all.",
+  "expl": "The opposite event is \"two heads\", with probability 1/4. So P(at least one tail) = 1 − 1/4 = 3/4."
+ },
+ "LG-3E-517": {
+  "enonce": "A fair coin has landed on tails 5 times in a row. What is the probability of tails on the 6th flip?",
+  "choix": [
+   "1/2",
+   "1/32",
+   "1/64",
+   "1/6"
+  ],
+  "rep": "1/2",
+  "hint": "Does the coin remember the earlier flips?",
+  "expl": "The flips are independent: the coin has no memory. The probability stays 1/2 on every flip."
+ },
+ "LG-3E-518": {
+  "enonce": "A bag holds 2 red balls and 1 blue ball. Two balls are picked WITH replacement. What is the probability of getting 2 red balls?",
+  "choix": [
+   "4/9",
+   "1/3",
+   "2/3",
+   "2/9"
+  ],
+  "rep": "4/9",
+  "hint": "With replacement, the bag is the same for the 2nd pick: multiply the probabilities.",
+  "expl": "With replacement, each pick gives red with probability 2/3. Multiply along the branches of the tree: 2/3 × 2/3 = 4/9."
+ },
+ "LG-3E-519": {
+  "enonce": "A bag holds 2 red balls and 1 blue ball. Two balls are picked WITHOUT replacement. What is the probability of getting 2 red balls?",
+  "choix": [
+   "1/3",
+   "4/9",
+   "2/9",
+   "1/2"
+  ],
+  "rep": "1/3",
+  "hint": "For the 2nd pick, only 2 balls are left, and just one of them is red.",
+  "expl": "1st pick red: 2/3. That leaves 1 red out of 2 balls: 1/2. So 2/3 × 1/2 = 1/3."
+ },
+ "LG-3E-520": {
+  "enonce": "What is the negation of \"It is raining and it is cold\"?",
+  "choix": [
+   "It is not raining or it is not cold",
+   "It is not raining and it is not cold",
+   "It is raining or it is cold",
+   "It is not raining and it is cold"
+  ],
+  "rep": "It is not raining or it is not cold",
+  "hint": "The sentence is false as soon as one of the two conditions fails.",
+  "expl": "The sentence is false as soon as one part is false. The negation of \"A and B\" is \"not A or not B\"."
+ },
+ "LG-3E-521": {
+  "enonce": "What is the negation of \"Some pupils like maths\"?",
+  "choix": [
+   "No pupils like maths",
+   "Some pupils don't like maths",
+   "All pupils like maths",
+   "Few pupils like maths"
+  ],
+  "rep": "No pupils like maths",
+  "hint": "In which situation would the original sentence be false?",
+  "expl": "\"Some\" means \"at least one\". The sentence is only false if nobody likes maths: no pupils at all."
+ },
+ "LG-3E-522": {
+  "enonce": "\"Every prime number is odd.\" Which number is a counterexample?",
+  "choix": [
+   "2",
+   "9",
+   "1",
+   "15"
+  ],
+  "rep": "2",
+  "hint": "Look for a prime number that is not odd.",
+  "expl": "2 is prime (its factors are 1 and 2) and even, so it shows the statement is false. 9 and 15 are not prime, and neither is 1."
+ },
+ "LG-3E-523": {
+  "enonce": "\"If a number is divisible by 6, then it is divisible by 3.\" Which number shows that the converse is false?",
+  "choix": [
+   "9",
+   "12",
+   "18",
+   "6"
+  ],
+  "rep": "9",
+  "hint": "The converse says: divisible by 3 ⇒ divisible by 6.",
+  "expl": "9 is divisible by 3 but not by 6, so the converse is false. 6, 12 and 18 are divisible by both."
+ },
+ "LG-3E-524": {
+  "enonce": "What is the converse of \"If I am in London, then I am in England\"?",
+  "choix": [
+   "If I am in England, then I am in London",
+   "If I am not in England, then I am not in London",
+   "If I am not in London, then I am not in England",
+   "I am in London and I am in England"
+  ],
+  "rep": "If I am in England, then I am in London",
+  "hint": "The converse swaps the condition and the conclusion.",
+  "expl": "The converse of \"if A then B\" is \"if B then A\". Here it is false: you could be in Manchester."
+ },
+ "LG-3E-525": {
+  "enonce": "\"If it rains, the ground gets wet.\" The ground is wet. What can you conclude?",
+  "choix": [
+   "You can't tell whether it has rained",
+   "It must have rained",
+   "It almost certainly hasn't rained",
+   "It is still raining"
+  ],
+  "rep": "You can't tell whether it has rained",
+  "hint": "Could the ground be wet for another reason?",
+  "expl": "\"If A then B\" does not say that B leads to A. The ground could be wet from a garden sprinkler, so you can't conclude anything."
+ },
+ "LG-3E-526": {
+  "enonce": "Which statement is true?",
+  "choix": [
+   "Every square is a rhombus",
+   "Every rhombus is a square",
+   "Every rectangle is a square",
+   "Every parallelogram is a rectangle"
+  ],
+  "rep": "Every square is a rhombus",
+  "hint": "For each shape, list what it needs: equal sides? right angles?",
+  "expl": "A rhombus has 4 equal sides; so does a square, so a square is a rhombus. The reverse is false: a rhombus doesn't have to have right angles."
+ },
+ "LG-3E-527": {
+  "enonce": "A father is 40 and his son is 10. In how many years will the father be twice as old as his son?",
+  "choix": [
+   "20 years",
+   "10 years",
+   "15 years",
+   "30 years"
+  ],
+  "rep": "20 years",
+  "hint": "Write 40 + x = 2 × (10 + x).",
+  "expl": "40 + x = 2(10 + x) gives 40 + x = 20 + 2x, so x = 20. Check: 60 = 2 × 30."
+ },
+ "LG-3E-528": {
+  "enonce": "On a farm, 10 animals (hens and rabbits) have 28 legs between them. How many rabbits are there?",
+  "choix": [
+   "4",
+   "6",
+   "5",
+   "3"
+  ],
+  "rep": "4",
+  "hint": "Imagine they are all hens: how many legs are missing?",
+  "expl": "If all 10 were hens, there would be 20 legs. 8 legs are missing, and each rabbit adds 2: 4 rabbits (16 + 12 = 28)."
+ },
+ "LG-3E-529": {
+  "enonce": "Two sisters' ages add up to 20, and the difference between their ages is 4 years. How old is the older sister?",
+  "choix": [
+   "12",
+   "16",
+   "10",
+   "14"
+  ],
+  "rep": "12",
+  "hint": "Add the sum and the difference, then halve the result.",
+  "expl": "Older sister = (20 + 4) ÷ 2 = 12, younger sister = 8. Check: 12 + 8 = 20 and 12 − 8 = 4."
+ },
+ "LG-3E-530": {
+  "enonce": "6 people each shake hands with everyone else exactly once. How many handshakes are there?",
+  "choix": [
+   "15",
+   "30",
+   "36",
+   "12"
+  ],
+  "rep": "15",
+  "hint": "Each person shakes 5 hands, but every handshake involves 2 people.",
+  "expl": "6 × 5 = 30 counts every handshake twice. So 30 ÷ 2 = 15 handshakes."
+ },
+ "LG-3E-531": {
+  "enonce": "8 runners are in a final. How many different ways can the gold, silver and bronze medals be awarded?",
+  "choix": [
+   "336",
+   "24",
+   "512",
+   "56"
+  ],
+  "rep": "336",
+  "hint": "8 choices for gold, then how many for silver? And for bronze?",
+  "expl": "8 choices for gold, 7 for silver, 6 for bronze: 8 × 7 × 6 = 336."
+ },
+ "LG-3E-532": {
+  "enonce": "Using the digits 1, 2, 3 and 4, how many 2-digit numbers with two DIFFERENT digits can you make?",
+  "choix": [
+   "12",
+   "16",
+   "8",
+   "6"
+  ],
+  "rep": "12",
+  "hint": "4 choices for the tens digit, then how many for the ones digit?",
+  "expl": "4 choices for the tens digit, then 3 for the ones digit (it must be different): 4 × 3 = 12 numbers."
+ },
+ "LG-3E-533": {
+  "enonce": "In a year that is not a leap year, 1 January is a Monday. What day of the week is 1 March?",
+  "choix": [
+   "Thursday",
+   "Wednesday",
+   "Friday",
+   "Tuesday"
+  ],
+  "rep": "Thursday",
+  "hint": "Count the days in January and February, then find the remainder when you divide by 7.",
+  "expl": "There are 31 + 28 = 59 days between the two dates. 59 = 8 × 7 + 3, so Monday + 3 days = Thursday."
+ },
+ "LG-3E-534": {
+  "enonce": "Today is Wednesday. What day of the week will it be in 100 days' time?",
+  "choix": [
+   "Friday",
+   "Thursday",
+   "Saturday",
+   "Wednesday"
+  ],
+  "rep": "Friday",
+  "hint": "The days repeat every 7 days: find the remainder of 100 ÷ 7.",
+  "expl": "100 = 14 × 7 + 2. After 14 weeks it is Wednesday again, then 2 more days: Friday."
+ },
+ "LG-3E-535": {
+  "enonce": "Knights always tell the truth; knaves always lie. A says: \"B and I are both knaves.\" What are A and B?",
+  "choix": [
+   "A knave, B knight",
+   "A knight, B knave",
+   "Both knaves",
+   "Both knights"
+  ],
+  "rep": "A knave, B knight",
+  "hint": "Could a knight ever say \"I am a knave\"?",
+  "expl": "A knight can't claim to be a knave, so A is lying and is a knave. A's statement is false, so they are not both knaves: B is a knight."
+ },
+ "LG-3E-536": {
+  "enonce": "A price goes up by 10% and then down by 10%. Compared with the original price, it has…",
+  "choix": [
+   "gone down by 1%",
+   "stayed the same",
+   "gone up by 1%",
+   "gone down by 10%"
+  ],
+  "rep": "gone down by 1%",
+  "hint": "Try it with a price of £100.",
+  "expl": "£100 × 1.1 = £110, then £110 × 0.9 = £99. The 10% decrease is taken from a bigger price: −1% overall."
+ },
+ "LG-3E-537": {
+  "enonce": "A car goes there at 60 km/h and comes back along the same road at 30 km/h. What is its average speed for the whole journey?",
+  "choix": [
+   "40 km/h",
+   "45 km/h",
+   "50 km/h",
+   "35 km/h"
+  ],
+  "rep": "40 km/h",
+  "hint": "Take a distance of 60 km and work out the total time.",
+  "expl": "For 60 km: 1 hour there and 2 hours back. 120 km in 3 hours gives 40 km/h, not the 45 you get by averaging the two speeds."
+ },
+ "LG-3E-538": {
+  "enonce": "How many different numbers can be stored using 4 bits (each bit is 0 or 1)?",
+  "choix": [
+   "16",
+   "8",
+   "4",
+   "15"
+  ],
+  "rep": "16",
+  "hint": "Each bit has 2 possible values: multiply for the 4 bits.",
+  "expl": "2 × 2 × 2 × 2 = 2⁴ = 16 different codes, from 0000 to 1111 (the numbers 0 to 15)."
+ },
+ "LG-3E-539": {
+  "enonce": "The product of three consecutive whole numbers is always divisible by…",
+  "choix": [
+   "6",
+   "4",
+   "5",
+   "9"
+  ],
+  "rep": "6",
+  "hint": "In any three numbers in a row, is there always an even number? A multiple of 3?",
+  "expl": "Among 3 consecutive whole numbers there is always an even number and a multiple of 3, so the product is divisible by 6. 1 × 2 × 3 = 6 rules out 4, 5 and 9."
+ },
+ "LG-3E-540": {
+  "enonce": "Think of a number, add 3, multiply by 2, then subtract 6. You always end up with…",
+  "choix": [
+   "double the number",
+   "the starting number",
+   "triple the number",
+   "double the number plus 3"
+  ],
+  "rep": "double the number",
+  "hint": "Call the number x and expand the brackets.",
+  "expl": "(x + 3) × 2 − 6 = 2x + 6 − 6 = 2x: you always get double the number you chose."
+ },
+ "LG-3E-541": {
+  "enonce": "Start with 5 and repeat this 3 times: \"multiply by 2, then subtract 1\". What is the result?",
+  "choix": [
+   "33",
+   "27",
+   "37",
+   "17"
+  ],
+  "rep": "33",
+  "hint": "Do the three rounds one at a time.",
+  "expl": "5 → 9 → 17 → 33: each round, you double and then take away 1."
+ },
+ "LG-3E-542": {
+  "enonce": "In a class of 30 pupils, 18 play football, 15 play basketball and 7 play both. How many play neither?",
+  "choix": [
+   "4",
+   "3",
+   "7",
+   "0"
+  ],
+  "rep": "4",
+  "hint": "The 7 pupils who play both have been counted twice.",
+  "expl": "18 + 15 − 7 = 26 pupils play at least one of the sports. That leaves 30 − 26 = 4 pupils."
+ },
+ "LG-3E-543": {
+  "enonce": "24 red marbles and 36 blue marbles are shared into identical bags with none left over. What is the greatest number of bags possible?",
+  "choix": [
+   "12",
+   "6",
+   "4",
+   "60"
+  ],
+  "rep": "12",
+  "hint": "Look for the highest common factor of 24 and 36.",
+  "expl": "The number of bags must divide both 24 and 36, so the greatest is their HCF, 12 (bags of 2 red and 3 blue)."
+ },
+ "LG-3E-544": {
+  "enonce": "A drawer holds 10 black socks and 10 white socks. In the dark, how many must you take out to be sure of a matching pair?",
+  "choix": [
+   "3",
+   "2",
+   "11",
+   "4"
+  ],
+  "rep": "3",
+  "hint": "Imagine the worst case for the first two socks.",
+  "expl": "In the worst case, the first 2 socks are different colours. The 3rd must be black or white, so it makes a pair."
+ },
+ "LG-3E-545": {
+  "enonce": "What is the smallest number of people needed to be CERTAIN that two of them were born in the same month?",
+  "choix": [
+   "13",
+   "12",
+   "24",
+   "7"
+  ],
+  "rep": "13",
+  "hint": "There are 12 months: imagine everyone was born in a different month.",
+  "expl": "With 12 people, each one could have a different month. The 13th must fall in a month already taken: this is the pigeonhole principle."
+ },
+ "LG-3E-546": {
+  "enonce": "Among 9 coins, one is heavier than the rest. What is the smallest number of weighings on a balance scale needed to find it?",
+  "choix": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "rep": "2",
+  "hint": "Make 3 groups of 3 coins.",
+  "expl": "Compare two groups of 3: you then know which group holds the heavy coin. Then compare 2 coins from that group: 2 weighings."
+ },
+ "LG-3E-547": {
+  "enonce": "What is the last digit of 7¹⁰⁰?",
+  "choix": [
+   "1",
+   "7",
+   "9",
+   "3"
+  ],
+  "rep": "1",
+  "hint": "Look at the last digits of 7¹, 7², 7³, 7⁴… they repeat.",
+  "expl": "The last digits follow the cycle 7, 9, 3, 1, which has length 4. 100 is a multiple of 4, so 7¹⁰⁰ ends in 1."
+ },
+ "LG-3E-548": {
+  "enonce": "How many diagonals does a hexagon (6 sides) have?",
+  "choix": [
+   "9",
+   "6",
+   "12",
+   "18"
+  ],
+  "rep": "9",
+  "hint": "From each vertex, diagonals go to the vertices that are not next to it.",
+  "expl": "Each vertex joins 3 vertices that are not next to it: 6 × 3 = 18, which counts each diagonal twice, so 9 diagonals."
+ },
+ "LG-LY-501": {
+  "enonce": "An arithmetic sequence has u₀ = 3 and common difference 5. What is u₂₀?",
+  "choix": [
+   "103",
+   "100",
+   "108",
+   "98"
+  ],
+  "rep": "103",
+  "hint": "For an arithmetic sequence, uₙ = u₀ + n × d.",
+  "expl": "uₙ = u₀ + n × d, so u₂₀ = 3 + 20 × 5 = 103."
+ },
+ "LG-LY-502": {
+  "enonce": "A geometric sequence has u₀ = 2 and common ratio 3. What is u₄?",
+  "choix": [
+   "162",
+   "54",
+   "486",
+   "24"
+  ],
+  "rep": "162",
+  "hint": "For a geometric sequence, uₙ = u₀ × rⁿ.",
+  "expl": "uₙ = u₀ × rⁿ, so u₄ = 2 × 3⁴ = 2 × 81 = 162."
+ },
+ "LG-LY-503": {
+  "enonce": "An arithmetic sequence has u₃ = 10 and u₇ = 22. What is its common difference?",
+  "choix": [
+   "3",
+   "4",
+   "12",
+   "2"
+  ],
+  "rep": "3",
+  "hint": "From u₃ to u₇, how many times is the common difference added?",
+  "expl": "From u₃ to u₇ you add the common difference 4 times: 22 − 10 = 12 = 4d, so d = 3."
+ },
+ "LG-LY-504": {
+  "enonce": "What is 1 + 2 + 4 + 8 + … + 2⁹?",
+  "choix": [
+   "1,023",
+   "1,024",
+   "512",
+   "2,047"
+  ],
+  "rep": "1,023",
+  "hint": "Work out 1 + 2, 1 + 2 + 4, 1 + 2 + 4 + 8… and compare them with powers of 2.",
+  "expl": "Geometric series: 1 + 2 + … + 2⁹ = (2¹⁰ − 1)/(2 − 1) = 1,024 − 1 = 1,023."
+ },
+ "LG-LY-505": {
+  "enonce": "What is the sum of the odd numbers 1 + 3 + 5 + … + 99?",
+  "choix": [
+   "2,500",
+   "2,450",
+   "5,000",
+   "2,550"
+  ],
+  "rep": "2,500",
+  "hint": "1 = 1², 1 + 3 = 2², 1 + 3 + 5 = 3²…",
+  "expl": "There are 50 odd numbers from 1 to 99, and the sum of the first n odd numbers is n²: 50² = 2,500."
+ },
+ "LG-LY-506": {
+  "enonce": "u₀ = 0 and uₙ₊₁ = uₙ + 2n + 1. What is u₅?",
+  "choix": [
+   "25",
+   "36",
+   "16",
+   "30"
+  ],
+  "rep": "25",
+  "hint": "Work out u₁, u₂ and u₃ and look for a pattern.",
+  "expl": "You get 0, 1, 4, 9, 16, 25: uₙ = n², because (n + 1)² = n² + 2n + 1. So u₅ = 25."
+ },
+ "LG-LY-507": {
+  "enonce": "u₀ = 3 and uₙ₊₁ = 2uₙ − 1. What is u₃?",
+  "choix": [
+   "17",
+   "9",
+   "33",
+   "15"
+  ],
+  "rep": "17",
+  "hint": "Work out the terms one at a time.",
+  "expl": "u₁ = 2 × 3 − 1 = 5, u₂ = 2 × 5 − 1 = 9, u₃ = 2 × 9 − 1 = 17."
+ },
+ "LG-LY-508": {
+  "enonce": "Which of these sequences is arithmetic?",
+  "choix": [
+   "uₙ = 3n − 2",
+   "uₙ = n²",
+   "uₙ = 2ⁿ",
+   "uₙ = 1/(n + 1)"
+  ],
+  "rep": "uₙ = 3n − 2",
+  "hint": "Look for the one where uₙ₊₁ − uₙ is constant.",
+  "expl": "uₙ₊₁ − uₙ = 3(n + 1) − 2 − (3n − 2) = 3, which is constant: an arithmetic sequence with common difference 3."
+ },
+ "LG-LY-509": {
+  "enonce": "£1,000 is invested at 2% compound interest per year. Which type of sequence models the balance?",
+  "choix": [
+   "Geometric with common ratio 1.02",
+   "Arithmetic with common difference 20",
+   "Geometric with common ratio 0.02",
+   "Arithmetic with common difference 1.02"
+  ],
+  "rep": "Geometric with common ratio 1.02",
+  "hint": "Increasing by 2% means multiplying by what?",
+  "expl": "Each year the balance is multiplied by 1 + 2/100 = 1.02: a geometric sequence with common ratio 1.02."
+ },
+ "LG-LY-510": {
+  "enonce": "£500 is invested at 3% simple interest (worked out on the £500 every year). Which type of sequence models the balance?",
+  "choix": [
+   "Arithmetic with common difference 15",
+   "Geometric with common ratio 1.03",
+   "Arithmetic with common difference 3",
+   "Geometric with common ratio 15"
+  ],
+  "rep": "Arithmetic with common difference 15",
+  "hint": "Is the yearly interest always the same amount?",
+  "expl": "Each year you add 3% of £500, which is a fixed £15: adding a constant gives an arithmetic sequence with common difference 15."
+ },
+ "LG-LY-511": {
+  "enonce": "A value of 1,000 falls by 10% every year. After how many years does it first drop below 500?",
+  "choix": [
+   "7",
+   "6",
+   "5",
+   "8"
+  ],
+  "rep": "7",
+  "hint": "Work out 0.9ⁿ for n = 5, 6 and 7.",
+  "expl": "You need 0.9ⁿ < 0.5. 0.9⁶ ≈ 0.531 and 0.9⁷ ≈ 0.478, so it happens after 7 years."
+ },
+ "LG-LY-512": {
+  "enonce": "A sheet of paper 0.1 mm thick is folded in half 10 times. Roughly how thick is the result?",
+  "choix": [
+   "About 10 cm",
+   "About 1 cm",
+   "About 2 mm",
+   "About 1 m"
+  ],
+  "rep": "About 10 cm",
+  "hint": "Each fold doubles the thickness: work out 2¹⁰.",
+  "expl": "The thickness is multiplied by 2¹⁰ = 1,024: 0.1 × 1,024 ≈ 102 mm, which is about 10 cm."
+ },
+ "LG-LY-513": {
+  "enonce": "A population of bacteria doubles every 20 minutes. By what factor does it grow in 2 hours?",
+  "choix": [
+   "64",
+   "6",
+   "12",
+   "32"
+  ],
+  "rep": "64",
+  "hint": "How many 20-minute periods are there in 2 hours?",
+  "expl": "2 hours = 6 periods of 20 minutes. Doubling 6 times gives 2⁶ = 64."
+ },
+ "LG-LY-514": {
+  "enonce": "1 + 1/2 + 1/4 + 1/8 + … : as you add more and more terms, the sum gets closer and closer to…",
+  "choix": [
+   "2",
+   "1",
+   "1.5",
+   "infinity"
+  ],
+  "rep": "2",
+  "hint": "There is always a little bit missing before you reach a certain value: which one?",
+  "expl": "1 + 1/2 + … + 1/2ⁿ = 2 − 1/2ⁿ. The missing 1/2ⁿ becomes tiny, so the sum gets closer and closer to 2 without ever going past it."
+ },
+ "LG-LY-515": {
+  "enonce": "On a chessboard, 1 grain of rice goes on the 1st square and the amount doubles on each square after that. How many grains are there altogether on the 64 squares?",
+  "choix": [
+   "2⁶⁴ − 1",
+   "2⁶⁴",
+   "64²",
+   "2⁶³"
+  ],
+  "rep": "2⁶⁴ − 1",
+  "hint": "For 2 squares: 1 + 2 = 3 = 2² − 1. What about 3 squares?",
+  "expl": "Geometric series: 1 + 2 + … + 2⁶³ = 2⁶⁴ − 1. The last square on its own holds 2⁶³ grains."
+ },
+ "LG-LY-516": {
+  "enonce": "Collatz rule: if n is even, divide it by 2; if n is odd, work out 3n + 1. Starting from 6, how many steps does it take to reach 1?",
+  "choix": [
+   "8",
+   "7",
+   "9",
+   "6"
+  ],
+  "rep": "8",
+  "hint": "Write out the sequence: 6, 3, 10…",
+  "expl": "6 → 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1: it takes 8 steps."
+ },
+ "LG-LY-517": {
+  "enonce": "You climb a staircase of 5 steps, going up 1 or 2 steps at a time. How many different ways can you do it?",
+  "choix": [
+   "8",
+   "5",
+   "10",
+   "13"
+  ],
+  "rep": "8",
+  "hint": "For n steps, your last move covers either 1 or 2 steps.",
+  "expl": "The number of ways for n steps = the ways for n − 1 + the ways for n − 2: 1, 2, 3, 5, 8. For 5 steps: 8."
+ },
+ "LG-LY-518": {
+  "enonce": "For events A and B, P(A ∩ B) = 0.12 and P(A) = 0.4. What is P(B | A)?",
+  "choix": [
+   "0.3",
+   "0.048",
+   "0.52",
+   "0.28"
+  ],
+  "rep": "0.3",
+  "hint": "P(B | A) = P(A ∩ B) ÷ P(A).",
+  "expl": "P(B | A) = P(A ∩ B) / P(A) = 0.12 / 0.4 = 0.3."
+ },
+ "LG-LY-519": {
+  "enonce": "A and B are independent events, with P(A) = 0.5 and P(B) = 0.4. What is P(A ∩ B)?",
+  "choix": [
+   "0.2",
+   "0.9",
+   "0.1",
+   "0.45"
+  ],
+  "rep": "0.2",
+  "hint": "For independent events, you multiply.",
+  "expl": "A and B independent ⇔ P(A ∩ B) = P(A) × P(B) = 0.5 × 0.4 = 0.2."
+ },
+ "LG-LY-520": {
+  "enonce": "P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.1. What is P(A ∪ B)?",
+  "choix": [
+   "0.8",
+   "0.9",
+   "0.7",
+   "0.2"
+  ],
+  "rep": "0.8",
+  "hint": "If you add P(A) and P(B), you count A ∩ B twice.",
+  "expl": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0.5 + 0.4 − 0.1 = 0.8."
+ },
+ "LG-LY-521": {
+  "enonce": "Tree diagram: P(A) = 0.3, P(B | A) = 0.5 and P(B | A′) = 0.2. What is P(B)?",
+  "choix": [
+   "0.29",
+   "0.7",
+   "0.35",
+   "0.15"
+  ],
+  "rep": "0.29",
+  "hint": "Add up the paths through the tree that end in B.",
+  "expl": "Total probability: P(B) = 0.3 × 0.5 + 0.7 × 0.2 = 0.15 + 0.14 = 0.29."
+ },
+ "LG-LY-522": {
+  "enonce": "Two events A and B are mutually exclusive when…",
+  "choix": [
+   "A ∩ B = ∅",
+   "P(A ∩ B) = P(A) × P(B)",
+   "A ∪ B = ξ",
+   "P(A) = P(B)"
+  ],
+  "rep": "A ∩ B = ∅",
+  "hint": "Can they happen at the same time?",
+  "expl": "Mutually exclusive means they cannot both happen: their intersection is empty. Don't confuse this with independent."
+ },
+ "LG-LY-523": {
+  "enonce": "A card is drawn from a standard pack of 52. A = \"it is an ace\", B = \"it is a heart\". Are A and B independent?",
+  "choix": [
+   "Yes, because P(A ∩ B) = P(A) × P(B)",
+   "No, because the ace of hearts is in both",
+   "No, because they are not mutually exclusive",
+   "Yes, because they are mutually exclusive"
+  ],
+  "rep": "Yes, because P(A ∩ B) = P(A) × P(B)",
+  "hint": "Work out P(A), P(B) and P(A ∩ B) (the ace of hearts).",
+  "expl": "P(A) = 4/52 = 1/13, P(B) = 13/52 = 1/4, P(A ∩ B) = 1/52 = 1/13 × 1/4: they are independent."
+ },
+ "LG-LY-524": {
+  "enonce": "1% of a population has a disease. A test is positive for 99% of people with the disease and for 1% of healthy people. Someone tests positive: what is the probability that they have the disease?",
+  "choix": [
+   "50%",
+   "99%",
+   "1%",
+   "90%"
+  ],
+  "rep": "50%",
+  "hint": "Out of 10,000 people, count the true positives and the false positives.",
+  "expl": "Out of 10,000: 100 have the disease, and 99 of them test positive; 9,900 are healthy, and 99 of them test positive by mistake. Of the 198 positives, 99 have the disease: 50%."
+ },
+ "LG-LY-525": {
+  "enonce": "On a TV game show there are 3 doors, with a car behind one of them. You pick a door, and the host opens another door with no car behind it. If you switch, your chance of winning is…",
+  "choix": [
+   "2/3",
+   "1/2",
+   "1/3",
+   "1"
+  ],
+  "rep": "2/3",
+  "hint": "What is the probability that your first choice was wrong?",
+  "expl": "Your first choice is wrong with probability 2/3, and in that case switching always wins. So switching wins 2 times out of 3."
+ },
+ "LG-LY-526": {
+  "enonce": "A family has two children, and at least one of them is a boy. What is the probability that both are boys?",
+  "choix": [
+   "1/3",
+   "1/2",
+   "1/4",
+   "2/3"
+  ],
+  "rep": "1/3",
+  "hint": "List the cases BB, BG, GB, GG and cross out the one that is ruled out.",
+  "expl": "3 equally likely cases remain: BB, BG, GB. Only one has two boys: 1/3."
+ },
+ "LG-LY-527": {
+  "enonce": "In a group of 23 people, the probability that at least two share a birthday is about…",
+  "choix": [
+   "50%",
+   "6%",
+   "23%",
+   "90%"
+  ],
+  "rep": "50%",
+  "hint": "Count the possible pairs of people: there are 253.",
+  "expl": "With 23 people there are 253 possible pairs. The probability that all the birthdays are different falls to about 49%, so a shared birthday has a probability of about 50%."
+ },
+ "LG-LY-528": {
+  "enonce": "Three fair coins are flipped. What is the probability of getting exactly 2 tails?",
+  "choix": [
+   "3/8",
+   "1/2",
+   "2/3",
+   "1/4"
+  ],
+  "rep": "3/8",
+  "hint": "There are 8 outcomes; which ones have exactly 2 tails?",
+  "expl": "8 equally likely outcomes; TTH, THT and HTT have exactly 2 tails: probability 3/8."
+ },
+ "LG-LY-529": {
+  "enonce": "A dice is rolled 4 times. What is the probability of getting at least one 6?",
+  "choix": [
+   "1 − (5/6)⁴",
+   "4/6",
+   "(1/6)⁴",
+   "1 − (1/6)⁴"
+  ],
+  "rep": "1 − (5/6)⁴",
+  "hint": "Use the opposite event: no 6 at all.",
+  "expl": "\"No 6\" has probability (5/6)⁴ because the rolls are independent. So P(at least one 6) = 1 − (5/6)⁴ ≈ 0.52."
+ },
+ "LG-LY-530": {
+  "enonce": "Two cards are drawn without replacement from a standard pack of 52. What is the probability that both are aces?",
+  "choix": [
+   "1/221",
+   "1/169",
+   "1/13",
+   "3/676"
+  ],
+  "rep": "1/221",
+  "hint": "For the 2nd card, there are 3 aces left among 51 cards.",
+  "expl": "4/52 for the first ace, then 3/51: 4/52 × 3/51 = 12/2,652 = 1/221."
+ },
+ "LG-LY-531": {
+  "enonce": "A lock has a 4-digit code. If you try 3 different codes at random, what is the probability of finding the right one?",
+  "choix": [
+   "3/10,000",
+   "1/10,000",
+   "3/1,000",
+   "1/3"
+  ],
+  "rep": "3/10,000",
+  "hint": "How many 4-digit codes are there?",
+  "expl": "There are 10⁴ = 10,000 equally likely codes. 3 different tries cover 3 codes: 3/10,000."
+ },
+ "LG-LY-532": {
+  "enonce": "A point is chosen at random inside a square of side 2. What is the probability that it lies inside the circle drawn inside the square, touching all four sides?",
+  "choix": [
+   "π/4",
+   "1/2",
+   "π/2",
+   "3/4"
+  ],
+  "rep": "π/4",
+  "hint": "Compare the area of the circle of radius 1 with the area of the square.",
+  "expl": "Area of the circle: π × 1² = π. Area of the square: 4. Probability = π/4 ≈ 0.785."
+ },
+ "LG-LY-533": {
+  "enonce": "X is the score on a fair 6-sided dice. What is the expected value of X?",
+  "choix": [
+   "3.5",
+   "3",
+   "4",
+   "2.5"
+  ],
+  "rep": "3.5",
+  "hint": "Average the values, weighting each one by its probability.",
+  "expl": "E(X) = (1 + 2 + 3 + 4 + 5 + 6) × 1/6 = 21/6 = 3.5."
+ },
+ "LG-LY-534": {
+  "enonce": "Dice game: you win £6 if you roll a 6; otherwise you lose £1. What is your expected gain per game?",
+  "choix": [
+   "£1/6",
+   "−£1/6",
+   "£5/6",
+   "£0"
+  ],
+  "rep": "£1/6",
+  "hint": "E = gain × its probability + loss × its probability.",
+  "expl": "E = 6 × 1/6 + (−1) × 5/6 = 6/6 − 5/6 = £1/6 per game: the game is in the player's favour."
+ },
+ "LG-LY-535": {
+  "enonce": "A raffle sells 100 tickets at £2 each. There is one £100 prize and two £20 prizes. What is the expected net gain for one ticket?",
+  "choix": [
+   "−£0.60",
+   "£1.40",
+   "−£2.00",
+   "£0.00"
+  ],
+  "rep": "−£0.60",
+  "hint": "Work out the expected prize money, then subtract the cost of the ticket.",
+  "expl": "Prizes: (100 + 20 + 20)/100 = £1.40 on average. Net gain: 1.40 − 2 = −£0.60."
+ },
+ "LG-LY-536": {
+  "enonce": "For a sample of size 100, roughly how far does the sample proportion stray from the true proportion p, at most, in about 95% of samples?",
+  "choix": [
+   "0.1",
+   "0.01",
+   "0.05",
+   "0.2"
+  ],
+  "rep": "0.1",
+  "hint": "A rough rule of thumb: the margin is about 1/√n.",
+  "expl": "In about 95% of samples, the sample proportion is within roughly 1/√n of p: 1/√100 = 0.1."
+ },
+ "LG-LY-537": {
+  "enonce": "How many arrangements (even meaningless ones) can be made from the letters of MATHS?",
+  "choix": [
+   "120",
+   "25",
+   "60",
+   "3,125"
+  ],
+  "rep": "120",
+  "hint": "5 different letters: 5 choices for the 1st position, then…",
+  "expl": "5 different letters: 5 × 4 × 3 × 2 × 1 = 5! = 120 arrangements."
+ },
+ "LG-LY-538": {
+  "enonce": "How many different arrangements can be made from the letters of the word ANNA?",
+  "choix": [
+   "6",
+   "24",
+   "12",
+   "4"
+  ],
+  "rep": "6",
+  "hint": "Swapping the two As does not create a new word.",
+  "expl": "4! = 24 orderings, but swapping the 2 As or the 2 Ns changes nothing: 24 ÷ (2 × 2) = 6."
+ },
+ "LG-LY-539": {
+  "enonce": "How many subsets (including the empty set) does a set of 5 elements have?",
+  "choix": [
+   "32",
+   "25",
+   "120",
+   "10"
+  ],
+  "rep": "32",
+  "hint": "For each element: is it in or out?",
+  "expl": "Each element is either in or out: 2 choices for each of the 5, so 2⁵ = 32 subsets."
+ },
+ "LG-LY-540": {
+  "enonce": "In how many ways can 2 class representatives (in no particular order) be chosen from a class of 30?",
+  "choix": [
+   "435",
+   "870",
+   "60",
+   "900"
+  ],
+  "rep": "435",
+  "hint": "Count with an order first, then divide by the number of possible orders.",
+  "expl": "With order: 30 × 29 = 870. Each pair is counted twice: 870 ÷ 2 = 435."
+ },
+ "LG-LY-541": {
+  "enonce": "Going from (0, 0) to (3, 2) using only steps of one unit to the right or up, how many routes are there?",
+  "choix": [
+   "10",
+   "6",
+   "5",
+   "32"
+  ],
+  "rep": "10",
+  "hint": "Every route has 5 steps, 2 of them upwards: where can those 2 go?",
+  "expl": "Every route has 5 steps, 2 of them up. Choosing their 2 places out of 5: (5 × 4) ÷ 2 = 10 routes."
+ },
+ "LG-LY-542": {
+  "enonce": "In a league of 8 teams, each team plays every other team twice (home and away). How many matches are played?",
+  "choix": [
+   "56",
+   "28",
+   "64",
+   "16"
+  ],
+  "rep": "56",
+  "hint": "Each team plays each of the other 7 teams once at home.",
+  "expl": "Each team hosts the other 7: 8 × 7 = 56 matches (28 pairs, each playing twice)."
+ },
+ "LG-LY-543": {
+  "enonce": "In a knockout tournament with 32 teams, how many matches are needed to find the winner?",
+  "choix": [
+   "31",
+   "16",
+   "32",
+   "63"
+  ],
+  "rep": "31",
+  "hint": "Each match knocks out exactly one team.",
+  "expl": "Each match knocks out one team, and 31 teams have to be knocked out: 31 matches (16 + 8 + 4 + 2 + 1)."
+ },
+ "LG-LY-544": {
+  "enonce": "What is the contrapositive of \"If n is even, then n² is even\"?",
+  "choix": [
+   "If n² is odd, then n is odd",
+   "If n² is even, then n is even",
+   "If n is odd, then n² is odd",
+   "If n is even, then n² is odd"
+  ],
+  "rep": "If n² is odd, then n is odd",
+  "hint": "The contrapositive of \"A ⇒ B\" is \"not B ⇒ not A\".",
+  "expl": "The contrapositive of A ⇒ B is not B ⇒ not A, which is always equivalent to the original. \"If n² is even…\" would be the converse."
+ },
+ "LG-LY-545": {
+  "enonce": "What is the negation of \"∀x ∈ ℝ, f(x) > 0\"?",
+  "choix": [
+   "∃x ∈ ℝ, f(x) ≤ 0",
+   "∀x ∈ ℝ, f(x) ≤ 0",
+   "∃x ∈ ℝ, f(x) < 0",
+   "∀x ∈ ℝ, f(x) < 0"
+  ],
+  "rep": "∃x ∈ ℝ, f(x) ≤ 0",
+  "hint": "\"For all\" becomes \"there exists\", and the opposite of > is…",
+  "expl": "Swap ∀ and ∃, then negate the property: the opposite of f(x) > 0 is f(x) ≤ 0 (not < 0)."
+ },
+ "LG-LY-546": {
+  "enonce": "What is the negation of \"∃x ∈ ℝ, x² = −1\"?",
+  "choix": [
+   "∀x ∈ ℝ, x² ≠ −1",
+   "∃x ∈ ℝ, x² ≠ −1",
+   "∀x ∈ ℝ, x² = 1",
+   "∀x ∈ ℝ, x² = −1"
+  ],
+  "rep": "∀x ∈ ℝ, x² ≠ −1",
+  "hint": "\"There exists\" becomes \"for all\".",
+  "expl": "Negating \"there exists x such that P\" gives \"for all x, not P\": ∀x, x² ≠ −1 (which happens to be true)."
+ },
+ "LG-LY-548": {
+  "enonce": "For real x, what kind of condition is \"x = 2\" for \"x² = 4\"?",
+  "choix": [
+   "Sufficient but not necessary",
+   "Necessary but not sufficient",
+   "Necessary and sufficient",
+   "Neither necessary nor sufficient"
+  ],
+  "rep": "Sufficient but not necessary",
+  "hint": "Does x = 2 lead to x² = 4? Does x² = 4 lead to x = 2?",
+  "expl": "x = 2 ⇒ x² = 4, so it is sufficient. But x = −2 also gives x² = 4, so it is not necessary."
+ },
+ "LG-LY-549": {
+  "enonce": "For a whole number, what kind of condition is \"being divisible by 2\" for \"being divisible by 6\"?",
+  "choix": [
+   "Necessary but not sufficient",
+   "Sufficient but not necessary",
+   "Necessary and sufficient",
+   "Neither necessary nor sufficient"
+  ],
+  "rep": "Necessary but not sufficient",
+  "hint": "Is a multiple of 6 always even? Is an even number always a multiple of 6?",
+  "expl": "Divisible by 6 ⇒ divisible by 2, so the condition is necessary. But 4 is even without being a multiple of 6, so it is not sufficient."
+ },
+ "LG-LY-550": {
+  "enonce": "For real x, which equivalence is true?",
+  "choix": [
+   "x² = 9 ⇔ x = 3 or x = −3",
+   "x² = 9 ⇔ x = 3",
+   "x² > 4 ⇔ x > 2",
+   "√(x²) = x ⇔ x ≠ 0"
+  ],
+  "rep": "x² = 9 ⇔ x = 3 or x = −3",
+  "hint": "Don't forget negative numbers.",
+  "expl": "x² = 9 has two solutions, 3 and −3. The others forget negative numbers: for example, x = −3 gives x² > 4 without x > 2."
+ },
+ "LG-LY-551": {
+  "enonce": "Which number is a counterexample to \"for every real x, x² > 9 ⇒ x > 3\"?",
+  "choix": [
+   "−4",
+   "4",
+   "−3",
+   "0"
+  ],
+  "rep": "−4",
+  "hint": "Look for an x with x² > 9 but x ≤ 3.",
+  "expl": "(−4)² = 16 > 9, but −4 is not > 3, so the implication is false. For −3, x² = 9, which is not > 9."
+ },
+ "LG-LY-552": {
+  "enonce": "An implication \"P ⇒ Q\" is false only when…",
+  "choix": [
+   "P is true and Q is false",
+   "P is false and Q is true",
+   "P and Q are both false",
+   "P and Q are both true"
+  ],
+  "rep": "P is true and Q is false",
+  "hint": "A promise \"if P then Q\" is broken in which case?",
+  "expl": "\"P ⇒ Q\" is only broken if P happens without Q. If P is false, the implication is true whatever Q is."
+ },
+ "LG-LY-553": {
+  "enonce": "How many pairs of truth values (P, Q) make the implication \"P ⇒ Q\" true?",
+  "choix": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "rep": "3",
+  "hint": "There are 4 possible pairs; only one makes the implication false.",
+  "expl": "Of the 4 pairs (T, T), (T, F), (F, T), (F, F), only (T, F) makes P ⇒ Q false, so 3 make it true."
+ },
+ "LG-LY-555": {
+  "enonce": "Why is n(n + 1) always even for a whole number n?",
+  "choix": [
+   "One of the two consecutive numbers is even",
+   "n² is always even",
+   "n + 1 is always even",
+   "A product of whole numbers is always even"
+  ],
+  "rep": "One of the two consecutive numbers is even",
+  "hint": "Consider the case n even and the case n odd separately.",
+  "expl": "Proof by cases: if n is even, n(n + 1) is even; if n is odd, n + 1 is even. Either way, the product is even."
+ },
+ "LG-LY-556": {
+  "enonce": "If n is an odd whole number, n² − 1 is always divisible by…",
+  "choix": [
+   "8",
+   "3",
+   "6",
+   "5"
+  ],
+  "rep": "8",
+  "hint": "Factorise n² − 1 and look at n − 1 and n + 1.",
+  "expl": "n² − 1 = (n − 1)(n + 1): two consecutive even numbers, one of which is a multiple of 4. So the product is a multiple of 8 (8, 24, 48…)."
+ },
+ "LG-LY-557": {
+  "enonce": "To check whether 97 is prime, what is the largest prime you need to test as a factor?",
+  "choix": [
+   "7",
+   "47",
+   "11",
+   "13"
+  ],
+  "rep": "7",
+  "hint": "If 97 = a × b, one of the two factors is at most √97.",
+  "expl": "Any factor would have to be ≤ √97 ≈ 9.8. Testing 2, 3, 5 and 7, none of them divides 97, so 97 is prime."
+ },
+ "LG-LY-558": {
+  "enonce": "What is the last digit of 2²⁰²⁶?",
+  "choix": [
+   "4",
+   "2",
+   "6",
+   "8"
+  ],
+  "rep": "4",
+  "hint": "The last digits of 2, 4, 8, 16, 32… repeat in a cycle.",
+  "expl": "The last digits follow the cycle 2, 4, 8, 6, which has length 4. 2026 = 4 × 506 + 2, so it is the 2nd in the cycle: 4."
+ },
+ "LG-LY-559": {
+  "enonce": "What is the smallest number of whole numbers you need to be sure that two have the same remainder when divided by 4?",
+  "choix": [
+   "5",
+   "4",
+   "8",
+   "3"
+  ],
+  "rep": "5",
+  "hint": "How many different remainders are possible when you divide by 4?",
+  "expl": "There are only 4 possible remainders (0, 1, 2, 3). With 5 numbers, two must share a remainder: the pigeonhole principle."
+ },
+ "LG-LY-560": {
+  "enonce": "A = {1, 2, 3, 4} and B = {3, 4, 5}. How many elements does A ∪ B have?",
+  "choix": [
+   "5",
+   "7",
+   "2",
+   "4"
+  ],
+  "rep": "5",
+  "hint": "In a union, elements that are in both sets are not counted twice.",
+  "expl": "A ∪ B = {1, 2, 3, 4, 5}: 5 elements. That is 4 + 3 − 2, because 3 and 4 are in both sets."
+ },
+ "LG-LY-561": {
+  "enonce": "Which values of x satisfy both 1 ≤ x ≤ 5 and 3 ≤ x ≤ 8?",
+  "choix": [
+   "3 ≤ x ≤ 5",
+   "1 ≤ x ≤ 8",
+   "1 ≤ x ≤ 3",
+   "5 < x ≤ 8"
+  ],
+  "rep": "3 ≤ x ≤ 5",
+  "hint": "Find the real numbers that are in both ranges at once.",
+  "expl": "A number is in both if it is ≥ 3 and ≤ 5, so the answer is 3 ≤ x ≤ 5. 1 ≤ x ≤ 8 would be the values satisfying either one."
+ },
+ "LG-LY-562": {
+  "enonce": "In Python: s = 0, then \"for i in range(5): s = s + i\". What is s at the end?",
+  "choix": [
+   "10",
+   "15",
+   "5",
+   "4"
+  ],
+  "rep": "10",
+  "hint": "range(5) gives i = 0, 1, 2, 3, 4.",
+  "expl": "range(5) goes through 0, 1, 2, 3, 4 (not 5): s = 0 + 1 + 2 + 3 + 4 = 10."
+ },
+ "LG-LY-563": {
+  "enonce": "n = 1, then \"while n < 100: n = n × 3\". What is the final value of n?",
+  "choix": [
+   "243",
+   "81",
+   "100",
+   "729"
+  ],
+  "rep": "243",
+  "hint": "Write down each value of n and check the condition every time.",
+  "expl": "n takes the values 1, 3, 9, 27, 81, 243. At 81 the condition is still true, so n becomes 243 and the loop stops."
+ },
+ "LG-LY-564": {
+  "enonce": "A says: \"B is lying.\" B says: \"C is lying.\" C says: \"A and B are both lying.\" Who is telling the truth?",
+  "choix": [
+   "Only B",
+   "Only A",
+   "Only C",
+   "A and C"
+  ],
+  "rep": "Only B",
+  "hint": "Assume B is lying and look for a contradiction.",
+  "expl": "If B were lying, C would be telling the truth, so A and B would both be lying; but then \"B is lying\" would be true: a contradiction. So B is telling the truth, and A and C are lying."
+ },
+ "LG-LY-565": {
+  "enonce": "Knights always tell the truth; knaves always lie. A says \"B is a knave\", and B says \"A and I are the same type\". What can you conclude?",
+  "choix": [
+   "A knight, B knave",
+   "A knave, B knight",
+   "Both knights",
+   "Both knaves"
+  ],
+  "rep": "A knight, B knave",
+  "hint": "Test the assumption \"A is a knave\".",
+  "expl": "If A were a knave, B would be a knight and telling the truth, so they would be the same type: a contradiction. So A is a knight and B is a knave (and B's statement is indeed false)."
+ },
+ "LG-LY-566": {
+  "enonce": "\"No reptile has fur. Some furry animals swim.\" Which conclusion is certain?",
+  "choix": [
+   "Some swimmers are not reptiles",
+   "No reptile swims",
+   "All swimmers have fur",
+   "Some reptiles swim"
+  ],
+  "rep": "Some swimmers are not reptiles",
+  "hint": "What do you know about the furry animals that swim?",
+  "expl": "The furry animals that swim cannot be reptiles, so there are swimmers that are not reptiles. Nothing else can be deduced."
+ },
+ "LG-LY-567": {
+  "enonce": "\"All A are B. Some B are C.\" What can you conclude about A and C?",
+  "choix": [
+   "Nothing for certain",
+   "Some A are C",
+   "All A are C",
+   "No A is C"
+  ],
+  "rep": "Nothing for certain",
+  "hint": "Do the B that are C have to be A?",
+  "expl": "The B that are C could all be outside A. Example: all cats are animals, and some animals fly."
+ },
+ "LG-LY-568": {
+  "enonce": "Can you draw a figure without lifting your pen (or going over a line twice) if 4 of its vertices have an odd number of lines?",
+  "choix": [
+   "No: there must be 0 or 2 odd vertices",
+   "Yes, if you start at an odd vertex",
+   "Yes, it is always possible",
+   "No: every vertex must be odd"
+  ],
+  "rep": "No: there must be 0 or 2 odd vertices",
+  "hint": "Each time you pass through a vertex, you go in and come out.",
+  "expl": "Apart from the start and the finish, you go in and out of each vertex, so it has an even number of lines. At most 2 odd vertices are allowed (Euler's theorem)."
+ },
+ "LG-LY-569": {
+  "enonce": "True or false: \"There is a real number y such that, for every real number x, y > x\"?",
+  "choix": [
+   "False: x = y + 1 breaks it",
+   "True: just take y very large",
+   "True: because ℝ is infinite",
+   "False: because y must be a whole number"
+  ],
+  "rep": "False: x = y + 1 breaks it",
+  "hint": "If you are given a y, can you find an x bigger than it?",
+  "expl": "For any y, the real number x = y + 1 satisfies x > y: no real number is bigger than all the others. The order of ∃ and ∀ matters."
+ },
+ "MA-5E-501": {
+  "enonce": "Work out 7 + 3 × 5.",
+  "choix": [
+   "35",
+   "50",
+   "26",
+   "22"
+  ],
+  "rep": "22",
+  "hint": "Multiplication comes before addition.",
+  "expl": "First 3 × 5 = 15, then 7 + 15 = 22. Multiplication is done before addition."
+ },
+ "MA-5E-502": {
+  "enonce": "Work out 20 − 2 × (3 + 4).",
+  "choix": [
+   "4",
+   "14",
+   "6",
+   "126"
+  ],
+  "rep": "6",
+  "hint": "Start with the brackets, then the multiplication.",
+  "expl": "Brackets: 3 + 4 = 7; multiplication: 2 × 7 = 14; finally 20 − 14 = 6."
+ },
+ "MA-5E-503": {
+  "enonce": "Work out (−8) − (−3).",
+  "choix": [
+   "−11",
+   "11",
+   "5",
+   "−5"
+  ],
+  "rep": "−5",
+  "hint": "Subtracting a negative number is the same as adding the positive one.",
+  "expl": "(−8) − (−3) = (−8) + 3 = −5. Taking away a negative number is the same as adding."
+ },
+ "MA-5E-504": {
+  "enonce": "Work out 4 − 9 + 2.",
+  "choix": [
+   "−7",
+   "3",
+   "−3",
+   "−15"
+  ],
+  "rep": "−3",
+  "hint": "Work from left to right: start with 4 − 9.",
+  "expl": "4 − 9 = −5, then −5 + 2 = −3. Additions and subtractions are done from left to right."
+ },
+ "MA-5E-505": {
+  "enonce": "Which of these numbers is the smallest?",
+  "choix": [
+   "−3",
+   "−2.8",
+   "0.5",
+   "−3.5"
+  ],
+  "rep": "−3.5",
+  "hint": "Among negative numbers, the smallest is the one furthest from zero.",
+  "expl": "−3.5 is furthest to the left on the number line. Of two negative numbers, the smaller one is further from zero."
+ },
+ "MA-5E-506": {
+  "enonce": "The temperature rises from −4 °C to 7 °C. By how much has it gone up?",
+  "choix": [
+   "3 °C",
+   "−11 °C",
+   "−3 °C",
+   "11 °C"
+  ],
+  "rep": "11 °C",
+  "hint": "Work out the final value minus the starting value.",
+  "expl": "7 − (−4) = 7 + 4 = 11. A change is always worked out as final value − starting value."
+ },
+ "MA-5E-507": {
+  "enonce": "Work out 5/6 + 1/3.",
+  "choix": [
+   "6/6",
+   "6/9",
+   "7/6",
+   "5/18"
+  ],
+  "rep": "7/6",
+  "hint": "Write 1/3 with a denominator of 6.",
+  "expl": "1/3 = 2/6, so 5/6 + 2/6 = 7/6. You need a common denominator before adding the numerators."
+ },
+ "MA-5E-508": {
+  "enonce": "Which fraction is equivalent to 21/35?",
+  "choix": [
+   "7/5",
+   "2/5",
+   "3/5",
+   "3/7"
+  ],
+  "rep": "3/5",
+  "hint": "Look for a common factor of 21 and 35.",
+  "expl": "21 = 7 × 3 and 35 = 7 × 5: dividing both by 7 gives 3/5."
+ },
+ "MA-5E-509": {
+  "enonce": "Put these in ascending order: 3/4, 5/8, 7/8.",
+  "choix": [
+   "5/8 < 3/4 < 7/8",
+   "5/8 < 7/8 < 3/4",
+   "3/4 < 5/8 < 7/8",
+   "7/8 < 3/4 < 5/8"
+  ],
+  "rep": "5/8 < 3/4 < 7/8",
+  "hint": "Write 3/4 with a denominator of 8.",
+  "expl": "3/4 = 6/8. With the same denominator, you compare the numerators: 5 < 6 < 7."
+ },
+ "MA-5E-510": {
+  "enonce": "Which number gives 3 when multiplied by 7?",
+  "choix": [
+   "4",
+   "0.4",
+   "3/7",
+   "7/3"
+  ],
+  "rep": "3/7",
+  "hint": "Think about what a fraction means as a division.",
+  "expl": "3/7 is 3 ÷ 7, the number that gives 3 when multiplied by 7: 7 × 3/7 = 3."
+ },
+ "MA-5E-511": {
+  "enonce": "On a plan with a scale of 1 : 200, 3 cm represents a real length of…",
+  "choix": [
+   "0.6 m",
+   "60 m",
+   "2 m",
+   "6 m"
+  ],
+  "rep": "6 m",
+  "hint": "1 cm on the plan stands for 200 cm in real life.",
+  "expl": "3 × 200 = 600 cm, which is 6 m. At a scale of 1 : 200, real lengths are 200 times longer."
+ },
+ "MA-5E-512": {
+  "enonce": "In a class of 25 pupils, the ratio of girls to boys is 3 : 2. How many girls are there?",
+  "choix": [
+   "18",
+   "12",
+   "10",
+   "15"
+  ],
+  "rep": "15",
+  "hint": "The ratio 3 : 2 splits the class into 5 equal parts.",
+  "expl": "25 ÷ 5 = 5 pupils per part. The girls have 3 parts: 3 × 5 = 15."
+ },
+ "MA-5E-513": {
+  "enonce": "A pair of jeans costing £60 is reduced by 30% in a sale. What is the new price?",
+  "choix": [
+   "£57",
+   "£30",
+   "£42",
+   "£18"
+  ],
+  "rep": "£42",
+  "hint": "First work out 30% of £60.",
+  "expl": "30% of 60 = 0.3 × 60 = £18 off, so 60 − 18 = £42."
+ },
+ "MA-5E-514": {
+  "enonce": "18 out of 24 pupils have a bike. What percentage is that?",
+  "choix": [
+   "66%",
+   "80%",
+   "18%",
+   "75%"
+  ],
+  "rep": "75%",
+  "hint": "Simplify the fraction 18/24, then write it out of 100.",
+  "expl": "18/24 = 3/4 = 75/100, which is 75%. A percentage is a fraction out of 100."
+ },
+ "MA-5E-515": {
+  "enonce": "How many minutes are there in 1.5 hours?",
+  "choix": [
+   "90 minutes",
+   "150 minutes",
+   "75 minutes",
+   "105 minutes"
+  ],
+  "rep": "90 minutes",
+  "hint": "An hour is 60 minutes, not 100.",
+  "expl": "1.5 hours = 1 hour + 0.5 hours = 60 minutes + 30 minutes = 90 minutes. Careful: 1.5 hours is not 1 hour 50 minutes."
+ },
+ "MA-5E-516": {
+  "enonce": "When x = 3, what is the value of 2x²?",
+  "choix": [
+   "9",
+   "18",
+   "12",
+   "36"
+  ],
+  "rep": "18",
+  "hint": "Only the x is squared.",
+  "expl": "2x² = 2 × x × x = 2 × 9 = 18. The square applies to x on its own, not to 2x."
+ },
+ "MA-5E-517": {
+  "enonce": "Simplify 5x + 3 − 2x + 4.",
+  "choix": [
+   "10x",
+   "3x + 1",
+   "7x + 7",
+   "3x + 7"
+  ],
+  "rep": "3x + 7",
+  "hint": "Group the x terms together and the numbers together.",
+  "expl": "5x − 2x = 3x and 3 + 4 = 7, so 3x + 7. You can't add x terms and plain numbers together."
+ },
+ "MA-5E-518": {
+  "enonce": "Which expression is equal to 4(2a − 5)?",
+  "choix": [
+   "8a − 5",
+   "8a + 20",
+   "8a − 20",
+   "6a − 20"
+  ],
+  "rep": "8a − 20",
+  "hint": "Multiply each term inside the brackets by 4.",
+  "expl": "4 × 2a = 8a and 4 × (−5) = −20. Expanding brackets: k(a − b) = ka − kb."
+ },
+ "MA-5E-519": {
+  "enonce": "A ticket costs £7, and there is a £2 booking fee for the whole order. What is the cost of n tickets?",
+  "choix": [
+   "2n + 7",
+   "7(n + 2)",
+   "9n",
+   "7n + 2"
+  ],
+  "rep": "7n + 2",
+  "hint": "The booking fee is only paid once.",
+  "expl": "n tickets cost 7 × n = 7n, plus the £2 fee paid once: 7n + 2."
+ },
+ "MA-5E-520": {
+  "enonce": "For which value of x is 2x + 3 = 5x − 9 true?",
+  "choix": [
+   "4",
+   "2",
+   "3",
+   "6"
+  ],
+  "rep": "4",
+  "hint": "Substitute each value for x and compare the two sides.",
+  "expl": "For x = 4: 2 × 4 + 3 = 11 and 5 × 4 − 9 = 11. Both sides are equal."
+ },
+ "MA-5E-521": {
+  "enonce": "Which of these numbers is divisible by 3?",
+  "choix": [
+   "2,541",
+   "3,301",
+   "7,103",
+   "1,024"
+  ],
+  "rep": "2,541",
+  "hint": "Add up the digits of each number.",
+  "expl": "2 + 5 + 4 + 1 = 12, which is a multiple of 3. A number is divisible by 3 if the sum of its digits is."
+ },
+ "MA-5E-522": {
+  "enonce": "Which of these numbers is prime?",
+  "choix": [
+   "53",
+   "91",
+   "57",
+   "51"
+  ],
+  "rep": "53",
+  "hint": "Try dividing by 3 and by 7.",
+  "expl": "53 has only two factors, 1 and 53. The others: 51 = 3 × 17, 57 = 3 × 19, 91 = 7 × 13."
+ },
+ "MA-5E-523": {
+  "enonce": "What is 60 written as a product of prime factors?",
+  "choix": [
+   "2 × 3 × 10",
+   "2 × 3² × 5",
+   "4 × 15",
+   "2² × 3 × 5"
+  ],
+  "rep": "2² × 3 × 5",
+  "hint": "Every factor must be a prime number.",
+  "expl": "60 = 2 × 2 × 3 × 5 = 2² × 3 × 5. 10, 4 and 15 are not prime, and 2 × 3² × 5 = 90."
+ },
+ "MA-5E-524": {
+  "enonce": "How many factors does 36 have?",
+  "choix": [
+   "6",
+   "7",
+   "9",
+   "8"
+  ],
+  "rep": "9",
+  "hint": "Look for factor pairs: 1 × 36, 2 × 18…",
+  "expl": "Pairs: 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6. The 6 only counts once: 9 factors."
+ },
+ "MA-5E-525": {
+  "enonce": "What is the mean of the marks 12, 15, 9 and 14?",
+  "choix": [
+   "13",
+   "12.5",
+   "12",
+   "13.5"
+  ],
+  "rep": "12.5",
+  "hint": "Add up the marks, then divide by how many there are.",
+  "expl": "12 + 15 + 9 + 14 = 50, and 50 ÷ 4 = 12.5. Mean = total of the values ÷ number of values."
+ },
+ "MA-5E-526": {
+  "enonce": "Out of 25 pupils, 5 walk to school. What is the relative frequency of walking?",
+  "choix": [
+   "0.5",
+   "0.25",
+   "0.2",
+   "5"
+  ],
+  "rep": "0.2",
+  "hint": "Relative frequency = frequency ÷ total.",
+  "expl": "5 ÷ 25 = 0.2 (which is 20%). A relative frequency is always between 0 and 1."
+ },
+ "MA-5E-527": {
+  "enonce": "A bag contains 3 red balls and 5 blue balls. What is the probability of picking a red one?",
+  "choix": [
+   "1/3",
+   "5/8",
+   "3/5",
+   "3/8"
+  ],
+  "rep": "3/8",
+  "hint": "Count the total number of balls.",
+  "expl": "There are 3 red balls out of 8 in total, so 3/8. Probability = favourable outcomes ÷ possible outcomes."
+ },
+ "MA-5E-528": {
+  "enonce": "The centre of the circle that passes through all three vertices of a triangle is where its three ___ meet.",
+  "choix": [
+   "medians",
+   "angle bisectors",
+   "perpendicular bisectors",
+   "altitudes"
+  ],
+  "rep": "perpendicular bisectors",
+  "hint": "This point is the same distance from all three vertices.",
+  "expl": "Each perpendicular bisector is made of points the same distance from two vertices; where they meet is the same distance from all three: that is the centre of the circle."
+ },
+ "MA-5E-529": {
+  "enonce": "Can you construct a triangle with sides of 3 cm, 4 cm and 8 cm?",
+  "choix": [
+   "No, because 3 + 4 < 8",
+   "Yes, it is possible",
+   "Yes, if it is right-angled"
+  ],
+  "rep": "No, because 3 + 4 < 8",
+  "hint": "Compare the longest side with the sum of the other two.",
+  "expl": "Triangle inequality: the longest side must be shorter than the sum of the other two. But 3 + 4 = 7 < 8."
+ },
+ "MA-5E-530": {
+  "enonce": "In triangle ABC, angle A = 48° and angle B = 67°. What is angle C?",
+  "choix": [
+   "55°",
+   "75°",
+   "65°",
+   "115°"
+  ],
+  "rep": "65°",
+  "hint": "The angles in a triangle add up to 180°.",
+  "expl": "180° − (48° + 67°) = 180° − 115° = 65°."
+ }
+}
