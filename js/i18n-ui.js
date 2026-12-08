@@ -9,7 +9,12 @@
   let dico = null, modeles = [], langue = 'FR', obs = null, charge = {};
 
   function langueVoulue() {
-    try { return String((window.APP && APP.lang) || window._uiLang || 'FR').slice(0, 2).toUpperCase(); } catch (e) { return 'FR'; }
+    // langue maternelle du profil actif ; avant la création d'un profil : langue du téléphone
+    // (APP est déclaré avec « let » dans index.html : il n'est pas dans window, on le lit par son nom)
+    try {
+      const p = (typeof P === 'function') ? P() : null;
+      return String((p && p.native) || window._uiLang || 'FR').slice(0, 2).toUpperCase();
+    } catch (e) { return 'FR'; }
   }
   function echap(s) { return s.replace(/[.*+?^$()|[\]\\]/g, '\\$&'); }
 
@@ -81,12 +86,24 @@
     while ((n = w.nextNode())) { if (n.nodeType === 3) noeudTexte(n); else element(n); }
   }
 
+  // arabe (et persan) : affichage de droite à gauche, seulement quand le texte est réellement traduit
+  function sens() { document.documentElement.setAttribute('dir', (langue === 'AR' || langue === 'FA') ? 'rtl' : 'ltr'); }
+
   async function appliquer() {
     langue = langueVoulue();
-    if (langue === 'FR') { if (dico) parcourir(document.body); return; }
+    // l'ancien système de textes (I18N / t() dans index.html) suit la langue du téléphone : on l'aligne sur le profil
+    try {
+      const p = (typeof P === 'function') ? P() : null;
+      if (p && p.native && window._uiLang !== langue) {
+        window._uiLang = langue;
+        if (typeof applyI18nNav === 'function') applyI18nNav();
+        if (typeof buildHome === 'function' && document.querySelector('#scr-home.on')) buildHome();
+      }
+    } catch (e) { }
+    if (langue === 'FR') { sens(); if (dico) parcourir(document.body); return; }
     const d = await charger(langue);
-    if (!d) { langue = 'FR'; return; }   // langue pas encore traduite : on reste en français
-    dico = d.textes; modeles = d.modeles;
+    if (!d) { langue = 'FR'; sens(); return; }   // langue pas encore traduite : on reste en français
+    dico = d.textes; modeles = d.modeles; sens();
     parcourir(document.body);
     if (document.title) { const t = traduire(document.title); if (t) document.title = t; }
     if (!obs) {

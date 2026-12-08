@@ -12,7 +12,12 @@
   let applique = null; const absent = {};   // langues sans fichier : on ne redemande pas sans arrêt
 
   function langue() {
-    try { return String((window.APP && APP.lang) || window._uiLang || 'FR').slice(0, 2).toUpperCase(); } catch (e) { return 'FR'; }
+    // langue maternelle du profil actif ; avant la création d'un profil : langue du téléphone
+    // (APP est déclaré avec « let » dans index.html : il n'est pas dans window, on le lit par son nom)
+    try {
+      const p = (typeof P === 'function') ? P() : null;
+      return String((p && p.native) || window._uiLang || 'FR').slice(0, 2).toUpperCase();
+    } catch (e) { return 'FR'; }
   }
   function tableaux(o, out, prof) {   // tous les tableaux de questions de DATA
     if (!o || prof > 3) return out;

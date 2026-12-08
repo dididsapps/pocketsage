@@ -1091,7 +1091,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=143">
+<link rel="stylesheet" href="css/jeux.css?v=144">
 </head>
 <body>
 
@@ -1660,11 +1660,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=143"></script>
-<script src="js/jeux-cerveau.js?v=143"></script>
-<script src="js/coach-voix.js?v=143"></script>
-<script src="js/monde-interieur.js?v=143"></script>
-<script src="js/monde-plus.js?v=143"></script>
+<script src="js/jeux.js?v=144"></script>
+<script src="js/jeux-cerveau.js?v=144"></script>
+<script src="js/coach-voix.js?v=144"></script>
+<script src="js/monde-interieur.js?v=144"></script>
+<script src="js/monde-plus.js?v=144"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -10787,6 +10787,8 @@ function applyLang() {
     el.textContent = T(key);
   });
   // Direction RTL pour l'arabe et le persan
+  // (même langue que la traduction de l'interface : on ne passe en RTL que si le texte affiché est bien en arabe)
+  if (window.i18nUI) lang = i18nUI.langue();
   document.documentElement.setAttribute('dir', (lang === 'AR' || lang === 'FA') ? 'rtl' : 'ltr');
 }
 // ══════════════════════════════════════════════════════════════
@@ -11321,7 +11323,8 @@ const I18N={
 
 // Fonction de traduction : t('clé') → texte dans la langue du device
 function t(k,lang){
-  const L=lang||window._uiLang||'FR';
+  let L=lang;
+  if(!L){try{const p=P();L=(p&&p.native)||window._uiLang||'FR';}catch(e){L=window._uiLang||'FR';}}
   const d=I18N[L]||I18N.FR;
   return (d[k]!==undefined?d[k]:I18N.FR[k])||k;
 }
@@ -11659,9 +11662,11 @@ function buildHome(){try{applyLang();}catch(e){}
     const wrap=document.createElement('div');wrap.className='home-modules';
     HOME_MODS.forEach(m=>{
       try{
+        // titres relus à chaque affichage : ils suivent la langue du profil actif
+        if(I18N.FR['m_'+m.id]!==undefined){m.name=t('m_'+m.id);if(I18N.FR['m_'+m.id+'_d']!==undefined)m.desc=t('m_'+m.id+'_d');}
         const btn=document.createElement('button');
         btn.className='hmod-card';
-        btn.style.cssText='background:'+m.color+';border-radius:22px;padding:22px 20px;display:flex;align-items:center;gap:16px;cursor:pointer;border:none;width:100%;text-align:left;font-family:var(--f);transition:transform .12s;box-shadow:var(--sh)';
+        btn.style.cssText='background:'+m.color+';border-radius:22px;padding:22px 20px;display:flex;align-items:center;gap:16px;cursor:pointer;border:none;width:100%;text-align:start;font-family:var(--f);transition:transform .12s;box-shadow:var(--sh)';
         const mDone=Object.keys(p.done||{}).filter(k=>p.done[k]&&k.startsWith(m.id+'_')).length;
         const mDoneAll=Object.keys(p.done||{}).filter(k=>p.done[k]&&(k.startsWith(m.id)||k.includes(m.id))).length;
         const badgeTxt=mDoneAll>0?'✅ '+mDoneAll+' '+(mDoneAll>1?t('done_other'):t('done_one')):t('explore');
@@ -19157,16 +19162,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=143"></script>
-<script src="js/questions-plus.js?v=143"></script>
-<script src="js/parcours-data.js?v=143"></script>
-<script src="js/parcours.js?v=143"></script>
-<script src="js/fiches.js?v=143"></script>
-<script src="js/relax.js?v=143"></script>
-<script src="js/ccm.js?v=143"></script>
-<script src="js/sport-illus.js?v=143"></script>
-<script src="js/savoirs-langue.js?v=143"></script>
-<script src="js/i18n-ui.js?v=143"></script>
+<script src="js/questions-plus-data.js?v=144"></script>
+<script src="js/questions-plus.js?v=144"></script>
+<script src="js/parcours-data.js?v=144"></script>
+<script src="js/parcours.js?v=144"></script>
+<script src="js/fiches.js?v=144"></script>
+<script src="js/relax.js?v=144"></script>
+<script src="js/ccm.js?v=144"></script>
+<script src="js/sport-illus.js?v=144"></script>
+<script src="js/savoirs-langue.js?v=144"></script>
+<script src="js/i18n-ui.js?v=144"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
