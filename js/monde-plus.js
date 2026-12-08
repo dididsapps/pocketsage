@@ -109,7 +109,9 @@ function openAtelier(type){
     if(type==='gateau'){const yrs=3+rnd(lvl===0?4:7);want['bougie']=yrs;want[pick(['fraise','cerise','carré de chocolat'])]=1+rnd(lvl===0?3:5);}
     else{for(let i=0;i<n;i++){const g=pool.splice(rnd(pool.length),1)[0];want[g[1]]=type==='glace'?1+rnd(lvl===0?1:2):1+rnd(lvl===0?4:lvl===1?6:9);}}
     // la phrase est un seul texte ; la liste suit, un élément par ingrédient, séparés par des virgules (pas de « et » à traduire)
-    const w=Object.entries(want).map(([k,v])=>`<b>${v}</b> <span>${lab(k,v)}</span>`);
+    // langues où le nom s'accorde différemment selon le nombre (russe, ukrainien, arabe…) : « 🍄 грибы : 3 » plutôt que « 3 грибов »
+    const _lg=(window.i18nUI&&i18nUI.langue&&i18nUI.langue())||'FR',_apres=['RU','UK','AR','PL'].includes(_lg);
+    const w=Object.entries(want).map(([k,v])=>_apres?`<span>${lab(k,v)}</span>: <b>${v}</b>`:`<b>${v}</b> <span>${lab(k,v)}</span>`);
     const debut=type==='pizza'?'Je voudrais une pizza avec :':type==='gateau'?`J’ai ${want.bougie} ans ! Je voudrais un gâteau avec :`:type==='glace'?'Je voudrais une glace avec :':'Je voudrais un bouquet avec :';
     text=debut+' '+w.join(', ');}
   const cust=pick(CUST);
