@@ -1091,7 +1091,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=144">
+<link rel="stylesheet" href="css/jeux.css?v=145">
 </head>
 <body>
 
@@ -1660,11 +1660,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=144"></script>
-<script src="js/jeux-cerveau.js?v=144"></script>
-<script src="js/coach-voix.js?v=144"></script>
-<script src="js/monde-interieur.js?v=144"></script>
-<script src="js/monde-plus.js?v=144"></script>
+<script src="js/jeux.js?v=145"></script>
+<script src="js/jeux-cerveau.js?v=145"></script>
+<script src="js/coach-voix.js?v=145"></script>
+<script src="js/monde-interieur.js?v=145"></script>
+<script src="js/monde-plus.js?v=145"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -12775,7 +12775,8 @@ function renderPrononcer(tabMeta){
   // ── Score header
   const scoreBar=document.createElement('div');
   scoreBar.style.cssText='display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font-size:13px;color:var(--tl);';
-  scoreBar.innerHTML=`<span>${_pronoState.idx+1} / ${items.length}</span><span>✅ ${_pronoState.score} réussi${_pronoState.score>1?'s':''}</span>`;
+  const scTxt=_pronoState.score>1?`✅ ${_pronoState.score} réussis`:`✅ ${_pronoState.score} réussi`;
+  scoreBar.innerHTML=`<span>${_pronoState.idx+1} / ${items.length}</span><span>${scTxt}</span>`;
   container.appendChild(scoreBar);
 
   // ── Carte du mot/phrase
@@ -12977,12 +12978,13 @@ function showPronoResult(score,said,item,micBtn,feedbackZone,attBar){
         renderPrononcer({isProno:true});
       },3500);
     } else {
+      const essTxt=_pronoState.attempts>1?`Essais : ${_pronoState.attempts}/3`:`Essai : ${_pronoState.attempts}/3`;
       feedbackZone.innerHTML=`
         <div style="text-align:center;padding:14px;background:#fdecea;border-radius:16px;color:#E74C3C;">
           <div style="font-size:28px;margin-bottom:4px;">🔄</div>
           <div style="font-weight:800;font-size:15px;">Pas tout à fait… Réessaie !</div>
           <div style="font-size:13px;opacity:.85;margin-top:4px;">Tu as dit : "<em>${said||'(rien capté)'}</em>"</div>
-          <div style="font-size:12px;margin-top:4px;">Essai${_pronoState.attempts>1?'s':''} : ${_pronoState.attempts}/3</div>
+          <div style="font-size:12px;margin-top:4px;">${essTxt}</div>
         </div>
       `;
       // Réécouter pour aider
@@ -13193,8 +13195,8 @@ function renderBatonnets(wrap){
   const expDiv=document.createElement('div');
   expDiv.style.cssText='background:var(--bg2,#f5f5f5);border-radius:14px;padding:14px;font-size:13px;color:var(--tl);margin-top:12px;';
   expDiv.innerHTML=`<strong>Comment ça marche ?</strong><br>
-    1️⃣ Trace <strong>${_tablesState.n1}</strong> ligne(s) diagonale(s) de gauche à droite (↗)<br>
-    2️⃣ Trace <strong>${_tablesState.n2}</strong> ligne(s) diagonale(s) de droite à gauche (↘)<br>
+    1️⃣ Trace ${_tablesState.n1} ligne(s) diagonale(s) de gauche à droite (↗)<br>
+    2️⃣ Trace ${_tablesState.n2} ligne(s) diagonale(s) de droite à gauche (↘)<br>
     3️⃣ Compte tous les points de croisement = la réponse !`;
   wrap.appendChild(expDiv);
 
@@ -13227,7 +13229,8 @@ function renderBatonnets(wrap){
         svg+=`<circle cx="${Math.min(x,W-10)}" cy="${Math.min(y,H-10)}" r="5" fill="#FF9800" stroke="#fff" stroke-width="1.5"/>`;
       }
     }
-    svg+=`<text x="${W/2}" y="${H-4}" text-anchor="middle" fill="var(--tl)" font-size="11">${n1*n2} intersection${n1*n2>1?'s':''}</text>`;
+    const intTxt=n1*n2>1?`${n1*n2} intersections`:`${n1*n2} intersection`;
+    svg+=`<text x="${W/2}" y="${H-4}" text-anchor="middle" fill="var(--tl)" font-size="11">${intTxt}</text>`;
     svg+='</svg>';
     svgWrap.innerHTML=svg;
     resDiv.innerHTML='';
@@ -13282,7 +13285,7 @@ function renderPythagore(wrap){
 
   const tip=document.createElement('div');
   tip.style.cssText='margin-top:14px;font-size:13px;color:var(--tl);text-align:center;';
-  tip.innerHTML='💡 Remarque : chaque ligne a sa couleur. Et <strong>3×7 = 7×3</strong> — la grille est symétrique !';
+  tip.textContent='💡 Remarque : chaque ligne a sa couleur. Et 3×7 = 7×3 — la grille est symétrique !';
   wrap.appendChild(tip);
 
   // Quiz rapide sous la grille
@@ -13864,7 +13867,7 @@ function renderPerlesMult(zone,niv){
         b.style.background='#4CAF50';b.style.color='#fff';
         const fb=document.createElement('div');
         fb.style.cssText='margin-top:10px;font-size:15px;font-weight:700;color:#4CAF50;';
-        fb.innerHTML=`✅ ${n1} rangées × ${n2} perles = <strong>${result}</strong> perles !`;
+        fb.textContent=`✅ ${n1} rangées × ${n2} perles = ${result} perles !`;
         card.appendChild(fb);
         setTimeout(()=>renderTables(),1500);
       } else {
@@ -15020,8 +15023,7 @@ function endCoachSession(){
       <div style="font-size:80px;animation:defi-bounce .9s ease-in-out infinite alternate">🏆</div>
       <h2 style="font-size:24px;font-weight:900;margin:16px 0 8px" data-t="done">Séance terminée !</h2>
       <div style="font-size:14px;color:var(--tl);line-height:1.7;margin-bottom:20px">
-        Tu viens de faire <strong>${total} exercices</strong><br>
-        comme un vrai champion ${plan.emoji}<br>
+        <strong>Tu viens de faire ${total} exercices comme un vrai champion ${plan.emoji}</strong><br>
         <span style="font-size:12px">Cardio · Gainage · Stretching · Respiration</span>
       </div>
       <div style="background:linear-gradient(135deg,#FFD166,#FFA500);border-radius:18px;padding:16px;margin-bottom:20px;color:#5C3100;font-weight:800;font-size:15px">
@@ -16325,7 +16327,7 @@ function _showParentPanel(){
   if(p){
     html+=`<div style="background:#f0f0ff;border-radius:12px;padding:14px;margin-bottom:12px">`;
     html+=`<b>${p.name}</b> · ${p.age} ans · ${p.score} ⭐<br>`;
-    html+=`Série actuelle : ${streak.count} jour${streak.count!==1?'s':''} 🔥<br>`;
+    html+=streak.count===1?'Série actuelle : 1 jour 🔥<br>':`Série actuelle : ${streak.count} jours 🔥<br>`;
     html+=`Modules complétés : ${Object.keys(p.done||{}).filter(k=>p.done[k]).length}</div>`;
   }
   html+=`<div style="margin-bottom:12px"><b>Limite quotidienne :</b> ${limit} min/jour<br>`;
@@ -16361,7 +16363,7 @@ function _showParentPanel(){
     const micOn=micAllowed(p);
     html+=`<div style="background:#F6F8FC;border-radius:12px;padding:12px 14px;margin-bottom:14px">`;
     html+=`<b style="display:block;margin-bottom:6px">🎤 Micro et vie privée</b>`;
-    html+=`<label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;cursor:pointer"><input type="checkbox" ${micOn?'checked':''} onchange="setMic(this.checked)" style="width:18px;height:18px;margin-top:1px;flex-shrink:0"><span>J’autorise <b>${p.name}</b> à utiliser le micro (prononciation, Parler avec Sensei).</span></label>`;
+    html+=`<label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;cursor:pointer"><input type="checkbox" ${micOn?'checked':''} onchange="setMic(this.checked)" style="width:18px;height:18px;margin-top:1px;flex-shrink:0"><span>J’autorise ${p.name} à utiliser le micro (prononciation, Parler avec Sensei).</span></label>`;
     html+=`<div style="font-size:11.5px;color:#666;line-height:1.45;margin-top:6px">Quand l’enfant parle, sa voix est transcrite par la reconnaissance vocale du téléphone. Si elle ne fonctionne pas directement sur l’appareil, l’audio est envoyé à Google (Android) ou Apple (iPhone) le temps de la transcription. <b>PocketSage ne reçoit et n’enregistre jamais la voix.</b> Sans micro, l’enfant répond avec les boutons. Vous pouvez changer d’avis à tout moment.</div>`;
     if(p.mic&&p.mic.date)html+=`<div style="font-size:11px;color:#999;margin-top:4px">Choix enregistré le ${p.mic.date.split('-').reverse().join('/')}</div>`;
     html+=`<div id="mic-local" style="font-size:12px;margin-top:8px;color:#444"></div>`;
@@ -16656,7 +16658,7 @@ buildHome=function(){
       streakEl.style.cssText='font-size:13px;font-weight:700;color:rgba(255,255,255,.9);margin-top:4px';
       heroName.parentNode.insertBefore(streakEl,heroName.nextSibling);
     }
-    streakEl.textContent='🔥 '+streak.count+' jour'+(streak.count!==1?'s':'')+" d'affilée !";
+    streakEl.textContent=streak.count===1?"🔥 1 jour d'affilée !":`🔥 ${streak.count} jours d'affilée !`;
   }
   // Parents button maintenant dans la nav du bas
 };
@@ -18912,7 +18914,7 @@ function w3HandleTap(px,py){
       if(W3.coins<cost){w3Msg('Pas assez de 🪙 ! ('+cost+' requis pour '+cells.length+' cases)');return;}
       W3.coins-=cost;
       cells.forEach(([c,r])=>{const k=w3Key(c,r),under=W3.grid[k].id;placeItem(c,r,cat.id);W3.grid[k].under=under;});
-      w3Msg('🌉 Pont de '+cells.length+' case'+(cells.length>1?'s':'')+' posé ('+cost+' 🪙)');w3UpdateHUD();w3Save();return;
+      w3Msg(cells.length>1?`🌉 Pont de ${cells.length} cases posé (${cost} 🪙)`:`🌉 Pont de 1 case posé (${cost} 🪙)`);w3UpdateHUD();w3Save();return;
     }
     const existing=W3.grid[key];
     // Les bateaux peuvent être posés sur une case eau (river/lake)
@@ -18974,12 +18976,13 @@ function w3Card(){
   if(!el){el=document.createElement('div');el.id='w3-card';(document.getElementById('world3-wrap')||document.body).appendChild(el);}
   const perMin=cat.income?Math.round(cat.income*60/w3CycleSec(cell.id)):0,_bld=w3Building(cell),_wait=cat.income&&!(cell.harvest>0)?(w3Cycle(cell.id)-((W3.t-(cell.lastTick||cell.buildTime||0))%w3Cycle(cell.id)))/60:0,inter=window.w3IntHas&&w3IntHas(cell.id),hab=cat.cat==='habitat',life=W3.mode==='life';
   const nDeco=Array.isArray(cell.deco)?cell.deco.filter(x=>x.buy).length:0;
+  const decoTxt=nDeco>1?`🛋️ Décorée : ${nDeco} meubles ajoutés`:'🛋️ Décorée : 1 meuble ajouté';
   clearTimeout(W3._cardT);if(_bld||_wait)W3._cardT=setTimeout(()=>{if(W3.sel===k&&document.getElementById('w3-card'))w3Card();},1000);
   el.innerHTML=`<div class="wc-h"><span class="wc-e">${cat.emoji||'🏠'}</span><b class="wc-n">${w3Esc(cell.nom||cat.label||cell.id)}</b>${cell.home?'<span class="wc-star">⭐</span>':''}<button class="wc-x" data-a="x">✖</button></div>
-   <div class="wc-l">${cat.income?`💰 Rapporte <b>+${cat.income}🪙</b> par récolte <small>(≈ ${perMin}🪙 par minute de jeu)</small>`:'🏡 Ne rapporte pas d’argent'}</div>
-   <div class="wc-l">📈 Depuis le ${w3Fmt(cell.since)} : <b>${Math.floor(cell.earned||0)}🪙</b> gagnés</div>
+   <div class="wc-l">${cat.income?`💰 Rapporte +${cat.income}🪙 par récolte <small>(≈ ${perMin}🪙 par minute de jeu)</small>`:'🏡 Ne rapporte pas d’argent'}</div>
+   <div class="wc-l">📈 Depuis le ${w3Fmt(cell.since)} : ${Math.floor(cell.earned||0)}🪙 gagnés</div>
    ${_bld?`<div class="wc-l">🏗️ En construction… prêt dans <b>${w3Dur((cell.bUntil-Date.now())/1000)}</b></div>`:cell.harvest>0?`<div class="wc-l">💰 À récolter : <b>${Math.ceil(cell.harvest)}🪙</b></div>`:cat.income?`<div class="wc-l">⏳ Prochaine récolte dans <b>${w3Dur(_wait)}</b> <small>(toutes les ${w3Dur(w3CycleSec(cell.id))})</small></div>`:''}
-   ${nDeco?`<div class="wc-l">🛋️ Décorée : ${nDeco} meuble${nDeco>1?'s':''} ajouté${nDeco>1?'s':''}</div>`:''}
+   ${nDeco?`<div class="wc-l">${decoTxt}</div>`:''}
    <div class="wc-b">${cell.harvest>0?'<button data-a="harvest">💰 Récolter</button>':''}${inter&&!_bld?'<button data-a="enter" class="wc-main">🚪 Entrer</button>':''}<button data-a="go">🚶 Y aller</button>${hab?`<button data-a="home">${cell.home?'⭐ Ma maison':'☆ C’est ma maison'}</button>`:''}<button data-a="name">✏️ Nom</button>${window.w3CardExtra?w3CardExtra(cell,k):''}</div>
    <div class="wc-tip">${life?'Touche encore le bâtiment pour y aller':cell.harvest>0?'Touche encore le bâtiment pour récolter':''}</div>`;
   el.querySelectorAll('[data-a]').forEach(b=>b.onclick=e=>{e.stopPropagation();const a=b.dataset.a;
@@ -19162,16 +19165,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=144"></script>
-<script src="js/questions-plus.js?v=144"></script>
-<script src="js/parcours-data.js?v=144"></script>
-<script src="js/parcours.js?v=144"></script>
-<script src="js/fiches.js?v=144"></script>
-<script src="js/relax.js?v=144"></script>
-<script src="js/ccm.js?v=144"></script>
-<script src="js/sport-illus.js?v=144"></script>
-<script src="js/savoirs-langue.js?v=144"></script>
-<script src="js/i18n-ui.js?v=144"></script>
+<script src="js/questions-plus-data.js?v=145"></script>
+<script src="js/questions-plus.js?v=145"></script>
+<script src="js/parcours-data.js?v=145"></script>
+<script src="js/parcours.js?v=145"></script>
+<script src="js/fiches.js?v=145"></script>
+<script src="js/relax.js?v=145"></script>
+<script src="js/ccm.js?v=145"></script>
+<script src="js/sport-illus.js?v=145"></script>
+<script src="js/savoirs-langue.js?v=145"></script>
+<script src="js/i18n-ui.js?v=145"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

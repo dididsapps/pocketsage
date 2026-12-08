@@ -66,7 +66,8 @@ function quizOrder(od,i){
   const o=modal(`<h3>🚚 Commande livrée à ${od.who} !</h3><p class="mp-q">${q}</p><div class="mp-opts">${opts.map(v=>`<button data-v="${v}">${v}${young?'':' 🪙'}</button>`).join('')}</div>`);
   o.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{const ok=+b.dataset.v===right;const gain=od.val+(ok?od.bonus:0);coins(gain);xp(ok?12:8);joie(6);
     e.orders[i]=newOrder();save();if(ok)star();
-    o.querySelector('.mp-box').innerHTML=`<h3>${ok?'🎉 Bravo !':'🙂 Presque !'}</h3><p class="mp-q">${ok?'C’était bien '+right+(young?'':' 🪙')+' !':'La bonne réponse était <b>'+right+'</b>.'}</p><p class="mp-q">Tu gagnes <b>${gain} 🪙</b>${ok?' (bonus compris)':''}</p><div class="mp-opts"><button class="mp-close">Super !</button></div>`;
+    const rv=right+(young?'':' 🪙'),res=ok?`C’était bien ${rv} !`:`La bonne réponse était ${rv}.`,gt=ok?`Tu gagnes ${gain} 🪙 (bonus compris)`:`Tu gagnes ${gain} 🪙`;
+    o.querySelector('.mp-box').innerHTML=`<h3>${ok?'🎉 Bravo !':'🙂 Presque !'}</h3><p class="mp-q">${res}</p><p class="mp-q"><b>${gt}</b></p><div class="mp-opts"><button class="mp-close">Super !</button></div>`;
     o.querySelector('.mp-close').onclick=()=>o.remove();});
 }
 
@@ -96,17 +97,21 @@ const ING={pizza:[['🍄','champignon'],['🫒','olive'],['🍅','tomate'],['�
   bouquet:[['🌹','rose'],['🌷','tulipe'],['🌻','tournesol'],['🌼','marguerite']],
   glace:[['#f78fb3','fraise'],['#7f5539','chocolat'],['#fff3c4','vanille'],['#95d5b2','menthe']],
   burger:[['#e9b872','pain'],['#7f3b22','steak'],['#f4c430','fromage'],['#74c69d','salade'],['#e63946','tomate'],['#d4a5e6','oignon']]};
-function plural(n,w){return n>1?w.replace(/^(carré)/,'$1s').replace(/(?<!s)$/,w.endsWith('s')?'':'s'):w;}
+function plural(n,w){return n>1?(/^carré /.test(w)?w.replace(/^carré/,'$&s'):w.endsWith('s')?w:w+'s'):w;}
 function openAtelier(type){
   const a=age(),lvl=a<7?0:a<10?1:2,want={};let text='',seq=null,price=0,given=0;
-  if(type==='caisse'){price=lvl===0?1+rnd(8):lvl===1?3+rnd(15):5+rnd(40);given=price<5?5:price<10?10:price<20?20:50;text=`Ça fait <b>${price} 🪙</b>. Le client te donne <b>${given} 🪙</b>.<br>Combien dois-tu lui rendre ?`;}
+  // nom d’un ingrédient tel qu’affiché (« 🍄 champignons », « boules fraise ») : un seul nœud de texte, traduit tel quel
+  const lab=(k,v)=>{const e=(ING[type].find(x=>x[1]===k)||[''])[0];return e.startsWith('#')?'boule'+(v>1?'s':'')+' '+k:e+' '+plural(v,k);};
+  if(type==='caisse'){price=lvl===0?1+rnd(8):lvl===1?3+rnd(15):5+rnd(40);given=price<5?5:price<10?10:price<20?20:50;text=`Ça fait ${price} 🪙. Le client te donne ${given} 🪙.<br>Combien dois-tu lui rendre ?`;}
   else if(type==='burger'){const mid=ING.burger.slice(1);seq=['pain'];for(let i=0;i<(lvl===0?2:lvl===1?3:4);i++)seq.push(pick(mid)[1]);seq.push('pain');
     text=`Un burger, du bas vers le haut : <br>${seq.map(x=>'<b>'+x+'</b>').join(' → ')}`;}
   else{const pool=[...ING[type]];const n=type==='gateau'?2:Math.min(pool.length,lvl===0?1+rnd(2):lvl===1?2+rnd(2):3);
     if(type==='gateau'){const yrs=3+rnd(lvl===0?4:7);want['bougie']=yrs;want[pick(['fraise','cerise','carré de chocolat'])]=1+rnd(lvl===0?3:5);}
     else{for(let i=0;i<n;i++){const g=pool.splice(rnd(pool.length),1)[0];want[g[1]]=type==='glace'?1+rnd(lvl===0?1:2):1+rnd(lvl===0?4:lvl===1?6:9);}}
-    const w=Object.entries(want).map(([k,v])=>`<b>${v}</b> ${(ING[type].find(x=>x[1]===k)||[''])[0].startsWith('#')?'boule'+(v>1?'s':'')+' '+k:(ING[type].find(x=>x[1]===k)||[''])[0]+' '+plural(v,k)}`);
-    text=type==='pizza'?`Une pizza avec ${w.join(' et ')}, s’il te plaît !`:type==='gateau'?`J’ai <b>${want.bougie} ans</b> ! Un gâteau avec ${w.join(' et ')}.`:type==='glace'?`Une glace avec ${w.join(' et ')} !`:`Un bouquet avec ${w.join(' et ')}.`;}
+    // la phrase est un seul texte ; la liste suit, un élément par ingrédient, séparés par des virgules (pas de « et » à traduire)
+    const w=Object.entries(want).map(([k,v])=>`<b>${v}</b> <span>${lab(k,v)}</span>`);
+    const debut=type==='pizza'?'Je voudrais une pizza avec :':type==='gateau'?`J’ai ${want.bougie} ans ! Je voudrais un gâteau avec :`:type==='glace'?'Je voudrais une glace avec :':'Je voudrais un bouquet avec :';
+    text=debut+' '+w.join(', ');}
   const cust=pick(CUST);
   const o=modal(`<h3>🎯 ${ATN[type]}</h3><div class="at-order"><span class="at-cust">${cust}</span><div class="at-bub">${text} <button class="at-say">🔊</button></div></div>
     <div class="at-stage"><div class="at-base at-${type}" id="at-base"></div></div>
@@ -129,11 +134,11 @@ function openAtelier(type){
     if(type==='caisse'){const s=placed.reduce((a,b)=>a+b,0),need=given-price;ok=s===need;why=s<need?`Tu rends ${s} 🪙, il manque ${need-s} 🪙.`:`Tu rends ${s} 🪙, c’est ${s-need} 🪙 de trop.`;}
     else if(type==='burger'){ok=placed.length===seq.length&&placed.every((x,i)=>x===seq[i]);why='Regarde bien l’ordre, du bas vers le haut.';}
     else{const cnt={};placed.forEach(p=>{const n=p.n||p;cnt[n]=(cnt[n]||0)+1;});const keys=new Set([...Object.keys(cnt),...Object.keys(want)]);ok=[...keys].every(k=>(cnt[k]||0)===(want[k]||0));
-      const k1=[...keys].find(k=>(cnt[k]||0)!==(want[k]||0));if(k1)why=`Compte encore les ${k1}${(want[k1]||0)>1?'s':''} : il y en a ${cnt[k1]||0}, il en faut ${want[k1]||0}.`;}
+      const k1=[...keys].find(k=>(cnt[k]||0)!==(want[k]||0));if(k1){const nom=window.i18nUI?window.i18nUI.t(lab(k1,2)):lab(k1,2);why=`Compte encore les ${nom} : il y en a ${cnt[k1]||0}, il en faut ${want[k1]||0}.`;}}
     if(ok){const pay=10+lvl*5+(type==='caisse'?3:0);coins(pay);xp(10);joie(8);star();
       o.querySelector('.mp-box').innerHTML=`<h3>🎉 ${cust} est ravi !</h3><p class="mp-q">Bravo, c’est parfait ! Ton salaire : <b>${pay} 🪙</b></p><div class="mp-opts"><button class="again">🔁 Client suivant</button><button class="mp-close sec">Terminer</button></div>`;
       o.querySelector('.again').onclick=()=>{o.remove();openAtelier(type);};o.querySelector('.mp-close').onclick=()=>o.remove();}
-    else{const h=o.querySelector('.at-bub');let m=o.querySelector('.at-why');if(!m){m=document.createElement('div');m.className='at-why';h.parentNode.after(m);}m.textContent='🤔 '+why;}
+    else{const h=o.querySelector('.at-bub');let m=o.querySelector('.at-why');if(!m){m=document.createElement('div');m.className='at-why';h.parentNode.after(m);}m.replaceChildren('🤔 ',why);}
   };
   render();
 }
@@ -206,7 +211,7 @@ function petDecay(){const p=pet();if(!p)return;const now=Date.now(),d=(now-(p.la
 function openPet(){
   const p=pet();
   if(!p){const o=modal(`<h3>🐾 Adopter un compagnon</h3><div class="mp-opts big"><button data-p="chien">🐕<small>Un chien</small></button><button data-p="chat">🐈<small>Un chat</small></button></div><input class="mp-in" id="pn" maxlength="16" placeholder="Son nom (ex. Caramel)">`);
-    o.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{X().pet={type:b.dataset.p,name:(o.querySelector('#pn').value.trim()||(b.dataset.p==='chien'?'Rex':'Minou')),faim:80,joie:80,last:Date.now()};save();o.remove();star();toast('🐾 Bienvenue à '+X().pet.name+' !');openPet();});return;}
+    o.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{X().pet={type:b.dataset.p,name:(o.querySelector('#pn').value.trim()||(b.dataset.p==='chien'?'Rex':'Minou')),faim:80,joie:80,last:Date.now()};save();o.remove();star();toast(`🐾 Bienvenue à ${X().pet.name} !`);openPet();});return;}
   petDecay();const em=p.type==='chien'?'🐕':'🐈';
   const o=modal(`<h3>${em} ${p.name}</h3><div class="pet-big">${em}</div>
     <div class="pet-bars"><span>🍖 Faim <i><em style="width:${Math.round(p.faim)}%"></em></i></span><span>❤️ Bonheur <i><em style="width:${Math.round(p.joie)}%;background:#f72585"></em></i></span></div>
@@ -258,7 +263,7 @@ window.w3Hooks.draw.push(ctx=>{const e=X();if(!e.family.length)return;famSpawn()
     ctx.font='bold 8px sans-serif';ctx.textAlign='center';ctx.textBaseline='top';ctx.lineWidth=2.5;ctx.strokeStyle='rgba(0,0,0,.6)';ctx.strokeText(f.m.name,q.x,q.y+3);ctx.fillStyle='#fff';ctx.fillText(f.m.name,q.x,q.y+3);});});
 window.w3TapPeople=(c,r)=>{const hit=FAM.find(f=>Math.abs(f.pos.col-c)<=0&&Math.abs(f.pos.row-r)<=0);
   if(hit){const m=hit.m;const o=modal(`<h3>${m.name} <small>${m.role}</small></h3><div class="mp-opts"><button data-a="hug">🤗 Faire un câlin</button><button data-a="hi">👋 Dire bonjour</button><button data-a="help">🧹 L’aider (+5🪙)</button></div>`);
-    o.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;if(a==='hug'){joie(12);toast('❤️ Un gros câlin avec '+m.name+' !');}if(a==='hi'){say('Bonjour '+m.name+' !');joie(4);}if(a==='help'){coins(5);joie(6);toast('🧹 Merci de m’avoir aidé ! +5🪙');}star();o.remove();});return true;}
+    o.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;if(a==='hug'){joie(12);toast(`❤️ Un gros câlin avec ${m.name} !`);}if(a==='hi'){say('Bonjour '+m.name+' !');joie(4);}if(a==='help'){coins(5);joie(6);toast('🧹 Merci de m’avoir aidé ! +5🪙');}star();o.remove();});return true;}
   if(pet()&&PET.pos&&Math.round(PET.pos.c-.5)===c&&Math.round(PET.pos.r-.5)===r){openPet();return true;}
   return false;};
 

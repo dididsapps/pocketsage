@@ -36,11 +36,11 @@ JEUX_EXTRA.simon=function(){
     seq.push(Math.floor(Math.random()*4));
     const gap=AGE()<7?750:AGE()<11?620:520;
     seq.forEach((v,k)=>_gTimeout(()=>light(v),600+k*gap));
-    _gTimeout(()=>{listen=true;const m=$('sm-msg');if(m)m.textContent='À toi ! ('+seq.length+')';},600+seq.length*gap);
+    _gTimeout(()=>{listen=true;const m=$('sm-msg');if(m)m.textContent=`À toi ! (${seq.length})`;},600+seq.length*gap);
   }
   document.querySelectorAll('.simon-b').forEach(b=>b.addEventListener('pointerdown',e=>{
     e.preventDefault();if(!listen)return;const i=+b.dataset.i;light(i);
-    if(i!==seq[pos]){listen=false;sndKO();$('sm-msg').textContent='Oups ! Suite de '+(seq.length-1);_gTimeout(()=>endGame(score),900);return;}
+    if(i!==seq[pos]){listen=false;sndKO();$('sm-msg').textContent=`Oups ! Suite de ${seq.length-1}`;_gTimeout(()=>endGame(score),900);return;}
     pos++;if(pos===seq.length){listen=false;score+=10*seq.length;updateGameScore(score);sndOK();_gTimeout(play,700);}
   }));
   hideTimer();_gTimeout(play,500);
@@ -71,7 +71,7 @@ JEUX_EXTRA.grille=function(){
 // ── 3. RÉFLEXES ─────────────────────────────────────────────────
 JEUX_EXTRA.reflexes=function(){
   const ROUNDS=5;let r=0,state='wait',t0=0,times=[],score=0;
-  inner().innerHTML=info('Attends que le rond devienne <b>vert</b>, puis touche-le le plus vite possible !')+
+  inner().innerHTML=info('Attends que le rond devienne vert, puis touche-le le plus vite possible !')+
     `<button class="refl" id="rf"><span id="rf-t">Touche pour commencer</span></button><p class="g-info" id="rf-res"></p>`;
   const b=$('rf'),txt=$('rf-t');
   function arm(){state='red';b.className='refl red';txt.textContent='Attends…';
@@ -83,8 +83,8 @@ JEUX_EXTRA.reflexes=function(){
       score+=Math.max(5,Math.round(60-ms/10));updateGameScore(score);tone(660,.1);
       $('rf-res').textContent=times.map(t=>t+' ms').join(' · ');
       if(r>=ROUNDS){state='end';b.className='refl';const avg=Math.round(times.reduce((a,c)=>a+c,0)/times.length);
-        txt.textContent='Moyenne : '+avg+' ms';sndOK();_gTimeout(()=>endGame(score),1600);}
-      else{state='next';b.className='refl';txt.textContent=ms+' ms — touche pour la suite ('+r+'/'+ROUNDS+')';}}
+        txt.textContent=`Moyenne : ${avg} ms`;sndOK();_gTimeout(()=>endGame(score),1600);}
+      else{state='next';b.className='refl';txt.textContent=`${ms} ms — touche pour la suite (${r}/${ROUNDS})`;}}
   });
   hideTimer();
 };
@@ -93,7 +93,7 @@ JEUX_EXTRA.reflexes=function(){
 JEUX_EXTRA.schulte=function(){
   const N=AGE()<6?3:AGE()<9?4:5,M=N*N;let next=1,t0=0,iv;
   const nums=shuffle([...Array(M)].map((_,i)=>i+1));
-  inner().innerHTML=info('Touche les nombres de <b>1 à '+M+'</b> dans l\'ordre, le plus vite possible.')+
+  inner().innerHTML=info(`Touche les nombres de 1 à ${M} dans l'ordre, le plus vite possible.`)+
     `<p class="g-big" id="sc-msg">Cherche : 1</p><div class="mgrid schulte" style="grid-template-columns:repeat(${N},1fr)">${nums.map(n=>`<button class="mcell num" data-n="${n}">${n}</button>`).join('')}</div><p class="g-info" id="sc-t">0,0 s</p>`;
   document.querySelectorAll('.schulte .mcell').forEach(c=>c.addEventListener('pointerdown',e=>{
     e.preventDefault();const n=+c.dataset.n;
@@ -101,8 +101,8 @@ JEUX_EXTRA.schulte=function(){
     if(next===1){t0=performance.now();iv=_gInterval(()=>{const el=$('sc-t');if(el)el.textContent=((performance.now()-t0)/1000).toFixed(1).replace('.',',')+' s';},100);}
     c.classList.add('ok');tone(440+n*12,.07);next++;
     if(next>M){clearInterval(iv);const sec=(performance.now()-t0)/1000;const sc=Math.max(10,Math.round(M*8-sec*4));updateGameScore(sc);sndOK();
-      $('sc-msg').textContent='Bravo ! '+sec.toFixed(1).replace('.',',')+' s';_gTimeout(()=>endGame(sc),1400);}
-    else $('sc-msg').textContent='Cherche : '+next;
+      $('sc-msg').textContent=`Bravo ! ${sec.toFixed(1).replace('.',',')} s`;_gTimeout(()=>endGame(sc),1400);}
+    else $('sc-msg').textContent=`Cherche : ${next}`;
   }));
   hideTimer();
 };
@@ -111,7 +111,7 @@ JEUX_EXTRA.schulte=function(){
 JEUX_EXTRA.stroop=function(){
   const C=[{n:'ROUGE',c:'#E63946'},{n:'BLEU',c:'#3A86FF'},{n:'VERT',c:'#06A77D'},{n:'JAUNE',c:'#F4B400'}];
   let score=0,streak=0,left=30,cur;
-  inner().innerHTML=info('Touche la couleur de l\'<b>encre</b>, pas le mot écrit !')+
+  inner().innerHTML=info('Touche la couleur de l\'encre, pas le mot écrit !')+
     `<p class="g-info" id="st-t">⏱ 30 s</p><div class="stroop-w" id="st-w"></div><div class="stroop-c">${C.map((x,i)=>`<button class="stroop-b" data-i="${i}" style="background:${x.c}" aria-label="${x.n}"></button>`).join('')}</div>`;
   function nextW(){const w=Math.floor(Math.random()*4);let ink;do{ink=Math.floor(Math.random()*4);}while(ink===w&&Math.random()<.8);
     cur=ink;const el=$('st-w');if(el){el.textContent=C[w].n;el.style.color=C[ink].c;}}
@@ -135,7 +135,7 @@ JEUX_EXTRA.sudoku=function(){
   const cells=shuffle([...Array(N*N).keys()]).slice(0,holes);
   const cur=sol.map(r=>[...r]);cells.forEach(i=>cur[Math.floor(i/N)][i%N]=0);
   let sel=null,errors=0,t0=Date.now();
-  inner().innerHTML=info('Chaque chiffre <b>une seule fois</b> par ligne, par colonne et par bloc.')+
+  inner().innerHTML=info('Chaque chiffre une seule fois par ligne, par colonne et par bloc.')+
     `<div class="sudoku" id="sd" style="grid-template-columns:repeat(${N},1fr)"></div><div class="sd-pad">${[...Array(N)].map((_,i)=>`<button class="sd-n" data-v="${i+1}">${i+1}</button>`).join('')}</div>`;
   function render(){
     $('sd').innerHTML=cur.map((row,r)=>row.map((v,c)=>{const fixed=!cells.includes(r*N+c);
@@ -195,7 +195,7 @@ JEUX_EXTRA.motsmeles=function(){
       if([...w].every((ch,i)=>!G[y+dy*i][x+dx*i]||G[y+dy*i][x+dx*i]===ch)){[...w].forEach((ch,i)=>G[y+dy*i][x+dx*i]=ch);placed.push({w,fr,cells:[...w].map((_,i)=>(y+dy*i)*N+x+dx*i),f:0});break;}}});
   const AB='ABCDEFGHIJKLMNOPRSTUVWY';G.forEach(r=>r.forEach((c,i)=>{if(!c)r[i]=AB[Math.floor(Math.random()*AB.length)];}));
   let first=null,score=0;
-  inner().innerHTML=info('Touche la <b>première</b> puis la <b>dernière</b> lettre d\'un mot.')+
+  inner().innerHTML=info('Touche la première puis la dernière lettre d\'un mot.')+
     `<div class="mm" id="mm" style="grid-template-columns:repeat(${N},1fr)">${G.flat().map((c,i)=>`<button class="mm-c" data-i="${i}">${c}</button>`).join('')}</div>
     <div class="mm-list" id="mm-l">${placed.map((p,k)=>`<span id="mml${k}">${p.fr} → ?</span>`).join('')}</div>`;
   document.querySelectorAll('.mm-c').forEach(b=>b.addEventListener('pointerdown',e=>{

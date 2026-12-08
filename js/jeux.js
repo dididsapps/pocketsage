@@ -78,7 +78,7 @@ function _jeuxWatch(){ // toutes les 5 s pendant une partie
   const left=jeuxLeftMs();if(left===Infinity)return;
   if(left<=5*60000&&left>0&&!_jeuxWarnedToday()){_jeuxWarnedToday(true);try{toast('⏰ Plus que 5 minutes de jeu aujourd\'hui !');}catch(e){}try{sndStar();}catch(e){}}
   if(left<=0){GAME.timeUp=true;endGame(GAME.score||0);}
-  else{const el=document.getElementById('game-daily-left');if(el){const m=Math.ceil(left/60000);el.textContent=(left<=5*60000?'⏰ ':'')+m+' min de jeu restantes aujourd\'hui';_jeuxMark(el,left);}}
+  else{const el=document.getElementById('game-daily-left');if(el){const m=Math.ceil(left/60000);el.textContent=`${left<=5*60000?'⏰ ':''}${m} min de jeu restantes aujourd'hui`;_jeuxMark(el,left);}}
 }
 // Écran « temps écoulé » : fiche PDF toujours ; histoire et QCM si l'offre le permet.
 function jeuxTimeUpHTML(){
@@ -130,7 +130,7 @@ function openJeux(){
   const totalLeft=jeuxLeftMs();
   if(banner){
     if(totalLeft<=0){banner.style.display='block';_jeuxMark(banner,0);banner.innerHTML='⏰ Temps de jeu terminé pour aujourd\'hui ! <button class="tu-inline" onclick="startGame(\'memory\')">Que faire maintenant ?</button>';}
-    else if(totalLeft!==Infinity){banner.style.display='block';_jeuxMark(banner,totalLeft);banner.textContent='⏱ '+Math.ceil(totalLeft/60000)+' min de jeu restantes aujourd\'hui'+(isFreePlan()?' (offre gratuite : 15 min)':'');}
+    else if(totalLeft!==Infinity){banner.style.display='block';_jeuxMark(banner,totalLeft);const mn=Math.ceil(totalLeft/60000);banner.textContent=isFreePlan()?`⏱ ${mn} min de jeu restantes aujourd'hui (offre gratuite : 15 min)`:`⏱ ${mn} min de jeu restantes aujourd'hui`;}
     else banner.style.display='none';
   }
   }catch(e){console.error('openJeux:',e);toast('Erreur jeux: '+e.message,'err');}
@@ -195,7 +195,7 @@ function startGame(id){
 
 function updateGameDailyLeft(id){
   const left=jeuxLeftMs();
-  const dl=document.getElementById('game-daily-left');dl.textContent=left===Infinity?'Temps de jeu illimité':`${left<=5*60000?'⏰ ':''}${Math.ceil(left/60000)} min de jeu restantes aujourd\'hui`;_jeuxMark(dl,left);
+  const dl=document.getElementById('game-daily-left');dl.textContent=left===Infinity?'Temps de jeu illimité':`${left<=5*60000?'⏰ ':''}${Math.ceil(left/60000)} min de jeu restantes aujourd'hui`;_jeuxMark(dl,left);
 }
 
 function updateGameScore(s){
@@ -398,8 +398,8 @@ function buildMastermind(){
   const HELP=`<div style="background:var(--vl);border-radius:12px;padding:10px 14px;margin-bottom:10px;font-size:12px;line-height:1.6;color:var(--t)">
     <b>🎯 Comment jouer ?</b><br>
     Trouve le code secret de 4 couleurs en 8 essais.<br>
-    1️⃣ Sélectionne une couleur en haut → clique <b>Placer</b> → répète 4×<br>
-    2️⃣ Clique <b>Valider</b> pour voir les indices :<br>
+    1️⃣ Sélectionne une couleur en haut → clique Placer → répète 4×<br>
+    2️⃣ Clique Valider pour voir les indices :<br>
     <span style="background:#333;border-radius:50%;display:inline-block;width:10px;height:10px"></span> Bonne couleur, bonne position &nbsp;
     <span style="background:#aaa;border-radius:50%;display:inline-block;width:10px;height:10px"></span> Bonne couleur, mauvaise position
   </div>`;
@@ -1019,7 +1019,7 @@ function buildHanoi(){
     const maxH=disks;
     let html=`
     <div style="background:var(--vl);border-radius:10px;padding:8px 12px;margin-bottom:8px;font-size:12px;color:var(--t);line-height:1.5">
-      <b>🗼 But :</b> Déplace tous les disques de la <b>Tour A</b> vers la <b>Tour C</b>.<br>
+      <b>🗼 But :</b> Déplace tous les disques de la Tour A vers la Tour C.<br>
       Règle : un grand disque ne peut jamais se poser sur un plus petit.<br>
       <b>Minimum : ${minMoves()} coups</b> · Coups effectués : <b>${moves}</b>
     </div>
