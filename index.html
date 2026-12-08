@@ -1091,7 +1091,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=145">
+<link rel="stylesheet" href="css/jeux.css?v=146">
 </head>
 <body>
 
@@ -1660,11 +1660,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=145"></script>
-<script src="js/jeux-cerveau.js?v=145"></script>
-<script src="js/coach-voix.js?v=145"></script>
-<script src="js/monde-interieur.js?v=145"></script>
-<script src="js/monde-plus.js?v=145"></script>
+<script src="js/jeux.js?v=146"></script>
+<script src="js/jeux-cerveau.js?v=146"></script>
+<script src="js/coach-voix.js?v=146"></script>
+<script src="js/monde-interieur.js?v=146"></script>
+<script src="js/monde-plus.js?v=146"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -12421,7 +12421,7 @@ function getActivePronoLangs(){
 // avec une réaction enregistrée pour chacune. Relance → aide → on continue : jamais bloqué.
 // Voir docs/langues/dialogue_sensei.md
 // ════════════════════════════════════════════════════════════════════════════
-const _DLG_LG={EN:{f:'🇬🇧',n:'anglais',b:'Anglais'},ES:{f:'🇪🇸',n:'espagnol',b:'Espagnol'},IT:{f:'🇮🇹',n:'italien',b:'Italien'}};
+const _DLG_LG={EN:{f:'🇬🇧',n:'anglais',b:'Anglais'},ES:{f:'🇪🇸',n:'espagnol',b:'Espagnol'},IT:{f:'🇮🇹',n:'italien',b:'Italien'},DE:{f:'🇩🇪',n:'allemand',b:'Allemand'}};
 const _DLG={data:null,audio:{},lang:'EN',sc:null,node:null,miss:0,stars:0,turns:0,last:{},busy:false,src:null,listening:null};
 const _DLG_GIF={talk:'avatars/Sensei_heureux.gif',listen:'avatars/Sensei_reflexion-main-au-menton.gif',bravo:'avatars/Sensei_bravo.gif',oops:'avatars/Sensei_desole-main-au-front.gif',idle:'avatars/Sensei_neutre.gif'};
 
@@ -12536,7 +12536,7 @@ async function openDialogueHome(){
   const el=document.getElementById('elist');if(!el)return;
   const st=document.getElementById('stabs');if(st)st.innerHTML='';
   // Langue de la conversation : anglais ou espagnol, d'après les langues du profil (boutons si les deux)
-  const _pp=P();const _dispo=['EN','ES','IT'].filter(l=>!(APP.dlgSans||[]).includes(l));
+  const _pp=P();const _dispo=['EN','ES','IT','DE'].filter(l=>!(APP.dlgSans||[]).includes(l));
   const _mes=((_pp&&_pp.langs)||_dispo).filter(l=>_dispo.includes(l));const _choix=_mes.length?_mes:_dispo;
   if(!APP.dlgLang||!_choix.includes(APP.dlgLang))APP.dlgLang=_choix[0];
   const lang=APP.dlgLang;
@@ -19165,16 +19165,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=145"></script>
-<script src="js/questions-plus.js?v=145"></script>
-<script src="js/parcours-data.js?v=145"></script>
-<script src="js/parcours.js?v=145"></script>
-<script src="js/fiches.js?v=145"></script>
-<script src="js/relax.js?v=145"></script>
-<script src="js/ccm.js?v=145"></script>
-<script src="js/sport-illus.js?v=145"></script>
-<script src="js/savoirs-langue.js?v=145"></script>
-<script src="js/i18n-ui.js?v=145"></script>
+<script src="js/questions-plus-data.js?v=146"></script>
+<script src="js/questions-plus.js?v=146"></script>
+<script src="js/parcours-data.js?v=146"></script>
+<script src="js/parcours.js?v=146"></script>
+<script src="js/fiches.js?v=146"></script>
+<script src="js/relax.js?v=146"></script>
+<script src="js/ccm.js?v=146"></script>
+<script src="js/sport-illus.js?v=146"></script>
+<script src="js/savoirs-langue.js?v=146"></script>
+<script src="js/i18n-ui.js?v=146"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

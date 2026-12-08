@@ -52,6 +52,8 @@
    "weiß nicht",
    "weiss nicht",
    "weis nicht",
+   "weiß ich nicht",
+   "weiss ich nicht",
    "keine ahnung",
    "ich habe keine ahnung",
    "hab keine ahnung",
@@ -240,7 +242,9 @@
         "weiß nicht",
         "weiss nicht",
         "weis nicht",
-        "keine ahnung"
+        "keine ahnung",
+        "weiß ich nicht",
+        "weiss ich nicht"
        ],
        "reply": [
         "Kein Problem! Meine Lieblingsfarbe ist Grün, wie die Bäume."
@@ -853,7 +857,7 @@
         "bitte"
        ],
        "reply": [
-        "Haha! Jetzt sagt man danke. Aber das ist super!"
+        "Haha! Jetzt sagt man danke. Aber du bist sehr höflich!"
        ],
        "next": "n5"
       }
@@ -888,7 +892,11 @@
         "eklig",
         "geht so",
         "nicht besonders",
-        "so lala"
+        "so lala",
+        "mag ich nicht",
+        "mag es nicht",
+        "schmeckt gar nicht",
+        "gar nicht"
        ],
        "reply": [
         "Oh nein! Nächstes Mal probieren wir etwas anderes."
@@ -1053,7 +1061,7 @@
      "choices": [
       "Ich habe Fußball gespielt",
       "Ich habe Oma und Opa besucht",
-      "Ich habe einen Film geschaut",
+      "Ich habe einen Film gesehen",
       "Ich habe mich zu Hause ausgeruht"
      ],
      "intents": [
@@ -1203,7 +1211,11 @@
         "keine mannschaft",
         "kein verein",
         "in keinem verein",
-        "in keiner mannschaft"
+        "in keiner mannschaft",
+        "spiele nicht",
+        "nicht in einer mannschaft",
+        "nicht im verein",
+        "in keinem team"
        ],
        "reply": [
         "Nur zum Spaß spielen ist auch toll."
@@ -1449,7 +1461,7 @@
         "musik"
        ],
        "reply": [
-        "Musik! Spielst du ein Instrument? Wie schön!"
+        "Musik! Wie schön! Musik macht gute Laune."
        ],
        "next": "n5"
       },
@@ -1816,7 +1828,7 @@
         "schokoladentorte"
        ],
        "reply": [
-        "Eine Sachertorte! Die ist eine Spezialität aus Wien."
+        "Eine Sachertorte! Das ist eine Spezialität aus Wien."
        ],
        "next": "n4"
       },
@@ -1968,7 +1980,7 @@
         "rosinen"
        ],
        "reply": [
-        "Mit Zimt, das duftet gut!"
+        "Mmm, das duftet gut!"
        ],
        "next": "n4"
       }
@@ -2486,7 +2498,9 @@
         "weiß nicht",
         "weiss nicht",
         "weis nicht",
-        "keine ahnung"
+        "keine ahnung",
+        "weiß ich nicht",
+        "weiss ich nicht"
        ],
        "reply": [
         "Kein Problem! Ich mag Grün am liebsten."
@@ -2882,7 +2896,9 @@
         "uberhaupt nicht",
         "hasse",
         "mag ich nicht",
-        "nicht besonders"
+        "nicht besonders",
+        "nicht sehr",
+        "nicht wirklich gern"
        ],
        "reply": [
         "Manchmal ist die Schule schwierig. Lass uns ein bisschen darüber reden."
@@ -3978,7 +3994,7 @@
     },
     "n4": {
      "say": [
-      "Mein Rat: Ruh dich aus, trink Wasser und zieh dich warm an. Ist das klar?",
+      "Mein Rat: Ruh dich aus, trink Wasser und zieh dich warm an. Alles klar?",
       "Hör zu: Ruh dich aus, trink Wasser und zieh dich warm an. Hast du verstanden?"
      ],
      "fr": "Mon conseil : repose-toi, bois de l'eau et couvre-toi bien. C'est clair ?",
@@ -4011,7 +4027,6 @@
        "keys": [
         "schule",
         "unterricht",
-        "klasse",
         "kindergarten",
         "kita"
        ],
@@ -4416,7 +4431,9 @@
         "weiss nicht",
         "muss fragen",
         "muss meine eltern fragen",
-        "hoffentlich"
+        "hoffentlich",
+        "weiß ich nicht",
+        "weiss ich nicht"
        ],
        "reply": [
         "Das hoffe ich sehr! Frag deine Eltern."
@@ -4691,7 +4708,14 @@
         "nicht notig",
         "egal",
         "brauche ich nicht",
-        "brauch ich nicht"
+        "brauch ich nicht",
+        "ohne blick",
+        "ohne domblick",
+        "ohne aussicht",
+        "normales zimmer",
+        "standardzimmer",
+        "zu teuer",
+        "lieber nicht"
        ],
        "reply": [
         "Kein Problem, dann ein Standardzimmer."
@@ -5165,7 +5189,7 @@
     "n3": {
      "say": [
       "Und was würde jemand sagen, der nicht deiner Meinung ist?",
-      "Wechsle jetzt mal die Seite: Was würde jemand sagen, der anders denkt?"
+      "Wechsle jetzt mal die Perspektive: Was würde jemand sagen, der anders denkt?"
      ],
      "fr": "Et que dirait quelqu'un qui n'est pas d'accord avec toi ?",
      "choices": [
