@@ -100,7 +100,7 @@
     if(resp.length){sec('🌬️ Respirations');resp.forEach((d,i)=>{const b=document.createElement('button');b.className='rx-card';
       b.innerHTML=`<span class="rx-ce">🌬️</span><span class="rx-ct"><b>${esc(d.nom)}</b><small>${d.dur||30} s · ${esc(d.age||'')} ans</small></span><span class="rx-cs">▶</span>`;
       b.onclick=()=>{try{sndTap();}catch(e){}APP._retRelax=true;startDefi(d,i,resp);};c.appendChild(b);});}
-    const y=document.createElement('button');y.className='rx-lien';y.innerHTML='🧘 Envie de bouger en douceur ? Le <b>yoga</b> et le <b>yoga en famille</b> sont dans Sport ›';
+    const y=document.createElement('button');y.className='rx-lien';y.textContent='🧘 Envie de bouger en douceur ? Le yoga et le yoga en famille sont dans Sport ›';
     y.onclick=()=>{try{sndTap();}catch(e){}(APP.tabKey=APP.tabKey||{}).defis='yoga';openMod('defis');};c.appendChild(y);
     c.insertAdjacentHTML('beforeend',`<p class="rx-note">Ces exercices sont des moments de calme et d'attention, pas un soin. En cas de difficulté qui dure, parlez-en à l'enseignant ou au médecin.</p>`);
   }
