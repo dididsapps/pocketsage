@@ -1091,7 +1091,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=142">
+<link rel="stylesheet" href="css/jeux.css?v=143">
 </head>
 <body>
 
@@ -1660,11 +1660,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=142"></script>
-<script src="js/jeux-cerveau.js?v=142"></script>
-<script src="js/coach-voix.js?v=142"></script>
-<script src="js/monde-interieur.js?v=142"></script>
-<script src="js/monde-plus.js?v=142"></script>
+<script src="js/jeux.js?v=143"></script>
+<script src="js/jeux-cerveau.js?v=143"></script>
+<script src="js/coach-voix.js?v=143"></script>
+<script src="js/monde-interieur.js?v=143"></script>
+<script src="js/monde-plus.js?v=143"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -12366,6 +12366,13 @@ function renderList(items,mod,tabMeta){
   const _sa=_getSliderAge(),_sAll=_globalShowAll;
   if(CLASS_MODS.includes(mod)){const cl=_selClasse();items=items.filter(i=>_classeFits(i,cl));}
   else if(!_sAll&&mod!=='langues') items=items.filter(i=>_ageMatch(i.age||i.classe&&_classeToAgeRange(i.classe),_sa,false));
+  const _errs=p&&p.done?items.filter(i=>i&&i.id&&p.done[i.id]===false&&(i.enonce||i.situation)):[];
+  if(_errs.length){
+    const r=document.createElement('button');r.className='nxtbtn show';r.style.margin='0 0 10px';
+    r.textContent='🔁 Revoir mes erreurs ('+_errs.length+')';
+    r.onclick=()=>{sndTap();const l=_errs.slice().sort(()=>Math.random()-.5);startEx(l[0],mod,0,l);};
+    el.appendChild(r);
+  }
   items.forEach((item,idx)=>{
     const done=p&&p.done&&p.done[item.id];
     const d=document.createElement('div');d.className='ecard'+(done?' done':'');
@@ -14516,8 +14523,26 @@ function ans(ok,btn,cont,item,c){
   else{sndOK();senseiOK();}
   qStat(item,ok,btn&&(btn.dataset.v||btn.textContent));
   markDone(item,ok,c);qAvisRow(item,c);
+  mkExpl(item,ok,c);
+  if(!ok)reposerPlusTard(item);
   if(APP.car&&ok)setTimeout(()=>ttsSpeak('Bravo ! Bonne réponse !'),300);
   if(APP.car&&!ok)setTimeout(()=>ttsSpeak('Pas tout à fait. Essaie encore !'),300);
+}
+
+// Explication montrée après la réponse (toujours après une erreur ; après une bonne réponse si la question est difficile)
+function mkExpl(item,ok,c){
+  if(!item||!item.expl||c.querySelector('.q-expl'))return;
+  if(ok&&(parseInt(item.diff)||1)<3)return;
+  const ex=document.createElement('div');ex.className='q-expl';
+  ex.style.cssText='background:var(--ml);border-radius:11px;padding:11px;margin-top:9px;font-size:13px;font-weight:600;color:var(--t);line-height:1.5';
+  ex.textContent='💡 '+item.expl;
+  const res=c.querySelector('.resbanner');if(res&&res.nextSibling)c.insertBefore(ex,res.nextSibling);else c.appendChild(ex);
+}
+// Question ratée : elle revient une fois en fin de série (et reste dans « Revoir mes erreurs »)
+function reposerPlusTard(item){
+  try{const ce=APP.curEx;if(!ce||!Array.isArray(ce.list)||item._reprise)return;
+    if(ce.list.slice(ce.idx+1).some(q=>q&&q.id===item.id))return;
+    ce.list=ce.list.concat([Object.assign({},item,{_reprise:true})]);}catch(e){}
 }
 
 function ansPol(ch,btn,cont,item,c){
@@ -15801,7 +15826,8 @@ function advHandleAnswer(ok, btn, container, item, c, isPol){
   c.appendChild(res);
   // Bouton TTS pour la réponse correcte
   const answerTxt=item.sage||item.rep||item.reponse||'';
-  const explainTxt=item.explication||item.aide||'';
+  const explainTxt=item.explication||item.aide||item.expl||'';
+  if(!isPol)mkExpl(item,ok,c);
   const ttsTxt=[ok?'Bravo !':'Pas tout à fait.', answerTxt?'La bonne réponse est : '+answerTxt:'', explainTxt].filter(Boolean).join(' ');
   const ttsRow=document.createElement('div');
   ttsRow.style.cssText='display:flex;justify-content:center;margin:10px 0 4px';
@@ -19131,16 +19157,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=142"></script>
-<script src="js/questions-plus.js?v=142"></script>
-<script src="js/parcours-data.js?v=142"></script>
-<script src="js/parcours.js?v=142"></script>
-<script src="js/fiches.js?v=142"></script>
-<script src="js/relax.js?v=142"></script>
-<script src="js/ccm.js?v=142"></script>
-<script src="js/sport-illus.js?v=142"></script>
-<script src="js/savoirs-langue.js?v=142"></script>
-<script src="js/i18n-ui.js?v=142"></script>
+<script src="js/questions-plus-data.js?v=143"></script>
+<script src="js/questions-plus.js?v=143"></script>
+<script src="js/parcours-data.js?v=143"></script>
+<script src="js/parcours.js?v=143"></script>
+<script src="js/fiches.js?v=143"></script>
+<script src="js/relax.js?v=143"></script>
+<script src="js/ccm.js?v=143"></script>
+<script src="js/sport-illus.js?v=143"></script>
+<script src="js/savoirs-langue.js?v=143"></script>
+<script src="js/i18n-ui.js?v=143"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
