@@ -1,0 +1,1863 @@
+[
+ {
+  "id": "PT-CP-081",
+  "action": "corriger",
+  "hint": "Pense au moment présent : pas demain, pas plus tard.",
+  "expl": "'Agora' = maintenant. 'Amanhã' = demain, 'Depois' = après.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-082",
+  "action": "corriger",
+  "hint": "C'est l'endroit où tu te trouves, tout près de toi.",
+  "expl": "'Aqui' = ici (tout près). 'Ali' = là (un peu plus loin), 'Lá' = là-bas (loin).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-083",
+  "action": "corriger",
+  "hint": "Pense à un endroit loin de toi, qu'on montre du doigt au loin.",
+  "expl": "Du plus près au plus loin : 'aqui' (ici), 'ali' (là), 'lá' (là-bas).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-084",
+  "action": "corriger",
+  "hint": "On l'utilise pour dire qu'on fait quelque chose ensemble, par exemple aller à l'école avec sa maman.",
+  "expl": "'Com' = avec. 'Sem' = sans, 'Para' = pour. 'Vou com minha mãe' = je vais avec ma mère.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-085",
+  "action": "corriger",
+  "hint": "Pense à un café où l'on n'a pas mis de sucre : il manque quelque chose.",
+  "expl": "'Sem' = sans : 'sem açúcar' = sans sucre. 'Com' = avec, 'Por' = par.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-086",
+  "action": "corriger",
+  "hint": "Pense à un objet posé au-dessus d'une table.",
+  "expl": "'Em cima de' = sur. 'Embaixo de' = sous, 'Dentro de' = dans.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-087",
+  "action": "corriger",
+  "hint": "'Mesa' = table. Où est le livre : au-dessus, en dessous ou à l'intérieur ?",
+  "expl": "'Em cima da mesa' = sur la table ('da' = 'de' + 'a').",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-088",
+  "action": "corriger",
+  "hint": "'Escola' = école. Cherche le mouvement : on y va, on en revient, ou on y est déjà ?",
+  "expl": "'Vou para a escola' = je vais à l'école. 'Venho da escola' = je reviens de l'école, 'Estou na escola' = je suis à l'école.",
+  "choix": [
+   "Venho da escola",
+   "Vou para a escola",
+   "Estou na escola"
+  ],
+  "rep": "Vou para a escola",
+  "note": "Au Brésil on dit 'Vou para a escola' ; 'Vou na escola' (familier) était un distracteur contestable. Choix refaits sur le sens. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-089",
+  "action": "corriger",
+  "hint": "Lis chaque phrase : de quoi parle-t-elle, et quelle couleur cite-t-elle ?",
+  "expl": "'Minha cor preferida é azul' = ma couleur préférée est le bleu. 'Verde' = vert. Au Brésil, on dit 'minha' sans 'a' devant.",
+  "choix": [
+   "Minha cor preferida é verde",
+   "Minha cor preferida é azul",
+   "Meu animal preferido é o gato"
+  ],
+  "rep": "Minha cor preferida é azul",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. La bonne réponse était la seule phrase longue : distracteurs refaits sur le même modèle. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-090",
+  "action": "corriger",
+  "hint": "On veut savoir quel animal la personne aime le plus, pas si elle en a un.",
+  "expl": "'Qual é o seu animal preferido?' = quel est ton animal préféré ? Au Brésil, on tutoie avec 'você' et 'seu'.",
+  "choix": [
+   "Qual é o seu animal preferido?",
+   "Que animal você tem?",
+   "Você gosta de animais?"
+  ],
+  "rep": "Qual é o seu animal preferido?",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('teu', 'tens', 'gostas' → 'seu', 'você'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-091",
+  "action": "corriger",
+  "hint": "Pense au verbe 'avoir', pas au verbe 'être'.",
+  "expl": "'Ter' = avoir : 'Tenho um gato' = j'ai un chat. 'Sou um gato' = je suis un chat !",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-092",
+  "action": "corriger",
+  "hint": "Pour décrire comment est une chose, on utilise le verbe 'ser'. Regarde aussi si 'casa' est masculin ou féminin.",
+  "expl": "'Minha casa é grande' = ma maison est grande. 'Casa' est féminin ('minha', pas 'meu'), et 'grande' reste au singulier.",
+  "choix": [
+   "Minha casa é grande",
+   "Minha casa é grandes",
+   "Meu casa é grande"
+  ],
+  "rep": "Minha casa é grande",
+  "note": "'A minha casa é grande' et 'Minha casa é grande' étaient deux bonnes réponses (la 2e est la forme du Brésil). Choix refaits sur l'accord. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-093",
+  "action": "corriger",
+  "hint": "Il sert à dire qu'une chose existe quelque part : « ... um gato no jardim ».",
+  "expl": "'Há' = il y a (verbe 'haver'). Au Brésil, on dit aussi très souvent 'tem' à l'oral : 'Tem um gato no jardim'.",
+  "choix": [
+   "É",
+   "Há",
+   "Está"
+  ],
+  "rep": "Há",
+  "note": "'Tem' (il y a, à l'oral au Brésil) était aussi une bonne réponse : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-094",
+  "action": "corriger",
+  "hint": "C'est la question qu'on pose au magasin pour connaître le prix.",
+  "expl": "'Quanto custa?' = combien ça coûte ? On peut aussi dire 'Quanto é?'.",
+  "choix": [
+   "Quanto custa?",
+   "Quantos anos?",
+   "Que horas são?"
+  ],
+  "rep": "Quanto custa?",
+  "note": "'Quanto é?' et 'Qual é o preço?' étaient aussi corrects (l'ancien indice le disait) : distracteurs remplacés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-095",
+  "action": "corriger",
+  "hint": "On utilise le verbe 'gostar de' pour dire qu'on aime quelque chose. Attention : 'de' + 'o' se collent.",
+  "expl": "'Gosto do Brasil' = j'aime le Brésil ('do' = 'de' + 'o'). 'Sou do Brasil' = je suis du Brésil.",
+  "enonce": "Comment dit-on 'j'aime le Brésil' en portugais ?",
+  "choix": [
+   "Gosto o Brasil",
+   "Gosto do Brasil",
+   "Sou do Brasil"
+  ],
+  "rep": "Gosto do Brasil",
+  "note": "'Amo Portugal' et 'Adoro Portugal' étaient aussi corrects. Question recentrée sur le Brésil, choix à une seule bonne réponse. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-096",
+  "action": "corriger",
+  "hint": "'Tempo' veut dire ici 'le temps qu'il fait'. Le beau temps, il est bon ou mauvais ?",
+  "expl": "'O tempo está bom' = il fait beau. 'O tempo está ruim' = il fait mauvais, 'Faz frio' = il fait froid.",
+  "choix": [
+   "O tempo está ruim",
+   "O tempo está bom",
+   "Faz frio"
+  ],
+  "rep": "O tempo está bom",
+  "note": "'Está sol' n'est pas brésilien et 'Faz calor' était proche du sens. Choix refaits. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-097",
+  "action": "corriger",
+  "hint": "La fatigue, ça passe après une bonne nuit : c'est un état du moment.",
+  "expl": "Pour un état passager, on utilise 'estar' : 'Estou cansado' (garçon) / 'Estou cansada' (fille).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-098",
+  "action": "corriger",
+  "hint": "On le crie à quelqu'un qui a réussi quelque chose, ou le jour de sa fête.",
+  "expl": "'Parabéns!' = félicitations ! On le dit aussi pour un anniversaire : 'Parabéns pelo seu aniversário!'.",
+  "choix": [
+   "Bonne chance !",
+   "Félicitations !",
+   "Bon appétit !"
+  ],
+  "rep": "Félicitations !",
+  "note": "La bonne réponse était la seule avec « / » : choix simplifiés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-099",
+  "action": "corriger",
+  "hint": "On le dit avant de commencer à manger ; le mot ressemble au français.",
+  "expl": "'Bom apetite!' = bon appétit ! On entend aussi 'Bom proveito!'. 'Boa viagem' = bon voyage, 'Boa sorte' = bonne chance.",
+  "choix": [
+   "Boa viagem",
+   "Bom apetite",
+   "Boa sorte"
+  ],
+  "rep": "Bom apetite",
+  "note": "'Bom proveito' (distracteur) veut aussi dire bon appétit : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-100",
+  "action": "corriger",
+  "hint": "Attention au faux ami : en portugais, la chance se dit avec un mot qui ressemble à 'sorte'.",
+  "expl": "'Boa sorte' = bonne chance ('sorte' = chance). 'Bom apetite' = bon appétit, 'Bom dia' = bonjour.",
+  "note": "Indice réécrit : l'ancien donnait la réponse."
+ },
+ {
+  "id": "PT-CP-101",
+  "action": "corriger",
+  "hint": "'Até' veut dire 'jusqu'à' : on se reverra plus tard.",
+  "expl": "'Até logo' = à bientôt / à tout à l'heure. 'Adeus' = adieu, 'Boa noite' = bonne nuit.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-102",
+  "action": "corriger",
+  "hint": "'Até' veut dire 'jusqu'à'. Demain se dit 'amanhã'.",
+  "expl": "'Até amanhã' = à demain. 'Até logo' = à tout à l'heure, 'Até mais' = à plus tard.",
+  "choix": [
+   "Até logo",
+   "Até amanhã",
+   "Até mais"
+  ],
+  "note": "'Até já' (surtout au Portugal) remplacé par 'Até mais'. Indice réécrit (l'ancien donnait la réponse)."
+ },
+ {
+  "id": "PT-CP-103",
+  "action": "corriger",
+  "hint": "'Calor' ressemble à 'chaleur'.",
+  "expl": "'Faz calor' = il fait chaud. 'Faz frio' = il fait froid.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-104",
+  "action": "corriger",
+  "hint": "C'est la saison où les fleurs poussent ; le mot ressemble à l'anglais 'primary' ou au français 'prime'.",
+  "expl": "'Primavera' = printemps. Le mot est le même en espagnol et en italien. Au Brésil, le printemps va de septembre à décembre !",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-105",
+  "action": "corriger",
+  "hint": "C'est la saison des grandes vacances et de la plage.",
+  "expl": "'Verão' = été. Attention : au Brésil (hémisphère Sud), l'été tombe de décembre à mars !",
+  "note": "Indice réécrit (anecdote sur le Portugal remplacée par un fait sur le Brésil)."
+ },
+ {
+  "id": "PT-CP-106",
+  "action": "corriger",
+  "hint": "C'est la saison où les feuilles tombent ; le mot ressemble à l'anglais 'autumn'.",
+  "expl": "'Outono' = automne (du latin 'autumnus').",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-107",
+  "action": "corriger",
+  "hint": "Pense au mot 'hiberner' : les ours dorment pendant cette saison.",
+  "expl": "'Inverno' = hiver (du latin 'hibernum', comme 'hibernation').",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-108",
+  "action": "corriger",
+  "hint": "Ce mot ressemble beaucoup au français et à l'anglais 'north'.",
+  "expl": "'Norte' = nord. 'Sul' = sud, 'Leste' = est.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-109",
+  "action": "corriger",
+  "hint": "C'est la direction opposée au nord ; le mot est très court.",
+  "expl": "'Sul' = sud. Le Brésil s'étend jusque très loin dans l'hémisphère Sud.",
+  "note": "Indice réécrit."
+ },
+ {
+  "id": "PT-CP-110",
+  "action": "corriger",
+  "hint": "C'est le côté où le soleil se lève le matin.",
+  "expl": "'Leste' = est. 'O sol nasce no leste' = le soleil se lève à l'est. 'Oeste' = ouest.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-111",
+  "action": "corriger",
+  "hint": "C'est le côté où le soleil se couche le soir.",
+  "expl": "'Oeste' = ouest. Le Portugal est le pays le plus à l'ouest de l'Europe continentale.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-112",
+  "action": "supprimer",
+  "note": "Doublon de PT_1 (PT-GS-016, PT-GS-070, PT-CP-035 : 'rouge' = 'Vermelho'), déjà mieux placé en niveau."
+ },
+ {
+  "id": "PT-CP-113",
+  "action": "corriger",
+  "hint": "'Vir' = venir. Cherche la phrase qui dit d'où tu arrives.",
+  "expl": "'Venho da França' = je viens de France. Au Brésil on dit 'da França' (avec article). 'Moro na França' = j'habite en France.",
+  "choix": [
+   "Venho da França",
+   "Vou para a França",
+   "Moro na França"
+  ],
+  "rep": "Venho da França",
+  "note": "'Sou de França' (= je suis de France) avait le même sens ; et le Brésil dit 'da França'. Choix refaits. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-114",
+  "action": "corriger",
+  "hint": "Cette ville est au bord du fleuve Tage, près de l'océan.",
+  "expl": "La capitale du Portugal est 'Lisboa' (Lisbonne). Porto et Faro sont d'autres villes portugaises. (La capitale du Brésil, elle, est Brasília.)",
+  "choix": [
+   "Porto",
+   "Lisboa",
+   "Faro"
+  ],
+  "rep": "Lisboa",
+  "note": "La bonne réponse était la seule avec une parenthèse : choix en portugais seulement. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-115",
+  "action": "corriger",
+  "hint": "Pense à la grande étendue d'eau salée où l'on se baigne en vacances.",
+  "expl": "'O mar' = la mer. 'O rio' = le fleuve, 'O lago' = le lac. Le Brésil a plus de 7 000 km de côtes sur l'océan Atlantique.",
+  "note": "Indice réécrit (chiffre des côtes portugaises remplacé). L'ancien n'aidait pas à trouver."
+ },
+ {
+  "id": "PT-CP-116",
+  "action": "corriger",
+  "hint": "C'est de l'eau qui coule jusqu'à la mer ; une grande ville du Brésil porte ce mot dans son nom.",
+  "expl": "'O rio' = le fleuve, la rivière. 'Rio de Janeiro' veut dire 'fleuve de janvier' : les explorateurs y sont arrivés en janvier 1502.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-117",
+  "action": "corriger",
+  "hint": "Le mot ressemble au français ; c'est très haut et parfois couvert de neige.",
+  "expl": "'A montanha' = la montagne. 'A praia' = la plage, 'O rio' = le fleuve.",
+  "note": "Indice légèrement réécrit."
+ },
+ {
+  "id": "PT-CP-118",
+  "action": "corriger",
+  "hint": "On y va pour le sable et les vagues. Copacabana à Rio en est une très célèbre !",
+  "expl": "'A praia' = la plage. 'A montanha' = la montagne, 'O jardim' = le jardin.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-119",
+  "action": "corriger",
+  "hint": "La nationalité ne change pas : on utilise le verbe 'ser'.",
+  "expl": "'Sou brasileiro' = je suis brésilien ('brasileira' pour une fille). On dit 'sou' (ser) pour la nationalité, pas 'estou'.",
+  "enonce": "Comment dit-on 'je suis brésilien' en portugais ?",
+  "choix": [
+   "Estou brasileiro",
+   "Sou brasileiro",
+   "Falo brasileiro"
+  ],
+  "rep": "Sou brasileiro",
+  "note": "La bonne réponse était la seule avec « / ». Recentré sur le Brésil, choix sans barre. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-120",
+  "action": "supprimer",
+  "note": "Doublon de PT_1 PT-GS-040 ('école' = 'Escola'), déjà placé plus bas en niveau."
+ },
+ {
+  "id": "PT-CP-121",
+  "action": "corriger",
+  "hint": "C'est le chemin bordé de maisons où passent les voitures.",
+  "expl": "'Rua' = rue. 'Escola' = école, 'Praça' = place.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-122",
+  "action": "corriger",
+  "hint": "C'est un grand espace ouvert au milieu de la ville, souvent avec une fontaine.",
+  "expl": "'Praça' = place publique (comme 'plaza' en espagnol). 'Rua' = rue, 'Avenida' = avenue.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-123",
+  "action": "corriger",
+  "hint": "Le mot ressemble beaucoup au français ; on y fait les grosses courses.",
+  "expl": "'Supermercado' = supermarché. 'Padaria' = boulangerie, 'Farmácia' = pharmacie.",
+  "enonce": "Comment dit-on 'supermarché' en portugais ?",
+  "note": "Énoncé corrigé ('épicerie' ≠ supermarché). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-124",
+  "action": "corriger",
+  "hint": "Ce mot vient de 'pão', qui veut dire pain.",
+  "expl": "'Padaria' = boulangerie (de 'pão', pain). 'Confeitaria' = pâtisserie. Au Brésil, on y achète le 'pão francês' du matin !",
+  "choix": [
+   "Supermercado",
+   "Padaria",
+   "Confeitaria"
+  ],
+  "note": "Distracteur 'Pastelaria' (pâtisserie au Portugal, mais boutique de 'pastéis' au Brésil) remplacé par 'Confeitaria'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-125",
+  "action": "corriger",
+  "hint": "On y achète des médicaments ; le mot ressemble au français.",
+  "expl": "'Farmácia' = pharmacie. 'Padaria' = boulangerie, 'Hospital' = hôpital.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-126",
+  "action": "corriger",
+  "hint": "Le mot s'écrit presque comme en français, mais sans accent.",
+  "expl": "'Hospital' = hôpital. 'Farmácia' = pharmacie.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-127",
+  "action": "corriger",
+  "hint": "Être malade, ça passe : c'est un état du moment.",
+  "expl": "Pour un état passager, on utilise 'estar' : 'Estou doente' = je suis malade.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-128",
+  "action": "corriger",
+  "hint": "'Cabeça' = tête, 'barriga' = ventre. Au Brésil, on dit qu'on est « avec » une douleur.",
+  "expl": "'Estou com dor de cabeça' = j'ai mal à la tête. 'Estou com dor de barriga' = j'ai mal au ventre.",
+  "choix": [
+   "Estou com dor de barriga",
+   "Estou com dor de cabeça",
+   "Estou com fome"
+  ],
+  "rep": "Estou com dor de cabeça",
+  "note": "'Tenho dores de cabeça' est la tournure du Portugal et 'A minha cabeça dói' était aussi correct. Forme du Brésil, choix refaits."
+ },
+ {
+  "id": "PT-CP-129",
+  "action": "corriger",
+  "hint": "'Médico' = médecin. Cherche la phrase qui demande de le faire venir.",
+  "expl": "'Chama o médico!' = appelle le médecin ! ('chamar' = appeler).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-130",
+  "action": "corriger",
+  "hint": "Au Brésil, on met le petit mot 'me' devant le verbe. 'Ajudar' = aider.",
+  "expl": "'Me ajuda!' = aide-moi ! 'Me espera!' = attends-moi, 'Me liga!' = appelle-moi (au téléphone).",
+  "choix": [
+   "Me espera!",
+   "Me ajuda!",
+   "Me liga!"
+  ],
+  "rep": "Me ajuda!",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('Ajuda-me' → 'Me ajuda'). 'Socorro!' (au secours) était trop proche du sens : distracteurs refaits. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-131",
+  "action": "corriger",
+  "hint": "C'est le mot qu'on crie quand on est en danger.",
+  "expl": "'Socorro!' = au secours ! 'Cuidado!' = attention !, 'Silêncio!' = silence !",
+  "choix": [
+   "Cuidado!",
+   "Socorro!",
+   "Silêncio!"
+  ],
+  "note": "Distracteur 'Ajuda-me!' (proche du sens, et forme du Portugal) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-132",
+  "action": "corriger",
+  "hint": "'Pouco' veut dire 'peu'.",
+  "expl": "'Falo um pouco de português' = je parle un peu portugais. 'Muito' = beaucoup.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-133",
+  "action": "supprimer",
+  "note": "'Perceber' au sens de comprendre est du Portugal (au Brésil = remarquer) ; et doublon de PT_1 PT-CP-043 ('je ne comprends pas')."
+ },
+ {
+  "id": "PT-CP-134",
+  "action": "corriger",
+  "hint": "'Se diz' veut dire 'se dit'.",
+  "expl": "'Como se diz X em português?' = comment dit-on X en portugais ? Très utile pour apprendre !",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-135",
+  "action": "corriger",
+  "hint": "On montre un objet qu'on ne connaît pas.",
+  "expl": "'O que é isso?' = qu'est-ce que c'est ? 'Quem é?' = qui est-ce ?, 'Onde está?' = où est-ce ?",
+  "choix": [
+   "Quem é?",
+   "O que é isso?",
+   "Onde está?"
+  ],
+  "rep": "O que é isso?",
+  "note": "'O que é isto?' → 'O que é isso?' (plus courant au Brésil). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-136",
+  "action": "corriger",
+  "hint": "Le mot ressemble au français ; on le dit quand on se régale.",
+  "expl": "'Está delicioso!' = c'est délicieux ! 'Está horrível!' = c'est horrible !, 'Estou cheio!' = je n'ai plus faim.",
+  "choix": [
+   "Está horrível!",
+   "Está delicioso!",
+   "Estou cheio!"
+  ],
+  "note": "'É bom!' (c'est bon) était trop proche du sens : distracteurs refaits. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-137",
+  "action": "supprimer",
+  "note": "Doublon de PT_1 PT-GS-071 ('Tenho fome' = j'ai faim), déjà placé plus bas en niveau."
+ },
+ {
+  "id": "PT-CP-138",
+  "action": "corriger",
+  "hint": "On le dit à la fin du repas, quand on ne peut plus rien avaler.",
+  "expl": "'Estou satisfeito' (garçon) / 'Estou satisfeita' (fille) = je suis rassasié(e), j'ai bien mangé. Entre amis, on dit aussi 'Estou cheio'.",
+  "choix": [
+   "Estou com fome",
+   "Estou satisfeito",
+   "Estou com sede"
+  ],
+  "rep": "Estou satisfeito",
+  "enonce": "Comment dit-on 'je suis rassasié' en portugais ?",
+  "note": "La bonne réponse était la seule avec « / » et 'Não tenho fome' avait presque le même sens. Choix refaits. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-139",
+  "action": "corriger",
+  "hint": "'Caro' = cher. Pour dire 'trop', on met 'demais' après le mot.",
+  "expl": "'É caro demais' = c'est trop cher. 'É barato demais' = c'est trop bon marché. 'É muito caro' = c'est très cher.",
+  "choix": [
+   "É barato demais",
+   "É caro demais",
+   "É grátis"
+  ],
+  "rep": "É caro demais",
+  "note": "'Muito' veut dire 'très', pas 'trop' : réponse corrigée. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-140",
+  "action": "corriger",
+  "hint": "C'est le contraire de 'caro' (cher).",
+  "expl": "'É barato' = c'est bon marché, pas cher. 'É caro' = c'est cher, 'É grátis' = c'est gratuit.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CP-141",
+  "action": "supprimer",
+  "note": "Doublon interne de PT-CP-081 ('maintenant' = 'Agora')."
+ },
+ {
+  "id": "PT-CE1-001",
+  "action": "corriger",
+  "hint": "Verbes en -ar avec 'nós' : la terminaison est '-amos'.",
+  "expl": "'Nós falamos' = nous parlons. 'Eles falam' = ils parlent, 'Eu falo' = je parle.",
+  "enonce": "Conjugue 'falar' (parler) avec 'nós' (nous) au présent.",
+  "choix": [
+   "Falam",
+   "Falamos",
+   "Falo"
+  ],
+  "rep": "Falamos",
+  "note": "Doublon de PT_1 PT-CP-071 ('je parle' = 'Falo') : question passée à 'nós'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-002",
+  "action": "corriger",
+  "hint": "Avec 'você', le verbe se conjugue comme avec 'ele' (il).",
+  "expl": "'Você fala português?' = tu parles portugais ? Au Brésil, on tutoie avec 'você' + verbe à la 3e personne.",
+  "enonce": "Conjugue 'falar' avec 'você' (tu, au Brésil) au présent.",
+  "choix": [
+   "Falo",
+   "Fala",
+   "Falamos"
+  ],
+  "rep": "Fala",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. (tu → você). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-003",
+  "action": "corriger",
+  "hint": "Verbes en -er avec 'nós' : la terminaison est '-emos'.",
+  "expl": "'Nós comemos' = nous mangeons. 'Eles comem' = ils mangent, 'Eu como' = je mange.",
+  "enonce": "Conjugue 'comer' (manger) avec 'nós' (nous) au présent.",
+  "choix": [
+   "Comem",
+   "Comemos",
+   "Como"
+  ],
+  "rep": "Comemos",
+  "note": "Doublon de PT_1 PT-CP-060 ('je mange' = 'Como') : question passée à 'nós'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-004",
+  "action": "corriger",
+  "hint": "Avec 'você', le verbe se conjugue comme avec 'ele' (il).",
+  "expl": "'O que você bebe?' = qu'est-ce que tu bois ? 'Eu bebo' = je bois, 'nós bebemos' = nous buvons.",
+  "enonce": "Conjugue 'beber' (boire) avec 'você' (tu, au Brésil) au présent.",
+  "choix": [
+   "Bebo",
+   "Bebe",
+   "Bebemos"
+  ],
+  "rep": "Bebe",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. (tu → você). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-005",
+  "action": "corriger",
+  "hint": "Avec 'eu' (je), les verbes réguliers se terminent par '-o'.",
+  "expl": "'Eu parto' = je pars. 'Parto amanhã' = je pars demain.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-006",
+  "action": "corriger",
+  "hint": "'Leite' ressemble à 'lait'.",
+  "expl": "'O gato bebe leite' = le chat boit du lait.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-007",
+  "action": "corriger",
+  "hint": "'Maçã' est un fruit rouge ou vert.",
+  "expl": "'A menina come uma maçã' = la fille mange une pomme.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-008",
+  "action": "corriger",
+  "hint": "C'est une chanson qu'on chante en touchant chaque partie du corps, de haut en bas.",
+  "expl": "'Cabeça, ombros, joelhos e pés' = tête, épaules, genoux et pieds. Au Brésil, la comptine se chante 'Cabeça, ombro, joelho e pé'.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-009",
+  "action": "corriger",
+  "hint": "On s'en sert pour voir.",
+  "expl": "'Os olhos' = les yeux ('o olho' = l'œil). Le pluriel est régulier (on ajoute -s), seul le son du 'o' change.",
+  "note": "Erreur corrigée : l'ancien indice disait « pluriel irrégulier », or 'olhos' est régulier. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-010",
+  "action": "corriger",
+  "hint": "C'est entre l'épaule et la main.",
+  "expl": "'O braço' = le bras. 'A perna' = la jambe, 'O ombro' = l'épaule.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-011",
+  "action": "corriger",
+  "hint": "On s'en sert pour marcher et courir.",
+  "expl": "'A perna' = la jambe. 'O braço' = le bras, 'O joelho' = le genou.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-012",
+  "action": "corriger",
+  "hint": "C'est l'articulation au milieu de la jambe.",
+  "expl": "'O joelho' = le genou. 'O tornozelo' = la cheville.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (et sa prononciation était approximative)."
+ },
+ {
+  "id": "PT-CE1-013",
+  "action": "corriger",
+  "hint": "On le tient quand on a trop mangé !",
+  "expl": "'A barriga' = le ventre. Le mot médical est 'o abdômen'.",
+  "note": "Indice réécrit ; 'abdómen' (Portugal) → 'abdômen' (Brésil)."
+ },
+ {
+  "id": "PT-CE1-014",
+  "action": "corriger",
+  "hint": "C'est derrière toi ; en portugais ce mot est toujours au pluriel.",
+  "expl": "'As costas' = le dos (toujours au pluriel). 'A barriga' = le ventre, 'O pescoço' = le cou.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-015",
+  "action": "corriger",
+  "hint": "C'est ce qui relie la tête aux épaules.",
+  "expl": "'O pescoço' = le cou. 'O ombro' = l'épaule.",
+  "note": "Indice réécrit : l'ancien donnait la réponse avec une prononciation fausse ('pezossou')."
+ },
+ {
+  "id": "PT-CE1-016",
+  "action": "corriger",
+  "hint": "On le met devant 'menino' (garçon) ou 'livro' (livre).",
+  "expl": "Articles définis : 'o' (masc. sing.), 'a' (fém. sing.), 'os' (masc. plur.), 'as' (fém. plur.).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-017",
+  "action": "corriger",
+  "hint": "On le met devant 'menina' (fille) ou 'casa' (maison).",
+  "expl": "'A casa' = la maison, 'a escola' = l'école. 'A' est l'article féminin singulier.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-018",
+  "action": "corriger",
+  "hint": "La plupart des mots portugais font leur pluriel comme en français, avec une seule lettre en plus.",
+  "expl": "'Livro' → 'livros' : on ajoute -s.",
+  "choix": [
+   "Livros",
+   "Livroes",
+   "Livrões"
+  ],
+  "note": "Distracteur 'Livres' (mot français) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-019",
+  "action": "corriger",
+  "hint": "Les mots en -ão n'ont pas tous le même pluriel : pour celui-ci, pense à 'mãe' (maman).",
+  "expl": "'Pão' → 'pães'. Les mots en -ão font leur pluriel en -ães, -ãos ou -ões selon le mot ('mão' → 'mãos', 'leão' → 'leões').",
+  "enonce": "Quel est le pluriel de 'pão' (pain) ?",
+  "choix": [
+   "Pãos",
+   "Pães",
+   "Pões"
+  ],
+  "rep": "Pães",
+  "note": "'Cão' (chien) se dit plutôt 'cachorro' au Brésil : exemple remplacé par 'pão'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-020",
+  "action": "corriger",
+  "hint": "'Flor' (fleur) est féminin : l'adjectif doit s'accorder.",
+  "expl": "'As flores são bonitas' = les fleurs sont belles : 'as', 'bonitas' (féminin pluriel).",
+  "choix": [
+   "As flores são bonito",
+   "As flores são bonitas",
+   "Os flores são bonitos"
+  ],
+  "note": "'As flores estão bonitas' était aussi correct : choix refaits sur l'accord. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-021",
+  "action": "corriger",
+  "hint": "'Morar' veut dire habiter.",
+  "expl": "'Onde você mora?' = où habites-tu ? 'De onde você é?' = d'où viens-tu ?",
+  "enonce": "Que signifie 'Onde você mora?' ?",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('Onde moras?' → 'Onde você mora?'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-022",
+  "action": "corriger",
+  "hint": "'Morar' = habiter. Cherche le bon type de logement.",
+  "expl": "'Moro em uma casa' = j'habite dans une maison. 'Apartamento' = appartement, 'fazenda' = ferme.",
+  "choix": [
+   "Moro em um apartamento",
+   "Moro em uma casa",
+   "Moro em uma fazenda"
+  ],
+  "rep": "Moro em uma casa",
+  "note": "'Vivo em uma casa' était aussi correct : choix refaits ; forme brésilienne 'em uma'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-023",
+  "action": "corriger",
+  "hint": "C'est le côté du cœur.",
+  "expl": "'À esquerda' = à gauche. 'À direita' = à droite, 'Em frente' = tout droit.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-024",
+  "action": "corriger",
+  "hint": "C'est le contraire de gauche.",
+  "expl": "'À direita' = à droite. 'À esquerda' = à gauche.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-025",
+  "action": "corriger",
+  "hint": "On continue sans tourner.",
+  "expl": "'Em frente' = tout droit. 'Siga em frente' = continuez tout droit.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-026",
+  "action": "corriger",
+  "hint": "'Virar' = tourner. Cherche de quel côté.",
+  "expl": "'Vira à esquerda' = tourne à gauche ('esquerda' = gauche).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-027",
+  "action": "corriger",
+  "hint": "Au Brésil, les devoirs s'appellent la « leçon de maison ».",
+  "expl": "'Faço minha lição de casa' = je fais mes devoirs. 'Arrumo meu quarto' = je range ma chambre.",
+  "choix": [
+   "Faço minha lição de casa",
+   "Arrumo meu quarto",
+   "Leio meu livro"
+  ],
+  "rep": "Faço minha lição de casa",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('trabalhos de casa' → 'lição de casa'). 'Estudo em casa' trop proche du sens : remplacé. Doublon de PT_4 PT-CM2-113, gardé ici (mieux placé). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-028",
+  "action": "corriger",
+  "hint": "Cherche la phrase qui parle de la matière qu'on aime le plus.",
+  "expl": "'Minha matéria preferida é matemática' = ma matière préférée est les maths. 'Gosto de matemática' = j'aime les maths.",
+  "choix": [
+   "Gosto de matemática",
+   "Minha matéria preferida é matemática",
+   "Estudo matemática"
+  ],
+  "rep": "Minha matéria preferida é matemática",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('A minha disciplina' → 'Minha matéria'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-029",
+  "action": "corriger",
+  "hint": "Le mot ressemble au français, avec un accent circonflexe.",
+  "expl": "'As ciências' = les sciences (du latin 'scientia').",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-030",
+  "action": "corriger",
+  "hint": "Le mot ressemble au français ; c'est la matière qui parle du passé.",
+  "expl": "'A história' = l'histoire. 'A geografia' = la géographie.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-031",
+  "action": "corriger",
+  "hint": "C'est la matière des cartes et des pays.",
+  "expl": "'A geografia' = la géographie.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-032",
+  "action": "corriger",
+  "hint": "Ça s'écoute et ça se chante.",
+  "expl": "'A música' = la musique. Le Brésil est célèbre pour la samba et la bossa nova !",
+  "note": "Indice réécrit (fado portugais remplacé par une référence brésilienne)."
+ },
+ {
+  "id": "PT-CE1-033",
+  "action": "corriger",
+  "hint": "C'est la matière où l'on court au gymnase.",
+  "expl": "'A educação física' = l'éducation physique (EPS). Le sport en général se dit 'o esporte' au Brésil.",
+  "enonce": "Comment dit-on 'l'éducation physique' (EPS) en portugais ?",
+  "choix": [
+   "A música",
+   "A educação física",
+   "A matemática"
+  ],
+  "note": "'O desporto' (= le sport, Portugal) était aussi une bonne réponse à 'le sport' : énoncé et choix précisés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-034",
+  "action": "corriger",
+  "hint": "'Esporte' ressemble à 'sport'. 'Qual' sert à demander lequel.",
+  "expl": "'Qual é o seu esporte favorito?' = quel est ton sport préféré ?",
+  "enonce": "Que signifie 'Qual é o seu esporte favorito?' ?",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('teu desporto' → 'seu esporte'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-035",
+  "action": "corriger",
+  "hint": "On utilise le même verbe que pour jouer à un jeu.",
+  "expl": "'Jogo futebol' = je joue au football ('jogar' = jouer). 'Assisto ao futebol' = je regarde le foot.",
+  "choix": [
+   "Assisto ao futebol",
+   "Jogo futebol",
+   "Gosto de futebol"
+  ],
+  "note": "'Pratico futebol' était aussi correct : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-036",
+  "action": "corriger",
+  "hint": "Pour un sport qui n'est pas un jeu de ballon, on utilise le verbe 'fazer' (faire).",
+  "expl": "'Faço natação' = je fais de la natation.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-037",
+  "action": "corriger",
+  "hint": "Le mot ressemble au français ; c'est la personne qui fait la classe.",
+  "expl": "'O professor' = le professeur ('a professora' au féminin). 'O aluno' = l'élève.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-038",
+  "action": "corriger",
+  "hint": "C'est l'enfant qui apprend en classe.",
+  "expl": "'O aluno' = l'élève ('a aluna' au féminin). 'O colega' = le camarade.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-039",
+  "action": "corriger",
+  "hint": "'Levantar' veut dire lever.",
+  "expl": "'Levanta o braço' = lève le bras. Pour demander la parole, on dit aussi 'Levanta a mão' (lève la main).",
+  "choix": [
+   "Baisse la tête",
+   "Lève le bras",
+   "Ouvre le livre"
+  ],
+  "rep": "Lève le bras",
+  "note": "La bonne réponse était la seule avec une parenthèse : simplifiée. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-040",
+  "action": "corriger",
+  "hint": "'Caderno' = cahier. Ouvrir se dit 'abrir'.",
+  "expl": "'Abra seu caderno' = ouvre ton cahier. 'Feche' = ferme, 'Leia' = lis.",
+  "choix": [
+   "Feche seu caderno",
+   "Abra seu caderno",
+   "Leia seu livro"
+  ],
+  "rep": "Abra seu caderno",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('Abre o teu' → 'Abra seu'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-041",
+  "action": "corriger",
+  "hint": "Fermer se dit 'fechar'.",
+  "expl": "'Feche seu livro' = ferme ton livre. 'Abra' = ouvre, 'Leia' = lis.",
+  "choix": [
+   "Abra seu livro",
+   "Feche seu livro",
+   "Leia seu caderno"
+  ],
+  "rep": "Feche seu livro",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('Fecha o teu' → 'Feche seu'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-042",
+  "action": "corriger",
+  "hint": "Le mot 'atenção' ressemble au français.",
+  "expl": "'Preste atenção!' = fais attention ! 'Silêncio!' = silence !, 'Sente-se!' = assieds-toi !",
+  "choix": [
+   "Silêncio!",
+   "Preste atenção!",
+   "Sente-se!"
+  ],
+  "rep": "Preste atenção!",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('Presta', 'Senta-te' → 'Preste', 'Sente-se'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-043",
+  "action": "corriger",
+  "hint": "'Sentar' veut dire s'asseoir.",
+  "expl": "'Sente-se!' = assieds-toi ! 'Levante-se!' = lève-toi !",
+  "choix": [
+   "Levante-se!",
+   "Sente-se!",
+   "Pare!"
+  ],
+  "rep": "Sente-se!",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('Senta-te' → 'Sente-se'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-044",
+  "action": "corriger",
+  "hint": "'Levantar' veut dire lever.",
+  "expl": "'Levante-se!' = lève-toi ! 'Sente-se!' = assieds-toi !",
+  "choix": [
+   "Sente-se!",
+   "Levante-se!",
+   "Vem cá!"
+  ],
+  "rep": "Levante-se!",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('Levanta-te' → 'Levante-se'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-045",
+  "action": "corriger",
+  "hint": "'Vir' veut dire venir.",
+  "expl": "'Vem cá!' = viens ici ! 'Vai lá!' = vas-y !, 'Fica aqui!' = reste ici !",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-046",
+  "action": "corriger",
+  "hint": "'Hoje' veut dire aujourd'hui. Regarde en l'air !",
+  "expl": "'O céu está azul hoje' = le ciel est bleu aujourd'hui ('céu' = ciel).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-047",
+  "action": "corriger",
+  "hint": "'Nuvem' (nuage) est féminin en portugais : accorde tout.",
+  "expl": "'As nuvens são brancas' = les nuages sont blancs ('nuvem' est féminin).",
+  "choix": [
+   "Os nuvens são brancos",
+   "As nuvens são brancas",
+   "As nuvens são branca"
+  ],
+  "note": "'As nuvens estão brancas' était défendable : choix refaits sur l'accord. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-048",
+  "action": "corriger",
+  "hint": "Entre les dizaines et les unités, on ajoute le petit mot 'e' (et).",
+  "expl": "'Cinquenta e um' = 51.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-049",
+  "action": "corriger",
+  "hint": "Ce mot vient du chiffre 'seis' (six).",
+  "expl": "'Sessenta' = 60. 'Cinquenta' = 50, 'Setenta' = 70.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-050",
+  "action": "corriger",
+  "hint": "Ce mot vient du chiffre 'sete' (sept).",
+  "expl": "'Setenta' = 70 : pas de calcul comme en français, juste « sept-dizaines ».",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-051",
+  "action": "corriger",
+  "hint": "Ce mot vient du chiffre 'oito' (huit).",
+  "expl": "'Oitenta' = 80. 'Setenta' = 70, 'Noventa' = 90.",
+  "note": "Indice réécrit : l'ancien donnait la réponse avec une explication fausse ('oito-dix')."
+ },
+ {
+  "id": "PT-CE1-052",
+  "action": "corriger",
+  "hint": "Ce mot vient du chiffre 'nove' (neuf).",
+  "expl": "'Noventa' = 90. 'Cem' = 100.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-053",
+  "action": "corriger",
+  "hint": "Quand d'autres nombres suivent cent, le mot change un peu et on ajoute 'e'.",
+  "expl": "'Cem' = 100 tout seul ; 'cento e vinte' = 120.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-054",
+  "action": "corriger",
+  "hint": "Les centaines ont leur propre mot, accordé au pluriel.",
+  "expl": "'Duzentos' = 200 ('duzentas' devant un nom féminin).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-055",
+  "action": "corriger",
+  "hint": "C'est un mot très court, presque comme en français.",
+  "expl": "'Mil' = 1 000 (invariable). 'Milhão' = million, 'Cem' = cent.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-056",
+  "action": "corriger",
+  "hint": "'Data' ressemble à 'date', et 'hoje' veut dire aujourd'hui.",
+  "expl": "'Qual é a data de hoje?' = quelle est la date d'aujourd'hui ?",
+  "choix": [
+   "Quel âge as-tu ?",
+   "Quelle est la date d'aujourd'hui ?",
+   "Quelle heure est-il ?"
+  ],
+  "note": "Distracteur 'Quel jour est-on ?' presque synonyme : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-057",
+  "action": "corriger",
+  "hint": "En portugais, on demande l'heure au pluriel : « quelles heures sont ? ».",
+  "expl": "'Que horas são?' = quelle heure est-il ?",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-058",
+  "action": "corriger",
+  "hint": "Pour plusieurs heures, le verbe 'ser' est au pluriel.",
+  "expl": "'São três horas' = il est trois heures ('são' = pluriel de 'ser'). Mais 'É uma hora' pour 1 h.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-059",
+  "action": "corriger",
+  "hint": "C'est le milieu de la journée : 'meio' veut dire moitié.",
+  "expl": "'É meio-dia' = il est midi. 'É meia-noite' = il est minuit.",
+  "choix": [
+   "É meia-noite",
+   "É meio-dia",
+   "É uma hora"
+  ],
+  "note": "'São doze horas' (il est douze heures) était aussi correct : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-060",
+  "action": "corriger",
+  "hint": "Pour 1 h, le verbe 'ser' reste au singulier. 'Meia' = demie.",
+  "expl": "'É uma hora e meia' = il est une heure et demie. 'São duas e meia' = il est deux heures et demie.",
+  "choix": [
+   "São uma hora e meia",
+   "É uma hora e meia",
+   "São duas e meia"
+  ],
+  "note": "'É uma e trinta' était aussi correct : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-061",
+  "action": "corriger",
+  "hint": "Au Brésil, le premier repas porte le nom d'une boisson chaude… « du matin ».",
+  "expl": "'O café da manhã' = le petit-déjeuner. 'O almoço' = le déjeuner, 'O jantar' = le dîner.",
+  "choix": [
+   "O almoço",
+   "O café da manhã",
+   "O jantar"
+  ],
+  "rep": "O café da manhã",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('pequeno-almoço' → 'café da manhã'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-062",
+  "action": "corriger",
+  "hint": "C'est le repas de midi.",
+  "expl": "'O almoço' = le déjeuner. 'Almoçar' = déjeuner.",
+  "choix": [
+   "O café da manhã",
+   "O almoço",
+   "O jantar"
+  ],
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. (distracteur 'pequeno-almoço' → 'café da manhã'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-063",
+  "action": "corriger",
+  "hint": "C'est le repas du soir.",
+  "expl": "'O jantar' = le dîner. 'Jantar' est aussi le verbe dîner.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-064",
+  "action": "corriger",
+  "hint": "C'est le petit en-cas de l'après-midi.",
+  "expl": "'O lanche' = le goûter, l'en-cas. 'Lanchar' = goûter.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-065",
+  "action": "supprimer",
+  "note": "Doublon interne de PT-CP-099 (bon appétit) ; et 'Profitez bien !' était presque une bonne réponse."
+ },
+ {
+  "id": "PT-CE1-066",
+  "action": "corriger",
+  "hint": "Au Brésil, on le met dans de petites boules de pain très célèbres.",
+  "expl": "'O queijo' = le fromage. Le 'pão de queijo' (petit pain au fromage) est un régal brésilien !",
+  "note": "Indice réécrit (exemple portugais remplacé par un exemple brésilien)."
+ },
+ {
+  "id": "PT-CE1-067",
+  "action": "corriger",
+  "hint": "On l'étale sur le pain le matin.",
+  "expl": "'A manteiga' = le beurre. 'O queijo' = le fromage, 'O iogurte' = le yaourt.",
+  "note": "Indice réécrit ; étymologie douteuse retirée."
+ },
+ {
+  "id": "PT-CE1-068",
+  "action": "corriger",
+  "hint": "Au Brésil, on le mange tous les jours avec des haricots noirs.",
+  "expl": "'O arroz' = le riz. 'Arroz com feijão' (riz et haricots) est le plat de tous les jours au Brésil.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-069",
+  "action": "corriger",
+  "hint": "Ce mot veut aussi dire 'la pâte' (comme pour la pizza).",
+  "expl": "'A massa' = les pâtes. Au Brésil, on dit aussi 'o macarrão'.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-070",
+  "action": "corriger",
+  "hint": "Il vit dans l'eau.",
+  "expl": "'O peixe' = le poisson. 'A carne' = la viande, 'O frango' = le poulet.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-071",
+  "action": "corriger",
+  "hint": "C'est un oiseau de la ferme qu'on mange rôti.",
+  "expl": "'O frango' = le poulet. 'Frango assado' = poulet rôti.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-072",
+  "action": "corriger",
+  "hint": "Pense au mot 'carnivore'.",
+  "expl": "'A carne' = la viande (du latin 'caro, carnis').",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-073",
+  "action": "corriger",
+  "hint": "Carottes, haricots, courgettes… le mot ressemble au français.",
+  "expl": "'Os legumes' = les légumes. Au Brésil, les légumes à feuilles s'appellent aussi 'verduras'.",
+  "choix": [
+   "As frutas",
+   "Os legumes",
+   "Os doces"
+  ],
+  "note": "'As verduras' (légumes verts, Brésil) était aussi une bonne réponse : remplacé par 'Os doces'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-074",
+  "action": "corriger",
+  "hint": "'Pessoa' = personne ; 'quero' = je veux.",
+  "expl": "'Quero uma mesa para duas pessoas' = je veux une table pour deux personnes ('duas' est le féminin de 'dois').",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-075",
+  "action": "corriger",
+  "hint": "'Conta' veut dire la note à payer.",
+  "expl": "'A conta, por favor' = l'addition, s'il vous plaît. 'O cardápio' = le menu.",
+  "choix": [
+   "Quanto custa?",
+   "A conta, por favor",
+   "O cardápio, por favor"
+  ],
+  "rep": "A conta, por favor",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('se faz favor' → 'por favor'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-076",
+  "action": "corriger",
+  "hint": "'Cor' veut dire couleur.",
+  "expl": "'Qual é a sua cor favorita?' = quelle est ta couleur préférée ?",
+  "enonce": "Que signifie 'Qual é a sua cor favorita?' ?",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('a tua' → 'a sua'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-077",
+  "action": "corriger",
+  "hint": "Pour dire qu'on aime faire quelque chose : 'gostar de' + verbe.",
+  "expl": "'Gosto de ler' = j'aime lire. 'Quero ler' = je veux lire, 'Sei ler' = je sais lire.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-078",
+  "action": "corriger",
+  "hint": "On met 'não' devant le verbe pour dire le contraire.",
+  "expl": "'Não gosto de espinafre' = je n'aime pas les épinards. 'Detesto' = je déteste.",
+  "choix": [
+   "Detesto espinafre",
+   "Não gosto de espinafre",
+   "Não quero espinafre"
+  ],
+  "rep": "Não gosto de espinafre",
+  "note": "'Espinafres' → 'espinafre' (singulier courant au Brésil). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-079",
+  "action": "corriger",
+  "hint": "'Vai' + verbe = ce qui va arriver bientôt.",
+  "expl": "'Vai chover hoje' = il va pleuvoir aujourd'hui ('chover' = pleuvoir).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-080",
+  "action": "corriger",
+  "hint": "Au Brésil, c'est l'objet qui « garde de la pluie ».",
+  "expl": "'O guarda-chuva' = le parapluie ('guardar' = garder, 'chuva' = pluie). 'O guarda-sol' = le parasol.",
+  "choix": [
+   "A capa de chuva",
+   "O guarda-chuva",
+   "O guarda-sol"
+  ],
+  "rep": "O guarda-chuva",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('chapéu de chuva' → 'guarda-chuva'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-081",
+  "action": "corriger",
+  "hint": "Au Brésil, c'est une « cape de pluie » qu'on enfile.",
+  "expl": "'A capa de chuva' = l'imperméable. On dit aussi 'o impermeável'. 'O guarda-chuva' = le parapluie.",
+  "choix": [
+   "O guarda-chuva",
+   "A capa de chuva",
+   "O boné"
+  ],
+  "rep": "A capa de chuva",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('capa de chuva' plus courant ; l'ancien choix 'A capa' était ambigu). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-082",
+  "action": "corriger",
+  "hint": "C'est le vêtement chaud qu'on met par-dessus tout pour sortir en hiver.",
+  "expl": "'O casaco' = le manteau, la veste.",
+  "choix": [
+   "A capa de chuva",
+   "O casaco",
+   "O suéter"
+  ],
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. (distracteur 'camisola' → 'suéter'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-083",
+  "action": "corriger",
+  "hint": "Le mot brésilien vient de l'anglais 'sweater'.",
+  "expl": "'O suéter' = le pull. On dit aussi 'a blusa de frio'. 'A camisa' = la chemise.",
+  "choix": [
+   "O casaco",
+   "O suéter",
+   "A camisa"
+  ],
+  "rep": "O suéter",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('camisola' → 'suéter'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-084",
+  "action": "corriger",
+  "hint": "On les met aux pieds pour sortir.",
+  "expl": "'Os sapatos' = les chaussures. 'As meias' = les chaussettes, 'As botas' = les bottes.",
+  "choix": [
+   "As meias",
+   "Os sapatos",
+   "As botas"
+  ],
+  "note": "Distracteur 'Os meias' (faute de genre) corrigé en 'As meias'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-085",
+  "action": "corriger",
+  "hint": "On les met aux pieds avant les chaussures.",
+  "expl": "'As meias' = les chaussettes. 'Os sapatos' = les chaussures, 'As calças' = le pantalon.",
+  "note": "Indice réécrit : l'ancien donnait la réponse."
+ },
+ {
+  "id": "PT-CE1-086",
+  "action": "corriger",
+  "hint": "En portugais, ce vêtement est toujours au pluriel.",
+  "expl": "'As calças' = le pantalon (toujours au pluriel). 'A saia' = la jupe.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-087",
+  "action": "corriger",
+  "hint": "C'est un vêtement qui s'arrête à la taille, sans jambes.",
+  "expl": "'A saia' = la jupe. 'O vestido' = la robe.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-088",
+  "action": "corriger",
+  "hint": "Ce mot vient du verbe 'vestir' (habiller).",
+  "expl": "'O vestido' = la robe. 'A saia' = la jupe, 'A blusa' = le chemisier.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-089",
+  "action": "corriger",
+  "hint": "Le mot ressemble au français, avec un accent aigu.",
+  "expl": "'O chapéu' = le chapeau. 'O boné' = la casquette, 'A boina' = le béret.",
+  "note": "Indice réécrit (l'ancien renvoyait au 'chapéu de chuva' du Portugal)."
+ },
+ {
+  "id": "PT-CE1-090",
+  "action": "corriger",
+  "hint": "'Neve' veut dire neige.",
+  "expl": "'Está nevando!' = il neige ! Au Brésil, il neige très rarement, seulement dans quelques montagnes du Sud.",
+  "enonce": "Que signifie 'Está nevando!' ?",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('Está a nevar' → 'Está nevando'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-091",
+  "action": "corriger",
+  "hint": "Pour décrire comment est une chose, on utilise le verbe 'ser'.",
+  "expl": "'Minha família é grande' = ma famille est grande ('ser' pour une caractéristique).",
+  "choix": [
+   "Minha família está grande",
+   "Minha família é grande",
+   "Minha família tem grande"
+  ],
+  "rep": "Minha família é grande",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('A minha' → 'Minha'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-092",
+  "action": "corriger",
+  "hint": "Deux frères : le mot doit être au pluriel. Une sœur : féminin.",
+  "expl": "'Tenho dois irmãos e uma irmã' = j'ai deux frères et une sœur. 'Irmão' → 'irmãos' au pluriel.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-093",
+  "action": "corriger",
+  "hint": "'Melhor' veut dire meilleur.",
+  "expl": "'Meu melhor amigo se chama...' = mon meilleur ami s'appelle... 'Meu irmão mais velho' = mon grand frère.",
+  "choix": [
+   "Meu melhor amigo se chama...",
+   "Meu irmão mais velho se chama...",
+   "Meu amigo bom se chama..."
+  ],
+  "rep": "Meu melhor amigo se chama...",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('O meu… chama-se' → 'Meu… se chama'). 'Meu amigo favorito é...' trop proche du sens : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-094",
+  "action": "corriger",
+  "hint": "'Bola' = ballon ; 'vamos' = allons.",
+  "expl": "'Vamos jogar bola!' = on va jouer au ballon !",
+  "enonce": "Que signifie 'Vamos jogar bola!' ?",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('jogar à bola' → 'jogar bola'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-095",
+  "action": "corriger",
+  "hint": "Au Brésil, on « marche » en vélo : le verbe est 'andar'.",
+  "expl": "'Ando de bicicleta' = je fais du vélo.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-096",
+  "action": "corriger",
+  "hint": "Au Brésil, pour la télé, on utilise le verbe 'assistir' (assister).",
+  "expl": "'Assisto à televisão' = je regarde la télévision. On dit aussi 'Vejo televisão'. 'Desligo' = j'éteins.",
+  "choix": [
+   "Ouço televisão",
+   "Assisto à televisão",
+   "Desligo a televisão"
+  ],
+  "rep": "Assisto à televisão",
+  "note": "Forme brésilienne 'assistir' ; 'Escuto televisão' remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-097",
+  "action": "corriger",
+  "hint": "Au Brésil, on utilise le mot anglais pour les jeux vidéo, avec le verbe 'jogar'.",
+  "expl": "'Jogo videogame' = je joue aux jeux vidéo ('jogar' = jouer).",
+  "choix": [
+   "Faço videogame",
+   "Jogo videogame",
+   "Uso videogame"
+  ],
+  "rep": "Jogo videogame",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('videojogos' → 'videogame'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-098",
+  "action": "corriger",
+  "hint": "'Sono' ressemble à 'sommeil'.",
+  "expl": "'Tenho sono' = j'ai sommeil. On dit aussi 'Estou com sono'. 'Cansado' = fatigué.",
+  "note": "Indice réécrit : l'ancien donnait la réponse. Doublon de PT_3 PT-CM1-108 ('avoir sommeil'), gardé ici (mieux placé)."
+ },
+ {
+  "id": "PT-CE1-099",
+  "action": "corriger",
+  "hint": "'Dormir' se dit presque comme en français.",
+  "expl": "'Boa noite, durma bem' = bonne nuit, dors bien.",
+  "choix": [
+   "Boa tarde, descanse",
+   "Boa noite, durma bem",
+   "Boa noite, até amanhã"
+  ],
+  "rep": "Boa noite, durma bem",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('dorme bem' → 'durma bem'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE1-100",
+  "action": "corriger",
+  "hint": "'Bonito' veut dire beau, joli.",
+  "expl": "'O Brasil é um país bonito' = le Brésil est un beau pays.",
+  "enonce": "Que signifie 'O Brasil é um país bonito' ?",
+  "choix": [
+   "Le Brésil est un grand pays",
+   "Le Brésil est un beau pays",
+   "Le Brésil est mon pays"
+  ],
+  "rep": "Le Brésil est un beau pays",
+  "note": "Faute corrigée : 'O Portugal' ne prend pas d'article. Phrase passée au Brésil ('O Brasil' prend bien l'article). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-001",
+  "action": "corriger",
+  "hint": "Avec 'nós', la terminaison est en '-mos'.",
+  "expl": "'Nós somos' = nous sommes. 'Eu sou', 'você/ele é', 'nós somos', 'vocês/eles são'. 'Estamos' vient du verbe 'estar'.",
+  "enonce": "Conjugue 'ser' (être) avec 'nós' (nous) au présent.",
+  "choix": [
+   "Estamos",
+   "Somos",
+   "São"
+  ],
+  "rep": "Somos",
+  "note": "Les choix ne différaient que par l'ordre de 'sois' (vós), forme inusitée au Brésil. Question recentrée sur 'nós'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-002",
+  "action": "corriger",
+  "hint": "C'est le verbe 'estar', avec 'eu' (je).",
+  "expl": "'Estar' : eu estou, você está, nós estamos, vocês estão.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-003",
+  "action": "corriger",
+  "hint": "Pense à 'je suis médecin' (pour toujours) et 'je suis malade' (pour un moment).",
+  "expl": "'Ser' = état permanent ('Sou médico'), 'estar' = état temporaire ('Estou doente').",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-004",
+  "action": "corriger",
+  "hint": "Au pluriel, ce verbe prend un accent circonflexe.",
+  "expl": "'Eles têm' = ils ont (avec accent). 'Ele tem' = il a (sans accent), 'nós temos' = nous avons.",
+  "enonce": "Conjugue 'ter' (avoir) avec 'eles' (ils) au présent.",
+  "choix": [
+   "Tem",
+   "Têm",
+   "Temos"
+  ],
+  "rep": "Têm",
+  "note": "Les choix ne différaient que par 'tendes' (vós), inusité au Brésil. Question recentrée sur l'accent de 'têm'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-005",
+  "action": "corriger",
+  "hint": "Avec 'nós', la terminaison est en '-mos', comme pour 'somos'.",
+  "expl": "'Nós vamos' = nous allons. 'Eu vou', 'você vai', 'nós vamos', 'eles vão'.",
+  "enonce": "Conjugue 'ir' (aller) avec 'nós' (nous) au présent.",
+  "choix": [
+   "Vão",
+   "Vamos",
+   "Vou"
+  ],
+  "rep": "Vamos",
+  "note": "Les choix ne différaient que par 'ides'/'vais' (vós), inusité au Brésil. Question recentrée sur 'nós'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-006",
+  "action": "corriger",
+  "hint": "'Amanhã' veut dire demain.",
+  "expl": "'Vou ao cinema amanhã' = je vais au cinéma demain.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-007",
+  "action": "corriger",
+  "hint": "Futur proche : verbe 'ir' conjugué + verbe à l'infinitif.",
+  "expl": "'Vou visitar o Rio' = je vais visiter Rio. 'Visitei' = j'ai visité, 'Visito' = je visite.",
+  "enonce": "Comment dit-on 'je vais visiter Rio' (futur proche) en portugais ?",
+  "choix": [
+   "Visitei o Rio",
+   "Vou visitar o Rio",
+   "Visito o Rio"
+  ],
+  "rep": "Vou visitar o Rio",
+  "note": "'Vou ir' est critiqué (on dit simplement 'Vou a/para Lisboa', qui était aussi un choix correct). Question refaite. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-008",
+  "action": "corriger",
+  "hint": "Demande-toi si la fatigue dure toujours ou seulement un moment.",
+  "expl": "On dit 'Ela está cansada' car la fatigue est passagère ('estar'). Pour un métier, on dit 'Ela é professora' ('ser').",
+  "enonce": "Pourquoi dit-on 'Ela está cansada' et pas 'Ela é cansada' ?",
+  "choix": [
+   "Parce que la fatigue est un état passager",
+   "Parce que 'cansada' est féminin",
+   "Parce que 'ela' est au pluriel"
+  ],
+  "rep": "Parce que la fatigue est un état passager",
+  "note": "Réponse longue avec « / » et parenthèses, repérable à sa forme : question reformulée. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-009",
+  "action": "corriger",
+  "hint": "Au Brésil, on dit 'estar' + un verbe qui finit en '-ndo'.",
+  "expl": "'Estou comendo' = je suis en train de manger. Au Portugal, on dit 'Estou a comer'.",
+  "choix": [
+   "Vou comer",
+   "Estou comendo",
+   "Comi"
+  ],
+  "rep": "Estou comendo",
+  "note": "Il fallait choisir 'Estou a comer' (Portugal) alors que 'Estou comendo' (Brésil) était aussi proposé : corrigé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-010",
+  "action": "corriger",
+  "hint": "'Passada' ressemble à 'passée'.",
+  "expl": "'A semana passada' = la semaine dernière. 'Esta semana' = cette semaine, 'O fim de semana' = le week-end.",
+  "choix": [
+   "Esta semana",
+   "A semana passada",
+   "O fim de semana"
+  ],
+  "note": "'A semana próxima' (la semaine prochaine) remplacé : se confondait avec PT-CE2-011. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-011",
+  "action": "corriger",
+  "hint": "Littéralement : « la semaine qui vient ».",
+  "expl": "'A semana que vem' = la semaine prochaine. On dit aussi 'a próxima semana'.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-012",
+  "action": "corriger",
+  "hint": "'Ontem' veut dire hier.",
+  "expl": "'Ontem fui ao parque' = hier, je suis allé au parc ('fui' = passé de 'ir').",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-013",
+  "action": "corriger",
+  "hint": "'Meu' veut dire 'à moi, le mien'.",
+  "expl": "'O livro é meu' = le livre est à moi.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-014",
+  "action": "corriger",
+  "hint": "'Dele' = 'de' + 'ele' (de lui).",
+  "expl": "'É dele' = c'est à lui. 'É dela' = c'est à elle. Au Brésil, 'seu' veut surtout dire « ton/votre ».",
+  "enonce": "Comment dit-on 'c'est à lui' en portugais ?",
+  "choix": [
+   "É dela",
+   "É dele",
+   "É meu"
+  ],
+  "note": "'É seu' pouvait aussi vouloir dire « c'est le sien » : remplacé par 'É dela'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-015",
+  "action": "corriger",
+  "hint": "C'est le verbe 'poder', irrégulier avec 'eu' : on l'utilise pour demander la permission d'entrer.",
+  "expl": "'Poder' = pouvoir : 'eu posso' = je peux. 'Devo' = je dois, 'Quero' = je veux.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-016",
+  "action": "corriger",
+  "hint": "C'est le verbe 'dever' avec 'eu'.",
+  "expl": "'Dever' = devoir : 'Devo estudar' = je dois étudier.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-017",
+  "action": "corriger",
+  "hint": "C'est le verbe 'saber', très irrégulier avec 'eu'.",
+  "expl": "'Saber' = savoir : 'Sei nadar' = je sais nager. 'Conheço' = je connais.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-018",
+  "action": "corriger",
+  "hint": "Pour connaître un lieu ou une personne, on utilise 'conhecer'.",
+  "expl": "'Conheço o Rio' = je connais Rio. 'Saber' sert pour un savoir ou un savoir-faire : 'Sei nadar'.",
+  "enonce": "Comment dit-on 'je connais Rio' en portugais ?",
+  "choix": [
+   "Sei o Rio",
+   "Conheço o Rio",
+   "Entendo o Rio"
+  ],
+  "rep": "Conheço o Rio",
+  "note": "Choix longs avec « / » ; question transformée en exemple concret. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-019",
+  "action": "corriger",
+  "hint": "Le mot commence comme 'nenhum' (aucun) et finit en '-ém'.",
+  "expl": "'Ninguém' = personne. 'Alguém' = quelqu'un, 'Nada' = rien, 'Nunca' = jamais.",
+  "enonce": "Comment dit-on 'personne' (aucune personne) en portugais ?",
+  "choix": [
+   "Nada",
+   "Ninguém",
+   "Nunca"
+  ],
+  "rep": "Ninguém",
+  "note": "Distracteur en espagnol ('Alguien / Nadie') et réponse double avec « / » : question simplifiée. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-020",
+  "action": "corriger",
+  "hint": "'Coisa' veut dire chose.",
+  "expl": "'Alguma coisa' = quelque chose. On peut aussi dire 'algo'. 'Nada' = rien.",
+  "choix": [
+   "Nada",
+   "Alguma coisa",
+   "Nenhum"
+  ],
+  "note": "'Algo' était aussi une bonne réponse (l'ancien indice le disait) : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-021",
+  "action": "corriger",
+  "hint": "'Fechar' veut dire fermer, 'porta' = porte.",
+  "expl": "'Por favor, feche a porta' = fermez la porte, s'il vous plaît.",
+  "enonce": "Que signifie 'Por favor, feche a porta' ?",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('Faz favor de fechar' → 'Por favor, feche'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-022",
+  "action": "corriger",
+  "hint": "On le lit sur les panneaux : 'É ... fumar'.",
+  "expl": "'É proibido' = c'est interdit. 'É permitido' = c'est permis, 'É obrigatório' = c'est obligatoire.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-023",
+  "action": "corriger",
+  "hint": "'Entrada' = entrée ; cherche le mot qui ressemble à « libre ».",
+  "expl": "'Entrada livre' = entrée libre. Au Brésil, on lit aussi 'Entrada franca' (entrée gratuite).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-024",
+  "action": "corriger",
+  "hint": "'Precisar de' veut dire avoir besoin de.",
+  "expl": "'Preciso de ajuda' = j'ai besoin d'aide.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-025",
+  "action": "corriger",
+  "hint": "Au Brésil, on met 'te' devant le verbe.",
+  "expl": "'Posso te ajudar?' = je peux t'aider ? 'Você pode me ajudar?' = tu peux m'aider ?",
+  "enonce": "Comment dit-on 'je peux t'aider ?' en portugais ?",
+  "choix": [
+   "Você pode me ajudar?",
+   "Posso te ajudar?",
+   "Você me ajudou?"
+  ],
+  "rep": "Posso te ajudar?",
+  "note": "Réponse avec « / » et distracteurs presque synonymes : énoncé au tutoiement, choix refaits (forme du Brésil). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-026",
+  "action": "corriger",
+  "hint": "'Semáforo' = feu de circulation ; 'esquerda' = gauche.",
+  "expl": "'Vire à esquerda no semáforo' = tournez à gauche au feu.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-027",
+  "action": "corriger",
+  "hint": "'Longe' veut dire loin, 'perto' veut dire près.",
+  "expl": "'Fica longe daqui?' = c'est loin d'ici ? ('daqui' = 'de' + 'aqui').",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-028",
+  "action": "corriger",
+  "hint": "'Horas' = heures, 'abre' = ouvre.",
+  "expl": "'A que horas abre o museu?' = à quelle heure ouvre le musée ?",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-029",
+  "action": "corriger",
+  "hint": "'Perder' veut dire perdre.",
+  "expl": "'Perdi meu passaporte' = j'ai perdu mon passeport. 'Esqueci' = j'ai oublié.",
+  "choix": [
+   "Perdi meu passaporte",
+   "Não tenho passaporte",
+   "Esqueci meu passaporte"
+  ],
+  "rep": "Perdi meu passaporte",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('o meu' → 'meu'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-030",
+  "action": "corriger",
+  "hint": "'Poder' = pouvoir ; 'tirar uma foto' = prendre une photo.",
+  "expl": "'Pode tirar uma foto de nós?' = pouvez-vous prendre une photo de nous ? On dit aussi 'da gente'.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-031",
+  "action": "corriger",
+  "hint": "'Casa' veut dire maison ; on pose cette question au restaurant.",
+  "expl": "'Qual é a especialidade da casa?' = quelle est la spécialité de la maison ?",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-032",
+  "action": "corriger",
+  "hint": "Le mot ressemble au français ; c'est une caractéristique, donc le verbe 'ser'.",
+  "expl": "'Sou vegetariano' (garçon) / 'Sou vegetariana' (fille) = je suis végétarien(ne).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-033",
+  "action": "corriger",
+  "hint": "Au Brésil, les fruits de mer se disent « fruits de la mer ».",
+  "expl": "'Tenho alergia a frutos do mar' = j'ai une allergie aux fruits de mer.",
+  "choix": [
+   "Não gosto de frutos do mar",
+   "Tenho alergia a frutos do mar",
+   "Adoro frutos do mar"
+  ],
+  "rep": "Tenho alergia a frutos do mar",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('marisco' → 'frutos do mar') ; réponse avec « / » supprimée. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-034",
+  "action": "corriger",
+  "hint": "'Quarto' = chambre ; 'duas pessoas' = deux personnes.",
+  "expl": "'Um quarto para duas pessoas' = une chambre pour deux personnes.",
+  "choix": [
+   "Um quarto para uma pessoa",
+   "Um quarto para duas pessoas",
+   "Dois quartos"
+  ],
+  "note": "'Um quarto duplo' (chambre double) était aussi correct : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-035",
+  "action": "corriger",
+  "hint": "'Voo' = vol ; le mot ressemble à l'anglais 'cancelled'.",
+  "expl": "'O voo está cancelado' = le vol est annulé. 'Atrasado' = en retard.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-036",
+  "action": "corriger",
+  "hint": "'De onde' veut dire « d'où ».",
+  "expl": "'De onde você é?' = d'où es-tu ? (ta ville, ton pays).",
+  "enonce": "Que signifie 'De onde você é?' ?",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('De onde és?' → 'De onde você é?'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-037",
+  "action": "corriger",
+  "hint": "'Origem' ressemble à 'origine'.",
+  "expl": "'Sou de origem francesa' = je suis d'origine française. 'Sou francês' = je suis français.",
+  "choix": [
+   "Sou francês",
+   "Venho da França",
+   "Sou de origem francesa"
+  ],
+  "note": "Distracteur 'Venho de França' → 'Venho da França' (Brésil). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-038",
+  "action": "corriger",
+  "hint": "'Públicos' ressemble à 'publics'.",
+  "expl": "'Os transportes públicos' = les transports en commun. 'O ônibus' = le bus, 'O metrô' = le métro.",
+  "choix": [
+   "Os ônibus",
+   "Os transportes públicos",
+   "O metrô"
+  ],
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('autocarros', 'metro' → 'ônibus', 'metrô'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ },
+ {
+  "id": "PT-CE2-039",
+  "action": "corriger",
+  "hint": "Le mot ressemble au français, avec un accent circonflexe à la fin.",
+  "expl": "'O metrô' = le métro. São Paulo et Rio de Janeiro ont un métro. 'O trem' = le train, 'O ônibus' = le bus.",
+  "choix": [
+   "O trem",
+   "O metrô",
+   "O ônibus"
+  ],
+  "rep": "O metrô",
+  "note": "Portugais du Portugal remplacé par la forme du Brésil. ('metro', 'comboio', 'autocarro' → 'metrô', 'trem', 'ônibus'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl)."
+ }
+]
