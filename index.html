@@ -1091,7 +1091,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=150">
+<link rel="stylesheet" href="css/jeux.css?v=151">
 </head>
 <body>
 
@@ -1660,11 +1660,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=150"></script>
-<script src="js/jeux-cerveau.js?v=150"></script>
-<script src="js/coach-voix.js?v=150"></script>
-<script src="js/monde-interieur.js?v=150"></script>
-<script src="js/monde-plus.js?v=150"></script>
+<script src="js/jeux.js?v=151"></script>
+<script src="js/jeux-cerveau.js?v=151"></script>
+<script src="js/coach-voix.js?v=151"></script>
+<script src="js/monde-interieur.js?v=151"></script>
+<script src="js/monde-plus.js?v=151"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -9651,6 +9651,7 @@ const _PARLE_M={
  ES:{'×':' por ','÷':' dividido entre ','≠':' distinto de ','≤':' menor o igual que ','≥':' mayor o igual que ','±':' más o menos ','≈':' aproximadamente ','−':' menos ','=':' igual a ','+':' más ','<':' menor que ','>':' mayor que ','²':' al cuadrado','³':' al cubo','√':'la raíz cuadrada de ','%':' por ciento','km²':' kilómetros cuadrados','m²':' metros cuadrados','cm²':' centímetros cuadrados','m³':' metros cúbicos','cm³':' centímetros cúbicos','?':'cuánto','___':'cuánto'}};
 const _PARLE_SYM=/[×÷≠≤≥√²³−±≈]|_{2,}|(?<=[\p{L}\p{N}_)])\s+-\s+(?=[\p{L}\p{N}_(])/u;
 function _ttsParle(t,lang){
+  if(t)t=String(t).replace(/\s*[→⟶➜]\s*/g,', ');   // flèches (chaînes alimentaires, étapes) : petite pause au lieu de « flèche droite »
   if(!t||!(_PARLE_SYM.test(t)||/\d\s*[=+<>]\s*[\d?_]/.test(t)))return t;
   const M=_PARLE_M[String(lang||'FR').slice(0,2).toUpperCase()]||_PARLE_M.FR;
   let s=t;
@@ -19165,16 +19166,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=150"></script>
-<script src="js/questions-plus.js?v=150"></script>
-<script src="js/parcours-data.js?v=150"></script>
-<script src="js/parcours.js?v=150"></script>
-<script src="js/fiches.js?v=150"></script>
-<script src="js/relax.js?v=150"></script>
-<script src="js/ccm.js?v=150"></script>
-<script src="js/sport-illus.js?v=150"></script>
-<script src="js/savoirs-langue.js?v=150"></script>
-<script src="js/i18n-ui.js?v=150"></script>
+<script src="js/questions-plus-data.js?v=151"></script>
+<script src="js/questions-plus.js?v=151"></script>
+<script src="js/parcours-data.js?v=151"></script>
+<script src="js/parcours.js?v=151"></script>
+<script src="js/fiches.js?v=151"></script>
+<script src="js/relax.js?v=151"></script>
+<script src="js/ccm.js?v=151"></script>
+<script src="js/sport-illus.js?v=151"></script>
+<script src="js/savoirs-langue.js?v=151"></script>
+<script src="js/i18n-ui.js?v=151"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
