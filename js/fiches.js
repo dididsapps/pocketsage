@@ -66,7 +66,7 @@
     const h=document.createElement('div');h.className='fi-head';h.style.setProperty('--fc',m[2]);
     h.innerHTML=`<div class="fi-h1">${m[0]} ${esc(d.matiere||m[1])} · ${esc(NOMCL[cl])}</div><div class="fi-h2">${fs.length} fiches · ${nbOk} réussies sans faute</div>
       <div class="fi-prog"><div style="width:${fs.length?Math.round(nbOk*100/fs.length):0}%"></div></div>
-      <div class="fi-row"><a class="fi-btn2" href="${CDN()}/fiches/${lang()==='FR'?'FR':lang()}/REV-${mat}-${cl}.pdf" target="_blank" rel="noopener">🖨️ PDF à imprimer</a></div>`;
+      ${lang()==='FR'?`<div class="fi-row"><a class="fi-btn2" href="${CDN()}/fiches/FR/REV-${mat}-${cl}.pdf" target="_blank" rel="noopener">🖨️ PDF à imprimer</a></div>`:''}`;
     c.appendChild(h);
     const axes=[];fs.forEach(f=>{let a=axes.find(x=>x.n===f.axe);if(!a)axes.push(a={n:f.axe,l:[]});a.l.push(f);});
     axes.forEach(a=>{const s=document.createElement('div');s.className='fi-axe';s.innerHTML=`<div class="fi-axt">${esc(a.n)}</div>`;
