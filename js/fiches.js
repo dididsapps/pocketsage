@@ -14,11 +14,13 @@
   const VOIX=['GS','CP','CE1','CE2','CM1','CM2','6E','5E','4E','3E']; // fiches avec MP3 (tools/fiches_build.py VOIX)
   const cache={};let index=null,cl=null,mat=null,fiche=null,audio=null;
   const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const lang=()=>{try{return String(APP.lang||'FR').toUpperCase();}catch(e){return 'FR';}};
+  // langue maternelle du profil (comme le reste de l'appli) ; les langues qui ont leurs propres fiches n'affichent pas les fiches françaises
+  const lang=()=>{try{const p=P();return String((p&&p.native)||window._uiLang||'FR').slice(0,2).toUpperCase();}catch(e){return 'FR';}};
+  const LANGUES_FICHES=['FR','EN'];
 
   async function getIndex(){if(index)return index;try{index=await (await fetch('data/fiches/index.json?v='+V)).json();}catch(e){index={};}return index;}
   async function charger(c){const L=lang(),k=L+'/'+c;if(cache[k])return cache[k];
-    for(const l of (L==='FR'?['FR']:[L,'FR'])){try{const r=await fetch(`data/fiches/${l}/${c}.json?v=`+V);if(r.ok){cache[k]=await r.json();return cache[k];}}catch(e){}}
+    for(const l of (LANGUES_FICHES.includes(L)?[L]:['FR'])){try{const r=await fetch(`data/fiches/${l}/${c}.json?v=`+V);if(r.ok){cache[k]=await r.json();return cache[k];}}catch(e){}}
     return cache[k]={};}
   function etat(){const p=P();if(!p)return{};return p.fiches=p.fiches||{};}
   function stopVoix(){try{if(audio){audio.pause();audio=null;}}catch(e){}try{ttsStop();}catch(e){}document.querySelectorAll('.fi-voix').forEach(b=>b.classList.remove('on'));}
