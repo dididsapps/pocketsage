@@ -1,0 +1,1706 @@
+{
+ "classe": "3E",
+ "niveau_appli": "3ème",
+ "age": "14-15 years",
+ "matiere": "Maths",
+ "code": "MA",
+ "langue": "en",
+ "fiches": [
+  {
+   "axe": "Number and algebra",
+   "titre": "Writing a number as a product of prime factors",
+   "emoji": "🔢",
+   "en_une_phrase": "Every whole number greater than 1 can be written as a product of prime numbers.",
+   "comprendre": "You know how to split an amount into equal groups. Writing a number as a product of prime factors means dividing until only prime numbers are left. This helps you simplify fractions, among other things.",
+   "essentiel": [
+    "A prime number has exactly two positive factors: 1 and itself.",
+    "Every whole number greater than 1 can be written as a product of prime factors.",
+    "The order of the factors does not change the product."
+   ],
+   "image_mentale": "Imagine a factor tree whose branches keep splitting until they reach prime numbers.",
+   "regle_ou_methode": "Divide by a prime number, then repeat with the answer until you reach 1.",
+   "exemples": [
+    "For 84, divide by 2: 84 = 2 × 42. Then 42 = 2 × 21 and 21 = 3 × 7. So 84 = 2 × 2 × 3 × 7, or 2² × 3 × 7.",
+    "60 = 2 × 2 × 3 × 5."
+   ],
+   "piege": "The number 1 is not prime: it has only one positive factor.",
+   "astuce_memoire": "Keep dividing until only primes are left.",
+   "quiz": [
+    {
+     "q": "Which product of prime factors equals 84?",
+     "choix": [
+      "2 × 3 × 7",
+      "2 × 2 × 3 × 7",
+      "2 × 2 × 3 × 5"
+     ],
+     "rep": "2 × 2 × 3 × 7",
+     "expl": "2 × 2 × 3 × 7 = 84."
+    },
+    {
+     "q": "Which of these numbers is prime?",
+     "choix": [
+      "15",
+      "21",
+      "13"
+     ],
+     "rep": "13",
+     "expl": "The only positive factors of 13 are 1 and 13."
+    },
+    {
+     "q": "Why is 1 not a prime number?",
+     "choix": [
+      "It has only one positive factor",
+      "It has exactly two positive factors",
+      "It divides into every number"
+     ],
+     "rep": "It has only one positive factor",
+     "expl": "A prime number has exactly two positive factors."
+    }
+   ],
+   "id": "REV-MA-3E-01"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Simplifying fractions",
+   "emoji": "➗",
+   "en_une_phrase": "A fraction keeps its value when you divide its numerator and denominator by the same non-zero number.",
+   "comprendre": "The same amount can be cut up in several ways. Simplifying a fraction changes how it is written without changing the amount. Prime factors help you spot common factors.",
+   "essentiel": [
+    "The denominator of a fraction is never zero.",
+    "You can divide the top and bottom by a common factor.",
+    "A fraction in its simplest form has no common factor greater than 1."
+   ],
+   "image_mentale": "Imagine a bar of chocolate split into small squares, then grouped into equal pieces.",
+   "regle_ou_methode": "Find a factor common to the numerator and the denominator, then divide both by it.",
+   "exemples": [
+    "To simplify 84/126, write 84 = 2 × 2 × 3 × 7 and 126 = 2 × 3 × 3 × 7. Their highest common factor, 42, divides both numbers. So 84/126 = 2/3.",
+    "45/60 = 3/4 by dividing the top and bottom by 15."
+   ],
+   "piege": "Don't subtract the same number from the top and bottom to simplify.",
+   "astuce_memoire": "Divide the top and bottom by the same number.",
+   "quiz": [
+    {
+     "q": "What is 84/126 in its simplest form?",
+     "choix": [
+      "4/7",
+      "3/2",
+      "2/3"
+     ],
+     "rep": "2/3",
+     "expl": "Dividing the top and bottom by 42 gives 2/3."
+    },
+    {
+     "q": "Which fraction is equal to 45/60?",
+     "choix": [
+      "3/4",
+      "4/3",
+      "9/10"
+     ],
+     "rep": "3/4",
+     "expl": "45 and 60 divided by 15 give 3 and 4."
+    },
+    {
+     "q": "Which operation keeps the value of a fraction the same?",
+     "choix": [
+      "Always subtracting 2 from the top and bottom",
+      "Dividing the top and bottom by the same non-zero number",
+      "Dividing only the numerator"
+     ],
+     "rep": "Dividing the top and bottom by the same non-zero number",
+     "expl": "Dividing both by the same non-zero number keeps the value."
+    }
+   ],
+   "id": "REV-MA-3E-02"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Powers of ten and standard form",
+   "emoji": "🔬",
+   "en_une_phrase": "Powers of ten make it easier to write and calculate with very large or very small numbers.",
+   "comprendre": "You know that multiplying by 10 takes you from 1 to 10, then to 100. A power of ten sums up these multiplications. A negative index gives a fraction of 1.",
+   "essentiel": [
+    "10³ = 1,000 and 10⁻³ = 0.001.",
+    "10ᵃ × 10ᵇ = 10ᵃ⁺ᵇ for whole-number indices.",
+    "Standard form uses a number from 1 up to (but not including) 10, multiplied by a power of ten."
+   ],
+   "image_mentale": "Imagine the digits sliding one place every time you multiply or divide by 10.",
+   "regle_ou_methode": "Write the number with a suitable first number, then work out the power of ten.",
+   "exemples": [
+    "For 0.00042, move the decimal point four places to the right to get 4.2. To keep the value the same, multiply by 10⁻⁴. So 0.00042 = 4.2 × 10⁻⁴.",
+    "7,300,000 = 7.3 × 10⁶."
+   ],
+   "piege": "In standard form, the first number is at least 1 and less than 10.",
+   "astuce_memoire": "Small positive number: negative power of ten.",
+   "quiz": [
+    {
+     "q": "What is 0.00042 in standard form?",
+     "choix": [
+      "4.2 × 10⁻⁴",
+      "4.2 × 10⁴",
+      "42 × 10⁻⁴"
+     ],
+     "rep": "4.2 × 10⁻⁴",
+     "expl": "4.2 multiplied by 0.0001 is 0.00042."
+    },
+    {
+     "q": "What is 10³ × 10⁻²?",
+     "choix": [
+      "10⁻⁶",
+      "10¹",
+      "10⁵"
+     ],
+     "rep": "10¹",
+     "expl": "Add the indices: 3 + (−2) = 1."
+    },
+    {
+     "q": "Which number is in standard form?",
+     "choix": [
+      "73 × 10⁵",
+      "0.73 × 10⁷",
+      "7.3 × 10⁶"
+     ],
+     "rep": "7.3 × 10⁶",
+     "expl": "7.3 is at least 1 and less than 10."
+    }
+   ],
+   "id": "REV-MA-3E-03"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Square roots",
+   "emoji": "📐",
+   "en_une_phrase": "The square root of a positive number is the positive (or zero) number whose square is that number.",
+   "comprendre": "You know that 5 squared is 25. The square root of 25 takes you back to the positive number 5. For a positive number, the √ symbol always means a value that is positive or zero.",
+   "essentiel": [
+    "√25 = 5 because 5² = 25.",
+    "√0 = 0.",
+    "The equation x² = 25 has two solutions: 5 and −5."
+   ],
+   "image_mentale": "Imagine a square made of 25 small squares, with 5 along each side.",
+   "regle_ou_methode": "Look for the positive (or zero) number whose square is the number given.",
+   "exemples": [
+    "To work out √49, look for a positive number whose square is 49. As 7 × 7 = 49, √49 = 7.",
+    "The equation x² = 9 has the solutions −3 and 3."
+   ],
+   "piege": "√25 is 5, not −5; but both numbers are solutions of x² = 25.",
+   "astuce_memoire": "√ gives a positive (or zero) answer.",
+   "quiz": [
+    {
+     "q": "What is √49?",
+     "choix": [
+      "−7",
+      "7",
+      "49"
+     ],
+     "rep": "7",
+     "expl": "7 is the positive number whose square is 49."
+    },
+    {
+     "q": "What are the solutions of x² = 9?",
+     "choix": [
+      "3 only",
+      "−9 and 9",
+      "−3 and 3"
+     ],
+     "rep": "−3 and 3",
+     "expl": "−3 and 3 both square to 9."
+    },
+    {
+     "q": "What is √0?",
+     "choix": [
+      "0",
+      "1",
+      "−1"
+     ],
+     "rep": "0",
+     "expl": "0² = 0."
+    }
+   ],
+   "id": "REV-MA-3E-04"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Calculating with fractions",
+   "emoji": "🍕",
+   "en_une_phrase": "To add fractions, write them with a common denominator.",
+   "comprendre": "You can only add parts that are the same size. So you change the fractions to give them the same denominator. To multiply fractions, multiply the numerators and the denominators.",
+   "essentiel": [
+    "To add, use a common denominator.",
+    "To multiply, multiply the numerators together and the denominators together.",
+    "To divide by a non-zero fraction, multiply by its reciprocal."
+   ],
+   "image_mentale": "Imagine slices of cake cut again into slices of the same size.",
+   "regle_ou_methode": "For a sum, find a common denominator; for a product, multiply the matching parts.",
+   "exemples": [
+    "For 3/4 + 2/3, use 12 as the common denominator. You get 9/12 + 8/12. The sum is 17/12.",
+    "2/5 × 3/4 = 6/20 = 3/10."
+   ],
+   "piege": "Don't add the denominators when adding fractions.",
+   "astuce_memoire": "Adding: same denominator. Multiplying: top times top, bottom times bottom.",
+   "quiz": [
+    {
+     "q": "What is 3/4 + 2/3?",
+     "choix": [
+      "5/7",
+      "5/12",
+      "17/12"
+     ],
+     "rep": "17/12",
+     "expl": "9/12 + 8/12 = 17/12."
+    },
+    {
+     "q": "What is 2/5 × 3/4?",
+     "choix": [
+      "3/10",
+      "5/9",
+      "6/9"
+     ],
+     "rep": "3/10",
+     "expl": "The product is 6/20, which is 3/10."
+    },
+    {
+     "q": "What is 1/2 ÷ 1/4?",
+     "choix": [
+      "1/8",
+      "2",
+      "1/2"
+     ],
+     "rep": "2",
+     "expl": "Dividing by 1/4 is the same as multiplying by 4."
+    }
+   ],
+   "id": "REV-MA-3E-05"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Expanding brackets",
+   "emoji": "🧮",
+   "en_une_phrase": "Expanding means turning a product into a sum or difference.",
+   "comprendre": "You can share the same amount between several groups. In algebra, multiplying out brackets means multiplying every term inside them. It keeps the value of the expression the same.",
+   "essentiel": [
+    "a(b + c) = ab + ac.",
+    "a(b − c) = ab − ac.",
+    "For double brackets, each term in one bracket multiplies each term in the other."
+   ],
+   "image_mentale": "Imagine two packs, each holding the same kinds of item.",
+   "regle_ou_methode": "Multiply every term, then collect like terms.",
+   "exemples": [
+    "To expand 3(x + 4), multiply 3 by x, then by 4. That gives 3x + 12. The two expressions are equal for every value of x.",
+    "(x + 2)(x + 3) = x² + 5x + 6."
+   ],
+   "piege": "Don't miss out a term, and watch the signs.",
+   "astuce_memoire": "Double brackets: First, Outside, Inside, Last (FOIL).",
+   "quiz": [
+    {
+     "q": "Expand 3(x + 4).",
+     "choix": [
+      "3x + 12",
+      "3x + 4",
+      "x + 12"
+     ],
+     "rep": "3x + 12",
+     "expl": "3 multiplies both x and 4."
+    },
+    {
+     "q": "Expand 2(x − 5).",
+     "choix": [
+      "2x − 5",
+      "2x − 10",
+      "2x + 10"
+     ],
+     "rep": "2x − 10",
+     "expl": "Both terms are multiplied by 2."
+    },
+    {
+     "q": "Expand (x + 2)(x + 3).",
+     "choix": [
+      "x² + 6",
+      "x² + 5x + 5",
+      "x² + 5x + 6"
+     ],
+     "rep": "x² + 5x + 6",
+     "expl": "The four products give x² + 3x + 2x + 6."
+    }
+   ],
+   "id": "REV-MA-3E-06"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Factorising expressions",
+   "emoji": "📦",
+   "en_une_phrase": "Factorising means turning a sum or difference into a product.",
+   "comprendre": "If several groups contain the same item, you can take that item out. In algebra, a common factor can go outside a bracket. Expanding then lets you check your answer.",
+   "essentiel": [
+    "ab + ac = a(b + c).",
+    "The common factor multiplies every term inside the bracket.",
+    "You can check by expanding."
+   ],
+   "image_mentale": "Imagine identical packets grouped together in one box.",
+   "regle_ou_methode": "Find a factor that is in every term, then write what is left inside the bracket.",
+   "exemples": [
+    "To factorise 5x + 15, spot the common factor 5. Write 5x = 5 × x and 15 = 5 × 3. So 5x + 15 = 5(x + 3).",
+    "4x − 8 = 4(x − 2)."
+   ],
+   "piege": "The common factor must be in every term.",
+   "astuce_memoire": "Find the common factor, then open the box.",
+   "quiz": [
+    {
+     "q": "Factorise 5x + 15.",
+     "choix": [
+      "5(x + 15)",
+      "5(x + 3)",
+      "x(5 + 15)"
+     ],
+     "rep": "5(x + 3)",
+     "expl": "Taking out the common factor 5 gives 5(x + 3)."
+    },
+    {
+     "q": "Factorise 4x − 8.",
+     "choix": [
+      "4(x − 8)",
+      "x(4 − 8)",
+      "4(x − 2)"
+     ],
+     "rep": "4(x − 2)",
+     "expl": "Expanding 4(x − 2) gives 4x − 8 again."
+    },
+    {
+     "q": "How can you check a factorisation?",
+     "choix": [
+      "By expanding the product you got",
+      "By changing x at random in one term",
+      "By removing the bracket without calculating"
+     ],
+     "rep": "By expanding the product you got",
+     "expl": "Expanding should give the original expression."
+    }
+   ],
+   "id": "REV-MA-3E-07"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Solving linear equations",
+   "emoji": "⚖️",
+   "en_une_phrase": "Solving an equation means finding every value that makes it true.",
+   "comprendre": "An equation is like a balanced pair of scales. If you do the same thing to both sides, it stays true. That way you can get the unknown on its own.",
+   "essentiel": [
+    "A solution makes the equation true.",
+    "You can add or subtract the same number on both sides.",
+    "You can divide both sides by the same non-zero number."
+   ],
+   "image_mentale": "Imagine scales where you take the same weight off each side.",
+   "regle_ou_methode": "Do the same operations to both sides, get x on its own, then check.",
+   "exemples": [
+    "To solve 3x + 4 = 19, subtract 4 from both sides: 3x = 15. Divide by 3: x = 5. Check: 3 × 5 + 4 = 19.",
+    "2x − 7 = 1 gives 2x = 8, so x = 4."
+   ],
+   "piege": "Don't change just one side of the equation.",
+   "astuce_memoire": "Balance it: same operation on both sides.",
+   "quiz": [
+    {
+     "q": "Solve 3x + 4 = 19.",
+     "choix": [
+      "x = 4",
+      "x = 7",
+      "x = 5"
+     ],
+     "rep": "x = 5",
+     "expl": "3 × 5 + 4 = 19."
+    },
+    {
+     "q": "Solve 2x − 7 = 1.",
+     "choix": [
+      "x = 4",
+      "x = 3",
+      "x = −4"
+     ],
+     "rep": "x = 4",
+     "expl": "2 × 4 − 7 = 1."
+    },
+    {
+     "q": "Which step keeps the equation balanced to get x on its own in 3x = 15?",
+     "choix": [
+      "Dividing only 15 by 3",
+      "Dividing both sides by 3",
+      "Adding 3 to the left-hand side only"
+     ],
+     "rep": "Dividing both sides by 3",
+     "expl": "The same non-zero division is done to both sides."
+    }
+   ],
+   "id": "REV-MA-3E-08"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Solving factorised equations",
+   "emoji": "🎯",
+   "en_une_phrase": "If a product is zero, at least one of its factors is zero.",
+   "comprendre": "You know that any number multiplied by zero gives zero. This lets you solve some factorised equations, such as factorised quadratics. You find the values that make each factor zero, one at a time.",
+   "essentiel": [
+    "If ab = 0, then a = 0 or b = 0.",
+    "Solve one equation for each factor.",
+    "Put all the solutions together."
+   ],
+   "image_mentale": "Imagine two switches: just one factor at zero is enough to make the product zero.",
+   "regle_ou_methode": "Set each factor equal to zero, solve each equation, then check the solutions.",
+   "exemples": [
+    "To solve (x − 2)(x + 3) = 0, write x − 2 = 0 or x + 3 = 0. The first gives x = 2, the second x = −3. So the solutions are 2 and −3.",
+    "x(x − 4) = 0 has the solutions 0 and 4."
+   ],
+   "piege": "Don't divide by a factor containing x without checking whether it could be zero.",
+   "astuce_memoire": "Product is zero: at least one factor is zero.",
+   "quiz": [
+    {
+     "q": "Solve (x − 2)(x + 3) = 0.",
+     "choix": [
+      "x = 2 or x = −3",
+      "x = −2 or x = 3",
+      "x = 2 only"
+     ],
+     "rep": "x = 2 or x = −3",
+     "expl": "Look at each factor separately."
+    },
+    {
+     "q": "What are the solutions of x(x − 4) = 0?",
+     "choix": [
+      "4 only",
+      "0 and 4",
+      "−4 and 0"
+     ],
+     "rep": "0 and 4",
+     "expl": "x = 0 or x − 4 = 0."
+    },
+    {
+     "q": "When is the product of two numbers zero?",
+     "choix": [
+      "When the two factors must be equal",
+      "When their sum is 1",
+      "When at least one factor is zero"
+     ],
+     "rep": "When at least one factor is zero",
+     "expl": "One zero factor is enough to make the product zero."
+    }
+   ],
+   "id": "REV-MA-3E-09"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Squaring brackets and the difference of two squares",
+   "emoji": "🧩",
+   "en_une_phrase": "Some patterns let you expand or factorise common expressions quickly.",
+   "comprendre": "Double brackets are expanded term by term. Some cases come up so often that you can recognise the result straight away. They still come from multiplying out the brackets.",
+   "essentiel": [
+    "(a + b)² = a² + 2ab + b².",
+    "(a − b)² = a² − 2ab + b².",
+    "(a − b)(a + b) = a² − b²."
+   ],
+   "image_mentale": "Imagine a big square split into four areas: a², ab, ab and b².",
+   "regle_ou_methode": "Identify the two terms a and b, use the pattern, then check the signs.",
+   "exemples": [
+    "To expand (x + 3)², take a = x and b = 3. Work out x² + 2 × x × 3 + 3². The answer is x² + 6x + 9.",
+    "(x − 4)(x + 4) = x² − 16."
+   ],
+   "piege": "(a + b)² is not equal to a² + b²: the 2ab is missing.",
+   "astuce_memoire": "Square the first, double the product, square the last.",
+   "quiz": [
+    {
+     "q": "Expand (x + 3)².",
+     "choix": [
+      "x² + 9",
+      "x² + 6x + 9",
+      "x² + 3x + 9"
+     ],
+     "rep": "x² + 6x + 9",
+     "expl": "The middle term is 2 × x × 3 = 6x."
+    },
+    {
+     "q": "Expand (x − 4)(x + 4).",
+     "choix": [
+      "x² + 16",
+      "x² − 8x + 16",
+      "x² − 16"
+     ],
+     "rep": "x² − 16",
+     "expl": "This is the difference of two squares."
+    },
+    {
+     "q": "Which statement is correct?",
+     "choix": [
+      "(a − b)² = a² − 2ab + b²",
+      "(a − b)² = a² − b²",
+      "(a − b)² = a² + 2ab + b²"
+     ],
+     "rep": "(a − b)² = a² − 2ab + b²",
+     "expl": "The square of a difference has the term −2ab."
+    }
+   ],
+   "id": "REV-MA-3E-10"
+  },
+  {
+   "axe": "Number and algebra",
+   "titre": "Solving linear inequalities",
+   "emoji": "⚖️",
+   "en_une_phrase": "An inequality compares two expressions and can have many solutions.",
+   "comprendre": "You can look for all the values that stay within a limit. As with an equation, you can change both sides together. When you multiply or divide by a negative number, the inequality sign flips.",
+   "essentiel": [
+    "Adding the same number to both sides keeps the sign the same.",
+    "Multiplying or dividing by a positive number keeps the sign the same.",
+    "Multiplying or dividing by a negative number reverses the sign."
+   ],
+   "image_mentale": "Imagine a number line whose order flips when you take the opposite of every number.",
+   "regle_ou_methode": "Get the unknown on its own by changing both sides, and flip the sign if you divide by a negative.",
+   "exemples": [
+    "To solve −2x < 6, divide both sides by −2. As this number is negative, flip the sign. You get x > −3.",
+    "3x + 1 ≤ 10 gives 3x ≤ 9, then x ≤ 3."
+   ],
+   "piege": "Forgetting to flip the sign after dividing by a negative number gives the wrong answer.",
+   "astuce_memoire": "Multiply or divide by a negative: flip the sign.",
+   "quiz": [
+    {
+     "q": "Solve −2x < 6.",
+     "choix": [
+      "x < −3",
+      "x > 3",
+      "x > −3"
+     ],
+     "rep": "x > −3",
+     "expl": "Dividing by −2 flips the sign and gives x > −3."
+    },
+    {
+     "q": "Solve 3x + 1 ≤ 10.",
+     "choix": [
+      "x ≤ 3",
+      "x ≥ 3",
+      "x ≤ 11"
+     ],
+     "rep": "x ≤ 3",
+     "expl": "You get 3x ≤ 9, then x ≤ 3."
+    },
+    {
+     "q": "Which number satisfies x > −3?",
+     "choix": [
+      "−4",
+      "0",
+      "−3"
+     ],
+     "rep": "0",
+     "expl": "0 is greater than −3."
+    }
+   ],
+   "id": "REV-MA-3E-11"
+  },
+  {
+   "axe": "Statistics, probability and functions",
+   "titre": "Repeated percentage change",
+   "emoji": "📉",
+   "en_une_phrase": "Several percentage changes in a row are worked out by multiplying their multipliers.",
+   "comprendre": "You can compare a price before and after a sale. Each increase or decrease acts on the value from the step before. For several changes, multiply the multipliers instead of just adding the percentages.",
+   "essentiel": [
+    "An increase of 20% means a multiplier of 1.20.",
+    "A decrease of 20% means a multiplier of 0.80.",
+    "Multipliers in a row are multiplied together."
+   ],
+   "image_mentale": "Imagine two arrows one after the other, each acting on the result before it.",
+   "regle_ou_methode": "Turn each percentage into a multiplier, multiply the multipliers, then compare the result with 1.",
+   "exemples": [
+    "A price of £100 goes up by 20%, then down by 20%. Work out 100 × 1.20 × 0.80 = 96. The final price is £96, an overall decrease of 4%.",
+    "£50 decreases by 10%: 50 × 0.90 = £45."
+   ],
+   "piege": "An increase of 20% followed by a decrease of 20% does not take you back to the original price.",
+   "astuce_memoire": "Changes in a row: multiply the multipliers.",
+   "quiz": [
+    {
+     "q": "A price of £100 goes up by 20%, then down by 20%. What is the final price?",
+     "choix": [
+      "£96",
+      "£100",
+      "£104"
+     ],
+     "rep": "£96",
+     "expl": "100 × 1.20 × 0.80 = 96."
+    },
+    {
+     "q": "Which multiplier gives a decrease of 10%?",
+     "choix": [
+      "1.10",
+      "0.90",
+      "0.10"
+     ],
+     "rep": "0.90",
+     "expl": "You keep 90% of the original value."
+    },
+    {
+     "q": "A price of £50 is reduced by 10%. What is the new price?",
+     "choix": [
+      "£40",
+      "£55",
+      "£45"
+     ],
+     "rep": "£45",
+     "expl": "50 × 0.90 = 45."
+    }
+   ],
+   "id": "REV-MA-3E-12"
+  },
+  {
+   "axe": "Statistics, probability and functions",
+   "titre": "Functions: inputs and outputs",
+   "emoji": "📈",
+   "en_une_phrase": "A function gives exactly one output for each input.",
+   "comprendre": "A machine can turn a number you put in into a result. A function describes this link. The result is the output, and a number that gives this result is an input.",
+   "essentiel": [
+    "If f(x) = 2x + 3, the output for x is 2x + 3.",
+    "With this function, f(4) = 11.",
+    "Depending on the function, an output can come from several inputs, or from none."
+   ],
+   "image_mentale": "Imagine a function machine that multiplies by 2, then adds 3.",
+   "regle_ou_methode": "To find an output, substitute x; to find the input, solve an equation.",
+   "exemples": [
+    "With f(x) = 2x + 3, find the output for 4. Work out 2 × 4 + 3 = 11. So f(4) = 11.",
+    "To find the input that gives 9, solve 2x + 3 = 9: x = 3."
+   ],
+   "piege": "Don't mix up the output 11 with the input 4.",
+   "astuce_memoire": "In goes x, out comes f(x).",
+   "quiz": [
+    {
+     "q": "If f(x) = 2x + 3, what is f(4)?",
+     "choix": [
+      "8",
+      "11",
+      "14"
+     ],
+     "rep": "11",
+     "expl": "2 × 4 + 3 = 11."
+    },
+    {
+     "q": "With the same function, which input gives an output of 9?",
+     "choix": [
+      "9",
+      "6",
+      "3"
+     ],
+     "rep": "3",
+     "expl": "2 × 3 + 3 = 9."
+    },
+    {
+     "q": "Depending on the function, can one output come from several inputs?",
+     "choix": [
+      "Yes",
+      "No, never",
+      "Only if the function has no inputs"
+     ],
+     "rep": "Yes",
+     "expl": "For example, f(x) = x² gives 4 for both 2 and −2."
+    }
+   ],
+   "id": "REV-MA-3E-13"
+  },
+  {
+   "axe": "Statistics, probability and functions",
+   "titre": "Direct proportion: y = kx",
+   "emoji": "📏",
+   "en_une_phrase": "A function of the form f(x) = kx models direct proportion.",
+   "comprendre": "If every item costs the same, the total cost is in direct proportion to the number of items. A function like this multiplies the input by a constant. Its graph is a straight line through the origin.",
+   "essentiel": [
+    "A direct proportion function has the form f(x) = kx.",
+    "The number k is the constant of proportionality.",
+    "Its graph goes through the origin."
+   ],
+   "image_mentale": "Imagine a straight line starting at the origin and climbing steadily.",
+   "regle_ou_methode": "Find the constant k, work out some outputs and plot the points on a grid.",
+   "exemples": [
+    "A bus ticket costs £3. For x tickets, the cost is f(x) = 3x. For 4 tickets, f(4) = £12, and f(0) = 0.",
+    "For g(x) = −2x, g(3) = −6."
+   ],
+   "piege": "A linear function with a constant term that is not zero, like 5x + 2, does not show direct proportion.",
+   "astuce_memoire": "Direct proportion: multiply only, and the line goes through (0, 0).",
+   "quiz": [
+    {
+     "q": "If f(x) = 3x, what is f(4)?",
+     "choix": [
+      "7",
+      "1",
+      "12"
+     ],
+     "rep": "12",
+     "expl": "3 × 4 = 12."
+    },
+    {
+     "q": "Which function shows direct proportion?",
+     "choix": [
+      "f(x) = 5x",
+      "g(x) = 5x + 2",
+      "h(x) = x² + 1"
+     ],
+     "rep": "f(x) = 5x",
+     "expl": "Direct proportion has the form kx."
+    },
+    {
+     "q": "Which point does the graph of a direct proportion function always go through?",
+     "choix": [
+      "The point (0, 1)",
+      "The origin",
+      "Any point whose coordinates are equal"
+     ],
+     "rep": "The origin",
+     "expl": "f(0) = 0 for every function of this kind."
+    }
+   ],
+   "id": "REV-MA-3E-14"
+  },
+  {
+   "axe": "Statistics, probability and functions",
+   "titre": "Linear functions: y = mx + c",
+   "emoji": "📊",
+   "en_une_phrase": "A linear function links x to an expression of the form mx + c.",
+   "comprendre": "Some prices have a fixed charge, then a cost per unit. A linear function models this situation. Its graph is a straight line that crosses the y-axis at c.",
+   "essentiel": [
+    "A linear function has the form f(x) = mx + c.",
+    "The gradient m shows how much the output changes when x goes up by 1.",
+    "The number c is the output when x = 0 (the y-intercept)."
+   ],
+   "image_mentale": "Imagine a straight line starting from a fixed amount, then rising steadily.",
+   "regle_ou_methode": "Identify m and c, then substitute x to find an output.",
+   "exemples": [
+    "A taxi journey costs £4 to start, then £2 per kilometre. For x kilometres, f(x) = 2x + 4. For 3 km, f(3) = £10.",
+    "If g(x) = −x + 5, then g(0) = 5 and g(2) = 3."
+   ],
+   "piege": "A linear function does not always show direct proportion: c can be non-zero.",
+   "astuce_memoire": "mx + c: m is the change per unit, c is the starting value.",
+   "quiz": [
+    {
+     "q": "For f(x) = 2x + 4, what is f(3)?",
+     "choix": [
+      "10",
+      "6",
+      "14"
+     ],
+     "rep": "10",
+     "expl": "2 × 3 + 4 = 10."
+    },
+    {
+     "q": "For f(x) = 2x + 4, what is f(0)?",
+     "choix": [
+      "0",
+      "4",
+      "2"
+     ],
+     "rep": "4",
+     "expl": "f(0) = 2 × 0 + 4."
+    },
+    {
+     "q": "Does f(x) = 2x + 4 show direct proportion?",
+     "choix": [
+      "Yes, because it is linear",
+      "Yes, because 2 is positive",
+      "No, because the constant term is not zero"
+     ],
+     "rep": "No, because the constant term is not zero",
+     "expl": "Direct proportion has the form kx and goes through the origin."
+    }
+   ],
+   "id": "REV-MA-3E-15"
+  },
+  {
+   "axe": "Statistics, probability and functions",
+   "titre": "Mean and median",
+   "emoji": "📋",
+   "en_une_phrase": "The mean and the median sum up a set of data in different ways.",
+   "comprendre": "You can sum up a set of test marks without listing them all. The mean uses every value. The median splits the ordered data into two groups of the same size.",
+   "essentiel": [
+    "The mean is the total of the values divided by how many there are.",
+    "Before finding the median, put the values in order.",
+    "With an even number of values, take the mean of the two middle values."
+   ],
+   "image_mentale": "Imagine the data lined up with a marker in the middle.",
+   "regle_ou_methode": "For the mean, find the total and the number of values; for the median, sort the data.",
+   "exemples": [
+    "For 2, 4 and 9, the total is 15; divide by 3: the mean is 5. The data are already in order. The median is 4.",
+    "For 1, 3, 5 and 7, the median is (3 + 5) ÷ 2 = 4."
+   ],
+   "piege": "The mean and the median are not necessarily equal.",
+   "astuce_memoire": "Mean: every value counts. Median: the middle of the sorted list.",
+   "quiz": [
+    {
+     "q": "What is the mean of 2, 4 and 9?",
+     "choix": [
+      "4",
+      "5",
+      "15"
+     ],
+     "rep": "5",
+     "expl": "The total, 15, divided by 3 is 5."
+    },
+    {
+     "q": "What is the median of 2, 4 and 9?",
+     "choix": [
+      "5",
+      "9",
+      "4"
+     ],
+     "rep": "4",
+     "expl": "In the ordered data, 4 is the middle value."
+    },
+    {
+     "q": "What is the median of 1, 3, 5 and 7 (the mean of the two middle values)?",
+     "choix": [
+      "4",
+      "3",
+      "5"
+     ],
+     "rep": "4",
+     "expl": "The middle values are 3 and 5, and their mean is 4."
+    }
+   ],
+   "id": "REV-MA-3E-16"
+  },
+  {
+   "axe": "Statistics, probability and functions",
+   "titre": "Probability",
+   "emoji": "🎲",
+   "en_une_phrase": "The probability of an event measures how likely it is to happen, in a given model.",
+   "comprendre": "You know that a fair dice can give several results. When the outcomes are equally likely, the probability of an event is the number of favourable outcomes divided by the number of possible outcomes. A probability is between 0 and 1.",
+   "essentiel": [
+    "An impossible event has a probability of 0.",
+    "A certain event has a probability of 1.",
+    "When outcomes are equally likely, probability = favourable outcomes ÷ possible outcomes."
+   ],
+   "image_mentale": "Imagine six identical boxes, one for each face of a fair dice.",
+   "regle_ou_methode": "List the possible outcomes, count the favourable ones, then divide.",
+   "exemples": [
+    "With a fair six-sided dice numbered 1 to 6, the even outcomes are 2, 4 and 6. There are 3 favourable outcomes out of 6. The probability is 3/6, which is 1/2.",
+    "The probability of rolling a 6 on this dice is 1/6."
+   ],
+   "piege": "Favourable outcomes over possible outcomes only works if the outcomes are equally likely.",
+   "astuce_memoire": "Favourable over possible, if all outcomes are equally likely.",
+   "quiz": [
+    {
+     "q": "What is the probability of rolling an even number on a fair six-sided dice?",
+     "choix": [
+      "1/3",
+      "2/3",
+      "1/2"
+     ],
+     "rep": "1/2",
+     "expl": "Three outcomes out of six are even."
+    },
+    {
+     "q": "What is the probability of rolling a 6?",
+     "choix": [
+      "1/6",
+      "1/2",
+      "1"
+     ],
+     "rep": "1/6",
+     "expl": "One outcome out of six works."
+    },
+    {
+     "q": "Which value cannot be a probability?",
+     "choix": [
+      "0.8",
+      "1.2",
+      "0"
+     ],
+     "rep": "1.2",
+     "expl": "A probability is between 0 and 1."
+    }
+   ],
+   "id": "REV-MA-3E-17"
+  },
+  {
+   "axe": "Statistics, probability and functions",
+   "titre": "Reading the graph of a function",
+   "emoji": "📉",
+   "en_une_phrase": "On the graph of a function, the coordinates of a point link an input to its output.",
+   "comprendre": "You read a position using a horizontal coordinate and a vertical coordinate. For the graph of f, a point with coordinates (x, y) satisfies y = f(x). So you can read outputs and inputs from the graph.",
+   "essentiel": [
+    "The x-coordinate is an input.",
+    "The y-coordinate is its output.",
+    "The same output can come from several inputs."
+   ],
+   "image_mentale": "Imagine an arrow going up from the x-axis to the curve, then across to the y-axis.",
+   "regle_ou_methode": "For an output, start from the x-value; for an input, start from the y-value and find where it meets the curve.",
+   "exemples": [
+    "A point on the graph of f has coordinates (2, 5). Its x-coordinate is 2 and its y-coordinate is 5. So f(2) = 5: the output for 2 is 5.",
+    "If the curve crosses the line y = 4 at x = −2 and x = 2, the two inputs read from the graph that give 4 are −2 and 2."
+   ],
+   "piege": "Don't read the output on the horizontal axis: it is the y-coordinate.",
+   "astuce_memoire": "x goes in, y comes out.",
+   "quiz": [
+    {
+     "q": "A point on the graph of f is (2, 5). What is f(2)?",
+     "choix": [
+      "5",
+      "2",
+      "7"
+     ],
+     "rep": "5",
+     "expl": "The y-coordinate, 5, is the output for the x-coordinate 2."
+    },
+    {
+     "q": "If f(−2) = 4, which number is an input that gives 4?",
+     "choix": [
+      "4",
+      "−2",
+      "−4, always"
+     ],
+     "rep": "−2",
+     "expl": "The input −2 gives the output 4."
+    },
+    {
+     "q": "Can the same output come from two different inputs?",
+     "choix": [
+      "No, never",
+      "Only if every output is zero",
+      "Yes"
+     ],
+     "rep": "Yes",
+     "expl": "A curve can cross a horizontal line at several points."
+    }
+   ],
+   "id": "REV-MA-3E-18"
+  },
+  {
+   "axe": "Statistics, probability and functions",
+   "titre": "Range and spread",
+   "emoji": "📏",
+   "en_une_phrase": "The range measures the gap between the largest and smallest values in a set of data.",
+   "comprendre": "Two groups can have the same mean with results that are more or less spread out. The range gives a first idea of this spread. You work it out with a subtraction.",
+   "essentiel": [
+    "Range = largest value − smallest value.",
+    "The range uses the extreme values.",
+    "On its own, it does not describe all the data."
+   ],
+   "image_mentale": "Imagine a ruler stretching from the smallest value to the largest.",
+   "regle_ou_methode": "Find the smallest and largest values, then subtract the smallest from the largest.",
+   "exemples": [
+    "For the values 4, 7, 9 and 12, the smallest is 4 and the largest is 12. Work out 12 − 4. The range is 8.",
+    "For 5, 5 and 5, the range is 0."
+   ],
+   "piege": "Don't mix up the range with the mean or with the largest value alone.",
+   "astuce_memoire": "Range: biggest minus smallest.",
+   "quiz": [
+    {
+     "q": "What is the range of 4, 7, 9 and 12?",
+     "choix": [
+      "12",
+      "8",
+      "32"
+     ],
+     "rep": "8",
+     "expl": "12 − 4 = 8."
+    },
+    {
+     "q": "What is the range of 5, 5 and 5?",
+     "choix": [
+      "5",
+      "15",
+      "0"
+     ],
+     "rep": "0",
+     "expl": "The largest and smallest values are both 5."
+    },
+    {
+     "q": "Does the range tell you all the values?",
+     "choix": [
+      "No",
+      "Yes, always",
+      "Yes, if it is positive"
+     ],
+     "rep": "No",
+     "expl": "Different sets of data can have the same range."
+    }
+   ],
+   "id": "REV-MA-3E-19"
+  },
+  {
+   "axe": "Statistics, probability and functions",
+   "titre": "Two-stage experiments",
+   "emoji": "🎲",
+   "en_une_phrase": "A tree diagram helps you list the outcomes of two experiments one after the other.",
+   "comprendre": "You can flip a coin, then roll a dice, and record both results. A tree diagram shows each choice as a branch. If all the outcomes are equally likely, count the favourable paths to find a probability.",
+   "essentiel": [
+    "An outcome describes the full result of both experiments.",
+    "Two independent flips of a fair coin have four equally likely outcomes.",
+    "In this model, probability = favourable outcomes ÷ possible outcomes."
+   ],
+   "image_mentale": "Imagine two sets of branches, one after the other, each labelled heads or tails.",
+   "regle_ou_methode": "Draw all the possible paths, count the ones where the event happens, then divide.",
+   "exemples": [
+    "A fair coin is flipped twice, independently. The four outcomes are heads-heads, heads-tails, tails-heads and tails-tails. Only one outcome gives two heads: the probability is 1/4.",
+    "Getting exactly one head matches two outcomes out of four, which is 1/2."
+   ],
+   "piege": "Heads-tails and tails-heads are different outcomes when the order of the flips counts.",
+   "astuce_memoire": "One path for each complete outcome.",
+   "quiz": [
+    {
+     "q": "What is the probability of getting two heads in two independent flips of a fair coin?",
+     "choix": [
+      "1/2",
+      "1/3",
+      "1/4"
+     ],
+     "rep": "1/4",
+     "expl": "One favourable outcome out of four: heads-heads."
+    },
+    {
+     "q": "What is the probability of getting exactly one head?",
+     "choix": [
+      "1/2",
+      "1/4",
+      "3/4"
+     ],
+     "rep": "1/2",
+     "expl": "Heads-tails and tails-heads are two outcomes out of four."
+    },
+    {
+     "q": "How many ordered outcomes does this experiment have?",
+     "choix": [
+      "Two",
+      "Four",
+      "Three"
+     ],
+     "rep": "Four",
+     "expl": "There are two possibilities for each of the two flips, so four paths."
+    }
+   ],
+   "id": "REV-MA-3E-20"
+  },
+  {
+   "axe": "Measurement",
+   "titre": "Volumes of common solids",
+   "emoji": "📦",
+   "en_une_phrase": "Volume measures the amount of space a solid takes up.",
+   "comprendre": "You can fill a box with identical cubes to measure its volume. Formulae give this number without counting every cube. All the lengths must be in the same unit.",
+   "essentiel": [
+    "Cuboid: V = length × width × height.",
+    "Prism or cylinder: V = area of cross-section × length (or height).",
+    "Pyramid or cone: V = area of base × height ÷ 3."
+   ],
+   "image_mentale": "Imagine layers of cubes stacked inside a box.",
+   "regle_ou_methode": "Identify the solid, work out the area of its base, then use the height in the right formula.",
+   "exemples": [
+    "A cuboid is 6 cm long, 4 cm wide and 3 cm high. Work out 6 × 4 × 3. Its volume is 72 cm³.",
+    "A cone with a base of 12 cm² and a height of 5 cm has a volume of 12 × 5 ÷ 3 = 20 cm³."
+   ],
+   "piege": "Area is measured in square units and volume in cubic units.",
+   "astuce_memoire": "Base times height; divide by 3 for a pyramid or a cone.",
+   "quiz": [
+    {
+     "q": "What is the volume of a cuboid measuring 6 cm, 4 cm and 3 cm?",
+     "choix": [
+      "72 cm³",
+      "13 cm³",
+      "24 cm³"
+     ],
+     "rep": "72 cm³",
+     "expl": "6 × 4 × 3 = 72 cm³."
+    },
+    {
+     "q": "A cone has a base of 12 cm² and a height of 5 cm. What is its volume?",
+     "choix": [
+      "60 cm³",
+      "20 cm³",
+      "17 cm³"
+     ],
+     "rep": "20 cm³",
+     "expl": "12 × 5 ÷ 3 = 20 cm³."
+    },
+    {
+     "q": "Which unit can measure a volume?",
+     "choix": [
+      "cm²",
+      "cm",
+      "cm³"
+     ],
+     "rep": "cm³",
+     "expl": "The cubic centimetre is a unit of volume."
+    }
+   ],
+   "id": "REV-MA-3E-21"
+  },
+  {
+   "axe": "Measurement",
+   "titre": "Enlargement, area and volume",
+   "emoji": "📐",
+   "en_une_phrase": "In an enlargement with a positive scale factor k, areas are multiplied by k² and volumes by k³.",
+   "comprendre": "When every length of a box doubles, it becomes longer, wider and taller. The multiplication acts in two directions for an area and in three for a volume. So the scale factors are not the same.",
+   "essentiel": [
+    "Lengths are multiplied by k.",
+    "Areas are multiplied by k².",
+    "Volumes are multiplied by k³."
+   ],
+   "image_mentale": "Imagine a cube doubled in each of its three directions.",
+   "regle_ou_methode": "Find the length scale factor, then square it for an area or cube it for a volume.",
+   "exemples": [
+    "A cube with a volume of 5 cm³ is enlarged by scale factor 2. The volume is multiplied by 2³ = 8. The new volume is 5 × 8 = 40 cm³.",
+    "An area of 12 cm² enlarged by scale factor 3 becomes 12 × 9 = 108 cm²."
+   ],
+   "piege": "Don't multiply the volume by the length scale factor alone.",
+   "astuce_memoire": "Length: k. Area: k². Volume: k³.",
+   "quiz": [
+    {
+     "q": "A volume of 5 cm³ is enlarged by scale factor 2. What is the new volume?",
+     "choix": [
+      "10 cm³",
+      "40 cm³",
+      "20 cm³"
+     ],
+     "rep": "40 cm³",
+     "expl": "The volume is multiplied by 2³ = 8."
+    },
+    {
+     "q": "A shape is enlarged by a length scale factor of 3. What is its area multiplied by?",
+     "choix": [
+      "3",
+      "27",
+      "9"
+     ],
+     "rep": "9",
+     "expl": "The area is multiplied by 3² = 9."
+    },
+    {
+     "q": "A volume of 5 cm³ is reduced by scale factor 1/2. What is the new volume?",
+     "choix": [
+      "0.625 cm³",
+      "2.5 cm³",
+      "1.25 cm³"
+     ],
+     "rep": "0.625 cm³",
+     "expl": "The volume factor is (1/2)³ = 1/8, and 5/8 = 0.625."
+    }
+   ],
+   "id": "REV-MA-3E-22"
+  },
+  {
+   "axe": "Measurement",
+   "titre": "Speed and units",
+   "emoji": "🚴",
+   "en_une_phrase": "Average speed is worked out by dividing a distance by the time taken.",
+   "comprendre": "You can compare two journeys by linking their distance to the time they take. The answer depends on the units you use. Before calculating, check that they match the unit you need.",
+   "essentiel": [
+    "Average speed = distance ÷ time.",
+    "Distance = speed × time.",
+    "To go from m/s to km/h, multiply by 3.6."
+   ],
+   "image_mentale": "Imagine a road marked in kilometres and a stopwatch.",
+   "regle_ou_methode": "Choose matching units, do the calculation, then check the unit of the answer.",
+   "exemples": [
+    "A cyclist rides 18 km in 45 minutes. Convert 45 minutes into 0.75 hours. Her average speed is 18 ÷ 0.75 = 24 km/h.",
+    "A speed of 5 m/s is 5 × 3.6 = 18 km/h."
+   ],
+   "piege": "Don't treat 45 minutes as 0.45 hours: it is 0.75 hours.",
+   "astuce_memoire": "Speed = distance ÷ time; m/s to km/h: × 3.6.",
+   "quiz": [
+    {
+     "q": "18 km in 45 minutes is what average speed?",
+     "choix": [
+      "40 km/h",
+      "13.5 km/h",
+      "24 km/h"
+     ],
+     "rep": "24 km/h",
+     "expl": "45 minutes is 0.75 hours and 18 ÷ 0.75 = 24."
+    },
+    {
+     "q": "What is 5 m/s in km/h?",
+     "choix": [
+      "18 km/h",
+      "1.8 km/h",
+      "50 km/h"
+     ],
+     "rep": "18 km/h",
+     "expl": "5 × 3.6 = 18."
+    },
+    {
+     "q": "How many hours is 45 minutes?",
+     "choix": [
+      "0.45 h",
+      "0.75 h",
+      "1.45 h"
+     ],
+     "rep": "0.75 h",
+     "expl": "45 minutes is three quarters of an hour."
+    }
+   ],
+   "id": "REV-MA-3E-23"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Pythagoras' theorem: finding a length",
+   "emoji": "📐",
+   "en_une_phrase": "In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides.",
+   "comprendre": "You can check the length of a diagonal using the sides of a rectangle. Pythagoras' theorem works in a right-angled triangle. It links the lengths of its three sides.",
+   "essentiel": [
+    "The hypotenuse is the side opposite the right angle.",
+    "If ABC has a right angle at A, BC² = AB² + AC².",
+    "To find a length, take the positive square root."
+   ],
+   "image_mentale": "Imagine a right-angled triangle with a square drawn on each of its sides.",
+   "regle_ou_methode": "Find the right angle and the hypotenuse, write the equation, then calculate.",
+   "exemples": [
+    "A right-angled triangle has two sides of 6 cm and 8 cm next to the right angle. The hypotenuse c gives c² = 6² + 8² = 100. So c = 10 cm.",
+    "If the hypotenuse is 13 cm and one side is 5 cm, the other side is 12 cm."
+   ],
+   "piege": "The sum of the two squares equals the square of the hypotenuse, not of just any side.",
+   "astuce_memoire": "Hypotenuse squared equals the other two squares added.",
+   "quiz": [
+    {
+     "q": "A right-angled triangle has shorter sides of 6 cm and 8 cm. How long is the hypotenuse?",
+     "choix": [
+      "10 cm",
+      "14 cm",
+      "100 cm"
+     ],
+     "rep": "10 cm",
+     "expl": "6² + 8² = 100, so the hypotenuse is 10 cm."
+    },
+    {
+     "q": "A right-angled triangle has a hypotenuse of 13 cm and one side of 5 cm. How long is the other side?",
+     "choix": [
+      "18 cm",
+      "12 cm",
+      "8 cm"
+     ],
+     "rep": "12 cm",
+     "expl": "13² − 5² = 144, and its square root is 12."
+    },
+    {
+     "q": "Which side is the hypotenuse?",
+     "choix": [
+      "The side that is always vertical",
+      "The shortest side",
+      "The side opposite the right angle"
+     ],
+     "rep": "The side opposite the right angle",
+     "expl": "The hypotenuse is opposite the right angle."
+    }
+   ],
+   "id": "REV-MA-3E-24"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Proving a triangle is right-angled",
+   "emoji": "🔺",
+   "en_une_phrase": "The converse of Pythagoras' theorem lets you prove a triangle is right-angled from its side lengths.",
+   "comprendre": "A diagram can look as if it has a right angle without proving it. To check using the lengths, compare the square of the longest side with the sum of the squares of the other two. If they are equal, the converse of Pythagoras' theorem shows the triangle is right-angled.",
+   "essentiel": [
+    "Find the longest side.",
+    "Check whether its square equals the sum of the squares of the other two.",
+    "The right angle is opposite the longest side."
+   ],
+   "image_mentale": "Imagine scales weighing the biggest square against the other two.",
+   "regle_ou_methode": "Work out both sides of the equation separately, then use the converse if they are equal.",
+   "exemples": [
+    "A triangle has sides of 5 cm, 12 cm and 13 cm. Work out 13² = 169 and 5² + 12² = 169. This proves the triangle is right-angled, with 13 cm as the hypotenuse.",
+    "For sides of 4, 5 and 6 cm, 6² = 36 and 4² + 5² = 41: the triangle is not right-angled."
+   ],
+   "piege": "Don't decide from how the diagram looks.",
+   "astuce_memoire": "Longest side squared: compare it with the other two squares added.",
+   "quiz": [
+    {
+     "q": "Is a triangle with sides of 5, 12 and 13 right-angled?",
+     "choix": [
+      "No",
+      "Yes",
+      "You can't check with these lengths"
+     ],
+     "rep": "Yes",
+     "expl": "13² = 5² + 12²."
+    },
+    {
+     "q": "Which side is the hypotenuse in this triangle?",
+     "choix": [
+      "The side of length 5",
+      "The side of length 12",
+      "The side of length 13"
+     ],
+     "rep": "The side of length 13",
+     "expl": "The longest side is opposite the right angle."
+    },
+    {
+     "q": "Is a triangle with sides of 4, 5 and 6 right-angled?",
+     "choix": [
+      "No",
+      "Yes",
+      "Yes, but only if the diagram looks right-angled"
+     ],
+     "rep": "No",
+     "expl": "6² = 36 and 4² + 5² = 41, so the equation does not hold."
+    }
+   ],
+   "id": "REV-MA-3E-25"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Similar triangles: finding a length",
+   "emoji": "📏",
+   "en_une_phrase": "When a line parallel to one side cuts a triangle, matching lengths are in the same ratio.",
+   "comprendre": "An enlarged photo keeps its proportions when its dimensions are all multiplied by the same number. In triangles cut by a parallel line, the parallel lines give the same kind of proportion. You need to pair up the corresponding sides.",
+   "essentiel": [
+    "The points must lie on straight lines as in the diagram.",
+    "The matching lines must be parallel.",
+    "The lengths of corresponding sides are in proportion."
+   ],
+   "image_mentale": "Imagine a small triangle inside a big one, with two corresponding sides parallel.",
+   "regle_ou_methode": "Check the points are in line and the lines are parallel, write the matching ratios, then solve.",
+   "exemples": [
+    "In triangle ABC, M is on AB, N is on AC and MN is parallel to BC. If AM = 3, AB = 6 and AC = 10, then AM/AB = AN/AC. You get 3/6 = AN/10, so AN = 5.",
+    "If the scale factor of a reduction is 1/2, a corresponding side of 8 cm becomes 4 cm."
+   ],
+   "piege": "Don't use this result without checking the points are in line and the lines are parallel.",
+   "astuce_memoire": "Small length over big length, in the same order.",
+   "quiz": [
+    {
+     "q": "With AM/AB = AN/AC, AM = 3, AB = 6 and AC = 10, what is AN?",
+     "choix": [
+      "20",
+      "13",
+      "5"
+     ],
+     "rep": "5",
+     "expl": "3/6 = AN/10, so AN = 5."
+    },
+    {
+     "q": "Which scale factor halves every length?",
+     "choix": [
+      "1/2",
+      "2",
+      "3/2"
+     ],
+     "rep": "1/2",
+     "expl": "Each length is multiplied by 1/2."
+    },
+    {
+     "q": "Which condition is essential in this diagram?",
+     "choix": [
+      "The shape must be equilateral",
+      "The lines shown must be parallel",
+      "Every angle must be a right angle"
+     ],
+     "rep": "The lines shown must be parallel",
+     "expl": "The parallel lines give the equal ratios."
+    }
+   ],
+   "id": "REV-MA-3E-26"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Proving lines are parallel",
+   "emoji": "📎",
+   "en_une_phrase": "Equal ratios and points in line let you prove that two lines are parallel.",
+   "comprendre": "Two lines can look parallel on a diagram without being exactly parallel. The converse uses points in line, their order and equal ratios to reach a conclusion. Compare the lengths in the same order.",
+   "essentiel": [
+    "Check the points are in line and in matching order.",
+    "Compare the ratios of corresponding lengths.",
+    "If all the conditions are met, the lines are parallel."
+   ],
+   "image_mentale": "Imagine two sides of a triangle marked off in the same proportion.",
+   "regle_ou_methode": "Write the two ratios in the same order, check they are equal, then conclude using the converse.",
+   "exemples": [
+    "In triangle ABC, M is on AB and N is on AC. If AM = 2, AB = 6, AN = 3 and AC = 9, then AM/AB = 1/3 and AN/AC = 1/3. The ratios are equal and in the same order: MN is parallel to BC.",
+    "If the matching ratios are 1/2 and 2/3, this converse does not show that the lines are parallel."
+   ],
+   "piege": "Equal ratios alone are not enough: the points must be in line and in the right order.",
+   "astuce_memoire": "In line, same order, equal ratios, conclusion.",
+   "quiz": [
+    {
+     "q": "With AM/AB = 2/6 and AN/AC = 3/9, are the ratios equal?",
+     "choix": [
+      "Yes, they both equal 1/3",
+      "No, they equal 1/2 and 1/3",
+      "Yes, they both equal 2"
+     ],
+     "rep": "Yes, they both equal 1/3",
+     "expl": "2/6 and 3/9 both simplify to 1/3."
+    },
+    {
+     "q": "If the points are in line and the ratios in the example are equal, what can you conclude?",
+     "choix": [
+      "The triangle must be equilateral",
+      "The lines MN and BC are parallel",
+      "The lengths AB and AC must be equal"
+     ],
+     "rep": "The lines MN and BC are parallel",
+     "expl": "The converse shows the lines are parallel."
+    },
+    {
+     "q": "If the ratios are different, can you use this converse to prove the lines are parallel?",
+     "choix": [
+      "Yes, always",
+      "Yes, if the lines look parallel",
+      "No"
+     ],
+     "rep": "No",
+     "expl": "Equal ratios are needed for this method."
+    }
+   ],
+   "id": "REV-MA-3E-27"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Trigonometry: SOHCAHTOA",
+   "emoji": "📐",
+   "en_une_phrase": "Sine, cosine and tangent link an acute angle to the sides of a right-angled triangle.",
+   "comprendre": "In a right-angled triangle, you can compare the sides around an acute angle. These ratios depend on the angle, not on the size of the triangle. They let you work out a length or an angle.",
+   "essentiel": [
+    "Sine = opposite ÷ hypotenuse.",
+    "Cosine = adjacent ÷ hypotenuse.",
+    "Tangent = opposite ÷ adjacent."
+   ],
+   "image_mentale": "Imagine the chosen angle, then colour in the opposite side, the adjacent side and the hypotenuse.",
+   "regle_ou_methode": "Label the angle and the sides, choose the ratio you need, then calculate.",
+   "exemples": [
+    "For an acute angle, the opposite side is 3 cm and the hypotenuse is 5 cm. Sine is opposite ÷ hypotenuse. So the sine of the angle is 3/5 = 0.6.",
+    "If the opposite side is 4 cm and the adjacent side is 3 cm, the tangent is 4/3."
+   ],
+   "piege": "Which sides are opposite and adjacent depends on the acute angle you choose.",
+   "astuce_memoire": "SOHCAHTOA: Sin = O/H, Cos = A/H, Tan = O/A.",
+   "quiz": [
+    {
+     "q": "Opposite = 3 and hypotenuse = 5: what is the sine of the angle?",
+     "choix": [
+      "5/3",
+      "0.6",
+      "0.8"
+     ],
+     "rep": "0.6",
+     "expl": "The sine is 3/5 = 0.6."
+    },
+    {
+     "q": "Opposite = 4 and adjacent = 3: what is the tangent?",
+     "choix": [
+      "3/4",
+      "4/5",
+      "4/3"
+     ],
+     "rep": "4/3",
+     "expl": "Tangent is opposite divided by adjacent."
+    },
+    {
+     "q": "Which side is always opposite the right angle?",
+     "choix": [
+      "The hypotenuse",
+      "Only the side adjacent to each acute angle",
+      "The shortest side"
+     ],
+     "rep": "The hypotenuse",
+     "expl": "The hypotenuse is opposite the right angle."
+    }
+   ],
+   "id": "REV-MA-3E-28"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Enlargement with a negative scale factor",
+   "emoji": "🔎",
+   "en_une_phrase": "An enlargement multiplies lengths by the size of the scale factor, ignoring its sign.",
+   "comprendre": "An enlarged picture keeps its shape while changing size. An enlargement uses a centre and a scale factor. If the scale factor is negative, each point (other than the centre) and its image are on opposite sides of the centre.",
+   "essentiel": [
+    "The centre of enlargement does not move.",
+    "Lengths are multiplied by the size of the scale factor, ignoring its sign.",
+    "A negative scale factor puts the image on the other side of the centre."
+   ],
+   "image_mentale": "Imagine points in line with a centre, stretched out or flipped to the other side.",
+   "regle_ou_methode": "Find the centre and the scale factor, then multiply the lengths by its size without the sign.",
+   "exemples": [
+    "An enlargement with scale factor −2 is applied to a 3 cm line segment. Ignoring the sign, the scale factor is 2. So the image is 6 cm long, and each point (other than the centre) and its image are on opposite sides of the centre.",
+    "With a scale factor of 0.5, an 8 cm line segment becomes 4 cm long."
+   ],
+   "piege": "A length is always positive: use the scale factor without its minus sign.",
+   "astuce_memoire": "Negative scale factor: same stretch, other side of the centre.",
+   "quiz": [
+    {
+     "q": "A 3 cm line segment is enlarged by scale factor −2. How long is its image?",
+     "choix": [
+      "−6 cm",
+      "1.5 cm",
+      "6 cm"
+     ],
+     "rep": "6 cm",
+     "expl": "Its length is multiplied by 2, ignoring the sign."
+    },
+    {
+     "q": "A scale factor of 0.5 turns an 8 cm line segment into:",
+     "choix": [
+      "4 cm",
+      "16 cm",
+      "8.5 cm"
+     ],
+     "rep": "4 cm",
+     "expl": "8 × 0.5 = 4 cm."
+    },
+    {
+     "q": "What happens to the centre of enlargement?",
+     "choix": [
+      "It disappears",
+      "It stays where it is",
+      "It always becomes a vertex of a triangle"
+     ],
+     "rep": "It stays where it is",
+     "expl": "The centre is its own image."
+    }
+   ],
+   "id": "REV-MA-3E-29"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Similar triangles",
+   "emoji": "🔺",
+   "en_une_phrase": "Two similar triangles have equal corresponding angles and corresponding sides in proportion.",
+   "comprendre": "Two drawings of different sizes can show the same shape. Similar triangles have the same angles, even if their sides are different lengths. You can use the scale factor to work out a missing side.",
+   "essentiel": [
+    "Corresponding angles are equal.",
+    "Corresponding sides are in proportion.",
+    "The lengths are multiplied by the same positive scale factor."
+   ],
+   "image_mentale": "Imagine a triangle and an enlarged photocopy of it.",
+   "regle_ou_methode": "Match up the corresponding vertices, find the scale factor, then multiply the length you need.",
+   "exemples": [
+    "A small triangle has a side of 4 cm and the corresponding side of the big triangle is 10 cm. The scale factor is 10 ÷ 4 = 2.5. Another side of 6 cm on the small triangle is therefore 6 × 2.5 = 15 cm on the big one.",
+    "If the scale factor is 3, a side of 2 cm matches a side of 6 cm."
+   ],
+   "piege": "Compare sides that match the same angles.",
+   "astuce_memoire": "Same shape, sides in proportion.",
+   "quiz": [
+    {
+     "q": "A triangle is enlarged by scale factor 2.5. What does a 6 cm side become?",
+     "choix": [
+      "15 cm",
+      "8.5 cm",
+      "2.4 cm"
+     ],
+     "rep": "15 cm",
+     "expl": "6 × 2.5 = 15 cm."
+    },
+    {
+     "q": "What stays the same in similar triangles?",
+     "choix": [
+      "All the lengths, always",
+      "The corresponding angles",
+      "The perimeter, always"
+     ],
+     "rep": "The corresponding angles",
+     "expl": "Their corresponding angles are equal."
+    },
+    {
+     "q": "If a 4 cm side matches a 10 cm side, what is the scale factor of the enlargement?",
+     "choix": [
+      "0.4",
+      "6",
+      "2.5"
+     ],
+     "rep": "2.5",
+     "expl": "10 ÷ 4 = 2.5."
+    }
+   ],
+   "id": "REV-MA-3E-30"
+  },
+  {
+   "axe": "Algorithms and programming",
+   "titre": "Variables and calculations",
+   "emoji": "💻",
+   "en_une_phrase": "A variable stores a value that can be changed while a program runs.",
+   "comprendre": "You can keep a number in a box, then replace it with a new result. A program uses a variable to remember a value. The instructions run in the order they are written.",
+   "essentiel": [
+    "An assignment gives a value to a variable.",
+    "The value can change while the program runs.",
+    "The order of the instructions can change the result."
+   ],
+   "image_mentale": "Imagine a box labelled 'score' where one number is swapped for another.",
+   "regle_ou_methode": "Follow each instruction in order and write down the value after each change.",
+   "exemples": [
+    "The program sets score to 4, then adds 3 to score. The box holds 4 first. After adding, it holds 7.",
+    "If x is 5, then becomes 2 × x, its new value is 10."
+   ],
+   "piege": "An assignment replaces the variable's old value.",
+   "astuce_memoire": "A variable is a labelled box whose value can change.",
+   "quiz": [
+    {
+     "q": "Score is 4, then goes up by 3. What is its value?",
+     "choix": [
+      "4",
+      "7",
+      "12"
+     ],
+     "rep": "7",
+     "expl": "4 + 3 = 7."
+    },
+    {
+     "q": "If x is 5 and then becomes 2 × x, what is x afterwards?",
+     "choix": [
+      "7",
+      "5",
+      "10"
+     ],
+     "rep": "10",
+     "expl": "2 × 5 = 10."
+    },
+    {
+     "q": "What does an assignment do to a variable?",
+     "choix": [
+      "It gives it a value",
+      "It always draws a circle",
+      "It deletes every calculation"
+     ],
+     "rep": "It gives it a value",
+     "expl": "An assignment stores a value in the variable."
+    }
+   ],
+   "id": "REV-MA-3E-31"
+  },
+  {
+   "axe": "Algorithms and programming",
+   "titre": "Loops and selection",
+   "emoji": "🔁",
+   "en_une_phrase": "A loop repeats instructions, and an 'if' statement chooses an action depending on a test.",
+   "comprendre": "You can repeat the same action several times, or act only if a condition is true. A program uses a loop to avoid writing out the same instructions by hand. A condition lets it choose an action.",
+   "essentiel": [
+    "'Repeat 4 times' runs the instructions in the loop four times.",
+    "A condition is tested before the action happens.",
+    "Tracing step by step helps you check a program."
+   ],
+   "image_mentale": "Imagine a staircase with four steps and a set of railway points.",
+   "regle_ou_methode": "Count the repeats, check the test each time round, then update the values.",
+   "exemples": [
+    "A variable starts at 0. Repeat 'add 2' three times: it goes to 2, then 4, then 6. The final value is 6.",
+    "If the score is 8 and the rule says 'if score ≥ 5, display You win', the program displays 'You win'."
+   ],
+   "piege": "A loop that repeats three times does not just run the last instruction once.",
+   "astuce_memoire": "Loop: repeat. If: test.",
+   "quiz": [
+    {
+     "q": "A variable starts at 0. You add 2 three times. What is the result?",
+     "choix": [
+      "5",
+      "2",
+      "6"
+     ],
+     "rep": "6",
+     "expl": "0 + 2 + 2 + 2 = 6."
+    },
+    {
+     "q": "If score = 8, what does 'if score ≥ 5, display You win' do?",
+     "choix": [
+      "It displays 'You win'",
+      "It does not have to display anything",
+      "It sets the score to 5"
+     ],
+     "rep": "It displays 'You win'",
+     "expl": "8 is greater than or equal to 5."
+    },
+    {
+     "q": "What does a loop let you do?",
+     "choix": [
+      "Delete every variable",
+      "Repeat instructions",
+      "Turn every condition into a prime number"
+     ],
+     "rep": "Repeat instructions",
+     "expl": "A loop runs a block of instructions several times."
+    }
+   ],
+   "id": "REV-MA-3E-32"
+  }
+ ]
+}

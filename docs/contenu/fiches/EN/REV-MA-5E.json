@@ -1,0 +1,858 @@
+{
+ "classe": "5E",
+ "niveau_appli": "5ème",
+ "age": "12-13 years",
+ "matiere": "Maths",
+ "code": "MA",
+ "langue": "en",
+ "fiches": [
+  {
+   "axe": "Number and calculation",
+   "titre": "Order of operations (BIDMAS)",
+   "emoji": "🔢",
+   "en_une_phrase": "Brackets come first, then multiplication and division, then addition and subtraction.",
+   "comprendre": "A calculation can contain several operations. So that everyone gets the same answer, there are rules about the order. Brackets show a part to work out first.",
+   "essentiel": [
+    "Work out the brackets first.",
+    "Without brackets, do multiplication and division before addition and subtraction.",
+    "For operations of the same priority, work from left to right."
+   ],
+   "image_mentale": "Imagine boxes of calculations that must be opened in a set order.",
+   "regle_ou_methode": "Find any brackets, then the operations that come first.",
+   "exemples": [
+    "For 3 + 4 × 2, work out 4 × 2 = 8. Then add 3: the answer is 11.",
+    "For (3 + 4) × 2, work out 7, then multiply by 2: the answer is 14."
+   ],
+   "piege": "Don't just work from left to right without checking the order of operations first.",
+   "astuce_memoire": "BIDMAS: Brackets, Indices, Division and Multiplication, Addition and Subtraction.",
+   "quiz": [
+    {
+     "q": "What is 3 + 4 × 2?",
+     "choix": [
+      "14",
+      "11",
+      "10"
+     ],
+     "rep": "11",
+     "expl": "The multiplication gives 8, then add 3."
+    },
+    {
+     "q": "What is (3 + 4) × 2?",
+     "choix": [
+      "11",
+      "9",
+      "14"
+     ],
+     "rep": "14",
+     "expl": "The brackets give 7, then 7 × 2 = 14."
+    },
+    {
+     "q": "What do you work out first in (5 − 2) × 3?",
+     "choix": [
+      "5 − 2",
+      "2 × 3",
+      "5 × 3"
+     ],
+     "rep": "5 − 2",
+     "expl": "Brackets come first."
+    }
+   ],
+   "id": "REV-MA-5E-01"
+  },
+  {
+   "axe": "Number and calculation",
+   "titre": "Comparing negative numbers",
+   "emoji": "🌡️",
+   "en_une_phrase": "On a number line, the number further to the right is bigger.",
+   "comprendre": "A temperature can be above or below zero. Positive and negative numbers let us record these situations. On a number line that increases to the right, you read the order from left to right.",
+   "essentiel": [
+    "A negative number is less than zero.",
+    "Two opposite numbers are the same distance from zero, on either side.",
+    "Of two negative numbers, the one further from zero is smaller."
+   ],
+   "image_mentale": "Imagine a thermometer marked above and below zero.",
+   "regle_ou_methode": "Place the numbers on the number line, then compare their positions.",
+   "exemples": [
+    "−5 is to the left of −2. So −5 < −2.",
+    "The opposite of −3 is +3."
+   ],
+   "piege": "−5 is less than −2, even though 5 is greater than 2.",
+   "astuce_memoire": "On the number line, further right means bigger.",
+   "quiz": [
+    {
+     "q": "Which number is the smallest?",
+     "choix": [
+      "−2",
+      "0",
+      "−5"
+     ],
+     "rep": "−5",
+     "expl": "−5 is to the left of −2."
+    },
+    {
+     "q": "What is the opposite of −3?",
+     "choix": [
+      "+3",
+      "−3",
+      "0"
+     ],
+     "rep": "+3",
+     "expl": "+3 and −3 are the same distance from zero."
+    },
+    {
+     "q": "Which number is the biggest?",
+     "choix": [
+      "−4",
+      "−1",
+      "They are equal"
+     ],
+     "rep": "−1",
+     "expl": "−1 is to the right of −4."
+    }
+   ],
+   "id": "REV-MA-5E-02"
+  },
+  {
+   "axe": "Number and calculation",
+   "titre": "Adding negative numbers",
+   "emoji": "➕",
+   "en_une_phrase": "To add positive and negative numbers, look at their signs and their distances from zero.",
+   "comprendre": "A move to the right can be positive and a move to the left negative. Two moves in the same direction add together. If they go in opposite directions, compare their lengths.",
+   "essentiel": [
+    "Two numbers with the same sign give a sum with that sign.",
+    "With opposite signs, subtract the distances from zero.",
+    "The answer takes the sign of the number further from zero."
+   ],
+   "image_mentale": "Imagine a number line with moves to the left and to the right.",
+   "regle_ou_methode": "Compare the signs, then add or subtract the distances.",
+   "exemples": [
+    "For −5 + 3, start at −5 and move 3 to the right. You land on −2.",
+    "−2 + (−4) = −6."
+   ],
+   "piege": "The answer is not always positive.",
+   "astuce_memoire": "Same signs: add. Different signs: compare.",
+   "quiz": [
+    {
+     "q": "What is −5 + 3?",
+     "choix": [
+      "−2",
+      "2",
+      "−8"
+     ],
+     "rep": "−2",
+     "expl": "Three steps right from −5 takes you to −2."
+    },
+    {
+     "q": "What is −2 + (−4)?",
+     "choix": [
+      "2",
+      "−6",
+      "6"
+     ],
+     "rep": "−6",
+     "expl": "Both numbers are negative, so the sum is negative, 6 away from zero."
+    },
+    {
+     "q": "What is 7 + (−7)?",
+     "choix": [
+      "14",
+      "−14",
+      "0"
+     ],
+     "rep": "0",
+     "expl": "Two opposite numbers add up to zero."
+    }
+   ],
+   "id": "REV-MA-5E-03"
+  },
+  {
+   "axe": "Number and calculation",
+   "titre": "Subtracting negative numbers",
+   "emoji": "➖",
+   "en_une_phrase": "Subtracting a number is the same as adding its opposite.",
+   "comprendre": "You already know how to subtract positive numbers. With negative numbers, the same idea works if you replace the number being subtracted by its opposite. This turns the subtraction into an addition.",
+   "essentiel": [
+    "The opposite of +3 is −3.",
+    "The opposite of −3 is +3.",
+    "a − b = a + (the opposite of b)."
+   ],
+   "image_mentale": "Imagine 'taking away a debt': it has the same effect as adding money.",
+   "regle_ou_methode": "Replace the subtraction by adding the opposite, then work it out.",
+   "exemples": [
+    "For 2 − (−3), the opposite of −3 is +3. Work out 2 + 3 = 5.",
+    "For −2 − 4, work out −2 + (−4) = −6."
+   ],
+   "piege": "Don't mix up the opposite of −3 with −3 itself.",
+   "astuce_memoire": "Subtracting means adding the opposite.",
+   "quiz": [
+    {
+     "q": "What is 2 − (−3)?",
+     "choix": [
+      "−1",
+      "5",
+      "−5"
+     ],
+     "rep": "5",
+     "expl": "Subtracting −3 is the same as adding 3."
+    },
+    {
+     "q": "What is −2 − 4?",
+     "choix": [
+      "2",
+      "6",
+      "−6"
+     ],
+     "rep": "−6",
+     "expl": "−2 + (−4) = −6."
+    },
+    {
+     "q": "What is the opposite of +3?",
+     "choix": [
+      "−3",
+      "+3",
+      "0"
+     ],
+     "rep": "−3",
+     "expl": "The opposite of +3 is −3."
+    }
+   ],
+   "id": "REV-MA-5E-04"
+  },
+  {
+   "axe": "Number and calculation",
+   "titre": "Equivalent fractions",
+   "emoji": "🍕",
+   "en_une_phrase": "Multiplying or dividing the numerator and the denominator by the same non-zero number keeps the fraction's value.",
+   "comprendre": "An amount can be split into parts of different sizes. If each part is cut in two, you need twice as many parts to show the same amount. The value of the fraction stays the same.",
+   "essentiel": [
+    "The numerator counts the parts taken.",
+    "The denominator shows how the whole is split.",
+    "Multiply or divide both numbers by the same non-zero number."
+   ],
+   "image_mentale": "Imagine a half cut into two quarters.",
+   "regle_ou_methode": "Do the same operation to the numerator and the denominator.",
+   "exemples": [
+    "For 1/2, multiply the top and bottom by 2. You get 2/4: the amount is the same.",
+    "6/9 = 2/3 by dividing both numbers by 3."
+   ],
+   "piege": "Changing only the denominator usually changes the value.",
+   "astuce_memoire": "What you do to the top, do to the bottom.",
+   "quiz": [
+    {
+     "q": "Which fraction is equal to 1/2?",
+     "choix": [
+      "1/4",
+      "2/2",
+      "2/4"
+     ],
+     "rep": "2/4",
+     "expl": "Multiplying both numbers by 2 gives 2/4."
+    },
+    {
+     "q": "Which fraction is equal to 6/9?",
+     "choix": [
+      "2/3",
+      "6/3",
+      "3/9"
+     ],
+     "rep": "2/3",
+     "expl": "Dividing both numbers by 3 gives 2/3."
+    },
+    {
+     "q": "What must you multiply to get an equivalent fraction?",
+     "choix": [
+      "The numerator only",
+      "The numerator and the denominator by the same non-zero number",
+      "The denominator only"
+     ],
+     "rep": "The numerator and the denominator by the same non-zero number",
+     "expl": "Both numbers must be changed in the same way."
+    }
+   ],
+   "id": "REV-MA-5E-05"
+  },
+  {
+   "axe": "Number and calculation",
+   "titre": "Adding fractions",
+   "emoji": "🧩",
+   "en_une_phrase": "To add fractions, use parts of the same size.",
+   "comprendre": "You can add quarters to quarters. If the denominators are different, find equivalent fractions with the same denominator. Then add the numerators.",
+   "essentiel": [
+    "With the same denominator, add the numerators.",
+    "The common denominator stays the same.",
+    "Equivalent fractions give you parts of the same size."
+   ],
+   "image_mentale": "Imagine a half cut into two quarters, then one more quarter added.",
+   "regle_ou_methode": "Write the fractions with a common denominator, then add the numerators.",
+   "exemples": [
+    "1/2 + 1/4 = 2/4 + 1/4. That makes 3/4.",
+    "2/5 + 1/5 = 3/5."
+   ],
+   "piege": "Don't add the denominators together.",
+   "astuce_memoire": "Same-sized parts first, then count the parts.",
+   "quiz": [
+    {
+     "q": "What is 1/2 + 1/4?",
+     "choix": [
+      "3/4",
+      "2/6",
+      "1/6"
+     ],
+     "rep": "3/4",
+     "expl": "1/2 = 2/4, so the sum is 3/4."
+    },
+    {
+     "q": "What is 2/5 + 1/5?",
+     "choix": [
+      "3/10",
+      "3/5",
+      "2/10"
+     ],
+     "rep": "3/5",
+     "expl": "Add the numerators and keep the fifths."
+    },
+    {
+     "q": "Why write 1/2 as 2/4?",
+     "choix": [
+      "To change its value",
+      "To get rid of the numerator",
+      "To use parts of the same size"
+     ],
+     "rep": "To use parts of the same size",
+     "expl": "Both fractions are the same amount, but 2/4 uses quarters."
+    }
+   ],
+   "id": "REV-MA-5E-06"
+  },
+  {
+   "axe": "Number and calculation",
+   "titre": "Simple powers (indices)",
+   "emoji": "🔋",
+   "en_une_phrase": "A power shows the same number multiplied by itself several times.",
+   "comprendre": "Instead of writing the same factor again and again, we use an index (or exponent). The index tells you how many factors there are. Squaring a number means multiplying two equal factors.",
+   "essentiel": [
+    "2³ = 2 × 2 × 2.",
+    "3² = 3 × 3.",
+    "The index counts the factors."
+   ],
+   "image_mentale": "Imagine three boxes, each holding the number 2, joined by multiplication signs.",
+   "regle_ou_methode": "Write out the number of factors shown, then multiply.",
+   "exemples": [
+    "2³ = 2 × 2 × 2 = 8. There are three factors of 2.",
+    "3² = 3 × 3 = 9."
+   ],
+   "piege": "2³ does not mean 2 × 3.",
+   "astuce_memoire": "The small raised number counts the factors.",
+   "quiz": [
+    {
+     "q": "What is 2³?",
+     "choix": [
+      "6",
+      "8",
+      "9"
+     ],
+     "rep": "8",
+     "expl": "2 × 2 × 2 = 8."
+    },
+    {
+     "q": "What is 3²?",
+     "choix": [
+      "6",
+      "5",
+      "9"
+     ],
+     "rep": "9",
+     "expl": "3 × 3 = 9."
+    },
+    {
+     "q": "How many factors of 2 are there in 2³?",
+     "choix": [
+      "Three",
+      "Two",
+      "Six"
+     ],
+     "rep": "Three",
+     "expl": "The index 3 means three factors."
+    }
+   ],
+   "id": "REV-MA-5E-07"
+  },
+  {
+   "axe": "Number and calculation",
+   "titre": "Substituting into expressions",
+   "emoji": "🔤",
+   "en_une_phrase": "A letter can stand for a number that can change in an expression.",
+   "comprendre": "A formula describes lots of situations with the same rule. The letter stands for the chosen number. To work it out, substitute the number for the letter, then follow BIDMAS.",
+   "essentiel": [
+    "A letter can stand for a number.",
+    "3x means 3 × x.",
+    "Substitute the given value for the letter."
+   ],
+   "image_mentale": "Imagine a box labelled x that you put a number into.",
+   "regle_ou_methode": "Substitute the value for x, then do the operations.",
+   "exemples": [
+    "For 3x + 2 when x = 4, put 4 in place of x. Work out 3 × 4 + 2 = 14.",
+    "When x = 2, 3x + 2 = 8."
+   ],
+   "piege": "3x means 3 multiplied by x, not 3 + x.",
+   "astuce_memoire": "Swap the letter, then calculate.",
+   "quiz": [
+    {
+     "q": "What does 3x mean?",
+     "choix": [
+      "3 + x",
+      "x − 3",
+      "3 × x"
+     ],
+     "rep": "3 × x",
+     "expl": "3x means a multiplication."
+    },
+    {
+     "q": "What is 3x + 2 when x = 4?",
+     "choix": [
+      "14",
+      "9",
+      "24"
+     ],
+     "rep": "14",
+     "expl": "3 × 4 + 2 = 14."
+    },
+    {
+     "q": "What is 3x + 2 when x = 2?",
+     "choix": [
+      "7",
+      "8",
+      "12"
+     ],
+     "rep": "8",
+     "expl": "3 × 2 + 2 = 8."
+    }
+   ],
+   "id": "REV-MA-5E-08"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Coordinates",
+   "emoji": "📍",
+   "en_une_phrase": "A point on a grid is described by two coordinates in a set order.",
+   "comprendre": "Just like finding a square on a map, you use two directions. The x-coordinate is read on the horizontal axis and the y-coordinate on the vertical axis. The order of the two numbers matters.",
+   "essentiel": [
+    "The x-coordinate comes first.",
+    "The y-coordinate comes second.",
+    "The axes cross at the origin."
+   ],
+   "image_mentale": "Imagine two numbered axes at right angles.",
+   "regle_ou_methode": "Start at the origin, go across for x, then up or down for y.",
+   "exemples": [
+    "To plot A(2, 3), go across to 2 on the horizontal axis. Then go up to 3 on the vertical axis.",
+    "B(−1, 2) has an x-coordinate of −1 and a y-coordinate of 2."
+   ],
+   "piege": "A(2, 3) and A(3, 2) are not the same point: the order of the coordinates matters.",
+   "astuce_memoire": "Along the corridor, then up the stairs.",
+   "quiz": [
+    {
+     "q": "What is the x-coordinate of A(2, 3)?",
+     "choix": [
+      "2",
+      "3",
+      "5"
+     ],
+     "rep": "2",
+     "expl": "The x-coordinate is the first number."
+    },
+    {
+     "q": "What is the y-coordinate of B(−1, 2)?",
+     "choix": [
+      "−1",
+      "2",
+      "1"
+     ],
+     "rep": "2",
+     "expl": "The y-coordinate is the second number."
+    },
+    {
+     "q": "Are (2, 3) and (3, 2) the same point?",
+     "choix": [
+      "Yes",
+      "Only if the origin is in the middle",
+      "No"
+     ],
+     "rep": "No",
+     "expl": "Swapping the coordinates gives a different point."
+    }
+   ],
+   "id": "REV-MA-5E-09"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Rotation by 180°",
+   "emoji": "🔄",
+   "en_une_phrase": "A rotation of 180° about a centre is a half turn.",
+   "comprendre": "You know about reflection, folding along a mirror line. A half-turn rotation uses a point as its centre instead. A half turn sends every point to its image.",
+   "essentiel": [
+    "The centre is the midpoint of the line joining a point to its image.",
+    "A half turn is 180°.",
+    "A rotation keeps lengths the same."
+   ],
+   "image_mentale": "Imagine a shape turning half a turn around a drawing pin.",
+   "regle_ou_methode": "Join the point to the centre, then measure the same distance on the other side.",
+   "exemples": [
+    "Point A is 3 cm from O. Its image A′ is on the line AO, on the other side of O, also 3 cm away. O is the midpoint of AA′.",
+    "A line segment 4 cm long has an image 4 cm long."
+   ],
+   "piege": "The centre of rotation does not have to be on the shape.",
+   "astuce_memoire": "Half turn: through the centre and out the same distance.",
+   "quiz": [
+    {
+     "q": "Which angle is a half turn?",
+     "choix": [
+      "90°",
+      "180°",
+      "360°"
+     ],
+     "rep": "180°",
+     "expl": "A half turn measures 180 degrees."
+    },
+    {
+     "q": "O is the midpoint of AA′. What can you say about the lengths OA and OA′?",
+     "choix": [
+      "OA = OA′",
+      "OA = 2 × OA′",
+      "OA is longer than OA′"
+     ],
+     "rep": "OA = OA′",
+     "expl": "The midpoint is the same distance from both ends of the line."
+    },
+    {
+     "q": "What happens to the length of a line segment after a 180° rotation?",
+     "choix": [
+      "It stays the same",
+      "It is always doubled",
+      "It becomes zero"
+     ],
+     "rep": "It stays the same",
+     "expl": "A rotation keeps lengths the same."
+    }
+   ],
+   "id": "REV-MA-5E-10"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "Angles in a triangle",
+   "emoji": "🔺",
+   "en_une_phrase": "The angles in a triangle add up to 180°.",
+   "comprendre": "A triangle has three angles. If you know two of them, the total lets you find the third. Subtract the two known angles from 180°.",
+   "essentiel": [
+    "A triangle has three angles.",
+    "They add up to 180°.",
+    "The missing angle is 180° minus the other two."
+   ],
+   "image_mentale": "Imagine the three corners torn off and put together to make a straight line.",
+   "regle_ou_methode": "Add the known angles, then subtract their total from 180°.",
+   "exemples": [
+    "Two angles are 50° and 60°. Together they make 110°. The third is 180° − 110° = 70°.",
+    "A triangle with angles of 90° and 40° has a third angle of 50°."
+   ],
+   "piege": "The total of the angles does not depend on the size of the drawing.",
+   "astuce_memoire": "Three corners make a straight line: 180°.",
+   "quiz": [
+    {
+     "q": "Two angles are 50° and 60°. What is the third?",
+     "choix": [
+      "110°",
+      "180°",
+      "70°"
+     ],
+     "rep": "70°",
+     "expl": "180 − 50 − 60 = 70."
+    },
+    {
+     "q": "Two angles are 90° and 40°. What is the third?",
+     "choix": [
+      "50°",
+      "130°",
+      "40°"
+     ],
+     "rep": "50°",
+     "expl": "180 − 90 − 40 = 50."
+    },
+    {
+     "q": "What do the angles in a triangle add up to?",
+     "choix": [
+      "90°",
+      "180°",
+      "360°"
+     ],
+     "rep": "180°",
+     "expl": "The three angles add up to 180°."
+    }
+   ],
+   "id": "REV-MA-5E-11"
+  },
+  {
+   "axe": "Geometry",
+   "titre": "The parallelogram",
+   "emoji": "🟪",
+   "en_une_phrase": "A parallelogram has opposite sides that are parallel.",
+   "comprendre": "You know about quadrilaterals, shapes with four sides. In a parallelogram, each pair of opposite sides is parallel. Its diagonals cut each other in half.",
+   "essentiel": [
+    "A parallelogram is a quadrilateral.",
+    "Its opposite sides are parallel.",
+    "Its diagonals share the same midpoint."
+   ],
+   "image_mentale": "Imagine a slanted quadrilateral whose opposite sides stay parallel.",
+   "regle_ou_methode": "Look at the opposite sides, or check the midpoint of the diagonals.",
+   "exemples": [
+    "If both pairs of opposite sides are parallel, the quadrilateral is a parallelogram.",
+    "A rectangle is a special parallelogram: its opposite sides are parallel."
+   ],
+   "piege": "A parallelogram does not have to have four right angles.",
+   "astuce_memoire": "Opposite sides parallel, diagonals cross at their midpoints.",
+   "quiz": [
+    {
+     "q": "How many sides does a parallelogram have?",
+     "choix": [
+      "Four",
+      "Three",
+      "Five"
+     ],
+     "rep": "Four",
+     "expl": "It is a quadrilateral."
+    },
+    {
+     "q": "What are its opposite sides like?",
+     "choix": [
+      "Always perpendicular",
+      "Parallel in pairs",
+      "Zero length"
+     ],
+     "rep": "Parallel in pairs",
+     "expl": "Opposite sides are parallel."
+    },
+    {
+     "q": "Must a parallelogram have four right angles?",
+     "choix": [
+      "Yes",
+      "Only if it is slanted",
+      "No"
+     ],
+     "rep": "No",
+     "expl": "A rectangle is a special case, but not every parallelogram has four right angles."
+    }
+   ],
+   "id": "REV-MA-5E-12"
+  },
+  {
+   "axe": "Statistics and probability",
+   "titre": "Finding the mean",
+   "emoji": "📊",
+   "en_une_phrase": "The mean of a set of data is the total of the values divided by how many values there are.",
+   "comprendre": "The mean shares the total out equally. It sums up a set of data with a single value. It does not show all the differences between the values.",
+   "essentiel": [
+    "Add up the values.",
+    "Count how many values there are.",
+    "Divide the total by that number."
+   ],
+   "image_mentale": "Imagine objects shared out equally between several boxes.",
+   "regle_ou_methode": "Work out the total, then divide by the number of values.",
+   "exemples": [
+    "For 4, 6 and 8, the total is 18. There are 3 values. The mean is 18 ÷ 3 = 6.",
+    "The mean of 2 and 10 is 6."
+   ],
+   "piege": "The mean can be one of the values in the data, or different from all of them.",
+   "astuce_memoire": "Mean: total divided by how many.",
+   "quiz": [
+    {
+     "q": "What is the mean of 4, 6 and 8?",
+     "choix": [
+      "18",
+      "6",
+      "3"
+     ],
+     "rep": "6",
+     "expl": "The total, 18, divided by 3 is 6."
+    },
+    {
+     "q": "What is the mean of 2 and 10?",
+     "choix": [
+      "12",
+      "5",
+      "6"
+     ],
+     "rep": "6",
+     "expl": "(2 + 10) ÷ 2 = 6."
+    },
+    {
+     "q": "After adding the values, what do you need to count?",
+     "choix": [
+      "How many values there are",
+      "The largest value",
+      "The smallest value"
+     ],
+     "rep": "How many values there are",
+     "expl": "You divide the total by the number of values."
+    }
+   ],
+   "id": "REV-MA-5E-13"
+  },
+  {
+   "axe": "Statistics and probability",
+   "titre": "Relative frequency and probability",
+   "emoji": "🎲",
+   "en_une_phrase": "Relative frequency comes from trials; probability describes a model of chance.",
+   "comprendre": "When you roll a dice, the results change from one set of rolls to the next. The relative frequency of an outcome is the number of times it happens divided by the number of trials. For a fair dice, the probability of each number is 1/6.",
+   "essentiel": [
+    "Relative frequency = number of times it happens ÷ number of trials.",
+    "The relative frequency can change from one experiment to another.",
+    "On a fair dice, each number has a probability of 1/6."
+   ],
+   "image_mentale": "Imagine ten rolls recorded in a tally chart.",
+   "regle_ou_methode": "Count how many times it happens, then divide by the number of trials.",
+   "exemples": [
+    "A 6 comes up 2 times in 10 rolls. Its relative frequency is 2/10, or 0.2.",
+    "In the model of a fair dice, the probability of rolling a 6 is still 1/6."
+   ],
+   "piege": "A relative frequency of 2/10 does not prove that the theoretical probability is 2/10.",
+   "astuce_memoire": "Frequency is what you saw; probability is what you expect.",
+   "quiz": [
+    {
+     "q": "Two successes in ten trials: what is the relative frequency?",
+     "choix": [
+      "10/2",
+      "Always 1/6",
+      "2/10"
+     ],
+     "rep": "2/10",
+     "expl": "The relative frequency is 2 divided by 10."
+    },
+    {
+     "q": "What is the probability of each number on a fair dice?",
+     "choix": [
+      "1/6",
+      "1/10",
+      "6"
+     ],
+     "rep": "1/6",
+     "expl": "Each number has one chance in six."
+    },
+    {
+     "q": "Can the relative frequency change between two experiments?",
+     "choix": [
+      "No",
+      "Yes",
+      "Only if the dice is biased"
+     ],
+     "rep": "Yes",
+     "expl": "Random results can vary."
+    }
+   ],
+   "id": "REV-MA-5E-14"
+  },
+  {
+   "axe": "Ratio, proportion and functions",
+   "titre": "Finding a percentage of an amount",
+   "emoji": "💯",
+   "en_une_phrase": "Finding a percentage means taking that many hundredths of the amount.",
+   "comprendre": "A percentage lets you compare or work out a part. For 20%, you want 20 hundredths of the amount. You can use simple parts to work it out.",
+   "essentiel": [
+    "20% = 20/100.",
+    "10% is one tenth.",
+    "Be clear about the starting amount."
+   ],
+   "image_mentale": "Imagine an amount of money split into ten equal parts.",
+   "regle_ou_methode": "Work out an easy part, then multiply if needed.",
+   "exemples": [
+    "To find 20% of £50, first find 10%: 50 ÷ 10 = £5. Double it: 20% is £10.",
+    "25% of 40 is a quarter of 40, which is 10."
+   ],
+   "piege": "20% does not mean adding 20, whatever the amount.",
+   "astuce_memoire": "10%: divide by 10. 20%: double that.",
+   "quiz": [
+    {
+     "q": "What is 20% of 50?",
+     "choix": [
+      "10",
+      "20",
+      "5"
+     ],
+     "rep": "10",
+     "expl": "10% of 50 is 5, so 20% is 10."
+    },
+    {
+     "q": "What is 25% of 40?",
+     "choix": [
+      "25",
+      "10",
+      "20"
+     ],
+     "rep": "10",
+     "expl": "25% is a quarter, and 40 ÷ 4 = 10."
+    },
+    {
+     "q": "What is 10% of 70?",
+     "choix": [
+      "10",
+      "70",
+      "7"
+     ],
+     "rep": "7",
+     "expl": "70 ÷ 10 = 7."
+    }
+   ],
+   "id": "REV-MA-5E-15"
+  },
+  {
+   "axe": "Computational thinking",
+   "titre": "Selection and loops",
+   "emoji": "💻",
+   "en_une_phrase": "An algorithm can repeat actions or choose an action depending on a condition.",
+   "comprendre": "A recipe might tell you to repeat a step, or to do something only if a condition is true. A program uses the same ideas with precise instructions. Testing it lets you check the result.",
+   "essentiel": [
+    "A loop repeats instructions.",
+    "An 'if' statement chooses an action depending on a test.",
+    "The order of the instructions matters."
+   ],
+   "image_mentale": "Imagine a loop going round three times and a fork in the road labelled 'if'.",
+   "regle_ou_methode": "Read the condition, decide whether it is true, then carry out the instructions.",
+   "exemples": [
+    "If score > 5, display 'You win'. With a score of 7, the condition is true: the program displays 'You win'.",
+    "Repeating 'add 2' three times, starting from 0, gives 6."
+   ],
+   "piege": "The test 'greater than 5' is false when the value is 5.",
+   "astuce_memoire": "If: test it. Repeat: do it again.",
+   "quiz": [
+    {
+     "q": "The score is 7. 'If score > 5, display You win': what happens?",
+     "choix": [
+      "Nothing can be decided",
+      "'You win' is displayed",
+      "The score automatically becomes 5"
+     ],
+     "rep": "'You win' is displayed",
+     "expl": "7 is greater than 5."
+    },
+    {
+     "q": "The score is 5. Is the test score > 5 true?",
+     "choix": [
+      "Yes",
+      "Only if the score is negative",
+      "No"
+     ],
+     "rep": "No",
+     "expl": "5 is not greater than 5."
+    },
+    {
+     "q": "Adding 2 three times, starting from 0, gives...",
+     "choix": [
+      "6",
+      "5",
+      "3"
+     ],
+     "rep": "6",
+     "expl": "0 + 2 + 2 + 2 = 6."
+    }
+   ],
+   "id": "REV-MA-5E-16"
+  }
+ ]
+}
