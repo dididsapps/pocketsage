@@ -117,10 +117,10 @@
    "titre": "Powers of ten and standard form",
    "emoji": "🔬",
    "en_une_phrase": "Powers of ten make it easier to write and calculate with very large or very small numbers.",
-   "comprendre": "You know that multiplying by 10 takes you from 1 to 10, then to 100. A power of ten sums up these multiplications. A negative index gives a fraction of 1.",
+   "comprendre": "You know that multiplying by 10 takes you from 1 to 10, then to 100. A power of ten is a short way of writing these multiplications. A negative index gives a fraction of 1.",
    "essentiel": [
     "10³ = 1,000 and 10⁻³ = 0.001.",
-    "10ᵃ × 10ᵇ = 10ᵃ⁺ᵇ for whole-number indices.",
+    "10ᵃ × 10ᵇ = 10ᵃ⁺ᵇ for any integer indices (positive, negative or zero).",
     "Standard form uses a number from 1 up to (but not including) 10, multiplied by a power of ten."
    ],
    "image_mentale": "Imagine the digits sliding one place every time you multiply or divide by 10.",
@@ -169,8 +169,8 @@
    "axe": "Number and algebra",
    "titre": "Square roots",
    "emoji": "📐",
-   "en_une_phrase": "The square root of a positive number is the positive (or zero) number whose square is that number.",
-   "comprendre": "You know that 5 squared is 25. The square root of 25 takes you back to the positive number 5. For a positive number, the √ symbol always means a value that is positive or zero.",
+   "en_une_phrase": "The square root of a positive number is the positive number whose square is that number (and √0 = 0).",
+   "comprendre": "You know that 5 squared is 25. The square root of 25 takes you back to the positive number 5. The √ symbol always means the answer that is positive or zero.",
    "essentiel": [
     "√25 = 5 because 5² = 25.",
     "√0 = 0.",
@@ -342,7 +342,7 @@
     "4x − 8 = 4(x − 2)."
    ],
    "piege": "The common factor must be in every term.",
-   "astuce_memoire": "Find the common factor, then open the box.",
+   "astuce_memoire": "Find the common factor, then take it outside the bracket.",
    "quiz": [
     {
      "q": "Factorise 5x + 15.",
@@ -1160,7 +1160,7 @@
      "expl": "The area is multiplied by 3² = 9."
     },
     {
-     "q": "A volume of 5 cm³ is reduced by scale factor 1/2. What is the new volume?",
+     "q": "A volume of 5 cm³ is enlarged by scale factor 1/2 (a reduction). What is the new volume?",
      "choix": [
       "0.625 cm³",
       "2.5 cm³",
