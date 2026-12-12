@@ -1,0 +1,2003 @@
+[
+ {
+  "id": "UK-CE2-040",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-104 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-041",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-042 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-042",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-105 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-043",
+  "action": "corriger",
+  "hint": "Pour dire son âge, on n'emploie pas le verbe « avoir » : on dit « à moi, 9 ans ».",
+  "expl": "'Мені 9 років' (meni deviat rokiv) = j'ai 9 ans, littéralement « à moi 9 années ». Avec 2, 3 ou 4, on dit 'роки' (roky) : 'Мені 3 роки' ; à partir de 5, 'років' (rokiv).",
+  "note": "Ukrainien retiré de l'explication française (« Після 5 »). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-044",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-107 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-045",
+  "action": "corriger",
+  "choix": [
+   "Я у Франції",
+   "Я з Франції",
+   "Я від Франції"
+  ],
+  "hint": "Cherche le petit mot qui indique d'où l'on vient, comme « de » dans « je viens de Paris ».",
+  "expl": "'Я з Франції' (ya z Frantsiyi) = je viens de France : 'з' (z) + génitif indique l'origine. 'Я у Франції' (ya ou Frantsiyi) = je suis en France.",
+  "note": "Distracteur 'Я в Франції' mis à la forme standard 'Я у Франції' (alternance у/в). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-046",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'Je suis français' en ukrainien ?",
+  "choix": [
+   "Я у Франції",
+   "Я француз",
+   "Я французький"
+  ],
+  "rep": "Я француз",
+  "hint": "Cherche un nom de nationalité, pas un lieu ni un adjectif pour une chose.",
+  "expl": "'Я француз' (ya frantsouz) = je suis français. Une fille dit 'Я француженка' (ya frantsoujenka). 'Французький' (frantsouzkyï) est l'adjectif, pour une chose : 'французький сир' = du fromage français.",
+  "note": "ERREUR : la réponse 'Я француз / французька' donnait 'французька' (adjectif féminin) comme féminin de 'француз' ; le féminin est 'француженка'. Question ramenée au garçon (choix de même forme), distracteur 'Я з Франції' (presque synonyme) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-047",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'Je suis ukrainien' en ukrainien ?",
+  "choix": [
+   "Я в Україні",
+   "Я українець",
+   "Я український"
+  ],
+  "rep": "Я українець",
+  "hint": "Cherche un nom de nationalité, pas un lieu ni un adjectif pour une chose.",
+  "expl": "'Я українець' (ya oukrayinets) = je suis ukrainien. Une fille dit 'Я українка' (ya oukrayinka). 'Український' (oukrayinskyï) est l'adjectif : 'український борщ'.",
+  "note": "Réponse double ramenée à la forme du garçon (elle se repérait) ; distracteur 'Я з України' (presque synonyme) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-048",
+  "action": "corriger",
+  "choix": [
+   "Ти вчиш французьку?",
+   "Ти говориш французькою?",
+   "Ти живеш у Франції?"
+  ],
+  "hint": "Le nom de la langue prend une terminaison en « -ou », comme pour « je parle ukrainien ».",
+  "expl": "'Ти говориш французькою?' (ty hovorych frantsouzkoyou) = parles-tu français ? 'Ти вчиш французьку?' = tu apprends le français ?",
+  "note": "Distracteurs 'Ти знаєш французьку?' (souvent dit dans ce sens : deux bonnes réponses) et 'Ти можеш по-французьки?' (incomplet) remplacés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-049",
+  "action": "corriger",
+  "hint": "C'est le contraire de « beaucoup ».",
+  "expl": "'Трохи' (trokhy) = un peu : 'Я трохи говорю українською' = je parle un peu ukrainien. 'Дуже' (doujé) = très.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-050",
+  "action": "corriger",
+  "hint": "C'est le contraire de « peu ».",
+  "expl": "'Багато' (bahato) = beaucoup : 'багато друзів' = beaucoup d'amis. 'Мало' (malo) = peu.",
+  "note": "Comparaison gratuite avec le russe retirée de l'explication. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-051",
+  "action": "corriger",
+  "choix": [
+   "Багато",
+   "Мало",
+   "Дуже"
+  ],
+  "hint": "C'est le contraire de « beaucoup » ; le mot commence par le son « m ».",
+  "expl": "'Мало' (malo) = peu, pas beaucoup : 'мало часу' = peu de temps. À ne pas confondre avec 'трохи' (trokhy) = un peu.",
+  "note": "Distracteur 'Трохи' (= un peu) trop proche de « peu / pas beaucoup » remplacé par 'Дуже'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-052",
+  "action": "corriger",
+  "hint": "On le met devant « bien » pour dire « très bien ».",
+  "expl": "'Дуже' (doujé) = très : 'Дуже добре' (doujé dobre) = très bien. 'Занадто' (zanadto) = trop.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-053",
+  "action": "corriger",
+  "hint": "On le dit quand quelque chose dépasse la limite : « c'est ___ cher ! ».",
+  "expl": "'Занадто' (zanadto) = trop : 'Це занадто дорого' (tse zanadto doroho) = c'est trop cher. On dit aussi 'надто' (nadto).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-054",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'suffisamment' en ukrainien ?",
+  "choix": [
+   "Занадто",
+   "Достатньо",
+   "Мало"
+  ],
+  "rep": "Достатньо",
+  "hint": "Ni trop, ni trop peu : juste ce qu'il faut.",
+  "expl": "'Достатньо' (dostatnio) = suffisamment, assez : 'У мене достатньо часу' = j'ai assez de temps. 'Досить!' (dosyt) sert surtout à dire « ça suffit ! ».",
+  "note": "Énoncé (« украинien » en cyrillique) corrigé ; réponse double 'Досить / достатньо' ramenée à un seul mot (elle se repérait), 'Досить!' étant traité par UK-CM2-012. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-055",
+  "action": "corriger",
+  "choix": [
+   "Звичайно",
+   "Можливо",
+   "Ніколи"
+  ],
+  "rep": "Можливо",
+  "hint": "On le dit quand on n'est pas sûr : ni oui, ni non.",
+  "expl": "'Можливо' (mojlyvo) = peut-être. À l'oral, on entend aussi 'може' (moje). 'Звичайно' (zvytchaïno) = bien sûr ; 'Ніколи' (nikoly) = jamais.",
+  "note": "Réponse 'Може (бути)' avec parenthèses (repérable) remplacée par la forme standard 'Можливо' ; distracteur 'Мабуть' (souvent traduit par « peut-être ») remplacé : deux bonnes réponses. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-056",
+  "action": "corriger",
+  "choix": [
+   "Можливо",
+   "Звичайно",
+   "Ніколи"
+  ],
+  "hint": "On le répond quand la réponse est un « oui » évident.",
+  "expl": "'Звичайно' (zvytchaïno) = bien sûr, évidemment : 'Ти прийдеш? — Звичайно!' = tu viendras ? — bien sûr !",
+  "note": "Distracteur 'Напевно' (peut aussi vouloir dire « certainement ») remplacé ; 'Може' remplacé par la forme standard 'Можливо'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-057",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-099 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-058",
+  "action": "corriger",
+  "choix": [
+   "Я не розумію",
+   "Я не знаю",
+   "Я не хочу"
+  ],
+  "hint": "On le dit quand on n'a pas la réponse à une question.",
+  "expl": "'Я не знаю' (ya ne znayou) = je ne sais pas. 'Я не розумію' (ya ne rozoumiyou) = je ne comprends pas.",
+  "note": "Distracteur 'Я не вмію' (= je ne sais pas faire, « je ne sais pas nager ») remplacé : deux réponses possibles. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-059",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-100 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-060",
+  "action": "corriger",
+  "choix": [
+   "'Можу' = je veux ; 'вмію' = je peux",
+   "'Можу' = je peux ; 'вмію' = je sais faire",
+   "'Можу' = je sais faire ; 'вмію' = je peux"
+  ],
+  "rep": "'Можу' = je peux ; 'вмію' = je sais faire",
+  "hint": "Pense à « je sais nager » : c'est une compétence qu'on a apprise.",
+  "expl": "'Я можу плавати' (ya mojou plavaty) = je peux nager (c'est possible, permis). 'Я вмію плавати' (ya vmiyou plavaty) = je sais nager (j'ai appris).",
+  "note": "Choix harmonisés : la bonne réponse se repérait (la plus longue), et 'Вмію = je veux, можу = je peux' était à moitié juste. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-061",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-101 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-062",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'il faut que je parte' en ukrainien ?",
+  "choix": [
+   "Я можу йти",
+   "Мені треба йти",
+   "Я хочу йти"
+  ],
+  "rep": "Мені треба йти",
+  "hint": "On commence par « à moi » puis on ajoute le mot qui veut dire « il faut ».",
+  "expl": "'Мені треба йти' (meni treba ïty) = il faut que je parte, je dois partir. On dit aussi 'Я маю йти' (ya mayou ïty).",
+  "note": "Réponse double 'Я маю / мені треба' (repérable) remplacée par une phrase complète. Doublon partiel avec UK-5E-001 (UK_4, 'мати' d'obligation), gardé : angle différent. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-063",
+  "action": "corriger",
+  "choix": [
+   "Можна",
+   "Треба",
+   "Шкода"
+  ],
+  "rep": "Треба",
+  "hint": "On l'utilise pour une chose obligatoire ou nécessaire, pour tout le monde.",
+  "expl": "'Треба' (treba) = il faut : 'Треба вчитися' (treba vtchytysia) = il faut étudier. Synonymes : 'потрібно' (potribno), 'слід' (slid). 'Можна' (mojna) = on peut ; 'Шкода' (chkoda) = dommage.",
+  "note": "Distracteurs 'Слід' (= il faut, synonyme) et 'Мусити' (= devoir) : plusieurs bonnes réponses ; réponse double ramenée à 'Треба'. Recoupe UK-5E-002 (UK_4, nuance мусити/треба), gardé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-064",
+  "action": "corriger",
+  "choix": [
+   "Мені менше подобається",
+   "Мені більше подобається",
+   "Мені не подобається"
+  ],
+  "rep": "Мені більше подобається",
+  "hint": "Littéralement : « à moi, ça plaît davantage ».",
+  "expl": "'Мені більше подобається' (meni bilche podobayetsia) = j'aime mieux, je préfère. Plus soutenu : 'Я волію' (ya voliyou) ou 'Я надаю перевагу' (ya nadayou perevahou).",
+  "note": "Distracteur 'Мені більше подобається' était une bonne réponse (deux bonnes réponses) et 'Я люблю більше' un calque ; réponse double remplacée par la tournure la plus courante, choix de même forme. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-065",
+  "action": "corriger",
+  "choix": [
+   "Харків",
+   "Київ",
+   "Львів"
+  ],
+  "rep": "Київ",
+  "hint": "C'est la plus grande ville du pays, traversée par un grand fleuve.",
+  "expl": "'Київ' (Kyïv) = Kyiv, la capitale de l'Ukraine, sur le fleuve Dnipro. 'Харків' (Kharkiv) et 'Львів' (Lviv) sont d'autres grandes villes.",
+  "note": "Réponse 'Київ (Kyiv)' avec parenthèses (seule à en avoir) ramenée au mot seul. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-066",
+  "action": "corriger",
+  "choix": [
+   "Буг",
+   "Дніпро",
+   "Дунай"
+  ],
+  "rep": "Дніпро",
+  "hint": "Ce fleuve traverse tout le pays du nord au sud avant de rejoindre la mer Noire.",
+  "expl": "'Дніпро' (Dnipro) = le Dniepr, l'un des plus longs fleuves d'Europe. Il traverse Kyiv et se jette dans la mer Noire.",
+  "note": "Réponse 'Дніпро (Dnipro)' avec parenthèses (repérable) ramenée au mot seul ; « 4e plus long fleuve » remplacé par une formulation sûre. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-067",
+  "action": "supprimer",
+  "note": "Étymologie de 'Україна' débattue (« pays, contrée » ou « région du bord ») : la réponse présentée comme sûre ne l'est pas, sujet sensible et trop abstrait pour le CE2."
+ },
+ {
+  "id": "UK-CE2-068",
+  "action": "corriger",
+  "enonce": "Comment se dit 'tournesol' en ukrainien ?",
+  "hint": "Le mot ressemble à celui qui veut dire « soleil ».",
+  "expl": "'Соняшник' (soniachnyk) = tournesol, de 'сонце' (sontse), soleil : la fleur se tourne vers le soleil. Le tournesol est très cultivé en Ukraine et souvent associé au pays.",
+  "note": "« Fleur nationale » retiré : le tournesol n'a pas de statut officiel. Expl précisée. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-069",
+  "action": "corriger",
+  "hint": "C'est la céréale avec laquelle on fait la farine du pain ; le mot commence par le son « p ».",
+  "expl": "'Пшениця' (pchenytsia) = blé. 'Жито' (jyto) = seigle ; 'Кукурудза' (koukouroudza) = maïs. L'Ukraine cultive beaucoup de blé.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-070",
+  "action": "corriger",
+  "hint": "Lève les yeux, puis regarde les champs en été.",
+  "expl": "Le drapeau ukrainien a deux bandes : bleu en haut, jaune en bas. On les associe souvent au ciel bleu au-dessus des champs de blé.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-071",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-100 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-072",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-101 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-073",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-098 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-074",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-099 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-075",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-097 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-076",
+  "action": "corriger",
+  "hint": "Le mot commence et finit par le son « o ».",
+  "expl": "'Озеро' (ozero) = lac. 'Ставок' (stavok) = étang ; 'Море' (more) = mer.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-077",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-030 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-078",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-031 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-079",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-032 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-080",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-092 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-081",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-091 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-082",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-090 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-083",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-089 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-084",
+  "action": "corriger",
+  "hint": "Ce sont de petites boules de glace qui tombent du ciel ; le mot commence par le son « h ».",
+  "expl": "'Град' (hrad) = grêle. 'Дощ' (dochtch) = pluie ; 'Сніг' (snih) = neige.",
+  "note": "Comparaison gratuite (et inexacte) avec le russe retirée de l'explication. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-085",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-093 (UK_1, gardé et corrigé, réponse 'Веселка') ; de plus 'Райдуга' en réponse et 'Веселка' en distracteur : deux bonnes réponses."
+ },
+ {
+  "id": "UK-CE2-086",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'Il fait froid' en ukrainien ?",
+  "choix": [
+   "Тепло",
+   "Холодно",
+   "Жарко"
+  ],
+  "rep": "Холодно",
+  "hint": "On le dit en hiver quand on met son bonnet ; le mot commence par le son « kh ».",
+  "expl": "'Холодно' (kholodno) = il fait froid. 'Холодний' (kholodnyï) = froid (adjectif) : 'холодна вода' = de l'eau froide.",
+  "note": "Réponse double 'Холодний/холодно' (repérable) remplacée : énoncé précisé, choix de même forme. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-087",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'Il fait chaud' (en été, au soleil) en ukrainien ?",
+  "choix": [
+   "Холодно",
+   "Жарко",
+   "Вітряно"
+  ],
+  "rep": "Жарко",
+  "hint": "On le dit en plein été, quand on cherche l'ombre ; le mot commence par le son « j ».",
+  "expl": "'Жарко' (jarko) = il fait chaud. 'Тепло' (teplo) = il fait bon, doux. 'Гарячий' (hariatchyï) = chaud, brûlant, pour un objet ou une boisson.",
+  "note": "Réponse double 'Гарячий / жарко' (repérable) remplacée ; distracteur 'Теплий' (= chaud, doux) : deux bonnes réponses. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-088",
+  "action": "corriger",
+  "choix": [
+   "Яка температура?",
+   "Яка погода?",
+   "Котра година?"
+  ],
+  "hint": "Cherche le mot qui veut dire « temps qu'il fait », celui de la météo.",
+  "expl": "'Яка погода?' (yaka pohoda) = quel temps fait-il ? 'Погода' = le temps, la météo. 'Котра година?' = quelle heure est-il ?",
+  "note": "Distracteur 'Як на вулиці?' (peut aussi demander le temps qu'il fait) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-089",
+  "action": "corriger",
+  "choix": [
+   "Погана погода",
+   "Гарна погода",
+   "Холодна погода"
+  ],
+  "rep": "Гарна погода",
+  "hint": "Cherche l'adjectif qui veut dire « beau ».",
+  "expl": "'Гарна погода' (harna pohoda) = il fait beau. 'Сонячно' (soniatchno) = il y a du soleil ; 'Погана погода' = il fait mauvais.",
+  "note": "Réponse double 'Гарна погода / сонячно' (repérable) ramenée à une seule forme ; choix harmonisés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-090",
+  "action": "corriger",
+  "choix": [
+   "Що ти їси зараз?",
+   "Яка твоя улюблена страва?",
+   "Яка твоя улюблена гра?"
+  ],
+  "hint": "Le mot « préféré » est le même que dans « ta couleur préférée » ; il reste à trouver celui qui veut dire « plat ».",
+  "expl": "'Яка твоя улюблена страва?' (yaka tvoya ouliublena strava) = quel est ton plat préféré ? 'Страва' = plat ; 'гра' (hra) = jeu.",
+  "note": "Distracteur 'Яку їжу ти любиш?' (quelle nourriture aimes-tu, très proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-091",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-074 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-092",
+  "action": "corriger",
+  "hint": "Ce sont des feuilles de chou roulées autour d'une farce ; le mot commence par le son « h ».",
+  "expl": "'Голубці' (holoubtsi) = chou farci : des feuilles de chou roulées autour de riz et de viande. Le nom rappelle 'голуб' (holoub), pigeon. Ce plat est cuisiné dans plusieurs pays d'Europe de l'Est.",
+  "note": "Plat partagé présenté de façon neutre. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-093",
+  "action": "corriger",
+  "choix": [
+   "Голубці",
+   "Деруни",
+   "Вареники"
+  ],
+  "hint": "Le mot vient d'un verbe qui veut dire « râper ».",
+  "expl": "'Деруни' (derouny) = galettes de pommes de terre râpées, de 'дерти' (derty), râper. 'Вареники' (varenyky) = chaussons farcis.",
+  "note": "Distracteur 'Оладки' (petites crêpes, parfois de pomme de terre) remplacé : deux réponses possibles. Nom étranger 'draniki' retiré de l'explication. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-094",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'crêpes' (fines) en ukrainien ?",
+  "choix": [
+   "Вареники",
+   "Млинці",
+   "Голубці"
+  ],
+  "hint": "Le mot commence par le son « m ».",
+  "expl": "'Млинці' (mlyntsi) = crêpes fines. Les petites crêpes épaisses s'appellent 'оладки' (oladky).",
+  "note": "ERREUR : l'énoncé demandait les crêpes « épaisses » alors que la réponse 'Млинці' désigne les crêpes fines (l'expl le disait) ; 'Оладки' était donc la bonne réponse. Énoncé corrigé, distracteur 'Оладки' retiré. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-095",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-027 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-096",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-076 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-097",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-077 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-098",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-079 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-099",
+  "action": "corriger",
+  "hint": "On le dit juste avant de commencer à manger.",
+  "expl": "'Смачного!' (smatchnoho) = bon appétit ! Littéralement « du savoureux ! ». On répond 'Дякую!' (diakouyou) = merci.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-100",
+  "action": "corriger",
+  "enonce": "Que dit-on en ukrainien à un garçon qui éternue ?",
+  "choix": [
+   "Смачного!",
+   "Будь здоровий!",
+   "На добраніч!"
+  ],
+  "rep": "Будь здоровий!",
+  "hint": "On lui souhaite d'être en bonne santé, comme « à tes souhaits ».",
+  "expl": "'Будь здоровий!' (boud zdorovyï) = à tes souhaits, littéralement « sois en bonne santé ». À une fille : 'Будь здорова!' (boud zdorova).",
+  "note": "Question sur le toast ('Будьмо!', contexte d'adultes qui boivent) peu adaptée aux enfants, et réponse double repérable : remplacée par la formule après un éternuement. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-101",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'château fort' en ukrainien ?",
+  "choix": [
+   "Палац",
+   "Замок",
+   "Церква"
+  ],
+  "hint": "Le mot commence par le son « z ».",
+  "expl": "'Замок' (zamok) = château fort. 'Палац' (palats) = palais. Le même mot 'замок' veut aussi dire serrure, avec l'accent sur une autre syllabe.",
+  "note": "Distracteur 'Фортеця' (forteresse, très proche de « château fort ») remplacé ; énoncé précisé (« château » peut aussi être un palais). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-102",
+  "action": "corriger",
+  "choix": [
+   "Мечеть",
+   "Церква",
+   "Замок"
+  ],
+  "hint": "Le mot commence par le son « ts ».",
+  "expl": "'Церква' (tserkva) = église. 'Мечеть' (metchet) = mosquée ; 'Замок' (zamok) = château fort.",
+  "note": "Distracteur 'Собор' (cathédrale, c'est aussi une église) remplacé : deux réponses possibles. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-103",
+  "action": "corriger",
+  "hint": "On y achète fruits et légumes à des étals ; le mot commence par le son « r ».",
+  "expl": "'Ринок' (rynok) = marché. 'Магазин' (mahazyn) = magasin ; à l'oral, on entend aussi 'базар' (bazar).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-104",
+  "action": "corriger",
+  "hint": "Le mot ressemble au vieux mot français « apothicaire ».",
+  "expl": "'Аптека' (apteka) = pharmacie. 'Лікарня' (likarnia) = hôpital.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-105",
+  "action": "corriger",
+  "choix": [
+   "Аптека",
+   "Лікарня",
+   "Школа"
+  ],
+  "hint": "Le mot vient de celui qui veut dire « médecin ».",
+  "expl": "'Лікарня' (likarnia) = hôpital, de 'лікар' (likar), médecin. 'Аптека' (apteka) = pharmacie.",
+  "note": "Distracteur 'Клініка' (clinique, presque synonyme) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-106",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-112 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-107",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-114 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-108",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-113 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CE2-109",
+  "action": "corriger",
+  "choix": [
+   "Обережно!",
+   "Допоможіть!",
+   "Зачекайте!"
+  ],
+  "rep": "Допоможіть!",
+  "hint": "On demande de l'aide à plusieurs personnes à la fois.",
+  "expl": "'Допоможіть!' (dopomojit) = aidez-moi ! au secours ! On crie aussi 'Рятуйте!' (riatouïte) = sauvez-moi ! 'Обережно!' = attention !",
+  "note": "Réponse double 'Допоможіть! / Рятуйте!' (repérable) ramenée à un seul mot ; 'Стоп!' remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CE2-110",
+  "action": "corriger",
+  "choix": [
+   "Покличте вчителя!",
+   "Викличте швидку!",
+   "Дайте мені ліки!"
+  ],
+  "hint": "Le mot pour « ambulance » veut dire littéralement « la rapide ».",
+  "expl": "'Викличте швидку!' (vyklytchte chvydkou) = appelez une ambulance ! 'Швидка' (chvydka), « la rapide », désigne l'ambulance. En Europe, le numéro d'urgence est le 112.",
+  "note": "Distracteur fautif 'Телефонуйте лікаря!' (mauvais cas) remplacé par une phrase correcte. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-001",
+  "action": "corriger",
+  "choix": [
+   "Les questions",
+   "Les phrases qui disent « il y a »",
+   "Les phrases au pluriel"
+  ],
+  "rep": "Les phrases qui disent « il y a »",
+  "hint": "Pense à la phrase « j'ai un livre », qui se dit « chez moi, il y a un livre ».",
+  "expl": "'Він учитель' (vin outchytel) = il est professeur : 'бути' (bouty) est omis. Mais 'У мене є книга' (ou mene ye knyha) = j'ai un livre : 'є' (ye) apparaît pour dire « il y a, il existe ».",
+  "note": "Choix harmonisés : la bonne réponse était la seule avec du cyrillique (repérable) et 'Le futur seulement' était en partie juste ('буду'). Recoupe UK-CE1-001 (UK_2), gardé : angle différent. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-002",
+  "action": "corriger",
+  "hint": "Il y en a autant que de jours dans la semaine.",
+  "expl": "L'ukrainien a 7 cas : nominatif, génitif, datif, accusatif, instrumental, locatif et vocatif. Le vocatif sert à appeler quelqu'un : 'Мамо!' (mamo).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-003",
+  "action": "corriger",
+  "hint": "Pense à la façon dont on appelle sa mère depuis l'autre pièce.",
+  "expl": "'Мамо!' (mamo) = maman ! (vocatif de 'мама') ; 'Друже!' (droujé) = mon ami ! (de 'друг'). C'est le cas qu'on emploie pour appeler quelqu'un.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-004",
+  "action": "corriger",
+  "hint": "Au vocatif, les noms en « -a » changent leur dernière voyelle en « -o ».",
+  "expl": "'Мамо!' (mamo) = maman ! Les noms en '-а' prennent '-о' au vocatif : 'сестра' → 'сестро!'. 'Мамі' = à maman ; 'Маму' = maman (complément).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-005",
+  "action": "corriger",
+  "hint": "Pense à « le livre de l'ami » et à « je n'ai pas de livre ».",
+  "expl": "'Книга друга' (knyha druha) = le livre de l'ami (possession). 'Я не бачу книги' (ya ne batchou knyhy) = je ne vois pas de livre (négation → génitif).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-006",
+  "action": "corriger",
+  "hint": "C'est le même cas que celui de la possession.",
+  "expl": "'Я маю книгу' (ya mayou knyhou) = j'ai un livre (accusatif) → 'Я не маю книги' (ya ne mayou knyhy) = je n'ai pas de livre (génitif).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-007",
+  "action": "corriger",
+  "hint": "Pense à « donner quelque chose à quelqu'un ».",
+  "expl": "'Я дав книжку другові' (ya dav knyjkou druhovi) = j'ai donné le livre à mon ami. 'Другові' = à l'ami (datif).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-008",
+  "action": "corriger",
+  "hint": "Pense à « avec un ami » et à « écrire avec un crayon ».",
+  "expl": "'З другом' (z druhom) = avec un ami (instrumental). 'Писати олівцем' (pysaty olivtsem) = écrire au crayon : l'outil se met aussi à l'instrumental.",
+  "note": "Recoupe UK-5E-005 (UK_4, instrumental de manière), gardé ici : à signaler lors de l'audit de UK_4. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-009",
+  "action": "corriger",
+  "hint": "Pense à « en Ukraine » ou « sur la table » : un petit mot vient toujours avant.",
+  "expl": "'В Україні' (v Oukrayini) = en Ukraine ; 'На столі' (na stoli) = sur la table. Le locatif s'emploie toujours après une préposition.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-010",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'je parle avec mon ami' en ukrainien ?",
+  "choix": [
+   "Я говорю мого друга",
+   "Я говорю з моїм другом",
+   "Я говорю моїм другом"
+  ],
+  "hint": "Il faut le petit mot qui veut dire « avec », suivi de l'instrumental.",
+  "expl": "'Я говорю з моїм другом' (ya hovoriou z moyim druhom) = je parle avec mon ami. 'З' + instrumental = avec.",
+  "note": "Distracteur 'Я говорю до мого друга' (« s'adresser à », correct en ukrainien) remplacé : deux bonnes réponses. Énoncé précisé (« avec »). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-011",
+  "action": "corriger",
+  "choix": [
+   "Я думаю до тебе",
+   "Я думаю про тебе",
+   "Я думаю для тебе"
+  ],
+  "hint": "Le petit mot veut dire « au sujet de ».",
+  "expl": "'Я думаю про тебе' (ya doumayou pro tebe) = je pense à toi. 'Про' + accusatif = au sujet de.",
+  "note": "Distracteur 'Я думаю за тебе' (= je pense à ta place, et dit familièrement dans le sens « à toi ») remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-012",
+  "action": "corriger",
+  "hint": "C'est une cause positive : on remercie la personne.",
+  "expl": "'Завдяки тобі' (zavdiaky tobi) = grâce à toi. 'Через тебе' (tcherez tebe) = à cause de toi.",
+  "note": "Doublon partiel de UK-4E-019 (UK_4, 'завдяки' + datif), gardé ici (niveau plus bas). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-013",
+  "action": "corriger",
+  "hint": "C'est une cause négative : on fait un reproche.",
+  "expl": "'Через тебе' (tcherez tebe) = à cause de toi. 'Завдяки тобі' (zavdiaky tobi) = grâce à toi.",
+  "note": "Doublon partiel de UK-4E-020 (UK_4, deux sens de 'через'), gardé ici (niveau plus bas). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-014",
+  "action": "corriger",
+  "hint": "On le dit en tendant un cadeau.",
+  "expl": "'Це для тебе' (tse dlia tebe) = c'est pour toi. 'Для' + génitif = pour. 'До тебе' = vers toi, chez toi.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-015",
+  "action": "corriger",
+  "choix": [
+   "Я забуваю тебе",
+   "Я пам'ятаю тебе",
+   "Я знаю тебе"
+  ],
+  "hint": "Le verbe contient le mot qui veut dire « mémoire ».",
+  "expl": "'Я пам'ятаю тебе' (ya pamiataïou tebe) = je me souviens de toi. 'Пам'ять' (pamiat) = mémoire ; 'Я забуваю' = j'oublie.",
+  "note": "Distracteur 'Я згадую тебе' (= je me rappelle de toi, je pense à toi) remplacé : deux bonnes réponses. Recoupe UK-CM2-065 (UK_4, 'je me rappelle'), gardé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-016",
+  "action": "corriger",
+  "choix": [
+   "Мені сумно з тобою",
+   "Я сумую за тобою",
+   "Ти мені потрібен"
+  ],
+  "hint": "Littéralement : « je suis triste après toi ».",
+  "expl": "'Я сумую за тобою' (ya soumouyou za toboyou) = tu me manques. On dit aussi 'Мені тебе не вистачає' (meni tebe ne vystatchaye).",
+  "note": "Distracteur 'Мені не вистачає тебе' (= tu me manques, aussi correct) remplacé : deux bonnes réponses. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-017",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'je suis d'accord' en ukrainien ?",
+  "choix": [
+   "Я знаю",
+   "Я згоден",
+   "Я розумію"
+  ],
+  "rep": "Я згоден",
+  "hint": "Le mot commence par le son « z ».",
+  "expl": "'Я згоден' (ya zhoden) = je suis d'accord ; une fille dit 'Я згодна' (ya zhodna).",
+  "note": "Réponse double masculin/féminin (seule avec une barre, repérable) ramenée à la forme du garçon. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-018",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'je ne suis pas d'accord' en ukrainien ?",
+  "choix": [
+   "Я не знаю",
+   "Я не згоден",
+   "Я не розумію"
+  ],
+  "rep": "Я не згоден",
+  "hint": "C'est la négation de « je suis d'accord ».",
+  "expl": "'Я не згоден' (ya ne zhoden) = je ne suis pas d'accord ; une fille dit 'Я не згодна' (ya ne zhodna).",
+  "note": "Réponse double ramenée à la forme du garçon (repérable) ; distracteur 'Я заперечую' (= je conteste, proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-019",
+  "action": "corriger",
+  "choix": [
+   "Я знаю, що…",
+   "Я думаю, що…",
+   "Я кажу, що…"
+  ],
+  "hint": "Le verbe est celui de « penser », suivi du mot qui veut dire « que ».",
+  "expl": "'Я думаю, що це добре' (ya doumayou, chtcho tse dobre) = je pense que c'est bien. On dit aussi 'Я вважаю, що…' (ya vvajayou) = j'estime que…",
+  "note": "Distracteurs 'Я вважаю що…' (synonyme) et 'По-моєму…' (= à mon avis) : plusieurs bonnes réponses ; remplacés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-020",
+  "action": "corriger",
+  "choix": [
+   "На твою думку",
+   "На мою думку",
+   "Без сумніву"
+  ],
+  "rep": "На мою думку",
+  "hint": "Littéralement : « selon ma pensée ».",
+  "expl": "'На мою думку' (na moyou doumkou) = à mon avis. On dit aussi 'по-моєму' (po-moyemou). 'На твою думку' = à ton avis.",
+  "note": "Réponse double (repérable) ramenée à une forme ; distracteur 'Мені здається' (= il me semble, proche) remplacé. Recoupe UK-6E-011 (UK_4), gardé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-021",
+  "action": "corriger",
+  "choix": [
+   "Я думаю, що…",
+   "Мені здається, що…",
+   "Мені шкода, що…"
+  ],
+  "hint": "Comme pour « j'ai froid », on commence par « à moi ».",
+  "expl": "'Мені здається, що…' (meni zdayetsia, chtcho) = il me semble que… du verbe 'здаватися' (zdavatysia), sembler.",
+  "note": "Distracteur 'По-моєму…' (= à mon avis, sens très proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-022",
+  "action": "corriger",
+  "choix": [
+   "On ajoute un suffixe à l'adjectif",
+   "On répète l'adjectif deux fois",
+   "On met l'adjectif au pluriel"
+  ],
+  "rep": "On ajoute un suffixe à l'adjectif",
+  "hint": "Comme en anglais « fast » devient « faster », le mot s'allonge.",
+  "expl": "'Швидкий' (chvydkyï) → 'швидший' (chvydchyï) = plus rapide. On peut aussi dire 'більш цікавий' (bilch tsikavyï) = plus intéressant. Certains sont irréguliers : 'великий' → 'більший' = plus grand.",
+  "note": "Choix harmonisés (seule la réponse contenait du cyrillique) ; expl corrigée ('більший' ne vient pas de 'більш' + '-ий', c'est une forme irrégulière de 'великий') et ukrainien retiré du texte français (« Або »). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-023",
+  "action": "corriger",
+  "enonce": "Complète : 'Він вищий, ___ я' (il est plus grand que moi).",
+  "choix": [
+   "ніж",
+   "для",
+   "біля"
+  ],
+  "rep": "ніж",
+  "hint": "Ce petit mot sert à comparer, comme « que » en français.",
+  "expl": "'Він вищий, ніж я' (vin vychtchyï, nij ya) = il est plus grand que moi. On peut aussi dire 'Він вищий за мене' (za mene).",
+  "note": "ERREUR : les distracteurs 'Більший за…' et 'Більший від…' sont aussi corrects en ukrainien (trois bonnes réponses). Question reformulée en phrase à compléter. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-024",
+  "action": "corriger",
+  "choix": [
+   "Дуже великий",
+   "Найбільший",
+   "Більший"
+  ],
+  "hint": "Le préfixe du superlatif est le même que dans « le meilleur ».",
+  "expl": "'Найбільший' (naïbilchyï) = le plus grand : le préfixe 'най-' forme le superlatif. 'Більший' = plus grand ; 'Дуже великий' = très grand.",
+  "note": "Distracteur 'Більший за всіх' (= plus grand que tous, sens de superlatif) remplacé : deux réponses possibles. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-025",
+  "action": "corriger",
+  "choix": [
+   "Дуже добрий",
+   "Кращий",
+   "Найкращий"
+  ],
+  "hint": "Le superlatif commence par le même préfixe que « le plus grand ».",
+  "expl": "'Найкращий' (naïkrachtchyï) = le meilleur, de 'кращий' (krachtchyï) = meilleur, comparatif de 'добрий' (dobryï) = bon.",
+  "note": "Distracteur 'Найбільш добрий' (= le plus gentil, forme correcte) remplacé par le comparatif 'Кращий'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-026",
+  "action": "corriger",
+  "hint": "C'est le contraire de « le meilleur », avec le même préfixe.",
+  "expl": "'Найгірший' (naïhirchyï) = le pire, de 'гірший' (hirchyï) = pire. 'Найменший' = le plus petit.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-027",
+  "action": "corriger",
+  "hint": "Pour comparer deux choses égales, on emploie le mot qui veut dire « comme ».",
+  "expl": "'Такий же великий, як і ти' (takyï je velykyï, yak i ty) = aussi grand que toi. 'Як' = comme ; 'ніж' sert seulement à dire « plus… que ».",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-028",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'C'est mieux que ce que je pensais' en ukrainien ?",
+  "choix": [
+   "Це добре, як я думав",
+   "Це краще, ніж я думав",
+   "Це найкраще, що я думав"
+  ],
+  "rep": "Це краще, ніж я думав",
+  "hint": "Il faut le comparatif de « bien » et le petit mot de la comparaison.",
+  "expl": "'Це краще, ніж я думав' (tse krachtche, nij ya doumav) = c'est mieux que ce que je pensais. Une fille dit 'думала' (doumala).",
+  "note": "Réponse double masculin/féminin (repérable) ramenée à la forme du garçon ; énoncé rendu plus naturel en français. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-029",
+  "action": "corriger",
+  "hint": "Le verbe est irrégulier : la consonne change au présent, comme dans « je veux ».",
+  "expl": "'Ми хочемо' (my khotchemo) = nous voulons. 'Хотіти' : хочу, хочеш, хоче, хочемо, хочете, хочуть.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-030",
+  "action": "corriger",
+  "hint": "La terminaison de « vous » est la même que dans « vous lisez ».",
+  "expl": "'Ви даєте' (vy dayete) = vous donnez. 'Давати' : даю, даєш, дає, даємо, даєте, дають.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-031",
+  "action": "corriger",
+  "hint": "À la 3e personne du pluriel, un « l » apparaît après le « b ».",
+  "expl": "'Вони люблять' (vony liubliat) = ils, elles aiment. 'Любити' : люблю, любиш, любить, любимо, любите, люблять.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-032",
+  "action": "corriger",
+  "hint": "Pense à la différence entre « tu » et « vous » en français.",
+  "expl": "'Ти' (ty) avec les amis et la famille ; 'Ви' (vy) avec les adultes qu'on ne connaît pas, ou pour plusieurs personnes. Dans une lettre polie, on écrit 'Ви' avec une majuscule.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-033",
+  "action": "corriger",
+  "hint": "La question est polie : cherche « vous », pas « tu ».",
+  "expl": "'Чим я можу вам допомогти?' (tchym ya mojou vam dopomohty) = comment puis-je vous aider ? 'Вам' = à vous (datif).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-034",
+  "action": "corriger",
+  "hint": "Littéralement : « à moi est nécessaire ton aide ».",
+  "expl": "'Мені потрібна твоя допомога' (meni potribna tvoya dopomoha) = j'ai besoin de ton aide. 'Потрібна' s'accorde avec 'допомога' (féminin).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-035",
+  "action": "corriger",
+  "enonce": "Comment demande-t-on poliment à un garçon 'Pourrais-tu m'aider ?' en ukrainien ?",
+  "choix": [
+   "Ти можеш мені допомогти?",
+   "Ти міг би мені допомогти?",
+   "Ти хочеш мені допомогти?"
+  ],
+  "rep": "Ти міг би мені допомогти?",
+  "hint": "Le conditionnel se forme avec le passé et un petit mot ajouté.",
+  "expl": "'Ти міг би мені допомогти?' (ty mih by meni dopomohty) = pourrais-tu m'aider ? À une fille : 'Ти могла б…?' (ty mohla b).",
+  "note": "Réponse double masculin/féminin (repérable) ramenée à la forme du garçon ; distracteur 'Допоможи мені будь ласка?' (impératif mal ponctué) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-036",
+  "action": "corriger",
+  "hint": "Le verbe est le même que dans le nom « espoir ».",
+  "expl": "'Я сподіваюся, що все буде добре' (ya spodivayousia, chtcho vse boude dobre) = j'espère que tout ira bien. 'Сподіватися' = espérer.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-037",
+  "action": "corriger",
+  "hint": "Le verbe vient du mot qui veut dire « dommage ».",
+  "expl": "'Я шкодую, що не прийшов' (ya chkodouyou, chtcho ne pryïchov) = je regrette de ne pas être venu. 'Шкодувати' = regretter ; 'шкода' = dommage.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-038",
+  "action": "corriger",
+  "hint": "C'est le contraire de « heureusement ».",
+  "expl": "'На жаль' (na jal) = malheureusement. 'На щастя' (na chtchastia) = heureusement.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-039",
+  "action": "corriger",
+  "hint": "Le mot contient « bonheur ».",
+  "expl": "'На щастя' (na chtchastia) = heureusement ; 'щастя' = bonheur. 'На жаль' = malheureusement.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-040",
+  "action": "corriger",
+  "choix": [
+   "Це погано",
+   "Шкода",
+   "Нічого"
+  ],
+  "rep": "Шкода",
+  "hint": "Le mot commence par le son « ch ».",
+  "expl": "'Шкода' (chkoda) = c'est dommage. On dit aussi 'Як шкода!' = quel dommage ! ou 'Жаль' (jal). 'Нічого' = ce n'est rien.",
+  "note": "Réponse double 'Шкода / Жаль' (repérable) ramenée à un seul mot. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-041",
+  "action": "corriger",
+  "hint": "Le mot « mieux » est dedans.",
+  "expl": "'Тим краще' (tym krachtche) = tant mieux ; 'краще' = mieux. 'Нарешті' (narechti) = enfin.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-042",
+  "action": "corriger",
+  "hint": "On le dit quand on attendait quelque chose depuis longtemps.",
+  "expl": "'Нарешті!' (narechti) = enfin ! 'Знову' (znovou) = de nouveau ; 'Вже' (vjé) = déjà.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-043",
+  "action": "corriger",
+  "hint": "Le mot « fois » se dit comme le début de « rasoir ».",
+  "expl": "'Ще раз' (chtche raz) = encore une fois. 'Ще' = encore ; 'раз' = fois.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-044",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'de nouveau' en ukrainien ?",
+  "choix": [
+   "Вже",
+   "Знову",
+   "Ніколи"
+  ],
+  "hint": "On le dit quand une chose recommence après s'être arrêtée.",
+  "expl": "'Знову' (znovou) = de nouveau, à nouveau : 'Знову дощ' = il pleut de nouveau. 'Ще' (chtche) = encore (qui continue).",
+  "note": "Énoncé « à nouveau / encore » ambigu avec le distracteur 'Ще' (= encore) : énoncé précisé et distracteur remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-045",
+  "action": "corriger",
+  "hint": "Le mot commence par le son « v ».",
+  "expl": "'Вже' (vjé) = déjà : 'Ти вже поїв?' = tu as déjà mangé ? On dit aussi 'уже' (oujé).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-046",
+  "action": "corriger",
+  "hint": "Littéralement : « encore non ».",
+  "expl": "'Ще ні' (chtche ni) = pas encore. 'Вже ні' = plus maintenant ; 'Ніколи' = jamais.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-047",
+  "action": "corriger",
+  "hint": "Pense à « quelle couleur ? » et « quel pays ? ».",
+  "expl": "'Який колір?' (yakyï kolir) = quelle couleur ? (masculin) ; 'Яка країна?' (yaka krayina) = quel pays ? (féminin). Neutre : 'яке' ; pluriel : 'які'.",
+  "note": "ERREUR dans l'expl : le neutre de 'який' est 'яке', pas 'якý'. Corrigé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-048",
+  "action": "corriger",
+  "hint": "Compare « où es-tu ? » et « où vas-tu ? ».",
+  "expl": "'Де ти?' (de ty) = où es-tu ? 'Куди ти йдеш?' (koudy ty ïdech) = où vas-tu ? On distingue le lieu où l'on est et la direction.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-049",
+  "action": "corriger",
+  "hint": "Pense à la question « d'où viens-tu ? ».",
+  "expl": "'Звідки ти?' (zvidky ty) = d'où viens-tu ? 'Звідки' indique le point de départ ; 'куди' la direction.",
+  "note": "Découpage fantaisiste du mot (« З = de, відки ») retiré de l'explication. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-050",
+  "action": "corriger",
+  "hint": "Le mot commence par le son « k ».",
+  "expl": "'Коли ти прийдеш?' (koly ty pryïdech) = quand viendras-tu ? 'Чому' = pourquoi.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-051",
+  "action": "corriger",
+  "choix": [
+   "Тому",
+   "Чому",
+   "Коли"
+  ],
+  "hint": "Le mot commence par le son « tch ».",
+  "expl": "'Чому ти плачеш?' (tchomou ty platchech) = pourquoi tu pleures ? 'Тому що' = parce que ; 'Коли' = quand.",
+  "note": "Distracteur 'Через що' (= à cause de quoi, sens proche de « pourquoi ») remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-052",
+  "action": "corriger",
+  "choix": [
+   "Коли",
+   "Тому що",
+   "Якщо"
+  ],
+  "rep": "Тому що",
+  "hint": "C'est la réponse à « pourquoi ? » ; il y a deux mots.",
+  "expl": "'Тому що' (tomou chtcho) = parce que. 'Бо' (bo) = car, plus court : 'Я не прийшов, бо хворів' = je ne suis pas venu car j'étais malade.",
+  "note": "Réponse double 'Тому що / бо' (repérable) ramenée à une seule forme. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-053",
+  "action": "corriger",
+  "choix": [
+   "Тому що",
+   "Якщо",
+   "Хоча"
+  ],
+  "hint": "Il sert à poser une condition : « ___ il pleut, je reste ».",
+  "expl": "'Якщо буде дощ, я не піду' (yakchtcho boude dochtch, ya ne pidou) = s'il pleut, je n'irai pas. 'Якщо' = si.",
+  "note": "Distracteur 'Коли' (qui peut aussi exprimer une condition) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-054",
+  "action": "corriger",
+  "hint": "Il introduit une idée qui s'oppose à la suite : « ___ je sois fatigué, je continue ».",
+  "expl": "'Хоча я втомився, я продовжую' (khotcha ya vtomyvsia, ya prodovjouyou) = bien que je sois fatigué, je continue.",
+  "note": "Recoupe UK-6E-014 (UK_4, 'хоча' concessif), gardé ici (niveau plus bas). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-055",
+  "action": "corriger",
+  "choix": [
+   "Після того як",
+   "Перш ніж",
+   "Тому що"
+  ],
+  "rep": "Перш ніж",
+  "hint": "C'est le contraire de « après ».",
+  "expl": "'Перш ніж іти, перевір ключі' (perch nij ity, perevir klioutchi) = avant de partir, vérifie les clés. On dit aussi 'перед тим як' (pered tym yak).",
+  "note": "Réponse double (repérable) ramenée à une seule forme ; 'Коли' remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-056",
+  "action": "corriger",
+  "hint": "C'est le contraire de « avant que ».",
+  "expl": "'Після того як я пообідав, я пішов' (pislia toho yak ya poobidav, ya pichov) = après avoir déjeuné, je suis parti. 'Після' = après.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-057",
+  "action": "corriger",
+  "choix": [
+   "Якщо",
+   "Поки",
+   "Хоча"
+  ],
+  "rep": "Поки",
+  "hint": "Deux actions se passent en même temps : « ___ tu dormais, je cuisinais ».",
+  "expl": "'Поки ти спав, я готував' (poky ty spav, ya hotouvav) = pendant que tu dormais, je cuisinais. Attention : 'поки що' (poky chtcho) veut dire « pour l'instant ».",
+  "note": "ERREUR : la réponse 'Поки / поки що' assimilait 'поки що' (= pour l'instant) à « pendant que ». Ramenée à 'Поки' ; distracteur 'Коли' (= quand, possible ici) remplacé. Recoupe UK-6E-019 (UK_4), gardé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-058",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'J'ai travaillé toute la journée' en ukrainien ?",
+  "choix": [
+   "Я працюю цілий день",
+   "Я працював цілий день",
+   "Я працюватиму цілий день"
+  ],
+  "rep": "Я працював цілий день",
+  "hint": "Le verbe doit être au passé, au masculin.",
+  "expl": "'Я працював цілий день' (ya pratsiouvav tsilyï den) = j'ai travaillé toute la journée. Une fille dit 'працювала'. On dit aussi 'увесь день' (ouves den).",
+  "note": "Distracteur 'Я трудився цілий день' (correct, deux bonnes réponses) et réponse 'працював/а' (barre repérable) remplacés : choix sur le temps du verbe. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-059",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-129 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-060",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'élève' (un garçon) en ukrainien ?",
+  "choix": [
+   "Студент",
+   "Учень",
+   "Вчитель"
+  ],
+  "rep": "Учень",
+  "hint": "Le mot vient du verbe qui veut dire « apprendre ».",
+  "expl": "'Учень' (outchen) = élève (garçon) ; 'учениця' (outchenytsia) = élève (fille). On dit aussi 'школяр' (chkoliar) = écolier. 'Студент' = étudiant ; 'Вчитель' = enseignant.",
+  "note": "ERREUR : la réponse 'Учень (masc.) / учениця (fém.)' n'était pas identique au choix 'Учень / учениця' ; de plus le distracteur 'Школяр' (= écolier) était aussi une bonne réponse. Corrigé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-061",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-111 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-062",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'leçon' (à l'école) en ukrainien ?",
+  "choix": [
+   "Перерва",
+   "Урок",
+   "Завдання"
+  ],
+  "hint": "Le mot commence par le son « ou ».",
+  "expl": "'Урок' (ourok) = leçon, cours : 'У мене п'ять уроків' = j'ai cinq cours. 'Перерва' = récréation ; 'Завдання' = exercice, devoir.",
+  "note": "Distracteur 'Курс' (= cours) ambigu avec l'énoncé « leçon / cours » : remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-063",
+  "action": "corriger",
+  "hint": "Le mot vient de « chaque jour ».",
+  "expl": "'Щоденник' (chtchodennyk) = carnet de correspondance, agenda scolaire, et aussi journal intime ; de 'щодня' (chtchodnia), chaque jour. 'Зошит' = cahier.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-064",
+  "action": "corriger",
+  "hint": "Le mot contient « main » : on l'a toujours sous la main en classe.",
+  "expl": "'Підручник' (pidroutchnyk) = manuel scolaire, de 'під рукою' (pidroukoyou), sous la main. 'Словник' = dictionnaire.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-065",
+  "action": "corriger",
+  "hint": "Le mot vient de celui qui veut dire « mot ».",
+  "expl": "'Словник' (slovnyk) = dictionnaire, de 'слово' (slovo), mot.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-066",
+  "action": "corriger",
+  "hint": "Le mot veut dire « pause » entre deux cours.",
+  "expl": "'Перерва' (pererva) = récréation, pause. 'Велика перерва' = la grande récréation.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-067",
+  "action": "corriger",
+  "choix": [
+   "Іспит",
+   "Оцінка",
+   "Результат"
+  ],
+  "hint": "Le mot commence par le son « o ».",
+  "expl": "'Оцінка' (otsinka) = note scolaire. 'Іспит' (ispyt) = examen.",
+  "note": "Distracteur 'Відмітка' (s'emploie aussi pour une note) remplacé : deux réponses possibles. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-068",
+  "action": "corriger",
+  "hint": "C'est plus que 10, mais moins que la note maximale en France.",
+  "expl": "En Ukraine, les notes vont de 1 à 12 : 12 est la meilleure note.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-069",
+  "action": "supprimer",
+  "note": "Doublon de UK-CE1-061 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-070",
+  "action": "corriger",
+  "hint": "Ce qu'on fait avec les nombres : un, deux, trois…",
+  "expl": "'Рахувати' (rakhouvaty) = compter : 'Я вмію рахувати' = je sais compter.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-071",
+  "action": "corriger",
+  "choix": [
+   "Віднімати",
+   "Додавати",
+   "Множити"
+  ],
+  "hint": "C'est l'opération du signe « + ».",
+  "expl": "'Додавати' (dodavaty) = additionner : 'Два додати три' = deux plus trois. 'Віднімати' = soustraire.",
+  "note": "Distracteur mal orthographié 'Відніматати' corrigé en 'Віднімати'. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-072",
+  "action": "corriger",
+  "hint": "C'est l'opération du signe « − ».",
+  "expl": "'Віднімати' (vidnimaty) = soustraire. 'Додавати' = additionner ; 'Множити' = multiplier.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-073",
+  "action": "corriger",
+  "hint": "C'est l'opération des tables de « fois ».",
+  "expl": "'Множити' (mnojyty) = multiplier : 'Три помножити на чотири' = trois multiplié par quatre.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-074",
+  "action": "corriger",
+  "choix": [
+   "Множити",
+   "Ділити",
+   "Додавати"
+  ],
+  "hint": "C'est partager en parts égales.",
+  "expl": "'Ділити' (dilyty) = diviser : 'Поділити на два' = diviser par deux.",
+  "note": "Distracteur 'Розподіляти' (= répartir, sens proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-075",
+  "action": "corriger",
+  "hint": "Le mot contient l'idée de « égal, pareil ».",
+  "expl": "'Два плюс два дорівнює чотирьом' (dva plious dva dorivnyouye tchotyriom) = deux plus deux égale quatre. 'Дорівнює' = est égal à (+ datif).",
+  "note": "Exemple corrigé : 'дорівнює' se construit avec le datif ('чотирьом'). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-076",
+  "action": "corriger",
+  "choix": [
+   "Тисяча",
+   "Десять",
+   "Сто"
+  ],
+  "hint": "Un mot très court, de trois lettres.",
+  "expl": "'Сто' (sto) = cent. 'Двісті' = 200 ; 'триста' = 300. 'Тисяча' = mille.",
+  "note": "Distracteur 'Сотня' (= une centaine, presque synonyme) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-077",
+  "action": "corriger",
+  "hint": "Le mot commence par le son « t ».",
+  "expl": "'Тисяча' (tysiatcha) = mille : 'дві тисячі' = 2000. 'Мільйон' = million.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-078",
+  "action": "corriger",
+  "hint": "Le mot ressemble beaucoup au français.",
+  "expl": "'Мільйон' (milyon) = un million. 'Мільярд' = un milliard.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-079",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'premier' en ukrainien ?",
+  "choix": [
+   "Один",
+   "Перший",
+   "Другий"
+  ],
+  "rep": "Перший",
+  "hint": "C'est le rang de celui qui arrive avant tous les autres ; le mot commence par le son « p ».",
+  "expl": "'Перший' (perchyï) = premier ; 'перша' = première. 'Один' = un ; 'Другий' = deuxième.",
+  "note": "Réponse double masculin/féminin (repérable) ramenée à une forme ; distracteur inexistant 'Перво' remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-080",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'dernier' en ukrainien ?",
+  "choix": [
+   "Перший",
+   "Останній",
+   "Другий"
+  ],
+  "rep": "Останній",
+  "hint": "C'est le contraire de « premier ».",
+  "expl": "'Останній' (ostanniï) = dernier ; 'остання' = dernière.",
+  "note": "Réponse double (repérable) ramenée à une forme ; distracteur 'Кінцевий' (= final, proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-081",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'à gauche' en ukrainien ?",
+  "choix": [
+   "Праворуч",
+   "Ліворуч",
+   "Прямо"
+  ],
+  "rep": "Ліворуч",
+  "hint": "Le mot commence par le son « l ».",
+  "expl": "'Ліворуч' (livorouch) = à gauche ; 'лівий' (livyï) = gauche (adjectif) : 'ліва рука' = la main gauche.",
+  "note": "Réponse double 'Лівий / ліворуч' (repérable) ramenée à une forme ; lettre latine dans l'expl ('Лiво') corrigée. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-082",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'à droite' en ukrainien ?",
+  "choix": [
+   "Ліворуч",
+   "Праворуч",
+   "Прямо"
+  ],
+  "rep": "Праворуч",
+  "hint": "Le mot commence par le son « p ».",
+  "expl": "'Праворуч' (pravorouch) = à droite ; 'правий' (pravyï) = droit (adjectif), et aussi « qui a raison ».",
+  "note": "Réponse double 'Правий / праворуч' (repérable) ramenée à une forme. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-083",
+  "action": "corriger",
+  "hint": "On ne tourne ni d'un côté ni de l'autre.",
+  "expl": "'Ідіть прямо' (idit priamo) = allez tout droit. 'Ліворуч' = à gauche ; 'Праворуч' = à droite.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-084",
+  "action": "corriger",
+  "choix": [
+   "Поверніть праворуч",
+   "Поверніть ліворуч",
+   "Зупиніться ліворуч"
+  ],
+  "hint": "Le verbe veut dire « tournez » et le côté est celui de la main qui n'est pas la droite.",
+  "expl": "'Поверніть ліворуч' (povernit livorouch) = tournez à gauche. 'Поверніть праворуч' = tournez à droite.",
+  "note": "Distracteur 'Ідіть ліворуч' (= allez à gauche, sens très proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-085",
+  "action": "corriger",
+  "hint": "Le mot « loin » commence par le son « d ».",
+  "expl": "'Це далеко звідси' (tse daleko zvidsy) = c'est loin d'ici. 'Звідси' = d'ici.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-086",
+  "action": "corriger",
+  "hint": "C'est le contraire de « c'est loin d'ici ».",
+  "expl": "'Це близько звідси' (tse blyzko zvidsy) = c'est près d'ici. On dit aussi 'Це недалеко' = ce n'est pas loin.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-087",
+  "action": "corriger",
+  "choix": [
+   "Я люблю писати книжки",
+   "Я люблю читати книжки",
+   "Я хочу читати книжки"
+  ],
+  "hint": "« J'aime » + le verbe à l'infinitif, comme en français.",
+  "expl": "'Я люблю читати книжки' (ya liubliou tchytaty knyjky) = j'aime lire des livres. 'Писати' = écrire ; 'Я хочу' = je veux.",
+  "note": "Distracteur 'Мені подобається читання книг' (correct, même sens) remplacé : deux bonnes réponses. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-088",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'Je voudrais apprendre à parler ukrainien' en ukrainien ?",
+  "choix": [
+   "Я хотів би навчити говорити українською",
+   "Я хотів би навчитися говорити українською",
+   "Я міг би навчитися говорити українською"
+  ],
+  "rep": "Я хотів би навчитися говорити українською",
+  "hint": "« Je voudrais » se forme avec le conditionnel de « vouloir », et « apprendre » est un verbe en « -sia ».",
+  "expl": "'Я хотів би навчитися говорити українською' (ya khotiv by navtchytysia hovoryty oukrayinskoyou) = je voudrais apprendre à parler ukrainien. Une fille dit 'хотіла б'. 'Навчити' = enseigner ; 'Я міг би' = je pourrais.",
+  "note": "Réponse double masculin/féminin (et la plus longue : repérable) ramenée à la forme du garçon ; choix harmonisés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-089",
+  "action": "corriger",
+  "hint": "Le verbe est celui de « apprendre », et le nom de la langue est au féminin.",
+  "expl": "'Я вчу французьку в школі' (ya vtchou frantsouzkou v chkoli) = j'apprends le français à l'école. On dit aussi 'Я вивчаю французьку' (ya vyvtchayou).",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-090",
+  "action": "corriger",
+  "enonce": "Comment dit-on naturellement 'Je viens en Ukraine pour la première fois' en ukrainien ?",
+  "choix": [
+   "Я знову в Україні",
+   "Я вперше в Україні",
+   "Я ще в Україні"
+  ],
+  "rep": "Я вперше в Україні",
+  "hint": "Un seul mot veut dire « pour la première fois ».",
+  "expl": "'Я вперше в Україні' (ya vperche v Oukrayini) = je suis en Ukraine pour la première fois. 'Знову' = de nouveau ; 'ще' = encore.",
+  "note": "Réponse 'Це мій перший раз в Україні' (calque peu naturel) remplacée ; distracteur 'Вперше я в Україні' était correct (deux bonnes réponses). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-091",
+  "action": "corriger",
+  "hint": "Au présent, le verbe « être » ne se dit pas ; on met un tiret à sa place.",
+  "expl": "'Київ — гарне місто' (Kyïv — harne misto) = Kyiv est une belle ville. 'Гарне' est neutre, comme 'місто'.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-092",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'J'ai visité l'Ukraine l'été dernier' en ukrainien ?",
+  "choix": [
+   "Наступного літа я відвідаю Україну",
+   "Минулого літа я відвідав Україну",
+   "Цього літа я відвідую Україну"
+  ],
+  "rep": "Минулого літа я відвідав Україну",
+  "hint": "Cherche « l'été dernier » et un verbe au passé.",
+  "expl": "'Минулого літа я відвідав Україну' (mynouloho lita ya vidvidav Oukrayinou) = l'été dernier, j'ai visité l'Ukraine. Une fille dit 'відвідала'. 'Наступного літа' = l'été prochain.",
+  "note": "Distracteurs 'Я був в Україні минулого літа' et 'Я їздив в Україну минулого літа' (même sens) : trois bonnes réponses ; choix refaits sur le temps. Réponse double ramenée au garçon. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-093",
+  "action": "corriger",
+  "hint": "Il roule sur des rails ; le mot commence par le son « p ».",
+  "expl": "'Потяг' (potiah) = train ; on dit aussi 'поїзд' (poyizd). 'Їхати потягом' = voyager en train.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-094",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-107 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-095",
+  "action": "corriger",
+  "choix": [
+   "Паспорт",
+   "Квиток",
+   "Посвідчення"
+  ],
+  "hint": "Le mot commence par le son « k ».",
+  "expl": "'Квиток' (kvytok) = billet de train, de bus ou de cinéma : 'Мені потрібен квиток' = j'ai besoin d'un billet.",
+  "note": "Distracteur 'Білет' (forme non standard pour un billet de transport) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-096",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'passeport' en ukrainien ?",
+  "hint": "Le mot ressemble beaucoup au français.",
+  "expl": "'Паспорт' (pasport) = passeport. 'Посвідчення' (posvidtchennia) = carte, attestation.",
+  "note": "Énoncé : « украinien » écrit avec des lettres cyrilliques, corrigé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-097",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'je voyage' en ukrainien ?",
+  "choix": [
+   "Я відпочиваю",
+   "Я подорожую",
+   "Я працюю"
+  ],
+  "hint": "Le verbe vient du mot qui veut dire « voyage » ; il commence par le son « p ».",
+  "expl": "'Я подорожую' (ya podorojouyou) = je voyage ; 'подорож' = voyage. On dit aussi 'Я мандрую' (ya mandrouyou).",
+  "note": "Énoncé (« украinien » en cyrillique) corrigé ; distracteur 'Я мандрую' (synonyme) remplacé : deux bonnes réponses ; 'Я їжджу' (proche) aussi remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-098",
+  "action": "corriger",
+  "choix": [
+   "Лист",
+   "Листівка",
+   "Марка"
+  ],
+  "hint": "Le mot vient de celui qui veut dire « lettre ».",
+  "expl": "'Листівка' (lystivka) = carte postale, de 'лист' (lyst), lettre. 'Марка' (marka) = timbre.",
+  "note": "Distracteur 'Відкритка' (forme familière, emprunt) remplacé ; ukrainien dans le français ('Вient') corrigé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-099",
+  "action": "corriger",
+  "choix": [
+   "Я пишу тобі листа",
+   "Я напишу тобі листа",
+   "Я написав тобі листа"
+  ],
+  "hint": "Il faut le futur d'une action qu'on mènera jusqu'au bout.",
+  "expl": "'Я напишу тобі листа' (ya napychou tobi lysta) = je t'écrirai une lettre : futur du perfectif 'написати'. 'Я пишу' = j'écris ; 'Я написав' = j'ai écrit.",
+  "note": "ERREUR : le distracteur 'Я буду писати тобі листа' est aussi un futur correct (« j'écrirai ») : deux bonnes réponses. Remplacé par le passé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-100",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-138 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-101",
+  "action": "corriger",
+  "choix": [
+   "Стаціонарний телефон",
+   "Мобільний телефон",
+   "Телефонна картка"
+  ],
+  "rep": "Мобільний телефон",
+  "hint": "Cherche le téléphone qu'on emporte partout.",
+  "expl": "'Мобільний телефон' (mobilnyï telefon) = téléphone portable ; on dit aussi 'мобілка' (familier) ou 'смартфон'. 'Стаціонарний телефон' = téléphone fixe.",
+  "note": "Réponse double (repérable) ramenée à une forme ; distracteurs 'Смартфон' et 'Телефон' (aussi possibles) remplacés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-102",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-137 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-103",
+  "action": "corriger",
+  "choix": [
+   "Я читаю повідомлення",
+   "Я надсилаю повідомлення",
+   "Я відправляю листа"
+  ],
+  "hint": "Le verbe veut dire « envoyer » et le nom « message ».",
+  "expl": "'Я надсилаю повідомлення' (ya nadsylayou povidomlennia) = j'envoie un message. 'Я читаю повідомлення' = je lis un message.",
+  "note": "Distracteur 'Я пишу смс' (sens très proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-104",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-117 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-105",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-118 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-106",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-090 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-107",
+  "action": "supprimer",
+  "note": "Doublon de UK-CP-092 (UK_2), gardé et corrigé dans res_UK_2 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-108",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'je joue du piano' en ukrainien ?",
+  "choix": [
+   "Я граю у піаніно",
+   "Я граю на піаніно",
+   "Я граю з піаніно"
+  ],
+  "rep": "Я граю на піаніно",
+  "hint": "Pour un instrument, on emploie le petit mot qui veut dire « sur ».",
+  "expl": "'Я граю на піаніно' (ya hrayou na pianino) = je joue du piano : 'грати на' + instrument. Pour un sport ou un jeu : 'грати у' (« je joue au football »).",
+  "note": "Réponse avec du cyrillique entre parenthèses (repérable) : question reformulée avec un instrument précis. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-109",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'je joue au football' en ukrainien ?",
+  "choix": [
+   "Я граю на футбол",
+   "Я граю у футбол",
+   "Я граю з футболом"
+  ],
+  "hint": "Pour un jeu ou un sport, on emploie le petit mot qui veut dire « dans ».",
+  "expl": "'Я граю у футбол' (ya hrayou ou foutbol) = je joue au football : 'грати у' + accusatif. On dit aussi 'Я займаюся футболом' = je fais du football.",
+  "note": "Énoncé (« украinien » en cyrillique) corrigé ; distracteur 'Я займаюся футболом' (correct) remplacé : deux bonnes réponses. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-110",
+  "action": "supprimer",
+  "note": "Doublon de UK-GS-119 (UK_1), gardé et corrigé dans res_UK_1 : à supprimer ici."
+ },
+ {
+  "id": "UK-CM1-111",
+  "action": "corriger",
+  "hint": "Littéralement : « avec le jour de ta naissance ».",
+  "expl": "'З днем народження!' (z dnem narodjennia) = joyeux anniversaire ! 'Народження' = naissance.",
+  "note": "Faute dans l'ancienne explication ('Нароудження') corrigée. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-112",
+  "action": "corriger",
+  "choix": [
+   "З Новим роком!",
+   "З Різдвом Христовим!",
+   "З днем народження!"
+  ],
+  "hint": "La formule commence par le petit mot « avec ».",
+  "expl": "'З Різдвом Христовим!' (z Rizdvom Khrystovym) = joyeux Noël ! On dit aussi 'Веселого Різдва!'. En Ukraine, Noël se fête officiellement le 25 décembre ; certaines familles le fêtent aussi le 7 janvier.",
+  "note": "ERREUR (fait périmé) : l'expl disait que Noël se fête le 7 janvier ; depuis 2023, la date officielle en Ukraine est le 25 décembre. Distracteur 'Щасливого Різдва!' (formule aussi employée) remplacé : deux bonnes réponses. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-113",
+  "action": "corriger",
+  "choix": [
+   "З Різдвом!",
+   "З Новим роком!",
+   "З днем народження!"
+  ],
+  "hint": "La formule commence par « avec » et contient le mot « année ».",
+  "expl": "'З Новим роком!' (z Novym rokom) = bonne année ! 'Новий рік' = le nouvel an.",
+  "note": "Distracteurs 'Щасливого нового року!' et 'Веселого Нового року!' (souhaits de bonne année, aussi possibles) remplacés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-114",
+  "action": "corriger",
+  "choix": [
+   "Дякую!",
+   "Вітаю!",
+   "Вибач!"
+  ],
+  "rep": "Вітаю!",
+  "hint": "Le mot commence par le son « v ».",
+  "expl": "'Вітаю!' (vitayou) = félicitations ! 'Щиро вітаю!' (chtchyro vitayou) = sincères félicitations. 'Молодець!' = bravo !",
+  "note": "Réponse double (repérable) ramenée à une forme ; distracteur 'Молодець!' (= bravo, proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM1-115",
+  "action": "corriger",
+  "choix": [
+   "Привіт!",
+   "Ласкаво просимо!",
+   "До побачення!"
+  ],
+  "hint": "On le dit à quelqu'un qui arrive chez nous ; ce sont deux mots.",
+  "expl": "'Ласкаво просимо!' (laskavo prosymo) = bienvenue ! Littéralement « nous vous prions aimablement ».",
+  "note": "Distracteur 'Вітаємо!' (s'emploie aussi pour accueillir) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-001",
+  "action": "corriger",
+  "hint": "Pense à « je voudrais » : on part du verbe au passé.",
+  "expl": "'Я хотів би' (ya khotiv by) = je voudrais (garçon) : passé + 'би'. Fille : 'хотіла б'. Après une voyelle, 'би' devient souvent 'б'.",
+  "note": "Lettre latine dans l'expl ('Hотів') corrigée. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-002",
+  "action": "corriger",
+  "hint": "Le premier mot introduit une condition imaginaire, comme « si » suivi de l'imparfait.",
+  "expl": "'Якби я міг' (yakby ya mih) = si je pouvais ; 'я б допоміг' (ya b dopomih) = j'aiderais.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-003",
+  "action": "corriger",
+  "choix": [
+   "On ajoute « -ла » à l'infinitif",
+   "On ajoute « -те » ou « -іть » à l'impératif du « tu »",
+   "On met « будь ласка » devant l'infinitif"
+  ],
+  "rep": "On ajoute « -те » ou « -іть » à l'impératif du « tu »",
+  "hint": "Pense à « lis ! » qui devient « lisez ! ».",
+  "expl": "'Читай!' (tchytaï) → 'Читайте!' (tchytaïte) = lisez ! 'Іди!' (idy) → 'Ідіть!' (idit) = allez ! 'Пиши!' → 'Пишіть!' = écrivez !",
+  "note": "ERREUR : la réponse (« -іть/-ть à la racine du présent ») ne correspondait pas à l'exemple 'Читайте' (-те). Règle corrigée, choix harmonisés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-004",
+  "action": "corriger",
+  "hint": "Le verbe veut dire « dire » et l'adjectif est au féminin.",
+  "expl": "'Він' = il, 'каже' (kajé) = dit, 'що' = que, 'вона' = elle, 'гарна' (harna) = belle. C'est du discours indirect.",
+  "note": "Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-005",
+  "action": "corriger",
+  "hint": "Pense à « il pense à lui-même ».",
+  "expl": "'Він думає про себе' (vin doumaye pro sebe) = il pense à lui-même. 'Себе' n'a pas de nominatif et ne change pas selon le genre ni le nombre (mais selon le cas : 'собі', 'собою').",
+  "note": "Expl précisée : 'себе' se décline selon le cas. Doublon de UK-4E-016 (UK_4) : à supprimer lors de son audit (gardé ici, niveau plus bas). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-006",
+  "action": "corriger",
+  "hint": "Pense à « ils s'aident » : chacun aide l'autre.",
+  "expl": "'Вони допомагають один одному' (vony dopomahayout odyn odnomou) = ils s'aident l'un l'autre.",
+  "note": "Doublon de UK-4E-017 (UK_4) : à supprimer lors de son audit (gardé ici, niveau plus bas). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-007",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'je me suis trompé' en ukrainien ?",
+  "choix": [
+   "Я не знав",
+   "Я помилився",
+   "Я не розумів"
+  ],
+  "rep": "Я помилився",
+  "hint": "Le verbe vient du mot qui veut dire « erreur ».",
+  "expl": "'Я помилився' (ya pomylyvsia) = je me suis trompé ; une fille dit 'Я помилилася'. 'Помилка' = erreur.",
+  "note": "Réponse double masculin/féminin (repérable) ramenée à la forme du garçon. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-008",
+  "action": "corriger",
+  "choix": [
+   "Це не моя вина",
+   "Це моя вина",
+   "Це твоя вина"
+  ],
+  "hint": "Le mot « faute » commence par le son « v ».",
+  "expl": "'Це моя вина' (tse moya vyna) = c'est ma faute. On dit aussi 'Я винен' (ya vynen) = je suis fautif.",
+  "note": "Distracteur 'Я винен' (même sens) remplacé : deux bonnes réponses. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-009",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'je suis désolé(e)' en ukrainien ?",
+  "choix": [
+   "Мені байдуже",
+   "Мені шкода",
+   "Мені цікаво"
+  ],
+  "rep": "Мені шкода",
+  "hint": "Littéralement : « à moi, c'est dommage ».",
+  "expl": "'Мені шкода' (meni chkoda) = je suis désolé(e). Pour s'excuser : 'Вибач' (vybatch) à un ami, 'Вибачте' (vybatchte) poliment ; on dit aussi 'Пробачте'.",
+  "note": "ERREUR : les distracteurs 'Пробачте' et 'Даруйте' veulent aussi dire « excusez-moi » (trois bonnes réponses) ; réponse triple repérable. Question recentrée sur « je suis désolé ». 'Вибач' est déjà traité par UK-GS-036 (UK_1). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-010",
+  "action": "corriger",
+  "choix": [
+   "Це погано",
+   "Нічого страшного",
+   "Дуже шкода"
+  ],
+  "rep": "Нічого страшного",
+  "hint": "Littéralement : « rien d'effrayant ».",
+  "expl": "'Нічого страшного' (nitchoho strachnoho) = ce n'est pas grave. On dit aussi simplement 'Нічого' (nitchoho).",
+  "note": "Réponse double (repérable) ramenée à une forme ; distracteur 'Гаразд' (= d'accord, proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-011",
+  "action": "corriger",
+  "enonce": "Comment un garçon dit-il 'Je suis prêt' en ukrainien ?",
+  "choix": [
+   "Я можу",
+   "Я готовий",
+   "Я починаю"
+  ],
+  "rep": "Я готовий",
+  "hint": "Le mot est de la même famille que « préparer » ; il commence par le son « h ».",
+  "expl": "'Я готовий' (ya hotovyï) = je suis prêt ; une fille dit 'Я готова' (ya hotova). Même famille que 'готувати' (hotouvaty), préparer.",
+  "note": "Énoncé (« украinien » en cyrillique) corrigé ; réponse double ramenée à la forme du garçon. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-012",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'Ça suffit !' en ukrainien ?",
+  "choix": [
+   "Ще!",
+   "Досить!",
+   "Знову!"
+  ],
+  "rep": "Досить!",
+  "hint": "On le dit pour arrêter quelque chose ; le mot commence par le son « d ».",
+  "expl": "'Досить!' (dosyt) = ça suffit ! On dit aussi 'Вистачить!' (vystatchyt). 'Ще!' = encore !",
+  "note": "Énoncé (« украinien » en cyrillique) corrigé ; réponse double ramenée à une forme ; distracteur 'Стоп!' (sens proche) remplacé. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-013",
+  "action": "corriger",
+  "choix": [
+   "Допоможи мені",
+   "Залиш мене в спокої",
+   "Почекай мене"
+  ],
+  "hint": "Littéralement : « laisse-moi dans le calme ».",
+  "expl": "'Залиш мене в спокої' (zalych mene v spokoyi) = laisse-moi tranquille. 'Спокій' = calme, paix.",
+  "note": "Distracteurs 'Не чіпай мене' (sens proche) et 'Іди звідси' (impoli) remplacés. Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ },
+ {
+  "id": "UK-CM2-014",
+  "action": "corriger",
+  "enonce": "Comment dit-on 'ça m'est égal' en ukrainien ?",
+  "choix": [
+   "Мені цікаво",
+   "Мені байдуже",
+   "Мені шкода"
+  ],
+  "hint": "On le dit quand on n'a aucune préférence.",
+  "expl": "'Мені байдуже' (meni baïdoujé) = ça m'est égal. On dit aussi 'Мені все одно' (meni vse odno). 'Мені цікаво' = ça m'intéresse.",
+  "note": "Distracteur 'Мені все одно' (synonyme exact) remplacé : deux bonnes réponses ; énoncé sans « je m'en fiche » (registre familier). Indice réécrit : l'ancien donnait la réponse (déplacé dans expl, avec translittération).",
+  "cat": "🇺🇦"
+ }
+]
