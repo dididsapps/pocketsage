@@ -1105,7 +1105,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=174">
+<link rel="stylesheet" href="css/jeux.css?v=175">
 </head>
 <body>
 
@@ -1674,11 +1674,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=174"></script>
-<script src="js/jeux-cerveau.js?v=174"></script>
-<script src="js/coach-voix.js?v=174"></script>
-<script src="js/monde-interieur.js?v=174"></script>
-<script src="js/monde-plus.js?v=174"></script>
+<script src="js/jeux.js?v=175"></script>
+<script src="js/jeux-cerveau.js?v=175"></script>
+<script src="js/coach-voix.js?v=175"></script>
+<script src="js/monde-interieur.js?v=175"></script>
+<script src="js/monde-plus.js?v=175"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -10829,6 +10829,7 @@ function show(id){
   try{
     if(typeof soirBloque==='function'&&soirBloque(id))return;
     if(id!=='mod'){try{if(typeof _DLG!=='undefined'&&_DLG.sc)_dlgStop();}catch(e){}}
+    if(id!=='politesse'){try{if(window._polAud){window._polAud.pause();window._polAud=null;}}catch(e){}}
     document.body.classList.toggle('nuit-on',id==='nuit'||(id==='reader'&&!!document.querySelector('#scr-reader')));try{_soirTick(true);}catch(e){}
     if(id!=='game'&&typeof _gClearAll==='function')_gClearAll();
     if(id!=='relax'&&id!=='defi'){try{if(window.relaxArreter){relaxArreter();relaxStopSons();}}catch(e){}}
@@ -12186,6 +12187,7 @@ async function polSay(id){
   try{sndTap();}catch(e){}
   const all=[...POLITESSE_DATA.manieres,...POLITESSE_DATA.dictons,...POLITESSE_DATA.conseils];const it=all.find(x=>x.id===id);if(!it)return;
   const L=it._lang||'FR';const man=_polMan?await _polMan:{};const h=man[id+'_'+L];
+  try{const p=P();if(p){p.polVu=p.polVu||{};if(!p.polVu[id]){p.polVu[id]=1;p.score=(p.score||0)+1;saveApp();toast('⭐ +1','success');const h2=document.getElementById('pol-hsc');if(h2)h2.textContent='⭐ '+p.score;const cpt=document.getElementById('pol-cpt');if(cpt)renderPolContent(_polTab);}}}catch(e){}
   const txt=[it.titre,it.texte].filter(Boolean).join('. ');
   const phone=()=>{try{ttsSpeak(txt,L);}catch(e){}};
   if(!h){phone();return;}
@@ -12211,6 +12213,15 @@ async function openPolitesse(tab){
     show('politesse');
   }catch(e){console.error('openPolitesse:',e);toast('Erreur politesse: '+e.message,'err');}
 }
+// 🎭 « Que dis-tu ? » : petites situations où l'enfant choisit la réponse la plus sage
+function _polScenarios(c){
+  const L=(DATA.politesse||[]).filter(x=>x&&x.choix),p=P(),done=(p&&p.done)||{};
+  c.insertAdjacentHTML('beforeend','<div style="background:var(--w);border-radius:var(--r);padding:14px 16px;margin-bottom:12px;box-shadow:var(--sh);font-size:13px;font-weight:600;color:var(--tl);line-height:1.5"><b style="color:var(--t);font-size:15px">🎭 Que dis-tu ?</b><br>Une petite situation, trois réponses : choisis la plus sage !</div>');
+  L.forEach((it,i)=>{const b=document.createElement('button');
+    b.style.cssText='display:flex;align-items:center;gap:12px;width:100%;min-height:44px;text-align:left;background:var(--w);border:none;border-radius:var(--r);padding:14px;margin-bottom:9px;box-shadow:var(--sh);font-family:var(--f);color:var(--t);cursor:pointer';
+    b.innerHTML=`<span style="font-size:26px">🎭</span><span style="flex:1;font-size:13px;font-weight:700;line-height:1.4">${it.situation}</span><span>${done[it.id]?'✅':done[it.id]===false?'🔁':'▶️'}</span>`;
+    b.onclick=()=>{try{sndTap();}catch(e){}startEx(it,'politesse',i,L.slice());};c.appendChild(b);});
+}
 // 🗣️ Bien parler : thèmes BP-* du module « Comment ça marche ? » (js/ccm.js), avec leurs mini-défis
 async function _polBienParler(c){
   c.innerHTML='<div style="background:var(--w);border-radius:var(--r);padding:14px 16px;margin-bottom:12px;box-shadow:var(--sh);font-size:13px;font-weight:600;color:var(--tl);line-height:1.5"><b style="color:var(--t);font-size:15px">🗣️ Bien parler</b><br>Des leçons de quelques minutes pour oser parler, écouter, convaincre honnêtement et savoir dire non. Chaque leçon finit par un petit défi.</div>';
@@ -12225,7 +12236,7 @@ async function _polBienParler(c){
 }
 function renderPolTabs(){
   const tabs=document.getElementById('pol-tabs');
-  const labels=['Manières 🌸','Dictons ✨','Conseils 🎯','Bien parler 🗣️'];
+  const labels=['Manières 🌸','Dictons ✨','Conseils 🎯','Bien parler 🗣️'].concat(_polLang()==='FR'&&(DATA.politesse||[]).length?['Que dis-tu ? 🎭']:[]);
   tabs.innerHTML='';
   labels.forEach((l,i)=>{
     const b=document.createElement('button');b.className='stab'+(_polTab===i?' on':'');
@@ -12235,34 +12246,39 @@ function renderPolTabs(){
   });
 }
 function renderPolContent(tab){
+  try{if(window._polAud){window._polAud.pause();window._polAud=null;}}catch(e){}
   const c=document.getElementById('pol-content');c.innerHTML=_polGrpBar();
   if(tab===3){_polBienParler(c);return;}
+  if(tab===4){_polScenarios(c);return;}
+  {const k=['manieres','dictons','conseils'][tab],L=_polList(k),vu=(P()&&P().polVu)||{},n=L.filter(x=>vu[x.id]).length;
+   c.insertAdjacentHTML('beforeend',`<div id="pol-cpt" style="font-size:13px;font-weight:800;color:var(--tl);margin:0 2px 10px">🔊 Écoutés : ${n}/${L.length} · ⭐ 1 étoile par nouvelle écoute</div>`);}
   if(tab===0){
     _polList('manieres').forEach(m=>{
       const card=document.createElement('div');
       card.style.cssText='background:var(--w);border-radius:var(--r);padding:16px;margin-bottom:10px;box-shadow:var(--sh);display:flex;align-items:flex-start;gap:12px';
       const conseil=m.conseil.replace(/'/g,"&#39;");
-      card.innerHTML=`<span style="font-size:32px;flex-shrink:0">${m.icon}</span><div style="flex:1"><div style="font-size:14px;font-weight:900;margin-bottom:5px">${m.titre}</div><div style="font-size:13px;color:var(--tl);line-height:1.5;font-weight:600">${m.conseil}</div><button onclick="polSay('${m.id}')" style="margin-top:8px;background:var(--vl);border:none;border-radius:10px;padding:6px 12px;font-family:var(--f);font-size:11px;font-weight:700;color:var(--v);cursor:pointer">🔊 Écouter</button></div>`;
+      card.innerHTML=`<span style="font-size:32px;flex-shrink:0">${m.icon}</span><div style="flex:1"><div style="font-size:14px;font-weight:900;margin-bottom:5px">${m.titre}</div><div style="font-size:13px;color:var(--tl);line-height:1.5;font-weight:600">${m.conseil}</div><button onclick="polSay('${m.id}')" style="margin-top:8px;background:var(--vl);border:none;border-radius:10px;padding:10px 14px;min-height:44px;font-family:var(--f);font-size:13px;font-weight:700;color:var(--v);cursor:pointer">🔊 Écouter</button></div>`;
       c.appendChild(card);
     });
   }else if(tab===1){
     const _dl=_polList('dictons');if(_polDictonIdx>=_dl.length)_polDictonIdx=0;
-    const d=_dl[_polDictonIdx];
+    let d=_dl[_polDictonIdx];
     const nav=document.createElement('div');
     nav.style.cssText='display:flex;align-items:center;gap:10px;margin-bottom:16px';
-    nav.innerHTML=`<button onclick="if(_polDictonIdx>0){_polDictonIdx--;renderPolContent(1);}" style="background:var(--vl);border:none;border-radius:50%;width:38px;height:38px;font-size:18px;cursor:pointer;color:var(--v)">←</button><div style="flex:1;text-align:center;font-size:12px;font-weight:700;color:var(--tl)">${_polDictonIdx+1} / ${_dl.length}</div><button onclick="if(_polDictonIdx<_dl.length-1){_polDictonIdx++;renderPolContent(1);}" style="background:var(--vl);border:none;border-radius:50%;width:38px;height:38px;font-size:18px;cursor:pointer;color:var(--v)">→</button>`;
+    nav.innerHTML=`<button aria-label="Dicton précédent" onclick="if(_polDictonIdx>0){_polDictonIdx--;renderPolContent(1);}" style="background:var(--vl);border:none;border-radius:50%;width:44px;height:44px;font-size:18px;cursor:pointer;color:var(--v)">←</button><div style="flex:1;text-align:center;font-size:12px;font-weight:700;color:var(--tl)">${_polDictonIdx+1} / ${_dl.length}</div><button aria-label="Dicton suivant" onclick="if(_polDictonIdx<_polList('dictons').length-1){_polDictonIdx++;renderPolContent(1);}" style="background:var(--vl);border:none;border-radius:50%;width:44px;height:44px;font-size:18px;cursor:pointer;color:var(--v)">→</button>`;
     c.appendChild(nav);
     const card=document.createElement('div');
-    card.style.cssText='background:linear-gradient(135deg,#6C63FF,#9B93FF);border-radius:22px;padding:28px 20px;text-align:center;color:#fff;margin-bottom:14px;min-height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px';
+    card.style.cssText='background:linear-gradient(135deg,#6C63FF,#4B44C9);border-radius:22px;padding:28px 20px;text-align:center;color:#fff;margin-bottom:14px;min-height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px';
+    if((_polGrp||_polGroupDefault())!==3&&_polLang()==='FR')d={...d,texte:d.texte.replace(/— (?:Pensée|Citation) attribuée à /,'— On dit que c’est de ')};
     const dt=d.texte.replace(/'/g,"&#39;");
-    card.innerHTML=`<div style="font-size:52px">${d.icon}</div><div style="font-size:16px;font-weight:700;line-height:1.6">${d.texte}</div><button onclick="polSay('${d.id}')" style="background:rgba(255,255,255,.2);border:none;border-radius:10px;padding:8px 16px;font-family:var(--f);font-size:12px;font-weight:700;color:#fff;cursor:pointer">🔊 Écouter</button>`;
+    card.innerHTML=`<div style="font-size:52px">${d.icon}</div><div style="font-size:16px;font-weight:700;line-height:1.6">${d.texte}</div><button onclick="polSay('${d.id}')" style="min-height:44px;background:rgba(255,255,255,.2);border:none;border-radius:10px;padding:10px 18px;font-family:var(--f);font-size:13px;font-weight:700;color:#fff;cursor:pointer">🔊 Écouter</button>`;
     c.appendChild(card);
   }else{
     _polList('conseils').forEach(cs=>{
       const card=document.createElement('div');
       card.style.cssText='background:var(--w);border-radius:var(--r);padding:16px;margin-bottom:10px;box-shadow:var(--sh);display:flex;align-items:flex-start;gap:12px';
       const ct=cs.texte.replace(/'/g,"&#39;");
-      card.innerHTML=`<span style="font-size:32px;flex-shrink:0">${cs.icon}</span><div style="flex:1"><div style="font-size:14px;font-weight:900;margin-bottom:5px">${cs.titre}</div><div style="font-size:13px;color:var(--tl);line-height:1.5;font-weight:600">${cs.texte}</div><button onclick="polSay('${cs.id}')" style="margin-top:8px;background:var(--vl);border:none;border-radius:10px;padding:6px 12px;font-family:var(--f);font-size:11px;font-weight:700;color:var(--v);cursor:pointer">🔊 Écouter</button></div>`;
+      card.innerHTML=`<span style="font-size:32px;flex-shrink:0">${cs.icon}</span><div style="flex:1"><div style="font-size:14px;font-weight:900;margin-bottom:5px">${cs.titre}</div><div style="font-size:13px;color:var(--tl);line-height:1.5;font-weight:600">${cs.texte}</div><button onclick="polSay('${cs.id}')" style="margin-top:8px;background:var(--vl);border:none;border-radius:10px;padding:10px 14px;min-height:44px;font-family:var(--f);font-size:13px;font-weight:700;color:var(--v);cursor:pointer">🔊 Écouter</button></div>`;
       c.appendChild(card);
     });
   }
@@ -14541,7 +14557,7 @@ function renderGeneric(item,c){
 function renderPol(item,c){
   const box=document.createElement('div');box.className='scbox';
   box.innerHTML=`<div class="sclbl">🎭 SCÉNARIO</div>
-    <button id="pol-tts-btn" style="background:rgba(255,255,255,.2);border:none;color:#fff;border-radius:8px;padding:5px 10px;font-family:var(--f);font-size:11px;font-weight:700;cursor:pointer;margin-bottom:6px">🔊 Écouter</button>
+    <button id="pol-tts-btn" style="min-height:44px;background:rgba(255,255,255,.2);border:none;color:#fff;border-radius:8px;padding:10px 14px;font-family:var(--f);font-size:13px;font-weight:700;cursor:pointer;margin-bottom:6px">🔊 Écouter</button>
     <div>${item.situation}</div>`;
   // addEventListener pour éviter les problèmes d'échappement dans onclick
   const _polTtsBtn=box.querySelector('#pol-tts-btn');
@@ -14549,7 +14565,7 @@ function renderPol(item,c){
   c.appendChild(box);c.appendChild(mkHint(item));
   const w=document.createElement('div');
   _melange(item.choix).forEach(ch=>{
-    const b=document.createElement('button');b.className='pochoice';b.textContent=ch.t;
+    const b=document.createElement('button');b.className='pochoice';b.textContent=ch.t;b.dataset.v=ch.t;
     b.onclick=()=>ansPol(ch,b,w,item,c);
     w.appendChild(b);
   });
@@ -14588,16 +14604,16 @@ function reposerPlusTard(item){
 function ansPol(ch,btn,cont,item,c){
   if(cont.dataset.a)return;cont.dataset.a='1';
   cont.querySelectorAll('button').forEach(b=>{
-    if(b.textContent===item.sage){b.classList.add('sage-r');b.innerHTML+=`<span class="sage-badge">SAGE</span>`;}
+    if((b.dataset.v!==undefined?b.dataset.v:b.textContent)===item.sage){b.classList.add('sage-r');b.innerHTML+=`<span class="sage-badge">SAGE</span>`;}
     else b.classList.add('bad-r');
   });
   if(ch.s){sndOK();senseiOK();}else{sndKO();senseiKO();}
   qStat(item,ch.s,ch.t);
   markDone(item,ch.s,c);
-  if(ch.s){
+  {
     const ex=document.createElement('div');
-    ex.style.cssText='background:var(--ml);border-radius:11px;padding:11px;margin-top:9px;font-size:12px;font-weight:600;color:#006B55;line-height:1.5';
-    ex.textContent='💡 '+item.expl;c.appendChild(ex);
+    ex.style.cssText='background:var(--ml);border-radius:11px;padding:11px;margin-top:9px;font-size:13px;font-weight:600;color:#006B55;line-height:1.5';
+    ex.textContent=(ch.s?'💡 ':'💡 La réponse sage : « '+item.sage+' ». ')+(item.expl||'');c.appendChild(ex);
   }
   if(APP.car)setTimeout(()=>ttsSpeak(ch.s?'Bravo sage !':'Pas tout à fait. La réponse sage est : '+item.sage),300);
 }
@@ -19197,16 +19213,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=174"></script>
-<script src="js/questions-plus.js?v=174"></script>
-<script src="js/parcours-data.js?v=174"></script>
-<script src="js/parcours.js?v=174"></script>
-<script src="js/fiches.js?v=174"></script>
-<script src="js/relax.js?v=174"></script>
-<script src="js/ccm.js?v=174"></script>
-<script src="js/sport-illus.js?v=174"></script>
-<script src="js/savoirs-langue.js?v=174"></script>
-<script src="js/i18n-ui.js?v=174"></script>
+<script src="js/questions-plus-data.js?v=175"></script>
+<script src="js/questions-plus.js?v=175"></script>
+<script src="js/parcours-data.js?v=175"></script>
+<script src="js/parcours.js?v=175"></script>
+<script src="js/fiches.js?v=175"></script>
+<script src="js/relax.js?v=175"></script>
+<script src="js/ccm.js?v=175"></script>
+<script src="js/sport-illus.js?v=175"></script>
+<script src="js/savoirs-langue.js?v=175"></script>
+<script src="js/i18n-ui.js?v=175"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
