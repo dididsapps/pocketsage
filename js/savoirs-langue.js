@@ -7,7 +7,7 @@
   const SAVOIRS = /^(MA|LG|SC|HI|GE|FR|CG)-/;   // matières des Savoirs (pas les langues vivantes)
   const CHAMPS = ['enonce', 'choix', 'rep', 'hint', 'expl'];
   // questions propres à une langue (ex. histoire du Royaume-Uni, grammaire anglaise) : "_nouvelles" du fichier
-  const MODULE_DE = { HI: 'histoire', GE: 'geo', EN: 'francais', SC: 'sciences', MA: 'maths', LG: 'suites' };
+  const MODULE_DE = { HI: 'histoire', GE: 'geo', EN: 'francais', LE: 'francais', SC: 'sciences', MA: 'maths', LG: 'suites' };   // LE = lengua española
   const D = () => (typeof DATA !== 'undefined' ? DATA : window.DATA);
   let applique = null; const absent = {};   // langues sans fichier : on ne redemande pas sans arrêt
 
