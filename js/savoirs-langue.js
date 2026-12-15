@@ -19,7 +19,7 @@
       return String((p && p.native) || window._uiLang || 'FR').slice(0, 2).toUpperCase();
     } catch (e) { return 'FR'; }
   }
-  function paysProfil() { try { const p = (typeof P === 'function') ? P() : null; return String((p && p.pays) || ''); } catch (e) { return ''; } }
+  function paysProfil() { try { const p = (typeof P === 'function') ? P() : null; return String((p && p.pays) || ({ FR: 'FR', EN: 'GB', ES: 'ES' })[langue()] || ''); } catch (e) { return ''; } }   // profils créés avant le champ : pays déduit de la langue
   function cle() { return langue() + '|' + paysProfil(); }   // la langue ET le pays décident du contenu
   function tableaux(o, out, prof) {   // tous les tableaux de questions de DATA
     if (!o || prof > 3) return out;
@@ -41,7 +41,15 @@
     const lg = langue(), k = cle();
     if (applique === k) return;
     if (applique) retablir();
-    if (lg === 'FR' || absent[lg]) return;
+    if (lg === 'FR') {   // français : on garde tout, et on ajoute l'histoire-géo du pays de scolarité s'il y en a une (Belgique, Suisse…)
+      const pf = 'fr-' + paysProfil().toLowerCase();
+      if (!paysProfil() || absent[pf]) return;
+      let tp = null;
+      try { const r = await fetch('data/savoirs/' + pf + '.json'); if (r.ok) tp = await r.json(); } catch (e) { }
+      if (!tp) { absent[pf] = 1; return; }
+      applique = k; ajouter(tp, 'FR'); return;
+    }
+    if (absent[lg]) return;
     let tr = null;
     try { const r = await fetch('data/savoirs/' + lg.toLowerCase() + '.json'); if (r.ok) tr = await r.json(); } catch (e) { }
     if (!tr) { absent[lg] = 1; return; }   // pas encore de contenu dans cette langue : on garde le français
@@ -60,11 +68,14 @@
         } else q._masque = lg;
       }
     }
+    ajouter(tr, lg);
+  }
+  function ajouter(tr, lg) {   // questions propres à une langue ou à un pays
     for (const q of (tr._nouvelles || [])) {
       // histoire-géo propre à un pays (ex. HI-ES-… = Espagne) : seulement pour un enfant scolarisé dans ce pays
       const mp = /^(HI|GE)-([A-Z]{2})-/.exec(String(q.id));
-      if (mp) { let pays = ''; try { const p = (typeof P === 'function') ? P() : null; pays = String((p && p.pays) || '').toUpperCase(); } catch (e) { }
-        if (pays && pays !== mp[2]) continue; }
+      if (mp && !['GS','CP'].includes(mp[2]) && paysProfil().toUpperCase() !== mp[2]) continue;   // HI-ES-… : réservé à l'Espagne
+
       const mod = MODULE_DE[String(q.id).split('-')[0]];
       if (!mod || !Array.isArray(D()[mod]) || !Array.isArray(q.choix) || !q.choix.includes(q.rep)) continue;
       D()[mod].push(Object.assign({}, q, { _ajout: lg, _lg: lg }));
@@ -77,7 +88,7 @@
     return items.filter(q => !q || !q._masque);
   };
   window.savoirsLangue = { appliquer };
-  setInterval(() => { if (langue() === 'FR' ? !!applique : (cle() !== applique && !absent[langue()])) appliquer(); }, 2000);
+  let dernier = null; setInterval(() => { const k = cle(); if (k !== dernier) { dernier = k; appliquer(); } }, 2000);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(appliquer, 300));
   else setTimeout(appliquer, 300);
 })();
