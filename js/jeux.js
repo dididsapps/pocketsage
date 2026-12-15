@@ -180,7 +180,7 @@ function startGame(id){
   GAME={id,score:0,startMs:Date.now(),timerInt:null,sessionInt:null};
   GAME.sessionInt=setInterval(_jeuxWatch,5000);
   const cfg=JEUX_CFG.find(g=>g.id===id);
-  document.getElementById('game-title').textContent=cfg?cfg.emoji+' '+cfg.title:'Jeu';
+  document.getElementById('game-title').textContent=cfg?cfg.emoji+' '+(window.i18nUI?i18nUI.t(cfg.title):cfg.title):'Jeu';
   document.getElementById('game-score').textContent='0';
   document.getElementById('game-hsc').textContent='⭐ '+(P()?P().score:0);
   updateGameDailyLeft(id);
