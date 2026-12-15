@@ -53,9 +53,9 @@ def main():
         return
     import requests, boto3
     from botocore.config import Config
-    s3 = boto3.client('s3', endpoint_url=R2_ENDPOINT, aws_access_key_id=os.environ['R2_ACCESS_KEY'],
-                      aws_secret_access_key=os.environ['R2_SECRET_KEY'], config=Config(region_name='auto'))
-    key = os.environ['ELEVENLABS_API_KEY']
+    s3 = boto3.client('s3', endpoint_url=R2_ENDPOINT, aws_access_key_id=os.environ['R2_ACCESS_KEY'].strip(),
+                      aws_secret_access_key=os.environ['R2_SECRET_KEY'].strip(), config=Config(region_name='auto'))
+    key = os.environ['ELEVENLABS_API_KEY'].strip()
     tmp = Path(tempfile.mkdtemp()); ok = 0
     for i, (t, k, nom) in enumerate(todo, 1):
         out = tmp / f'{nom}.mp3'; r = None
