@@ -77,18 +77,20 @@ JEUX_EXTRA.reflexes=function(){
   const ROUNDS=5;let r=0,state='wait',t0=0,times=[],score=0;
   inner().innerHTML=info('Attends que le rond devienne vert, puis touche-le le plus vite possible !')+
     `<button class="refl" id="rf"><span id="rf-t">Touche pour commencer</span></button><p class="g-info" id="rf-res"></p>`;
-  const b=$('rf'),txt=$('rf-t');
-  function arm(){state='red';b.className='refl red';txt.textContent='Attends…';
-    _gTimeout(()=>{if(state!=='red')return;state='green';b.className='refl green';txt.textContent='VAS-Y !';t0=performance.now();},1200+Math.random()*2600);}
+  const b=$('rf'),txt=$('rf-t');let armT=null;
+  // ✋ / 👆 en plus de la couleur : lisible sans savoir lire et pour les enfants daltoniens
+  function arm(){if(armT)clearTimeout(armT);state='red';b.className='refl red';txt.innerHTML='<span style="font-size:56px;display:block">✋</span>Attends…';
+    armT=_gTimeout(()=>{if(state!=='red')return;state='green';b.className='refl green';txt.innerHTML='<span style="font-size:56px;display:block">👆</span>VAS-Y !';t0=performance.now();},1200+Math.random()*2600);}
+  const etoiles=ms=>ms<400?'⭐⭐⭐':ms<600?'⭐⭐':'⭐';
   b.addEventListener('pointerdown',e=>{e.preventDefault();
     if(state==='wait'||state==='next'){arm();return;}
-    if(state==='red'){state='next';b.className='refl';txt.textContent='Trop tôt ! Touche pour recommencer';sndKO();return;}
+    if(state==='red'){if(armT){clearTimeout(armT);armT=null;}state='next';b.className='refl';txt.textContent='Trop tôt ! Touche pour recommencer';sndKO();return;}
     if(state==='green'){const ms=Math.round(performance.now()-t0);times.push(ms);r++;
       score+=Math.max(5,Math.round(60-ms/10));updateGameScore(score);tone(660,.1);
-      $('rf-res').textContent=times.map(t=>t+' ms').join(' · ');
+      $('rf-res').textContent=AGE()<9?times.map(etoiles).join(' · '):times.map(t=>t+' ms').join(' · ');
       if(r>=ROUNDS){state='end';b.className='refl';const avg=Math.round(times.reduce((a,c)=>a+c,0)/times.length);
-        txt.textContent=`Moyenne : ${avg} ms`;sndOK();_gTimeout(()=>endGame(score),1600);}
-      else{state='next';b.className='refl';txt.textContent=`${ms} ms — touche pour la suite (${r}/${ROUNDS})`;}}
+        txt.textContent=AGE()<9?etoiles(avg):`Moyenne : ${avg} ms`;sndOK();_gTimeout(()=>endGame(score,ROUNDS*40),1600);}
+      else{state='next';b.className='refl';txt.textContent=AGE()<9?`${etoiles(ms)} — touche pour la suite (${r}/${ROUNDS})`:`${ms} ms — touche pour la suite (${r}/${ROUNDS})`;}}
   });
   hideTimer();
 };
@@ -101,11 +103,12 @@ JEUX_EXTRA.schulte=function(){
     `<p class="g-big" id="sc-msg">Cherche : 1</p><div class="mgrid schulte" style="grid-template-columns:repeat(${N},1fr)">${nums.map(n=>`<button class="mcell num" data-n="${n}">${n}</button>`).join('')}</div><p class="g-info" id="sc-t">0,0 s</p>`;
   document.querySelectorAll('.schulte .mcell').forEach(c=>c.addEventListener('pointerdown',e=>{
     e.preventDefault();const n=+c.dataset.n;
+    if(c.classList.contains('ok'))return;   // nombre déjà trouvé : pas une erreur
     if(n!==next){c.classList.add('ko');_gTimeout(()=>c.classList.remove('ko'),250);sndKO();return;}
     if(next===1){t0=performance.now();iv=_gInterval(()=>{const el=$('sc-t');if(el)el.textContent=((performance.now()-t0)/1000).toFixed(1).replace('.',',')+' s';},100);}
     c.classList.add('ok');tone(440+n*12,.07);next++;
     if(next>M){clearInterval(iv);const sec=(performance.now()-t0)/1000;const sc=Math.max(10,Math.round(M*8-sec*4));updateGameScore(sc);sndOK();
-      $('sc-msg').textContent=`Bravo ! ${sec.toFixed(1).replace('.',',')} s`;_gTimeout(()=>endGame(sc),1400);}
+      $('sc-msg').textContent=`Bravo ! ${sec.toFixed(1).replace('.',',')} s`;_gTimeout(()=>endGame(sc,M*8),1400);}
     else $('sc-msg').textContent=`Cherche : ${next}`;
   }));
   hideTimer();
@@ -113,18 +116,19 @@ JEUX_EXTRA.schulte=function(){
 
 // ── 5. COULEURS PIÉGÉES (Stroop) ────────────────────────────────
 JEUX_EXTRA.stroop=function(){
-  const C=[{n:'ROUGE',c:'#E63946'},{n:'BLEU',c:'#3A86FF'},{n:'VERT',c:'#06A77D'},{n:'JAUNE',c:'#F4B400'}];
+  const C=[{n:'ROUGE',c:'#E63946',s:'●'},{n:'BLEU',c:'#3A86FF',s:'■'},{n:'VERT',c:'#06A77D',s:'▲'},{n:'JAUNE',c:'#F4B400',s:'★'}];
   let score=0,streak=0,left=30,cur;
   inner().innerHTML=info('Touche la couleur de l\'encre, pas le mot écrit !')+
-    `<p class="g-info" id="st-t">⏱ 30 s</p><div class="stroop-w" id="st-w"></div><div class="stroop-c">${C.map((x,i)=>`<button class="stroop-b" data-i="${i}" style="background:${x.c}" aria-label="${x.n}"></button>`).join('')}</div>`;
+    `<p class="g-info" id="st-t">⏱ 30 s</p><div class="stroop-w" id="st-w" style="background:#2D2D44;border-radius:16px"></div><p class="g-info" id="st-s" style="font-size:18px"></p><div class="stroop-c">${C.map((x,i)=>`<button class="stroop-b" data-i="${i}" style="background:${x.c};color:#fff;font-size:26px;font-weight:900" aria-label="${x.n}">${x.s}</button>`).join('')}</div>`;
   function nextW(){const w=Math.floor(Math.random()*4);let ink;do{ink=Math.floor(Math.random()*4);}while(ink===w&&Math.random()<.8);
-    cur=ink;const el=$('st-w');if(el){el.textContent=C[w].n;el.style.color=C[ink].c;}}
+    cur=ink;const el=$('st-w');if(el){el.textContent=C[w].n;el.style.color=C[ink].c;}
+    const s=$('st-s');if(s){s.textContent=C[ink].s;s.style.color=C[ink].c;}}   // rappel du symbole de l'encre (daltonisme)
   document.querySelectorAll('.stroop-b').forEach(b=>b.addEventListener('pointerdown',e=>{
     e.preventDefault();if(left<=0)return;
     if(+b.dataset.i===cur){streak++;score+=10+Math.min(streak,5)*2;tone(660,.08);}else{streak=0;sndKO();}
     updateGameScore(score);nextW();
   }));
-  _gInterval(()=>{left--;const t=$('st-t');if(t)t.textContent='⏱ '+left+' s';if(left===0){sndOK();_gTimeout(()=>endGame(score),500);}},1000);
+  _gInterval(()=>{left--;const t=$('st-t');if(t)t.textContent='⏱ '+left+' s';if(left===0){sndOK();_gTimeout(()=>endGame(score,300),500);}},1000);
   hideTimer();nextW();
 };
 
@@ -136,10 +140,17 @@ JEUX_EXTRA.sudoku=function(){
   const map=shuffle([...Array(N)].map((_,i)=>i+1));g=g.map(r=>r.map(v=>map[v-1]));
   for(let b=0;b<N/BR;b++){const idx=[...Array(BR)].map((_,i)=>b*BR+i);const cp=shuffle(idx.map(i=>g[i]));idx.forEach((ri,k)=>g[ri]=cp[k]);}
   const sol=g.map(r=>[...r]);const holes=N===4?(AGE()<7?5:7):14;
-  const cells=shuffle([...Array(N*N).keys()]).slice(0,holes);
-  const cur=sol.map(r=>[...r]);cells.forEach(i=>cur[Math.floor(i/N)][i%N]=0);
+  // on vide les cases une par une, en gardant un trou seulement si la grille a toujours UNE seule solution
+  const nbSol=(gr,lim)=>{let n=0;(function f(){if(n>=lim)return;let k=-1;for(let i=0;i<N*N;i++)if(!gr[Math.floor(i/N)][i%N]){k=i;break;}
+    if(k<0){n++;return;}const r=Math.floor(k/N),c=k%N;
+    for(let v=1;v<=N;v++){let ok=true;for(let j=0;j<N&&ok;j++)if(gr[r][j]===v||gr[j][c]===v)ok=false;
+      const r0=r-r%BR,c0=c-c%BC;for(let a=0;a<BR&&ok;a++)for(let b=0;b<BC&&ok;b++)if(gr[r0+a][c0+b]===v)ok=false;
+      if(ok){gr[r][c]=v;f();gr[r][c]=0;if(n>=lim)return;}}})();return n;};
+  const cur=sol.map(r=>[...r]);const cells=[];
+  for(const i of shuffle([...Array(N*N).keys()])){if(cells.length>=holes)break;const r=Math.floor(i/N),c=i%N,v=cur[r][c];cur[r][c]=0;
+    if(nbSol(cur.map(x=>[...x]),2)===1)cells.push(i);else cur[r][c]=v;}
   let sel=null,errors=0,t0=Date.now();
-  inner().innerHTML=info('Chaque chiffre une seule fois par ligne, par colonne et par bloc.')+
+  inner().innerHTML=info('Chaque chiffre une seule fois par ligne, par colonne et par bloc. Touche une case vide, puis un chiffre.')+
     `<div class="sudoku" id="sd" style="grid-template-columns:repeat(${N},1fr)"></div><div class="sd-pad">${[...Array(N)].map((_,i)=>`<button class="sd-n" data-v="${i+1}">${i+1}</button>`).join('')}</div>`;
   function render(){
     $('sd').innerHTML=cur.map((row,r)=>row.map((v,c)=>{const fixed=!cells.includes(r*N+c);
@@ -150,7 +161,7 @@ JEUX_EXTRA.sudoku=function(){
   document.querySelectorAll('.sd-n').forEach(b=>b.addEventListener('pointerdown',e=>{
     e.preventDefault();if(sel===null)return;const r=Math.floor(sel/N),c=sel%N,v=+b.dataset.v;
     if(sol[r][c]===v){cur[r][c]=v;tone(587,.08);cells.splice(cells.indexOf(sel),1);sel=null;render();
-      if(!cells.length){const sec=(Date.now()-t0)/1000;const sc=Math.max(20,(N===4?80:150)-errors*10-Math.floor(sec/10));updateGameScore(sc);sndOK();try{celebrate();}catch(_){}_gTimeout(()=>endGame(sc),1200);}}
+      if(!cells.length){const sec=(Date.now()-t0)/1000;const sc=Math.max(20,(N===4?80:150)-errors*10-Math.floor(sec/10));updateGameScore(sc);sndOK();try{celebrate();}catch(_){}_gTimeout(()=>endGame(sc,N===4?80:150),1200);}}
     else{errors++;sndKO();const el=document.querySelector(`.sd-c[data-i="${sel}"]`);if(el){el.classList.add('ko');_gTimeout(()=>el.classList.remove('ko'),400);}}
   }));
   hideTimer();render();
@@ -169,7 +180,8 @@ JEUX_EXTRA.laby=function(){
   function start(){N=base+lvl*2;maze=gen(N);me={x:0,y:0};t0=Date.now();
     const avail=Math.min((inner().clientWidth||340)-8,420,window.innerHeight-250);C=Math.floor(avail/N);
     const cv=$('lb-c');cv.width=cv.height=C*N;$('lb-wrap').style.width=C*N+'px';ctx=cv.getContext('2d');
-    $('lb-msg').textContent='Labyrinthe '+(lvl+1)+'/3';draw();}
+    $('lb-msg').textContent='Labyrinthe '+(lvl+1)+'/3';draw();
+    clearInterval(window._lbChrono);window._lbChrono=_gInterval(()=>{const m=$('lb-msg');if(!m){clearInterval(window._lbChrono);return;}m.textContent='Labyrinthe '+(lvl+1)+'/3 · ⏱ '+Math.round((Date.now()-t0)/1000)+' s';},1000);}
   function draw(){const night=document.body.classList.contains('night');
     ctx.fillStyle=night?'#0d1117':'#F3F1FF';ctx.fillRect(0,0,C*N,C*N);
     ctx.strokeStyle=night?'#C8A040':'#5A52D5';ctx.lineWidth=Math.max(2,C/7);ctx.lineCap='round';ctx.beginPath();
@@ -181,7 +193,7 @@ JEUX_EXTRA.laby=function(){
   function go(z){const d={u:[0,-1],d:[0,1],l:[-1,0],r:[1,0]}[z];if(!d||!maze[me.y][me.x]||maze[me.y][me.x][z])return;
     me.x+=d[0];me.y+=d[1];tone(500,.03);draw();
     if(me.x===N-1&&me.y===N-1){const sec=(Date.now()-t0)/1000;score+=30+Math.max(0,Math.round(40-sec));updateGameScore(score);sndOK();lvl++;
-      if(lvl>=3)_gTimeout(()=>endGame(score),900);else _gTimeout(start,900);}}
+      if(lvl>=3){clearInterval(window._lbChrono);_gTimeout(()=>endGame(score,210),900);}else _gTimeout(start,900);}}
   _gPad($('lb-wrap'),{center:false,swipe:true,repeat:['u','d','l','r'],on:go});
   window._gKeyFn=e=>{const m={ArrowUp:'u',ArrowDown:'d',ArrowLeft:'l',ArrowRight:'r'}[e.key];if(!m)return false;go(m);};
   hideTimer();start();
@@ -190,7 +202,7 @@ JEUX_EXTRA.laby=function(){
 // ── 8. MOTS MÊLÉS (mots anglais de « Paires ») ──────────────────
 JEUX_EXTRA.motsmeles=function(){
   const N=AGE()<8?7:9,count=AGE()<8?4:6,diag=AGE()>=10;
-  const pool=shuffle(PAIRES_DATA.filter(p=>p[1].length<=N&&/^[A-Za-z]+$/.test(p[1]))).slice(0,count);
+  const pool=shuffle(PAIRES_DATA.filter(p=>p[1].length<=N&&/^[A-Za-z]+$/.test(p[1])&&p[0].toUpperCase()!==p[1].toUpperCase())).slice(0,count);
   const G=[...Array(N)].map(()=>Array(N).fill(''));const placed=[];
   const dirs=[[1,0],[0,1]].concat(diag?[[1,1]]:[]);
   pool.forEach(([fr,en])=>{const w=en.toUpperCase();
@@ -211,7 +223,7 @@ JEUX_EXTRA.motsmeles=function(){
     const p=placed[k];p.f=1;p.cells.forEach(c=>document.querySelector(`.mm-c[data-i="${c}"]`).classList.add('f'+(k%5)));
     $('mml'+k).textContent=p.fr+' → '+p.w;$('mml'+k).classList.add('ok');score+=15;updateGameScore(score);sndOK();
     try{if(typeof speakWord==='function')speakWord(p.w.toLowerCase(),'EN');}catch(_){}
-    if(placed.every(q=>q.f)){score+=20;updateGameScore(score);_gTimeout(()=>endGame(score),1200);}
+    if(placed.every(q=>q.f)){score+=20;updateGameScore(score);_gTimeout(()=>endGame(score,15*placed.length+20),1200);}
   }));
   hideTimer();
 };

@@ -515,7 +515,7 @@ function buildPaires(){
   const fr=_melange(pairs.map(p=>p[0]));
   const en=_melange(pairs.map(p=>p[1]));
   let selFr=null,selEn=null,score=0,erreurs=0,matched=[];
-  const dire=w=>{try{if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(w);u.lang='en-GB';speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}};
+  const dire=w=>{try{if(typeof speakWord==='function'){speakWord(w.toLowerCase(),'EN');return;}if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(w);u.lang='en-GB';speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}};
   const inner=document.getElementById('game-inner');
   function render(){
     inner.innerHTML=`<div class="pairs-grid">
@@ -623,7 +623,7 @@ function buildMotCache(){
   let placed=[];
   // avant 9 ans : seulement de gauche à droite et de haut en bas
   const dirs=age<9?[[0,1],[1,0]]:[[0,1],[1,0],[1,1],[0,-1],[-1,0]];
-  const debut=Date.now();
+  const debut=Date.now();window._wgPremiere=null;
   function placeWord(word){
     for(let t=0;t<50;t++){
       const dir=dirs[Math.floor(Math.random()*dirs.length)];
@@ -650,7 +650,7 @@ function buildMotCache(){
   let score=0;
   const inner=document.getElementById('game-inner');
   function render(){
-    inner.innerHTML=`<p style="text-align:center;font-size:15px;font-weight:800;margin-bottom:6px">${data.theme} : glisse le doigt sur les lettres d'un mot.</p><div class="wg-wrap">
+    inner.innerHTML=`<p style="text-align:center;font-size:15px;font-weight:800;margin-bottom:6px">${data.theme} : glisse le doigt sur un mot, ou touche sa première puis sa dernière lettre.</p><div class="wg-wrap">
       <div class="wg-grid" style="grid-template-columns:repeat(${SIZE},1fr);touch-action:none;${SIZE<=8?'font-size:18px':''}" id="wg">
       ${grid.map((row,r)=>row.map((c,col)=>{
         const idx2=r*SIZE+col;const isSel=selCells.some(([a,b])=>a===r&&b===col);
@@ -678,6 +678,13 @@ function buildMotCache(){
     wg.onpointerup=wg.onpointercancel=()=>wgUp();
     window.wgUp=function(){
       if(!selecting)return;selecting=false;
+      // simple toucher sur une lettre : elle devient la 1re lettre ; le toucher suivant donne la dernière
+      if(selCells.length===1){
+        if(!window._wgPremiere){window._wgPremiere=selCells[0];peindre();return;}
+        const [r0,c0]=window._wgPremiere,[r1,c1]=selCells[0];window._wgPremiere=null;
+        const dr=r1-r0,dc=c1-c0,len=Math.max(Math.abs(dr),Math.abs(dc));
+        if(len&&(dr===0||dc===0||Math.abs(dr)===Math.abs(dc))){selCells=[];for(let i=0;i<=len;i++)selCells.push([r0+Math.sign(dr)*i,c0+Math.sign(dc)*i]);}
+      } else window._wgPremiere=null;
       const word=selCells.map(([r,c])=>grid[r][c]).join('');
       const rword=word.split('').reverse().join('');
       const match=placed.find(p=>p.word===word||p.word===rword);
