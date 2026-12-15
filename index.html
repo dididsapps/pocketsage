@@ -989,7 +989,7 @@ button.mem-card{border:0;padding:0;background:none;font:inherit;color:inherit;di
   padding:10px 0;border-bottom:1px solid #f0f0f8}
 .prio-label{font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px}
 .prio-ctrl{display:flex;gap:6px}
-.prio-btn{width:34px;height:34px;border-radius:10px;border:2px solid #E8E8F0;
+.prio-btn{min-width:44px;width:auto;padding:0 8px;height:44px;font-size:12px;font-weight:800;border-radius:10px;border:2px solid #E8E8F0;
   background:var(--bg);font-size:16px;cursor:pointer;display:flex;align-items:center;
   justify-content:center;font-weight:800;transition:all .15s}
 .prio-btn.sel{border-color:var(--v);background:var(--vl)}
@@ -1105,7 +1105,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=179">
+<link rel="stylesheet" href="css/jeux.css?v=180">
 </head>
 <body>
 
@@ -1674,11 +1674,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=179"></script>
-<script src="js/jeux-cerveau.js?v=179"></script>
-<script src="js/coach-voix.js?v=179"></script>
-<script src="js/monde-interieur.js?v=179"></script>
-<script src="js/monde-plus.js?v=179"></script>
+<script src="js/jeux.js?v=180"></script>
+<script src="js/jeux-cerveau.js?v=180"></script>
+<script src="js/coach-voix.js?v=180"></script>
+<script src="js/monde-interieur.js?v=180"></script>
+<script src="js/monde-plus.js?v=180"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -16143,17 +16143,17 @@ function pinKey(k){
   _pinBuf+=k;updatePinDots();
   if(_pinBuf.length===4){
     setTimeout(()=>{
-      const stored=APP.pin||null;
+      const stored=getParentPin();
+      const w=_pinBloque();
+      if(w){document.getElementById('pin-msg').textContent='⏳ Réessayez dans '+w+' s';_pinBuf='';updatePinDots();return;}
       if(!stored){
-        // First time: set the PIN
-        APP.pin=_pinBuf;saveApp();
-        document.getElementById('pin-overlay').classList.remove('on');
-        _pinBuf='';if(_pinCb)_pinCb();
+        // pas encore de code : l'adulte le crée (question de contrôle), puis l'action est faite
+        const cb=_pinCb;document.getElementById('pin-overlay').classList.remove('on');_pinBuf='';_pinCreer(cb);
       } else if(_pinBuf===stored){
         document.getElementById('pin-overlay').classList.remove('on');
         _pinBuf='';if(_pinCb)_pinCb();
       } else {
-        sndKO();document.getElementById('pin-msg').textContent='❌ Code incorrect, réessayez';
+        _pinErreur();sndKO();document.getElementById('pin-msg').textContent='❌ Code incorrect, réessayez';
         _pinBuf='';updatePinDots();
       }
     },120);
@@ -16282,7 +16282,14 @@ function markStreakToday(){
 // ════════════════════════════════════════════
 // PARENT DASHBOARD
 // ════════════════════════════════════════════
-function getParentPin(){return localStorage.getItem('psa3_pin')||'1234';}
+function getParentPin(){try{return localStorage.getItem('psa3_pin')||null;}catch(e){return null;}}
+// Premier accès : l'adulte répond à la question de contrôle, puis crée son code (aucun code par défaut affiché)
+let _pinApresCreation=null;
+function _pinCreer(ensuite){_pinApresCreation=ensuite||null;pinForgot('creer');}
+// Code faux : attente de 30 s après 5 erreurs, puis de plus en plus longue
+let _pinLockUntil=0,_pinLockN=0;
+function _pinBloque(){const w=Math.ceil((_pinLockUntil-Date.now())/1000);return w>0?w:0;}
+function _pinErreur(){_pinFails++;if(_pinFails>=5&&_pinFails%5===0){_pinLockN++;_pinLockUntil=Date.now()+30000*Math.pow(2,_pinLockN-1);}}
 // ── Code oublié : barrière parentale (nombre écrit en lettres → réponse en chiffres) ──
 let _pinFails=0,_gateFails=0,_gateLockUntil=0;
 function _nbFr(n){
@@ -16301,7 +16308,7 @@ function _gateQuestion(){
   const a=12+Math.floor(Math.random()*80),b=3+Math.floor(Math.random()*7),c=11+Math.floor(Math.random()*80);
   return {q:'<b>'+a+' × '+b+' + '+c+' = ?</b>',a:a*b+c};
 }
-function pinForgot(){
+function pinForgot(mode){const creer=mode==='creer';
   const old=document.getElementById('pin-dlg');if(old)old.remove();
   const wait=Math.ceil((_gateLockUntil-Date.now())/1000);
   if(wait>0){toast('⏳ Réessayez dans '+wait+' s');return;}
@@ -16310,8 +16317,8 @@ function pinForgot(){
   dlg.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:9995;display:flex;align-items:center;justify-content:center;';
   dlg.innerHTML=`<div style="background:#fff;border-radius:20px;padding:24px 22px;width:300px;max-width:92vw;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.3)">
     <div style="font-size:34px;margin-bottom:6px">🧑‍🤝‍🧑</div>
-    <div style="font-weight:800;font-size:16px;margin-bottom:4px">Code oublié</div>
-    <div style="font-size:12.5px;color:#777;margin-bottom:12px">Vérification réservée à un adulte, puis vous choisirez un nouveau code.</div>
+    <div style="font-weight:800;font-size:16px;margin-bottom:4px">${creer?'Espace Parents':'Code oublié'}</div>
+    <div style="font-size:12.5px;color:#777;margin-bottom:12px">${creer?'Première fois : vérification réservée à un adulte, puis vous créerez votre code parental.':'Vérification réservée à un adulte, puis vous choisirez un nouveau code.'}</div>
     <div style="font-size:15px;line-height:1.45;margin-bottom:12px;color:#2D2D44">${g.q}</div>
     <input id="gate-in" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="5" autocomplete="off"
       style="width:100%;box-sizing:border-box;font-size:24px;text-align:center;padding:10px;border:2px solid #6C63FF;border-radius:10px;outline:none;margin-bottom:8px">
@@ -16324,10 +16331,10 @@ function pinForgot(){
   const inp=document.getElementById('gate-in');inp.focus();
   function check(){
     if(parseInt(inp.value.replace(/\D/g,''),10)===g.a){_gateFails=0;_pinFails=0;dlg.remove();changePin();
-      setTimeout(()=>{const t=document.querySelector('#pin-change-dlg div[style*="font-weight:800"]');if(t)t.textContent='Choisissez un nouveau code';},0);return;}
+      setTimeout(()=>{const t=document.querySelector('#pin-change-dlg div[style*="font-weight:800"]');if(t)t.textContent=creer?'Créez votre code parental':'Choisissez un nouveau code';},0);return;}
     _gateFails++;sndKO();
     if(_gateFails>=3){_gateFails=0;_gateLockUntil=Date.now()+30000;dlg.remove();toast('⏳ Trop d\'essais : réessayez dans 30 s');return;}
-    dlg.remove();pinForgot();
+    dlg.remove();pinForgot(mode);
     const e=document.getElementById('gate-err');if(e)e.textContent='❌ Ce n\'est pas ça, voici une autre question';
   }
   document.getElementById('gate-ok').onclick=check;
@@ -16336,6 +16343,8 @@ function pinForgot(){
 
 function openParent(){
   sndTap();
+  if(!getParentPin()){_pinCreer(()=>_showParentPanel());return;}
+  {const w=_pinBloque();if(w){toast('⏳ Trop d\'essais : réessayez dans '+w+' s');return;}}
   // prompt() bloqué dans les iframes (iOS Safari) — utilisation d'un dialog HTML custom
   let dlg=document.getElementById('pin-dlg');
   if(dlg){dlg.remove();}
@@ -16345,7 +16354,7 @@ function openParent(){
   dlg.innerHTML=`<div style="background:#fff;border-radius:20px;padding:28px 24px;width:280px;max-width:90vw;text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.3)">
     <div style="font-size:36px;margin-bottom:8px">🔒</div>
     <div style="font-weight:800;font-size:17px;margin-bottom:4px">Espace Parents</div>
-    <div style="font-size:13px;color:#888;margin-bottom:16px">${localStorage.getItem('psa3_pin')?'Code parental':'Première fois : code 1234 (pensez à le changer)'}</div>
+    <div style="font-size:13px;color:#888;margin-bottom:16px">Code parental</div>
     <div id="pin-err" style="color:#CC2222;font-size:13px;min-height:18px;margin:-8px 0 8px"></div>
     <input id="pin-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6"
       style="width:100%;box-sizing:border-box;font-size:24px;text-align:center;letter-spacing:6px;padding:10px;border:2px solid #6C63FF;border-radius:10px;outline:none;margin-bottom:14px"
@@ -16360,8 +16369,9 @@ function openParent(){
   inp.focus();
   function doCheck(){
     const pin=inp.value;
+    {const w=_pinBloque();if(w){const e=document.getElementById('pin-err');if(e)e.textContent='⏳ Réessayez dans '+w+' s';return;}}
     if(pin!==getParentPin()){
-      _pinFails++;sndKO();inp.value='';inp.focus();
+      _pinErreur();sndKO();inp.value='';inp.focus();
       const e=document.getElementById('pin-err');
       if(e)e.innerHTML='❌ Code incorrect'+(_pinFails>=3?'<br><a href="#" onclick="event.preventDefault();pinForgot()" style="color:#5A52D5;font-weight:800">Code oublié ?</a>':'');
       return;
@@ -16383,13 +16393,13 @@ function _showParentPanel(){
     html+=`<div style="background:#f0f0ff;border-radius:12px;padding:14px;margin-bottom:12px">`;
     html+=`<b>${p.name}</b> · ${p.age} ans · ${p.score} ⭐<br>`;
     html+=streak.count===1?'Série actuelle : 1 jour 🔥<br>':`Série actuelle : ${streak.count} jours 🔥<br>`;
-    html+=`Modules complétés : ${Object.keys(p.done||{}).filter(k=>p.done[k]).length}</div>`;
+    html+=`Activités réussies : ${Object.keys(p.done||{}).filter(k=>p.done[k]).length}</div>`;
   }
-  html+=`<div style="margin-bottom:12px"><b>Limite quotidienne :</b> ${limit} min/jour<br>`;
-  html+=`<button onclick="setParentLimit(30)" style="margin:4px;padding:6px 12px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">30 min</button>`;
-  html+=`<button onclick="setParentLimit(60)" style="margin:4px;padding:6px 12px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">1h</button>`;
-  html+=`<button onclick="setParentLimit(90)" style="margin:4px;padding:6px 12px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">1h30</button>`;
-  html+=`<button onclick="setParentLimit(120)" style="margin:4px;padding:6px 12px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">2h</button></div>`;
+  html+=`<div style="margin-bottom:12px"><b>⏱️ Temps d'écran dans l'appli (tout compris) :</b> ${limit} min/jour<br>`;
+  html+=`<button onclick="setParentLimit(30)" style="margin:4px;min-height:44px;padding:10px 14px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">30 min</button>`;
+  html+=`<button onclick="setParentLimit(60)" style="margin:4px;min-height:44px;padding:10px 14px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">1h</button>`;
+  html+=`<button onclick="setParentLimit(90)" style="margin:4px;min-height:44px;padding:10px 14px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">1h30</button>`;
+  html+=`<button onclick="setParentLimit(120)" style="margin:4px;min-height:44px;padding:10px 14px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">2h</button></div>`;
   // Priorité matières
   const _weights = getSubjectWeights();
   const _subjectMeta = [
@@ -16407,9 +16417,9 @@ function _showParentPanel(){
     html+=`<div class="prio-row">`;
     html+=`<div class="prio-label">${s.ico} ${s.lbl}</div>`;
     html+=`<div class="prio-ctrl">`;
-    html+=`<button class="prio-btn ${w===0?'sel':''}" onclick="setSubjectWeight('${s.k}',0);_showParentPanel()">🔻</button>`;
-    html+=`<button class="prio-btn ${w===1?'sel':''}" onclick="setSubjectWeight('${s.k}',1);_showParentPanel()">✅</button>`;
-    html+=`<button class="prio-btn ${w===2?'sel':''}" onclick="setSubjectWeight('${s.k}',2);_showParentPanel()">🔺</button>`;
+    html+=`<button class="prio-btn ${w===0?'sel':''}" onclick="setSubjectWeight('${s.k}',0);_showParentPanel()" aria-label="Moins">🔻 Moins</button>`;
+    html+=`<button class="prio-btn ${w===1?'sel':''}" onclick="setSubjectWeight('${s.k}',1);_showParentPanel()" aria-label="Normal">✅ Normal</button>`;
+    html+=`<button class="prio-btn ${w===2?'sel':''}" onclick="setSubjectWeight('${s.k}',2);_showParentPanel()" aria-label="Plus">🔺 Plus</button>`;
     html+=`</div></div>`;
   });
   html+=`</div>`;
@@ -16440,7 +16450,7 @@ function _showParentPanel(){
   if(p&&typeof jeuxLimitMin==='function'){
     const cur=jeuxLimitMin(),free=isFreePlan();
     html+=`<div style="background:#F6F8FC;border-radius:12px;padding:12px 14px;margin-bottom:14px">`;
-    html+=`<b style="display:block;margin-bottom:6px">🎮 Temps de jeu par jour (tous jeux confondus)</b>`;
+    html+=`<b style="display:block;margin-bottom:6px">🎮 Dont mini-jeux, au maximum par jour</b>`;
     if(free){html+=`<div style="font-size:13px">15 min par jour avec l’offre gratuite. Avec l’abonnement Famille, vous choisissez la durée (jusqu’à illimité).</div>`;}
     else{
       html+=`<div style="display:flex;flex-wrap:wrap;gap:6px">`+[15,30,45,60,90,120,0].map(v=>`<button onclick="setJeuxMin(${v})" style="padding:8px 12px;border-radius:10px;border:2px solid ${cur===v?'#5A52D5':'#DDD'};background:${cur===v?'#EAE9FF':'#fff'};color:#333;font-weight:700;cursor:pointer">${v===0?'Illimité':v+' min'}</button>`).join('')+`</div>`;
@@ -16459,7 +16469,7 @@ function _showParentPanel(){
   // ── Bloc présentation + feedback ──────────────────────────
   html+=`<div style="margin-top:14px;padding:14px 16px;background:rgba(108,99,255,.08);border-radius:14px;border:1.5px solid rgba(108,99,255,.18)">`;
   html+=`<div style="font-size:13px;font-weight:800;color:#6C63FF;margin-bottom:10px">📖 Présentation & Feedback</div>`;
-  html+=`<a href="https://claude.ai/artifact/2d5sVEr5Fr2oWU8npT12bu" target="_blank" style="display:block;text-align:center;padding:10px 14px;background:#6C63FF;color:#fff;border-radius:11px;font-size:13px;font-weight:700;text-decoration:none;margin-bottom:10px">📄 Voir la présentation parents</a>`;
+  html+=`<a href="https://pocketsage.org" target="_blank" style="display:block;text-align:center;padding:10px 14px;background:#6C63FF;color:#fff;border-radius:11px;font-size:13px;font-weight:700;text-decoration:none;margin-bottom:10px">📄 Voir la présentation parents</a>`;
   // Email field
   var savedEmail=(function(){try{return localStorage.getItem('ps_parent_email')||'';}catch(e){return '';}})();
   html+=`<div style="font-size:12px;font-weight:700;color:var(--tx);opacity:.75;margin-bottom:5px">📧 Votre email (pour correspondre)</div>`;
@@ -16588,7 +16598,8 @@ function confirmChangePin(){
   if(v1!==v2){err.textContent='Les deux PINs ne correspondent pas';return;}
   localStorage.setItem('psa3_pin',v1);
   document.getElementById('pin-change-dlg').remove();
-  toast('✅ Code PIN modifié !');
+  toast('✅ Code PIN enregistré !');
+  if(_pinApresCreation){const f=_pinApresCreation;_pinApresCreation=null;try{f();}catch(e){}}
 }
 
 // ════════════════════════════════════════════
@@ -19228,16 +19239,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=179"></script>
-<script src="js/questions-plus.js?v=179"></script>
-<script src="js/parcours-data.js?v=179"></script>
-<script src="js/parcours.js?v=179"></script>
-<script src="js/fiches.js?v=179"></script>
-<script src="js/relax.js?v=179"></script>
-<script src="js/ccm.js?v=179"></script>
-<script src="js/sport-illus.js?v=179"></script>
-<script src="js/savoirs-langue.js?v=179"></script>
-<script src="js/i18n-ui.js?v=179"></script>
+<script src="js/questions-plus-data.js?v=180"></script>
+<script src="js/questions-plus.js?v=180"></script>
+<script src="js/parcours-data.js?v=180"></script>
+<script src="js/parcours.js?v=180"></script>
+<script src="js/fiches.js?v=180"></script>
+<script src="js/relax.js?v=180"></script>
+<script src="js/ccm.js?v=180"></script>
+<script src="js/sport-illus.js?v=180"></script>
+<script src="js/savoirs-langue.js?v=180"></script>
+<script src="js/i18n-ui.js?v=180"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
