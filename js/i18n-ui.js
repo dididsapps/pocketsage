@@ -6,7 +6,12 @@
   'use strict';
   const ORIG = new WeakMap();          // nœud → texte français d'origine
   const ATTRS = ['placeholder', 'title', 'aria-label'];
-  let dico = null, modeles = [], langue = 'FR', obs = null, charge = {};
+  let dico = null, modeles = [], langue = 'FR', pays = '', actif = false, obs = null, charge = {};
+  // Pays de scolarité : un petit fichier par pays remplace le nom des classes (ex. « CE2 » → « 3e primaire » en Belgique)
+  const PAYS_DEFAUT = { FR: 'FR', EN: 'GB', ES: 'ES' };
+  function paysVoulu(lg) {
+    try { const p = (typeof P === 'function') ? P() : null; return String((p && p.pays) || PAYS_DEFAUT[lg] || '').toUpperCase(); } catch (e) { return ''; }
+  }
 
   function langueVoulue() {
     // langue maternelle du profil actif ; avant la création d'un profil : langue du téléphone
@@ -18,9 +23,9 @@
   }
   function echap(s) { return s.replace(/[.*+?^$()|[\]\\]/g, '\\$&'); }
 
-  function charger(lg) {
+  function charger(lg, chemin) {
     if (charge[lg]) return charge[lg];
-    charge[lg] = fetch('data/i18n/' + lg.toLowerCase() + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+    charge[lg] = fetch(chemin || ('data/i18n/' + lg.toLowerCase() + '.json')).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
       if (!d) return null;
       const m = Object.entries(d.modeles || {}).map(([fr, tr]) => {
         // « Bravo {0} ! » → /^Bravo (.+?) !$/
@@ -53,7 +58,7 @@
   function noeudTexte(n) {
     if (horsZone(n.parentElement)) return;
     const fr = ORIG.has(n) ? ORIG.get(n) : n.nodeValue;
-    if (langue === 'FR') { if (ORIG.has(n) && n.nodeValue !== fr) n.nodeValue = fr; return; }
+    if (!actif) { if (ORIG.has(n) && n.nodeValue !== fr) n.nodeValue = fr; return; }
     const tr = traduire(fr);
     if (!tr && window.__i18nMiss) window.__i18nMiss.add(fr.replace(/\s+/g, ' ').trim());
     if (tr) {
@@ -70,7 +75,7 @@
       if (!el.hasAttribute || !el.hasAttribute(a)) continue;
       const k = 'data-i18n-fr-' + a;
       const fr = el.getAttribute(k) || el.getAttribute(a);
-      if (langue === 'FR') { if (el.hasAttribute(k)) el.setAttribute(a, fr); continue; }
+      if (!actif) { if (el.hasAttribute(k)) el.setAttribute(a, fr); continue; }
       const tr = traduire(fr);
       if (tr) { if (!el.hasAttribute(k)) el.setAttribute(k, fr); if (el.getAttribute(a) !== tr) el.setAttribute(a, tr); }
     }
@@ -100,15 +105,19 @@
         if (typeof buildHome === 'function' && document.querySelector('#scr-home.on')) buildHome();
       }
     } catch (e) { }
-    if (langue === 'FR') { sens(); if (dico) parcourir(document.body); return; }
-    const d = await charger(langue);
-    if (!d) { langue = 'FR'; sens(); return; }   // langue pas encore traduite : on reste en français
-    dico = d.textes; modeles = d.modeles; sens();
+    pays = paysVoulu(langue);
+    const d = langue === 'FR' ? null : await charger(langue);
+    const ov = pays ? await charger(langue + '-' + pays, 'data/i18n/pays/' + (langue + '-' + pays).toLowerCase() + '.json') : null;
+    if (!d && langue !== 'FR') langue = 'FR';   // langue pas encore traduite : on reste en français
+    if (!d && !ov) { actif = false; sens(); if (dico) parcourir(document.body); dico = null; return; }
+    actif = true;
+    dico = Object.assign({}, d ? d.textes : {}, ov ? ov.textes : {});
+    modeles = (ov ? ov.modeles : []).concat(d ? d.modeles : []); sens();
     parcourir(document.body);
     if (document.title) { const t = traduire(document.title); if (t) document.title = t; }
     if (!obs) {
       obs = new MutationObserver(ms => {
-        if (langue === 'FR' || !dico) return;
+        if (!actif || !dico) return;
         for (const m of ms) {
           if (m.type === 'characterData') noeudTexte(m.target);
           else if (m.type === 'attributes') element(m.target);
@@ -120,8 +129,8 @@
   }
 
   // Textes construits dans le code (alertes de l'appli, voix…) : i18nUI.t('Texte français')
-  window.i18nUI = { appliquer, t: s => (langue !== 'FR' && dico && traduire(s)) || s, langue: () => langue };
+  window.i18nUI = { appliquer, t: s => (actif && dico && traduire(s)) || s, langue: () => langue, pays: () => pays };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', appliquer); else appliquer();
   // le profil peut changer de langue : on vérifie régulièrement (peu coûteux)
-  setInterval(() => { if (langueVoulue() !== langue) appliquer(); }, 1500);
+  setInterval(() => { const l = langueVoulue(); if (l !== langue || paysVoulu(l) !== pays) appliquer(); }, 1500);
 })();
