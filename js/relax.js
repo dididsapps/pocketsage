@@ -7,7 +7,7 @@
   const V=((document.currentScript&&document.currentScript.src.match(/[?&]v=(\d+)/))||[])[1]||'';
   let DATA_RX=null,vue=null,dureeK=1,ageTout=false,session=null;
   const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const DUREES=[['Court',1],['Moyen',1.8],['Long',2.6]];
+  const DUREES=[['Pauses courtes',1],['Pauses moyennes',1.8],['Pauses longues',2.6]];
 
   // ───────── Sons (Web Audio) ─────────
   let ac=null,master=null,amb=null,ambId=null,ambTimer=null,vol=0.5,minuterie=0;
@@ -47,8 +47,8 @@
   function ambHTML(){const L=(DATA_RX&&DATA_RX.ambiances)||[];
     return `<div class="rx-amb"><div class="rx-at">🎧 Ambiance sonore <small>(au choix, pendant ou sans méditation)</small></div>
       <div class="rx-chips">${L.map(x=>`<button class="rx-chip" data-a="${x.id}">${x.emoji} ${esc(x.nom)}</button>`).join('')}</div>
-      <div class="rx-ctl"><label>🔉 <input type="range" min="0" max="100" value="${Math.round(vol*100)}" class="rx-vol"></label>
-      <select class="rx-min"><option value="0">Sans arrêt auto</option><option value="10">Arrêt après 10 min</option><option value="20">Arrêt après 20 min</option><option value="30">Arrêt après 30 min</option></select></div></div>`;}
+      <div class="rx-ctl"><label>🔉 <input type="range" min="0" max="100" value="${Math.round(vol*100)}" class="rx-vol" style="min-height:44px;width:60%"></label>
+      <select class="rx-min" style="min-height:44px;font-size:15px"><option value="0">Sans arrêt auto</option><option value="10">Arrêt après 10 min</option><option value="20">Arrêt après 20 min</option><option value="30">Arrêt après 30 min</option></select></div></div>`;}
   function brancherAmb(el){el.querySelectorAll('.rx-chip').forEach(b=>b.onclick=()=>{try{sndTap();}catch(e){}b.dataset.a===ambId?stopAmb():jouerAmb(b.dataset.a);});
     const v=el.querySelector('.rx-vol');if(v)v.oninput=()=>{vol=v.value/100;if(master)master.gain.value=vol;};
     const m=el.querySelector('.rx-min');if(m){m.value=String(minuterie);m.onchange=()=>{minuterie=+m.value;if(ambId)jouerAmb(ambId);};}
@@ -130,7 +130,9 @@
         if(e.t==='[CLOCHE]'){txt.textContent='🔔';relaxCloche();apres();}else{txt.textContent=e.t;dire(e.t,apres);}};
       const fin=()=>{session=null;try{if(wake){wake.release();wake=null;}}catch(e){}relaxCloche();go.textContent='▶ Refaire';
         txt.textContent='Terminé. Prends un moment avant de reprendre tes activités. 🌿';
-        try{const p=P();if(p){p.relax=p.relax||{};p.relax[m.id]=(p.relax[m.id]||0)+1;saveApp();}}catch(e){}};
+        try{const p=P();if(p){p.relax=p.relax||{};p.relax[m.id]=(p.relax[m.id]||0)+1;
+          const now=Date.now();p.relaxJ=(p.relaxJ||[]).filter(t=>now-t<7*864e5);p.relaxJ.push(now);saveApp();
+          const n=p.relaxJ.length;txt.textContent+=` ${n} séance${n>1?'s':''} ces 7 derniers jours.`;}}catch(e){}};
       suite();};
   }
 })();
