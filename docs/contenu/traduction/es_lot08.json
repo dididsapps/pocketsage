@@ -1,0 +1,3322 @@
+{
+"MA-4E-016": {
+"enonce": "Simplifica: (3x²y) × (2xy³)",
+"choix": [
+"6x³y⁴",
+"5x³y⁴",
+"6x²y³"
+],
+"rep": "6x³y⁴",
+"hint": "Multiplica los coeficientes y suma los exponentes."
+},
+"MA-4E-019": {
+"enonce": "¿Cuánto vale tan(45°)?",
+"choix": [
+"0",
+"1",
+"√2"
+],
+"rep": "1",
+"hint": "En un triángulo rectángulo isósceles, los dos catetos son iguales; tan = opuesto ÷ contiguo."
+},
+"MA-6E-030": {
+"enonce": "Si f(x) = 2x + 1, ¿cuánto vale f(4)?",
+"choix": [
+"7",
+"9",
+"10"
+],
+"rep": "9",
+"hint": "Sustituye x por 4: 2 × 4 + 1 = ¿?"
+},
+"MA-CE2-106": {
+"enonce": "¿Cuál es el mayor divisor común de 12 y 8?",
+"choix": [
+"2",
+"4",
+"8"
+],
+"rep": "4",
+"hint": "Escribe la lista de divisores de 12 y luego la de 8."
+},
+"MA-CM1-006": {
+"enonce": "¿Cuál es el MCD de 12 y 18?",
+"choix": [
+"3",
+"6",
+"9"
+],
+"rep": "6",
+"hint": "Divisores de 12: 1, 2, 3, 4, 6, 12. Divisores de 18: 1, 2, 3, 6, 9, 18. ¿Cuál es el mayor común?"
+},
+"MA-CM2-042": {
+"enonce": "¿Cuál es el mcm de 4 y 6?",
+"choix": [
+"8",
+"10",
+"12",
+"24"
+],
+"rep": "12",
+"hint": "Mínimo común múltiplo: el menor número que es múltiplo de los dos."
+},
+"MA-CM2-060": {
+"enonce": "¿Cuáles son las soluciones de la ecuación x² = 64?",
+"choix": [
+"x = 8 y x = −8",
+"solo x = 8",
+"x = 32"
+],
+"rep": "x = 8 y x = −8",
+"hint": "Piensa también en los números negativos."
+},
+"MA-CM2-066": {
+"enonce": "¿Cuál es el MCD de 24 y 36?",
+"choix": [
+"6",
+"9",
+"12",
+"18"
+],
+"rep": "12",
+"hint": "24 = 2³ × 3 y 36 = 2² × 3²."
+},
+"MA-CM2-099": {
+"enonce": "Si 3x² = 75 y x es positivo, ¿cuánto vale x?",
+"choix": [
+"4",
+"5",
+"6",
+"7"
+],
+"rep": "5",
+"hint": "Divide entre 3: x² = 25. ¿Qué número positivo tiene 25 como cuadrado?"
+},
+"MA-CM2-107": {
+"enonce": "¿Cuál es el volumen de una esfera de radio 3 (V = 4πr³/3, π ≈ 3)?",
+"choix": [
+"36",
+"72",
+"108",
+"144"
+],
+"rep": "108",
+"hint": "Calcula primero r³ y luego aplica la fórmula con π ≈ 3."
+},
+"MA-LY-045": {
+"enonce": "La mediana de una serie estadística es…",
+"choix": [
+"el valor central",
+"el valor más frecuente",
+"la media",
+"el valor máximo menos el mínimo"
+],
+"rep": "el valor central",
+"hint": "La mitad de los datos queda por debajo y la otra mitad por encima."
+},
+"MA-LY-078": {
+"enonce": "El volumen de una esfera de radio r es…",
+"choix": [
+"(4/3)πr³",
+"4πr²",
+"πr²h",
+"(2/3)πr³"
+],
+"rep": "(4/3)πr³",
+"hint": "Es un volumen: el radio aparece al cubo."
+},
+"MA-LY-084": {
+"enonce": "Factoriza x² − 9",
+"choix": [
+"(x − 3)(x + 3)",
+"(x − 9)(x + 1)",
+"(x + 3)²",
+"x(x − 9)"
+],
+"rep": "(x − 3)(x + 3)",
+"hint": "Reconoce una identidad notable: 9 = 3²."
+},
+"SC-3E-501": {
+"enonce": "¿Cuál es la carga eléctrica total de un átomo?",
+"choix": [
+"Negativa",
+"Nula",
+"Positiva",
+"Depende del átomo"
+],
+"rep": "Nula",
+"hint": "Compara el número de protones y de electrones.",
+"expl": "Un átomo tiene tantos electrones (negativos) como protones (positivos): es eléctricamente neutro."
+},
+"SC-3E-502": {
+"enonce": "El ion cobre Cu²⁺ procede de un átomo de cobre que ha…",
+"choix": [
+"perdido 2 protones",
+"ganado 2 protones",
+"ganado 2 electrones",
+"perdido 2 electrones"
+],
+"rep": "perdido 2 electrones",
+"hint": "El núcleo no cambia cuando se forma un ion.",
+"expl": "Un ion positivo se forma cuando un átomo pierde electrones. Cu²⁺: el átomo ha perdido 2 electrones."
+},
+"SC-3E-503": {
+"enonce": "El ion cloruro Cl⁻ procede de un átomo de cloro que ha…",
+"choix": [
+"perdido un electrón",
+"perdido un neutrón",
+"ganado un protón",
+"ganado un electrón"
+],
+"rep": "ganado un electrón",
+"hint": "El signo − indica que sobran cargas negativas.",
+"expl": "Un ion negativo ha ganado electrones. Cl⁻ tiene carga negativa: el átomo de cloro ha ganado un electrón."
+},
+"SC-3E-504": {
+"enonce": "¿Qué ion forma un precipitado azul con la sosa (hidróxido de sodio)?",
+"choix": [
+"El ion cloruro Cl⁻",
+"El ion hierro Fe²⁺",
+"El ion cobre Cu²⁺",
+"El ion hierro Fe³⁺"
+],
+"rep": "El ion cobre Cu²⁺",
+"hint": "Las disoluciones de sulfato de cobre ya son azules.",
+"expl": "Con la sosa, Cu²⁺ da un precipitado azul, Fe²⁺ uno verde y Fe³⁺ uno color óxido."
+},
+"SC-3E-505": {
+"enonce": "¿De qué color es el precipitado que forman los iones hierro Fe³⁺ con la sosa?",
+"choix": [
+"Verde",
+"Azul",
+"Blanco",
+"Color óxido"
+],
+"rep": "Color óxido",
+"hint": "Piensa en el color del hierro oxidado.",
+"expl": "Fe³⁺ forma un precipitado color óxido (anaranjado) con la sosa; Fe²⁺ da un precipitado verde."
+},
+"SC-3E-506": {
+"enonce": "¿De qué color es el precipitado que forman los iones hierro Fe²⁺ con la sosa?",
+"choix": [
+"Blanco",
+"Azul",
+"Verde",
+"Color óxido"
+],
+"rep": "Verde",
+"hint": "No es el mismo color que con Fe³⁺.",
+"expl": "Fe²⁺ da un precipitado verde con la sosa, que se vuelve color óxido al aire al transformarse en Fe³⁺."
+},
+"SC-3E-507": {
+"enonce": "¿Qué reactivo pone de manifiesto los iones cloruro Cl⁻?",
+"choix": [
+"La sosa",
+"El nitrato de plata",
+"El agua yodada",
+"El agua de cal"
+],
+"rep": "El nitrato de plata",
+"hint": "Forma un precipitado blanco que se oscurece con la luz.",
+"expl": "El nitrato de plata forma con Cl⁻ un precipitado blanco que se oscurece con la luz. La sosa sirve para detectar iones metálicos."
+},
+"SC-3E-508": {
+"enonce": "¿Qué gas se desprende cuando el ácido clorhídrico reacciona con hierro?",
+"choix": [
+"Oxígeno",
+"Hidrógeno",
+"Nitrógeno",
+"Dióxido de carbono"
+],
+"rep": "Hidrógeno",
+"hint": "Procede de los iones H⁺ del ácido.",
+"expl": "Los iones H⁺ del ácido reaccionan con el hierro y forman hidrógeno H₂, además de iones Fe²⁺."
+},
+"SC-3E-509": {
+"enonce": "¿Qué prueba permite identificar el hidrógeno?",
+"choix": [
+"Una astilla incandescente que se reaviva",
+"Una pequeña detonación al acercar una llama",
+"El sulfato de cobre anhidro que se vuelve azul",
+"El agua de cal que se enturbia"
+],
+"rep": "Una pequeña detonación al acercar una llama",
+"hint": "Este gas es muy inflamable.",
+"expl": "El hidrógeno produce una pequeña detonación («pop») cerca de una llama. La astilla que se reaviva identifica el oxígeno."
+},
+"SC-3E-510": {
+"enonce": "¿Qué ion es responsable del carácter ácido de una disolución?",
+"choix": [
+"El ion HO⁻",
+"El ion Cl⁻",
+"El ion Na⁺",
+"El ion H⁺"
+],
+"rep": "El ion H⁺",
+"hint": "Hay muchos cuando el pH es bajo.",
+"expl": "Una disolución ácida contiene más iones hidrógeno H⁺ que iones hidróxido HO⁻; cuantos más hay, más bajo es el pH."
+},
+"SC-3E-511": {
+"enonce": "En una disolución básica, ¿qué se puede decir de los iones presentes?",
+"choix": [
+"No hay ningún ion disuelto",
+"Hay más iones HO⁻ que iones H⁺",
+"Hay más iones H⁺ que iones HO⁻",
+"Hay tantos iones H⁺ como HO⁻"
+],
+"rep": "Hay más iones HO⁻ que iones H⁺",
+"hint": "Una disolución neutra tiene la misma cantidad de cada uno.",
+"expl": "Una disolución básica (pH > 7) contiene más iones hidróxido HO⁻ que iones H⁺."
+},
+"SC-3E-512": {
+"enonce": "¿Cuál es el orden de magnitud del tamaño de un átomo?",
+"choix": [
+"10⁻¹⁵ m",
+"10⁻³ m",
+"10⁻¹⁰ m",
+"10⁻⁶ m"
+],
+"rep": "10⁻¹⁰ m",
+"hint": "El núcleo es unas 100 000 veces más pequeño que el átomo.",
+"expl": "Un átomo mide unos 10⁻¹⁰ m (0,1 nanómetros); su núcleo, unos 10⁻¹⁵ m."
+},
+"SC-3E-513": {
+"enonce": "¿Cuál es la unidad del peso?",
+"choix": [
+"El gramo",
+"El newton",
+"El kilogramo",
+"El julio"
+],
+"rep": "El newton",
+"hint": "El peso es una fuerza.",
+"expl": "El peso es una fuerza: se mide en newtons (N) con un dinamómetro. La masa se mide en kilogramos."
+},
+"SC-3E-514": {
+"enonce": "En la Tierra (g ≈ 10 N/kg), ¿cuánto pesa un objeto de 5 kg?",
+"choix": [
+"500 N",
+"5 N",
+"0,5 N",
+"50 N"
+],
+"rep": "50 N",
+"hint": "P = m × g.",
+"expl": "P = m × g = 5 kg × 10 N/kg = 50 N."
+},
+"SC-3E-515": {
+"enonce": "Un astronauta pasa de la Tierra a la Luna. ¿Qué cambia?",
+"choix": [
+"Su masa, pero no su peso",
+"Ni su masa ni su peso",
+"Su peso, pero no su masa",
+"Su masa y su peso"
+],
+"rep": "Su peso, pero no su masa",
+"hint": "La masa representa la cantidad de materia.",
+"expl": "La masa no depende del lugar. El peso P = m × g disminuye en la Luna porque allí g es unas 6 veces menor."
+},
+"SC-3E-516": {
+"enonce": "¿Qué interacción mantiene a la Luna en órbita alrededor de la Tierra?",
+"choix": [
+"El empuje de Arquímedes",
+"La interacción magnética",
+"La atracción gravitatoria",
+"La interacción eléctrica"
+],
+"rep": "La atracción gravitatoria",
+"hint": "Depende de las masas de los dos astros.",
+"expl": "La Tierra y la Luna se atraen por su masa: es la interacción gravitatoria la que curva la trayectoria de la Luna."
+},
+"SC-3E-517": {
+"enonce": "¿Cómo varía la atracción gravitatoria cuando aumenta la distancia entre dos cuerpos?",
+"choix": [
+"Se mantiene constante",
+"Aumenta",
+"Disminuye"
+],
+"rep": "Disminuye",
+"hint": "Cuanto más te alejas de la Tierra, más débil es la atracción.",
+"expl": "La atracción gravitatoria disminuye cuando aumenta la distancia (es inversamente proporcional al cuadrado de la distancia)."
+},
+"SC-3E-518": {
+"enonce": "Si la velocidad de un coche se duplica, su energía cinética…",
+"choix": [
+"se multiplica por 2",
+"se multiplica por 4",
+"no cambia",
+"se divide entre 2"
+],
+"rep": "se multiplica por 4",
+"hint": "En la fórmula, la velocidad está al cuadrado.",
+"expl": "Ec = ½ × m × v²: si v se duplica, v² se multiplica por 2² = 4, así que Ec se multiplica por 4."
+},
+"SC-3E-519": {
+"enonce": "¿Cuál es la fórmula de la energía cinética?",
+"choix": [
+"Ec = m × v",
+"Ec = m × g",
+"Ec = ½ × m × v",
+"Ec = ½ × m × v²"
+],
+"rep": "Ec = ½ × m × v²",
+"hint": "Depende de la masa y del cuadrado de la velocidad.",
+"expl": "Ec = ½ × m × v², con m en kg, v en m/s y Ec en julios."
+},
+"SC-3E-520": {
+"enonce": "¿Cómo se calcula la distancia de detención de un vehículo?",
+"choix": [
+"Velocidad × distancia de frenado",
+"Distancia de reacción × 2",
+"Distancia de frenado − distancia de reacción",
+"Distancia de reacción + distancia de frenado"
+],
+"rep": "Distancia de reacción + distancia de frenado",
+"hint": "Antes de frenar, el conductor tarda un tiempo en reaccionar.",
+"expl": "La distancia de detención es la suma de la distancia recorrida durante el tiempo de reacción y la distancia de frenado."
+},
+"SC-3E-521": {
+"enonce": "Mientras cae una pelota, ¿qué conversión de energía se produce?",
+"choix": [
+"Energía cinética → energía de posición",
+"Energía química → energía térmica",
+"Energía de posición → energía cinética",
+"Energía eléctrica → energía cinética"
+],
+"rep": "Energía de posición → energía cinética",
+"hint": "Su altura disminuye y su velocidad aumenta.",
+"expl": "Al caer, la pelota pierde altura (energía de posición) y gana velocidad (energía cinética)."
+},
+"SC-3E-522": {
+"enonce": "¿Cuál es la unidad de la energía en el Sistema Internacional?",
+"choix": [
+"El voltio (V)",
+"El julio (J)",
+"El vatio (W)",
+"El newton (N)"
+],
+"rep": "El julio (J)",
+"hint": "El vatio es la unidad de potencia.",
+"expl": "La energía se mide en julios (J). El vatio mide una potencia, el newton una fuerza y el voltio una tensión."
+},
+"SC-3E-523": {
+"enonce": "Una lámpara funciona a 12 V y la atraviesa una corriente de 0,5 A. ¿Cuál es su potencia?",
+"choix": [
+"24 W",
+"11,5 W",
+"6 W",
+"12,5 W"
+],
+"rep": "6 W",
+"hint": "P = U × I.",
+"expl": "P = U × I = 12 V × 0,5 A = 6 W."
+},
+"SC-3E-524": {
+"enonce": "Un radiador de 2 kW funciona durante 3 h. ¿Qué energía consume?",
+"choix": [
+"0,67 kWh",
+"5 kWh",
+"1,5 kWh",
+"6 kWh"
+],
+"rep": "6 kWh",
+"hint": "E = P × t.",
+"expl": "E = P × t = 2 kW × 3 h = 6 kWh."
+},
+"SC-3E-525": {
+"enonce": "¿Qué aparato mide la energía eléctrica que consume una vivienda?",
+"choix": [
+"El diferencial",
+"El amperímetro",
+"El contador eléctrico",
+"El voltímetro"
+],
+"rep": "El contador eléctrico",
+"hint": "Muestra kWh.",
+"expl": "El contador eléctrico mide la energía consumida, en kilovatios hora (kWh), que sirve para calcular la factura."
+},
+"SC-3E-526": {
+"enonce": "En una central eléctrica, ¿qué elemento produce la electricidad?",
+"choix": [
+"La caldera",
+"El alternador",
+"El condensador",
+"La turbina"
+],
+"rep": "El alternador",
+"hint": "La turbina lo hace girar.",
+"expl": "La turbina hace girar el alternador, que convierte la energía mecánica en energía eléctrica."
+},
+"SC-3E-527": {
+"enonce": "¿Cuál de estas centrales usa una fuente de energía renovable?",
+"choix": [
+"Una central hidroeléctrica",
+"Una central de gas",
+"Una central de carbón",
+"Una central nuclear"
+],
+"rep": "Una central hidroeléctrica",
+"hint": "Su fuente se renueva gracias al ciclo del agua.",
+"expl": "Una central hidroeléctrica usa el agua de los embalses, que se renueva con las lluvias. El uranio, el carbón y el gas son reservas limitadas."
+},
+"SC-3E-528": {
+"enonce": "El rendimiento de un convertidor de energía es siempre…",
+"choix": [
+"igual al 100 %",
+"menor del 100 %",
+"mayor del 100 %",
+"cercano al 50 %"
+],
+"rep": "menor del 100 %",
+"hint": "Parte de la energía suele perderse en forma de calor.",
+"expl": "Un convertidor siempre pierde parte de la energía (a menudo en forma de calor): la energía útil es menor que la recibida."
+},
+"SC-3E-529": {
+"enonce": "¿Qué tipo de onda usa el wifi para transmitir los datos?",
+"choix": [
+"Una onda sísmica",
+"Una onda electromagnética",
+"Una onda sonora"
+],
+"rep": "Una onda electromagnética",
+"hint": "Como la luz, puede propagarse en el vacío.",
+"expl": "El wifi usa ondas electromagnéticas (ondas de radio), que se propagan por el aire e incluso en el vacío, sin necesidad de un medio material."
+},
+"SC-3E-530": {
+"enonce": "¿Qué es un cariotipo?",
+"choix": [
+"El conjunto de células de un órgano",
+"El esquema de la doble hélice del ADN",
+"La lista de todos los genes de una persona",
+"La foto ordenada de los cromosomas de una célula"
+],
+"rep": "La foto ordenada de los cromosomas de una célula",
+"hint": "Los cromosomas aparecen colocados por parejas y por tamaño.",
+"expl": "Un cariotipo muestra los cromosomas de una célula ordenados por parejas y por tamaño; permite detectar anomalías."
+},
+"SC-3E-531": {
+"enonce": "¿Cuántos cromosomas tiene un espermatozoide humano?",
+"choix": [
+"46",
+"22",
+"23",
+"92"
+],
+"rep": "23",
+"hint": "Los gametos solo tienen un cromosoma de cada pareja.",
+"expl": "Los gametos tienen 23 cromosomas, uno de cada pareja. La fecundación restablece 23 parejas, es decir, 46 cromosomas."
+},
+"SC-3E-532": {
+"enonce": "¿Qué anomalía presenta una persona con trisomía 21?",
+"choix": [
+"Tres cromosomas 21 en lugar de dos",
+"Ningún cromosoma 21",
+"Un solo cromosoma 21",
+"21 cromosomas en total"
+],
+"rep": "Tres cromosomas 21 en lugar de dos",
+"hint": "«Tri» significa tres.",
+"expl": "La trisomía 21 corresponde a la presencia de tres cromosomas 21: la célula tiene 47 en lugar de 46."
+},
+"SC-3E-533": {
+"enonce": "¿Qué pareja de cromosomas sexuales tiene un hombre?",
+"choix": [
+"Solo X",
+"YY",
+"XY",
+"XX"
+],
+"rep": "XY",
+"hint": "El cromosoma Y está ligado al sexo masculino.",
+"expl": "En los seres humanos, la mujer tiene XX y el hombre XY. Es el espermatozoide (X o Y) el que determina el sexo."
+},
+"SC-3E-534": {
+"enonce": "¿Por qué dos hijos de los mismos padres (que no son gemelos idénticos) son genéticamente distintos?",
+"choix": [
+"Todos los gametos son distintos y se unen al azar",
+"Uno recibe el ADN del padre y el otro el de la madre",
+"Su ADN cambia según su alimentación",
+"No tienen el mismo número de cromosomas"
+],
+"rep": "Todos los gametos son distintos y se unen al azar",
+"hint": "Piensa en cómo se forman los gametos y en la fecundación.",
+"expl": "Cada gameto recibe una combinación única de alelos, y la fecundación une dos gametos al azar: cada hijo es único (salvo los gemelos idénticos, que proceden del mismo cigoto)."
+},
+"SC-3E-535": {
+"enonce": "¿Qué es una mutación?",
+"choix": [
+"Un cambio de forma en la edad adulta",
+"Un aumento del número de células",
+"Una modificación de la secuencia del ADN",
+"Una enfermedad siempre mortal"
+],
+"rep": "Una modificación de la secuencia del ADN",
+"hint": "Puede crear un alelo nuevo.",
+"expl": "Una mutación es una modificación del ADN. Puede ser neutra, favorable o desfavorable, y es el origen de los alelos nuevos."
+},
+"SC-3E-536": {
+"enonce": "¿Cómo se define un gen?",
+"choix": [
+"Un fragmento de cromosoma que determina un carácter",
+"Un cromosoma entero",
+"Una proteína que está en el núcleo",
+"Una célula reproductora"
+],
+"rep": "Un fragmento de cromosoma que determina un carácter",
+"hint": "Un cromosoma lleva cientos.",
+"expl": "Un gen es un fragmento de ADN de un cromosoma que contiene la información de un carácter hereditario."
+},
+"SC-3E-537": {
+"enonce": "Según Darwin, ¿qué mecanismo favorece a los individuos mejor adaptados a su medio?",
+"choix": [
+"La selección artificial",
+"La herencia de los caracteres adquiridos",
+"La selección natural",
+"La deriva continental"
+],
+"rep": "La selección natural",
+"hint": "Ocurre sin intervención humana.",
+"expl": "Los individuos mejor adaptados sobreviven y se reproducen más: sus caracteres se vuelven más frecuentes. Es la selección natural."
+},
+"SC-3E-538": {
+"enonce": "¿Qué revela que los huesos del brazo estén organizados igual en el ser humano, el gato y el murciélago?",
+"choix": [
+"Una misma alimentación",
+"Un mismo modo de vida",
+"Un parentesco con un antepasado común",
+"Un mismo tamaño"
+],
+"rep": "Un parentesco con un antepasado común",
+"hint": "Y eso que estos animales viven en medios muy distintos.",
+"expl": "Una misma organización a pesar de usos distintos (andar, volar…) se explica por la herencia de un antepasado común."
+},
+"SC-3E-539": {
+"enonce": "¿Por qué las bacterias resistentes a los antibióticos se vuelven más numerosas?",
+"choix": [
+"Aprenden a resistir",
+"Los antibióticos las hacen más fuertes",
+"Se alimentan de los antibióticos",
+"Los antibióticos eliminan a las demás bacterias"
+],
+"rep": "Los antibióticos eliminan a las demás bacterias",
+"hint": "Las bacterias resistentes ya existían antes del tratamiento.",
+"expl": "El antibiótico mata a las bacterias sensibles; las resistentes sobreviven y se multiplican. Es una selección natural."
+},
+"SC-3E-540": {
+"enonce": "¿Contra qué microorganismos son eficaces los antibióticos?",
+"choix": [
+"Las bacterias",
+"Las bacterias y los virus",
+"Los virus"
+],
+"rep": "Las bacterias",
+"hint": "No se toman antibióticos para la gripe.",
+"expl": "Los antibióticos destruyen las bacterias, pero no tienen ningún efecto sobre los virus."
+},
+"SC-3E-541": {
+"enonce": "¿Cómo se llama la ingestión y digestión de microbios por algunos glóbulos blancos?",
+"choix": [
+"La vacunación",
+"La fagocitosis",
+"El contagio",
+"La fecundación"
+],
+"rep": "La fagocitosis",
+"hint": "«Fago» significa comer.",
+"expl": "Algunos glóbulos blancos (fagocitos) engloban y digieren los microbios: es la fagocitosis, una reacción rápida."
+},
+"SC-3E-542": {
+"enonce": "¿En qué principio se basa la vacunación?",
+"choix": [
+"Matar directamente las bacterias presentes",
+"Crear una memoria inmunitaria sin ponerse enfermo",
+"Sustituir los glóbulos blancos del cuerpo",
+"Aportar antibióticos de reserva"
+],
+"rep": "Crear una memoria inmunitaria sin ponerse enfermo",
+"hint": "Se inyecta un microbio que se ha vuelto inofensivo o un trozo de él.",
+"expl": "La vacuna hace que se produzcan linfocitos de memoria: cuando haya un contacto real con el microbio, la respuesta será rápida y eficaz."
+},
+"SC-3E-543": {
+"enonce": "¿Cómo se llama la multiplicación de microorganismos dentro del organismo?",
+"choix": [
+"La vacunación",
+"El contagio",
+"La infección",
+"La asepsia"
+],
+"rep": "La infección",
+"hint": "Viene justo después de que el microbio entre en el cuerpo.",
+"expl": "El contagio es la entrada del microbio en el organismo; la infección es su multiplicación en el interior."
+},
+"SC-3E-544": {
+"enonce": "¿Qué gas de efecto invernadero emiten más las actividades humanas?",
+"choix": [
+"El oxígeno",
+"El argón",
+"El nitrógeno",
+"El dióxido de carbono"
+],
+"rep": "El dióxido de carbono",
+"hint": "Se produce al quemar petróleo y carbón.",
+"expl": "El CO₂, liberado al quemar combustibles fósiles, es el principal gas de efecto invernadero de origen humano."
+},
+"SC-3E-545": {
+"enonce": "¿Por qué el deshielo del Ártico acelera el calentamiento?",
+"choix": [
+"El deshielo libera ozono",
+"El hielo refleja más la luz que el océano",
+"El hielo libera CO₂ al fundirse",
+"El agua dulce calienta directamente el aire"
+],
+"rep": "El hielo refleja más la luz que el océano",
+"hint": "Compara una superficie blanca y una oscura al sol.",
+"expl": "El hielo blanco devuelve mucha luz. El océano oscuro que lo sustituye absorbe más energía y se calienta más."
+},
+"SC-3E-546": {
+"enonce": "En programación, ¿para qué sirve una variable?",
+"choix": [
+"Para guardar un valor que puede cambiar",
+"Para repetir instrucciones",
+"Para dibujar un objeto",
+"Para comprobar una condición"
+],
+"rep": "Para guardar un valor que puede cambiar",
+"hint": "Piensa en la puntuación de un videojuego.",
+"expl": "Una variable es una «caja» con nombre que guarda un valor (puntuación, vidas…) que puede cambiar durante el programa."
+},
+"SC-3E-547": {
+"enonce": "¿Qué instrucción solo ejecuta un bloque si una condición es verdadera?",
+"choix": [
+"ir a x: y:",
+"repetir 10 veces",
+"esperar 1 segundo",
+"si … entonces"
+],
+"rep": "si … entonces",
+"hint": "Es una instrucción condicional.",
+"expl": "La instrucción «si … entonces» comprueba una condición y solo ejecuta los bloques que contiene si es verdadera."
+},
+"SC-3E-548": {
+"enonce": "¿De cuántos bits se compone un byte?",
+"choix": [
+"8 bits",
+"2 bits",
+"16 bits",
+"10 bits"
+],
+"rep": "8 bits",
+"hint": "Un byte puede codificar 256 valores distintos.",
+"expl": "Un byte es un grupo de 8 bits, lo que da 2⁸ = 256 combinaciones posibles."
+},
+"SC-3E-549": {
+"enonce": "En un objeto programable, ¿qué elemento procesa la información que llega de los sensores?",
+"choix": [
+"El microcontrolador",
+"El actuador",
+"El motor",
+"La batería"
+],
+"rep": "El microcontrolador",
+"hint": "Es el «cerebro» de la placa, que ejecuta el programa.",
+"expl": "El microcontrolador ejecuta el programa: procesa los datos de los sensores y controla los actuadores."
+},
+"SC-4E-018": {
+"enonce": "¿Qué mide el pH?",
+"choix": [
+"La temperatura",
+"El carácter ácido o básico de una disolución",
+"La densidad"
+],
+"rep": "El carácter ácido o básico de una disolución",
+"hint": "pH < 7: ácido; pH > 7: básico."
+},
+"SC-4E-021": {
+"enonce": "¿Qué diferencia hay entre un virus y una bacteria?",
+"choix": [
+"Ninguna",
+"El virus no es una célula; la bacteria es un organismo unicelular",
+"La bacteria es más peligrosa"
+],
+"rep": "El virus no es una célula; la bacteria es un organismo unicelular",
+"hint": "Un virus solo puede multiplicarse dentro de otra célula."
+},
+"SC-4E-025": {
+"enonce": "¿Cuál es el número atómico del oxígeno?",
+"choix": [
+"6",
+"8",
+"16"
+],
+"rep": "8",
+"hint": "El número atómico es el número de protones del núcleo. Piensa en la tabla periódica: H = 1, C = 6…"
+},
+"SC-4E-509": {
+"enonce": "Una disolución tiene un pH de 3. Es…",
+"choix": [
+"neutra",
+"básica",
+"ácida"
+],
+"rep": "ácida",
+"hint": "Compara el valor con 7.",
+"expl": "Una disolución con pH menor que 7 es ácida; igual a 7, neutra; mayor que 7, básica."
+},
+"SC-4E-510": {
+"enonce": "Si se diluye una disolución ácida con mucha agua, ¿qué le pasa a su pH?",
+"choix": [
+"Se acerca a 7",
+"Pasa a ser 0",
+"Se aleja de 7",
+"Se queda igual"
+],
+"rep": "Se acerca a 7",
+"hint": "El agua pura es neutra.",
+"expl": "Al diluirla, la disolución es menos ácida: su pH aumenta y se acerca a 7, sin pasarlo."
+},
+"SC-5E-017": {
+"enonce": "¿Qué contiene el núcleo de un átomo?",
+"choix": [
+"Electrones",
+"Protones y neutrones",
+"Solo quarks"
+],
+"rep": "Protones y neutrones",
+"hint": "Alrededor están los electrones."
+},
+"SC-5E-021": {
+"enonce": "¿Qué es el genoma?",
+"choix": [
+"Un órgano del cuerpo",
+"Toda la información genética de un organismo",
+"Una proteína"
+],
+"rep": "Toda la información genética de un organismo",
+"hint": "Piensa en todo el ADN de un ser vivo."
+},
+"SC-5E-022": {
+"enonce": "¿Por qué la Luna no tiene atmósfera?",
+"choix": [
+"Es demasiado fría",
+"Su gravedad es demasiado débil para retener los gases",
+"Está demasiado lejos del Sol"
+],
+"rep": "Su gravedad es demasiado débil para retener los gases",
+"hint": "La gravedad de la Luna es 1/6 de la de la Tierra."
+},
+"SC-5E-024": {
+"enonce": "¿Qué energía produce una central nuclear?",
+"choix": [
+"Electricidad solar",
+"Electricidad a partir de la fisión del uranio",
+"Electricidad eólica"
+],
+"rep": "Electricidad a partir de la fisión del uranio",
+"hint": "Una central nuclear no usa ni el sol ni el viento: ¿qué ocurre en su reactor?"
+},
+"SC-6-016": {
+"enonce": "¿Cuál es la función principal del núcleo de la célula?",
+"choix": [
+"Contener el ADN y controlar la actividad de la célula",
+"Producir la energía",
+"Fabricar proteínas"
+],
+"rep": "Contener el ADN y controlar la actividad de la célula",
+"hint": "Piensa en qué guarda el núcleo."
+},
+"SC-6-039": {
+"enonce": "¿Qué es un virus?",
+"choix": [
+"Un agente infeccioso no celular que se reproduce dentro de células huésped",
+"Una bacteria patógena",
+"Un hongo microscópico"
+],
+"rep": "Un agente infeccioso no celular que se reproduce dentro de células huésped",
+"hint": "Un virus no puede multiplicarse por sí solo."
+},
+"SC-6-052": {
+"enonce": "¿Qué órgano produce la insulina, que regula el azúcar en sangre?",
+"choix": [
+"el páncreas",
+"el hígado",
+"los riñones"
+],
+"rep": "el páncreas",
+"hint": "La falta de insulina provoca diabetes."
+},
+"SC-6-065": {
+"enonce": "¿Cuál es la función de las plaquetas?",
+"choix": [
+"Coagular la sangre cuando hay una herida",
+"Transportar el oxígeno",
+"Combatir las infecciones"
+],
+"rep": "Coagular la sangre cuando hay una herida",
+"hint": "Piensa en lo que pasa cuando te haces un corte."
+},
+"SC-6-068": {
+"enonce": "¿Qué es un antígeno?",
+"choix": [
+"Una molécula extraña que desencadena una respuesta inmunitaria",
+"Un medicamento",
+"Una célula del cuerpo"
+],
+"rep": "Una molécula extraña que desencadena una respuesta inmunitaria",
+"hint": "Los anticuerpos se fabrican contra él."
+},
+"SC-6E-007": {
+"enonce": "¿Qué es la microbiota humana?",
+"choix": [
+"Nuestras células inmunitarias",
+"Las bacterias patógenas",
+"Billones de microorganismos que viven en simbiosis en nuestro cuerpo"
+],
+"rep": "Billones de microorganismos que viven en simbiosis en nuestro cuerpo",
+"hint": "Tienes unos 38 billones de bacterias para unos 30 billones de células humanas."
+},
+"SC-6E-014": {
+"enonce": "¿Qué es una extinción masiva?",
+"choix": [
+"Solo la muerte de los dinosaurios",
+"Una desaparición progresiva",
+"La pérdida de más del 75 % de las especies en poco tiempo geológico"
+],
+"rep": "La pérdida de más del 75 % de las especies en poco tiempo geológico",
+"hint": "La 5.ª extinción (K-Pg, hace 66 millones de años) acabó con los dinosaurios. Quizá estemos viviendo la 6.ª."
+},
+"SC-CE1-029": {
+"enonce": "¿Qué es la evolución de las especies?",
+"choix": [
+"Los animales aprenden cosas nuevas",
+"Las especies cambian poco a poco con el tiempo",
+"Las plantas crecen"
+],
+"rep": "Las especies cambian poco a poco con el tiempo",
+"hint": "Darwin mostró que las especies evolucionan por selección natural."
+},
+"SC-CE2-079": {
+"enonce": "¿Cuál es el pH del agua pura?",
+"choix": [
+"0 (ácido)",
+"7 (neutro)",
+"14 (básico)"
+],
+"rep": "7 (neutro)",
+"hint": "El agua pura no es ni ácida ni básica."
+},
+"SC-CE2-081": {
+"enonce": "¿Qué es una vacuna?",
+"choix": [
+"Un medicamento que cura",
+"Un producto que protege contra una enfermedad",
+"Un antibiótico"
+],
+"rep": "Un producto que protege contra una enfermedad",
+"hint": "Se pone antes de estar enfermo."
+},
+"SC-CE2-096": {
+"enonce": "¿Qué fenómeno explica las mareas?",
+"choix": [
+"La rotación de la Tierra",
+"La atracción de la Luna (y del Sol) sobre los océanos",
+"El viento"
+],
+"rep": "La atracción de la Luna (y del Sol) sobre los océanos",
+"hint": "Las mareas siguen el ritmo de un astro cercano."
+},
+"SC-CM1-019": {
+"enonce": "¿Cómo se llama la teoría que explica el origen del universo?",
+"choix": [
+"La deriva continental",
+"El Big Bang",
+"La evolución",
+"La tectónica de placas"
+],
+"rep": "El Big Bang",
+"hint": "Hace 13 800 millones de años, todo estaba muy caliente y muy apretado."
+},
+"SC-CM1-040": {
+"enonce": "¿Qué es la gravedad?",
+"choix": [
+"Una fuerza magnética",
+"La fuerza de atracción entre los objetos que tienen masa",
+"Una fuerza eléctrica"
+],
+"rep": "La fuerza de atracción entre los objetos que tienen masa",
+"hint": "Es lo que nos mantiene pegados al suelo."
+},
+"SC-CM1-070": {
+"enonce": "¿Cuál es la función de los glóbulos blancos?",
+"choix": [
+"Transportar el oxígeno",
+"Defender el organismo contra los agentes patógenos",
+"Coagular la sangre"
+],
+"rep": "Defender el organismo contra los agentes patógenos",
+"hint": "Piensa en el sistema inmunitario."
+},
+"SC-CM1-077": {
+"enonce": "¿Qué es un gen?",
+"choix": [
+"Una célula",
+"Una secuencia de ADN que lleva información hereditaria",
+"Un cromosoma"
+],
+"rep": "Una secuencia de ADN que lleva información hereditaria",
+"hint": "Los genes están en los cromosomas."
+},
+"SC-CM1-080": {
+"enonce": "¿Qué es un anticuerpo?",
+"choix": [
+"Un antibiótico",
+"Una proteína producida por el sistema inmunitario para neutralizar los antígenos",
+"Un glóbulo rojo"
+],
+"rep": "Una proteína producida por el sistema inmunitario para neutralizar los antígenos",
+"hint": "Es una defensa inmunitaria específica."
+},
+"SC-CM1-100": {
+"enonce": "¿Cuántos cromosomas tiene una célula humana normal?",
+"choix": [
+"23",
+"46 (23 parejas)",
+"48"
+],
+"rep": "46 (23 parejas)",
+"hint": "Los gametos son una excepción: solo tienen la mitad."
+},
+"SC-CM1-106": {
+"enonce": "¿Qué es la energía potencial?",
+"choix": [
+"La energía del movimiento",
+"La energía almacenada debida a la posición de un objeto",
+"La energía térmica"
+],
+"rep": "La energía almacenada debida a la posición de un objeto",
+"hint": "Piensa en una piedra en lo alto de una montaña, aunque esté quieta."
+},
+"SC-CM2-009": {
+"enonce": "¿Qué es la mitosis?",
+"choix": [
+"Una división que produce gametos",
+"La muerte celular programada",
+"Una división que produce dos células hijas idénticas"
+],
+"rep": "Una división que produce dos células hijas idénticas",
+"hint": "Mitosis: crecimiento y reparación. Meiosis: reproducción sexual (gametos)."
+},
+"SC-CM2-046": {
+"enonce": "¿Cómo se llama la parte del átomo con carga negativa?",
+"choix": [
+"el protón",
+"el neutrón",
+"el electrón",
+"el núcleo"
+],
+"rep": "el electrón",
+"hint": "Gira alrededor del núcleo."
+},
+"SC-CM2-061": {
+"enonce": "¿Cuál es la función del ADN?",
+"choix": [
+"producir energía",
+"llevar la información genética",
+"filtrar la sangre",
+"digerir"
+],
+"rep": "llevar la información genética",
+"hint": "Es como la receta de la vida."
+},
+"SC-CM2-081": {
+"enonce": "¿Qué es la selección natural?",
+"choix": [
+"los más fuertes se comen a los demás",
+"los individuos mejor adaptados sobreviven y se reproducen",
+"el azar lo elige todo",
+"las especies no cambian"
+],
+"rep": "los individuos mejor adaptados sobreviven y se reproducen",
+"hint": "Piensa en Darwin."
+},
+"SC-CM2-112": {
+"enonce": "¿Cómo se llama la transmisión de calor por contacto?",
+"choix": [
+"la convección",
+"la radiación",
+"la conducción térmica",
+"la evaporación"
+],
+"rep": "la conducción térmica",
+"hint": "Un metal caliente quema la mano que lo toca."
+},
+"SC-LY-038": {
+"enonce": "Una persona tiene, para un mismo gen, un alelo dominante y uno recesivo. ¿Qué alelo se expresa?",
+"choix": [
+"el alelo dominante",
+"el alelo recesivo",
+"ninguno de los dos",
+"depende de la edad"
+],
+"rep": "el alelo dominante",
+"hint": "El nombre de cada alelo describe cómo se comporta cuando los dos están juntos."
+},
+"SC-LY-073": {
+"enonce": "Un alelo es una de las formas posibles de un…",
+"choix": [
+"gen",
+"cromosoma",
+"célula",
+"nucleótido"
+],
+"rep": "gen",
+"hint": "Ejemplo: alelo marrón o azul para el color de los ojos."
+},
+"SC-LY-074": {
+"enonce": "La potencia eléctrica P = U × I tiene como unidad el…",
+"choix": [
+"vatio (W)",
+"julio (J)",
+"newton (N)",
+"pascal (Pa)"
+],
+"rep": "vatio (W)",
+"hint": "Se obtiene multiplicando voltios por amperios."
+},
+"LG-4E-514": {
+"enonce": "¿Cuál es la negación de «Hugo tiene una bici Y un monopatín»?",
+"choix": [
+"Hugo no tiene ni bici ni monopatín",
+"Hugo no tiene bici o no tiene monopatín",
+"Hugo tiene bici pero no monopatín",
+"Hugo tiene monopatín pero no bici"
+],
+"rep": "Hugo no tiene bici o no tiene monopatín",
+"hint": "Basta con que falte una de las dos cosas para que la frase sea falsa.",
+"expl": "«A y B» es falso en cuanto falta uno. La negación de «A Y B» es «no A O no B»."
+},
+"LG-5-001": {
+"enonce": "El problema de la parada (Turing) muestra que algunos problemas son…",
+"choix": [
+"indecidibles: ningún algoritmo puede resolverlos",
+"siempre resolubles con tiempo suficiente",
+"resolubles solo con ordenadores cuánticos"
+],
+"rep": "indecidibles: ningún algoritmo puede resolverlos",
+"hint": "Turing, 1936: en general no se puede decidir si un programa se va a detener."
+},
+"LG-5-006": {
+"enonce": "La «prueba diabólica»: ¿por qué suele ser muy difícil demostrar que algo no existe?",
+"choix": [
+"No encontrar nada no demuestra la ausencia: no se ha podido examinar todo",
+"Siempre es fácil demostrar que algo no existe",
+"La lógica prohíbe toda prueba negativa"
+],
+"rep": "No encontrar nada no demuestra la ausencia: no se ha podido examinar todo",
+"hint": "¿Se puede de verdad registrar todo el universo?"
+},
+"LG-6-001": {
+"enonce": "En la lógica de Aristóteles, ¿qué es un silogismo?",
+"choix": [
+"Un razonamiento en 3 partes: premisa mayor, premisa menor y conclusión",
+"Una tautología",
+"Una definición"
+],
+"rep": "Un razonamiento en 3 partes: premisa mayor, premisa menor y conclusión",
+"hint": "Barbara: todos los M son P. Todos los S son M. Luego todos los S son P."
+},
+"LG-6-004": {
+"enonce": "En lógica de predicados, «∀x ∃y (y > x)» significa…",
+"choix": [
+"Para todo número hay otro mayor",
+"Hay un número mayor que todos",
+"Todos los números son iguales"
+],
+"rep": "Para todo número hay otro mayor",
+"hint": "Lee en orden: «para todo x, existe un y tal que…»; el y puede depender de x."
+},
+"LG-6-005": {
+"enonce": "¿Qué es una «falacia»?",
+"choix": [
+"Un argumento que parece válido pero contiene un error oculto",
+"Un razonamiento perfectamente lógico",
+"Una hipótesis científica"
+],
+"rep": "Un argumento que parece válido pero contiene un error oculto",
+"hint": "«Los gatos tienen 4 patas. Mi animal tiene 4 patas. Luego mi animal es un gato»: ¿dónde está el fallo?"
+},
+"LG-6-006": {
+"enonce": "El teorema de Pitágoras es una verdad…",
+"choix": [
+"deductiva (demostrada a partir de axiomas)",
+"inductiva (observada en la experiencia)",
+"abductiva (la mejor explicación)"
+],
+"rep": "deductiva (demostrada a partir de axiomas)",
+"hint": "En la geometría euclídea, el teorema se deduce lógicamente de los axiomas."
+},
+"LG-6-007": {
+"enonce": "La «circularidad» de un razonamiento (petición de principio) consiste en…",
+"choix": [
+"usar la conclusión como premisa",
+"usar demasiadas premisas",
+"sacar conclusiones demasiado deprisa"
+],
+"rep": "usar la conclusión como premisa",
+"hint": "Ejemplo: «Este libro dice la verdad, porque en él pone que dice la verdad»."
+},
+"LG-6-013": {
+"enonce": "¿Qué es un «axioma» en matemáticas?",
+"choix": [
+"Una verdad aceptada sin demostración, base del sistema",
+"Un teorema difícil",
+"Una hipótesis provisional"
+],
+"rep": "Una verdad aceptada sin demostración, base del sistema",
+"hint": "Euclides: «por dos puntos pasa una única recta» (se acepta así)."
+},
+"LG-6-018": {
+"enonce": "El razonamiento contrafáctico: «Si hubiera estudiado, habría aprobado». ¿Para qué sirve este tipo de pensamiento?",
+"choix": [
+"Para explorar posibilidades que no ocurrieron y entender las causas",
+"Para volver al pasado",
+"Para predecir el futuro con certeza"
+],
+"rep": "Para explorar posibilidades que no ocurrieron y entender las causas",
+"hint": "Imaginamos qué habría pasado de otra forma para entender por qué ocurrieron las cosas."
+},
+"LG-6-019": {
+"enonce": "La «falsabilidad» de Popper distingue la ciencia de lo que no es ciencia. ¿Qué significa?",
+"choix": [
+"Una teoría científica tiene que poder ser refutada por la experiencia",
+"Una teoría científica tiene que ser verdadera",
+"Una teoría científica tiene que estar verificada"
+],
+"rep": "Una teoría científica tiene que poder ser refutada por la experiencia",
+"hint": "La astrología no es falsable: se adapta a todo."
+},
+"LG-6-020": {
+"enonce": "¿Qué es la puerta lógica NAND (NO-Y)? ¿Por qué es universal?",
+"choix": [
+"Con solo puertas NAND se pueden simular todas las operaciones lógicas",
+"NAND = Y + O",
+"NAND es lo contrario de O"
+],
+"rep": "Con solo puertas NAND se pueden simular todas las operaciones lógicas",
+"hint": "NAND(A, A) da NO A… y con NO e Y, ¿qué más se puede construir?"
+},
+"LG-6-023": {
+"enonce": "Wittgenstein (Tractatus): «Los límites de mi lenguaje significan los límites de mi mundo». ¿Qué idea expresa esta frase?",
+"choix": [
+"Lo que puedo pensar y conocer está limitado por lo que mi lenguaje puede decir",
+"El mundo físico es pequeño",
+"La lógica no sirve para nada"
+],
+"rep": "Lo que puedo pensar y conocer está limitado por lo que mi lenguaje puede decir",
+"hint": "El Tractatus termina así: «De lo que no se puede hablar, hay que callar»."
+},
+"LG-6-024": {
+"enonce": "Según Zenón, el movimiento es imposible (Aquiles nunca alcanza a la tortuga). ¿Cuál es la refutación matemática moderna?",
+"choix": [
+"Las series infinitas que convergen a un límite finito resuelven la paradoja",
+"No se puede demostrar el movimiento",
+"Zenón tenía razón matemáticamente"
+],
+"rep": "Las series infinitas que convergen a un límite finito resuelven la paradoja",
+"hint": "1/2 + 1/4 + 1/8 + … = 1: infinitos pasos pueden sumar algo finito."
+},
+"LG-6-028": {
+"enonce": "En teoría de la decisión, la esperanza matemática es…",
+"choix": [
+"la suma de los valores ponderados por sus probabilidades",
+"el valor más probable",
+"el valor máximo posible"
+],
+"rep": "la suma de los valores ponderados por sus probabilidades",
+"hint": "Juego: se ganan 10 € con probabilidad 0,5 y 0 € si no; de media se ganan 5 €. ¿Cómo se obtiene ese 5?"
+},
+"LG-6-029": {
+"enonce": "«Modus tollens»: si P→Q y NO Q, entonces…",
+"choix": [
+"NO P",
+"P",
+"Q es falso y P es falso a la vez"
+],
+"rep": "NO P",
+"hint": "Si la consecuencia es falsa, ¿puede ser verdadera la condición?"
+},
+"LG-6-100": {
+"enonce": "Si A ⊂ B y B ⊂ C, entonces…",
+"choix": [
+"A ⊂ C",
+"C ⊂ A",
+"A = C"
+],
+"rep": "A ⊂ C",
+"hint": "Piensa en la transitividad de la inclusión."
+},
+"LG-CE1-002": {
+"enonce": "Si P entonces Q. P es verdadero. Q es…",
+"choix": [
+"verdadero",
+"falso",
+"quizá verdadero"
+],
+"rep": "verdadero",
+"hint": "Es el modus ponens: si se cumple la condición, se cumple la consecuencia."
+},
+"LG-CE1-006": {
+"enonce": "Reducción al absurdo: «Si 2 fuera impar…». ¿Para qué sirve este razonamiento?",
+"choix": [
+"Para mostrar que una hipótesis lleva a una contradicción",
+"Para demostrar que 2 es impar",
+"Para ilustrar los números pares"
+],
+"rep": "Para mostrar que una hipótesis lleva a una contradicción",
+"hint": "¿Qué pasa si suponemos algo falso y seguimos razonando?"
+},
+"LG-CE1-008": {
+"enonce": "Inducción: hemos visto 100 cisnes blancos y concluimos que «todos los cisnes son blancos». Esta conclusión es…",
+"choix": [
+"probable pero no segura",
+"segura",
+"falsa"
+],
+"rep": "probable pero no segura",
+"hint": "¿Bastaría un solo cisne negro para refutarla? Existen en Australia."
+},
+"LG-CE1-010": {
+"enonce": "«He visto 50 cuervos negros, así que todos los cuervos son negros». Este razonamiento es una…",
+"choix": [
+"inducción",
+"deducción",
+"abducción"
+],
+"rep": "inducción",
+"hint": "Se parte de casos observados para sacar una regla general: ¿cómo se llama este tipo de razonamiento?"
+},
+"LG-CE1-012": {
+"enonce": "Verdadero o falso: «Si A entonces B» equivale a «Si B entonces A».",
+"choix": [
+"Falso",
+"Verdadero",
+"A veces verdadero"
+],
+"rep": "Falso",
+"hint": "«Si llueve, me mojo» no es lo mismo que «si me mojo, llueve» (me puedo mojar de otra forma)."
+},
+"LG-CE1-014": {
+"enonce": "Lógica de conjuntos: «Animales» ∩ «Voladores» = ¿qué?",
+"choix": [
+"Los animales que vuelan",
+"Todos los animales",
+"Todos los seres que vuelan"
+],
+"rep": "Los animales que vuelan",
+"hint": "∩ = intersección = lo que está en LOS DOS conjuntos."
+},
+"LG-CE1-015": {
+"enonce": "«Ni A ni B» significa: A es ___ y B es ___.",
+"choix": [
+"falso / falso",
+"verdadero / falso",
+"falso / verdadero"
+],
+"rep": "falso / falso",
+"hint": "«Ni» niega cada una de las dos partes."
+},
+"LG-CE1-019": {
+"enonce": "¿Cuál es la negación de «Todos los gatos son grises»?",
+"choix": [
+"Al menos un gato no es gris",
+"Ningún gato es gris",
+"Todos los gatos son negros"
+],
+"rep": "Al menos un gato no es gris",
+"hint": "¿Qué basta con encontrar para demostrar que la afirmación es falsa?"
+},
+"LG-CE1-024": {
+"enonce": "P o Q es verdadero. P es falso. Entonces Q es…",
+"choix": [
+"verdadero",
+"falso",
+"quizá verdadero"
+],
+"rep": "verdadero",
+"hint": "Silogismo disyuntivo: en «P o Q», al menos una de las dos es verdadera."
+},
+"LG-CE1-027": {
+"enonce": "Lógica binaria: 1 Y 0 = ?",
+"choix": [
+"0",
+"1",
+"2"
+],
+"rep": "0",
+"hint": "En lógica booleana, Y es verdadero solo si LOS DOS son verdaderos."
+},
+"LG-CE2-001": {
+"enonce": "Si P → Q y Q → R, entonces P → … Es la ley de…",
+"choix": [
+"R (transitividad de la implicación)",
+"P (reflexividad)",
+"No-P"
+],
+"rep": "R (transitividad de la implicación)",
+"hint": "Encadena las dos implicaciones una tras otra."
+},
+"LG-CE2-003": {
+"enonce": "«Necesario» o «suficiente»: ser humano es ___ para ser mortal.",
+"choix": [
+"suficiente",
+"necesario",
+"ni lo uno ni lo otro"
+],
+"rep": "suficiente",
+"hint": "Todos los humanos son mortales… pero ¿todos los mortales son humanos?"
+},
+"LG-CE2-005": {
+"enonce": "Sucesión de Fibonacci: 1, 1, 2, 3, 5, 8, 13, 21… ¿Qué pasa con el cociente entre dos términos seguidos a medida que avanzamos?",
+"choix": [
+"Tiende al número áureo (≈1,618)",
+"Tiende a 2",
+"Se mantiene constante"
+],
+"rep": "Tiende al número áureo (≈1,618)",
+"hint": "Calcula 21/13 y luego 89/55: ¿a qué valor se acercan estos cocientes?"
+},
+"LG-CE2-008": {
+"enonce": "Tabla de verdad: (P Y Q) es verdadero solo si…",
+"choix": [
+"P es verdadero Y Q es verdadero",
+"P es verdadero O Q es verdadero",
+"P es falso"
+],
+"rep": "P es verdadero Y Q es verdadero",
+"hint": "«Y» es más exigente que «O»."
+},
+"LG-CE2-010": {
+"enonce": "La navaja de Ockham: ante dos explicaciones, ¿cuál hay que preferir?",
+"choix": [
+"La más sencilla que explique todos los hechos",
+"La más complicada",
+"La que viene de una autoridad"
+],
+"rep": "La más sencilla que explique todos los hechos",
+"hint": "Ockham: no hay que multiplicar los entes sin necesidad."
+},
+"LG-CM1-001": {
+"enonce": "Ley de De Morgan: NO(A Y B) = ?",
+"choix": [
+"NO(A) O NO(B)",
+"NO(A) Y NO(B)",
+"A O B"
+],
+"rep": "NO(A) O NO(B)",
+"hint": "Para que «A Y B» sea falso, ¿tienen que ser falsos los dos o basta con uno?"
+},
+"LG-CM1-002": {
+"enonce": "El algoritmo de ordenación por burbuja intercambia elementos vecinos. Su complejidad es…",
+"choix": [
+"O(n²) en el peor caso",
+"O(n) siempre",
+"O(log n)"
+],
+"rep": "O(n²) en el peor caso",
+"hint": "Con n elementos se hacen como mucho n × (n − 1)/2 comparaciones."
+},
+"LG-CM1-004": {
+"enonce": "Un grafo tiene 5 nodos. ¿Cuántas aristas puede tener como máximo (grafo completo)?",
+"choix": [
+"10",
+"15",
+"5"
+],
+"rep": "10",
+"hint": "Cada pareja de nodos puede estar unida: cuenta cuántas parejas hay."
+},
+"LG-CM1-005": {
+"enonce": "La recursión se define como…",
+"choix": [
+"una función que se llama a sí misma, con un caso base",
+"un bucle infinito",
+"un algoritmo iterativo"
+],
+"rep": "una función que se llama a sí misma, con un caso base",
+"hint": "Factorial(n) = n × Factorial(n − 1), con Factorial(0) = 1."
+},
+"LG-CM1-008": {
+"enonce": "En matemáticas, ¿qué significa la expresión «∃x, P(x)»?",
+"choix": [
+"Existe al menos un x tal que P(x) es verdadero",
+"Para todo x, P(x) es verdadero",
+"No existe ningún x tal que P(x)"
+],
+"rep": "Existe al menos un x tal que P(x) es verdadero",
+"hint": "El símbolo ∃ parece una E al revés: es uno de los dos cuantificadores; el otro es ∀."
+},
+"LG-CM2-004": {
+"enonce": "Complejidad de algoritmos: un algoritmo O(n log n) es más rápido que uno O(n²) para…",
+"choix": [
+"entradas grandes (n grande)",
+"entradas pequeñas",
+"siempre"
+],
+"rep": "entradas grandes (n grande)",
+"hint": "Para n = 10: n² = 100 frente a n log₂ n ≈ 33. Para n = 1000: n² = 1 000 000 frente a n log n ≈ 10 000."
+},
+"LG-CM2-008": {
+"enonce": "El razonamiento abductivo (Peirce): «La hierba está mojada, así que probablemente ha llovido». Es…",
+"choix": [
+"la mejor explicación disponible, pero no segura",
+"una certeza lógica",
+"un error de razonamiento"
+],
+"rep": "la mejor explicación disponible, pero no segura",
+"hint": "¿Y si la hierba se mojó con el aspersor?"
+},
+"LG-CM2-009": {
+"enonce": "Lógica epistémica: «Sé que P» frente a «Creo que P». ¿Cuál es la diferencia filosófica?",
+"choix": [
+"Saber implica verdad y justificación; creer no implica la verdad",
+"«Creer» es más fuerte que «saber»",
+"No hay ninguna diferencia formal"
+],
+"rep": "Saber implica verdad y justificación; creer no implica la verdad",
+"hint": "En el Teeteto, Platón examina (sin aceptarla del todo) la idea de que el conocimiento sería una opinión verdadera acompañada de una razón."
+},
+"LG-CM2-092": {
+"enonce": "Si P es falso, entonces no-P es…",
+"choix": [
+"falso",
+"verdadero",
+"indeterminado",
+"imposible"
+],
+"rep": "verdadero",
+"hint": "Piensa en lo que hace una negación."
+},
+"LG-LY-008": {
+"enonce": "El problema de la «justificación de la inducción» (Hume): ¿se puede justificar la inducción sin caer en un círculo?",
+"choix": [
+"No: toda justificación de la inducción usa la propia inducción",
+"Sí, por deducción",
+"Sí, por la experiencia"
+],
+"rep": "No: toda justificación de la inducción usa la propia inducción",
+"hint": "Si dices «la inducción siempre ha funcionado», ¿qué tipo de razonamiento estás usando?"
+},
+"LG-LY-501": {
+"enonce": "Progresión aritmética: u₀ = 3 y diferencia 5. ¿Cuánto vale u₂₀?",
+"choix": [
+"103",
+"100",
+"108",
+"98"
+],
+"rep": "103",
+"hint": "En una progresión aritmética, uₙ = u₀ + n × d.",
+"expl": "uₙ = u₀ + n × d, así que u₂₀ = 3 + 20 × 5 = 103."
+},
+"LG-LY-502": {
+"enonce": "Progresión geométrica: u₀ = 2 y razón 3. ¿Cuánto vale u₄?",
+"choix": [
+"162",
+"54",
+"486",
+"24"
+],
+"rep": "162",
+"hint": "En una progresión geométrica, uₙ = u₀ × rⁿ.",
+"expl": "uₙ = u₀ × rⁿ, así que u₄ = 2 × 3⁴ = 2 × 81 = 162."
+},
+"LG-LY-503": {
+"enonce": "Progresión aritmética con u₃ = 10 y u₇ = 22. ¿Cuál es su diferencia?",
+"choix": [
+"3",
+"4",
+"12",
+"2"
+],
+"rep": "3",
+"hint": "Entre u₃ y u₇, ¿cuántas veces se suma la diferencia?",
+"expl": "De u₃ a u₇ se suma 4 veces la diferencia: 22 − 10 = 12 = 4d, así que d = 3."
+},
+"LG-LY-504": {
+"enonce": "¿Cuánto vale 1 + 2 + 4 + 8 + … + 2⁹?",
+"choix": [
+"1023",
+"1024",
+"512",
+"2047"
+],
+"rep": "1023",
+"hint": "Calcula 1 + 2, 1 + 2 + 4, 1 + 2 + 4 + 8… y compáralo con las potencias de 2.",
+"expl": "Suma geométrica: 1 + 2 + … + 2⁹ = (2¹⁰ − 1)/(2 − 1) = 1024 − 1 = 1023."
+},
+"LG-LY-505": {
+"enonce": "¿Cuánto vale la suma de los impares 1 + 3 + 5 + … + 99?",
+"choix": [
+"2500",
+"2450",
+"5000",
+"2550"
+],
+"rep": "2500",
+"hint": "1 = 1², 1 + 3 = 2², 1 + 3 + 5 = 3²…",
+"expl": "Hay 50 impares del 1 al 99, y la suma de los n primeros impares vale n²: 50² = 2500."
+},
+"LG-LY-506": {
+"enonce": "u₀ = 0 y uₙ₊₁ = uₙ + 2n + 1. ¿Cuánto vale u₅?",
+"choix": [
+"25",
+"36",
+"16",
+"30"
+],
+"rep": "25",
+"hint": "Calcula u₁, u₂, u₃ y fíjate en lo que sale.",
+"expl": "Se obtiene 0, 1, 4, 9, 16, 25: uₙ = n², porque (n + 1)² = n² + 2n + 1. Así que u₅ = 25."
+},
+"LG-LY-507": {
+"enonce": "u₀ = 3 y uₙ₊₁ = 2uₙ − 1. ¿Cuánto vale u₃?",
+"choix": [
+"17",
+"9",
+"33",
+"15"
+],
+"rep": "17",
+"hint": "Calcula los términos uno a uno.",
+"expl": "u₁ = 2 × 3 − 1 = 5, u₂ = 2 × 5 − 1 = 9, u₃ = 2 × 9 − 1 = 17."
+},
+"LG-LY-508": {
+"enonce": "¿Cuál de estas sucesiones es una progresión aritmética?",
+"choix": [
+"uₙ = 3n − 2",
+"uₙ = n²",
+"uₙ = 2ⁿ",
+"uₙ = 1/(n + 1)"
+],
+"rep": "uₙ = 3n − 2",
+"hint": "Busca aquella en la que uₙ₊₁ − uₙ es constante.",
+"expl": "uₙ₊₁ − uₙ = 3(n + 1) − 2 − (3n − 2) = 3, constante: progresión aritmética de diferencia 3."
+},
+"LG-LY-509": {
+"enonce": "Se invierten 1000 € al 2 % de interés compuesto anual. ¿Qué sucesión describe el capital?",
+"choix": [
+"geométrica de razón 1,02",
+"aritmética de diferencia 20",
+"geométrica de razón 0,02",
+"aritmética de diferencia 1,02"
+],
+"rep": "geométrica de razón 1,02",
+"hint": "Aumentar un 2 % es multiplicar ¿por cuánto?",
+"expl": "Cada año el capital se multiplica por 1 + 2/100 = 1,02: es una progresión geométrica de razón 1,02."
+},
+"LG-LY-510": {
+"enonce": "Se invierten 500 € al 3 % de interés simple (calculado cada año sobre 500 €). ¿Qué sucesión describe el capital?",
+"choix": [
+"aritmética de diferencia 15",
+"geométrica de razón 1,03",
+"aritmética de diferencia 3",
+"geométrica de razón 15"
+],
+"rep": "aritmética de diferencia 15",
+"hint": "¿Son siempre iguales los intereses de cada año?",
+"expl": "Cada año se suma el 3 % de 500 €, es decir, 15 € fijos: se suma una constante, progresión aritmética de diferencia 15."
+},
+"LG-LY-511": {
+"enonce": "Un valor de 1000 baja un 10 % cada año. ¿Al cabo de cuántos años queda por debajo de 500?",
+"choix": [
+"7",
+"6",
+"5",
+"8"
+],
+"rep": "7",
+"hint": "Calcula 0,9ⁿ para n = 5, 6 y 7.",
+"expl": "Buscamos 0,9ⁿ < 0,5. 0,9⁶ ≈ 0,531 y 0,9⁷ ≈ 0,478: es al cabo de 7 años."
+},
+"LG-LY-512": {
+"enonce": "Una hoja de 0,1 mm de grosor se dobla por la mitad 10 veces. ¿Qué grosor se obtiene?",
+"choix": [
+"aprox. 10 cm",
+"aprox. 1 cm",
+"aprox. 2 mm",
+"aprox. 1 m"
+],
+"rep": "aprox. 10 cm",
+"hint": "Cada doblez duplica el grosor: calcula 2¹⁰.",
+"expl": "El grosor se multiplica por 2¹⁰ = 1024: 0,1 × 1024 ≈ 102 mm, es decir, unos 10 cm."
+},
+"LG-LY-513": {
+"enonce": "Una población de bacterias se duplica cada 20 minutos. ¿Por cuánto se multiplica en 2 horas?",
+"choix": [
+"64",
+"6",
+"12",
+"32"
+],
+"rep": "64",
+"hint": "¿Cuántos periodos de 20 min hay en 2 horas?",
+"expl": "2 h = 6 periodos de 20 min. Se duplica 6 veces: 2⁶ = 64."
+},
+"LG-LY-514": {
+"enonce": "1 + 1/2 + 1/4 + 1/8 + …: al sumar cada vez más términos, la suma se acerca a…",
+"choix": [
+"2",
+"1",
+"1,5",
+"el infinito"
+],
+"rep": "2",
+"hint": "Siempre falta un poquito para llegar a un valor: ¿cuál?",
+"expl": "1 + 1/2 + … + 1/2ⁿ = 2 − 1/2ⁿ. Falta 1/2ⁿ, que se hace diminuto: la suma se acerca a 2 sin pasarlo."
+},
+"LG-LY-515": {
+"enonce": "Tablero de ajedrez: 1 grano en la 1.ª casilla y luego el doble en cada casilla. ¿Cuántos granos hay en total en las 64 casillas?",
+"choix": [
+"2⁶⁴ − 1",
+"2⁶⁴",
+"64²",
+"2⁶³"
+],
+"rep": "2⁶⁴ − 1",
+"hint": "Con 2 casillas: 1 + 2 = 3 = 2² − 1. ¿Y con 3?",
+"expl": "Suma geométrica: 1 + 2 + … + 2⁶³ = 2⁶⁴ − 1. Solo la última casilla tiene 2⁶³ granos."
+},
+"LG-LY-516": {
+"enonce": "Collatz: si n es par, se divide entre 2; si no, se calcula 3n + 1. Empezando en 6, ¿cuántos pasos hacen falta para llegar a 1?",
+"choix": [
+"8",
+"7",
+"9",
+"6"
+],
+"rep": "8",
+"hint": "Escribe la sucesión: 6, 3, 10…",
+"expl": "6 → 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1: hacen falta 8 pasos."
+},
+"LG-LY-517": {
+"enonce": "Subimos una escalera de 5 escalones, de 1 en 1 o de 2 en 2. ¿De cuántas formas distintas se puede?",
+"choix": [
+"8",
+"5",
+"10",
+"13"
+],
+"rep": "8",
+"hint": "Para n escalones, el último paso sube 1 o 2 escalones.",
+"expl": "Formas para n escalones = formas para n − 1 + formas para n − 2: 1, 2, 3, 5, 8. Para 5 escalones: 8."
+},
+"LG-LY-518": {
+"enonce": "A y B: P(A ∩ B) = 0,12 y P(A) = 0,4. ¿Cuánto vale la probabilidad de B condicionada a A?",
+"choix": [
+"0,3",
+"0,048",
+"0,52",
+"0,28"
+],
+"rep": "0,3",
+"hint": "P(B|A) = P(A ∩ B) ÷ P(A).",
+"expl": "P(B|A) = P(A ∩ B) / P(A) = 0,12 / 0,4 = 0,3."
+},
+"LG-LY-519": {
+"enonce": "A y B son independientes, P(A) = 0,5 y P(B) = 0,4. ¿Cuánto vale P(A ∩ B)?",
+"choix": [
+"0,2",
+"0,9",
+"0,1",
+"0,45"
+],
+"rep": "0,2",
+"hint": "Con sucesos independientes, se multiplica.",
+"expl": "A y B independientes ⇔ P(A ∩ B) = P(A) × P(B) = 0,5 × 0,4 = 0,2."
+},
+"LG-LY-520": {
+"enonce": "P(A) = 0,5, P(B) = 0,4 y P(A ∩ B) = 0,1. ¿Cuánto vale P(A ∪ B)?",
+"choix": [
+"0,8",
+"0,9",
+"0,7",
+"0,2"
+],
+"rep": "0,8",
+"hint": "Si sumas P(A) y P(B), cuentas A ∩ B dos veces.",
+"expl": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0,5 + 0,4 − 0,1 = 0,8."
+},
+"LG-LY-521": {
+"enonce": "Árbol: P(A) = 0,3; P(B|A) = 0,5; P(B|Ā) = 0,2. ¿Cuánto vale P(B)?",
+"choix": [
+"0,29",
+"0,7",
+"0,35",
+"0,15"
+],
+"rep": "0,29",
+"hint": "Suma los caminos del árbol que llevan a B.",
+"expl": "Probabilidad total: P(B) = 0,3 × 0,5 + 0,7 × 0,2 = 0,15 + 0,14 = 0,29."
+},
+"LG-LY-522": {
+"enonce": "Se dice que dos sucesos A y B son incompatibles cuando…",
+"choix": [
+"A ∩ B = ∅",
+"P(A ∩ B) = P(A) × P(B)",
+"A ∪ B = Ω",
+"P(A) = P(B)"
+],
+"rep": "A ∩ B = ∅",
+"hint": "Incompatibles: ¿pueden ocurrir a la vez?",
+"expl": "Incompatibles significa que no pueden ocurrir juntos: su intersección está vacía. No hay que confundirlo con independientes."
+},
+"LG-LY-523": {
+"enonce": "Se saca una carta de una baraja francesa de 32 cartas. A: «as», B: «corazones». ¿Son A y B independientes?",
+"choix": [
+"Sí, porque P(A ∩ B) = P(A) × P(B)",
+"No, porque el as de corazones está en los dos",
+"No, porque no son incompatibles",
+"Sí, porque son incompatibles"
+],
+"rep": "Sí, porque P(A ∩ B) = P(A) × P(B)",
+"hint": "Calcula P(A), P(B) y P(A ∩ B) (el as de corazones).",
+"expl": "P(A) = 4/32 = 1/8, P(B) = 8/32 = 1/4, P(A ∩ B) = 1/32 = 1/8 × 1/4: son independientes."
+},
+"LG-LY-524": {
+"enonce": "El 1 % de la población está enferma. La prueba da positivo en el 99 % de los enfermos y en el 1 % de las personas sanas. Si das positivo, ¿qué probabilidad hay de que estés enfermo?",
+"choix": [
+"50 %",
+"99 %",
+"1 %",
+"90 %"
+],
+"rep": "50 %",
+"hint": "Con 10 000 personas, cuenta los positivos verdaderos y los falsos positivos.",
+"expl": "De 10 000: 100 enfermos, de los que 99 dan positivo; 9900 sanos, de los que 99 son falsos positivos. De 198 positivos, 99 están enfermos: 50 %."
+},
+"LG-LY-525": {
+"enonce": "Concurso de televisión: 3 puertas y 1 coche. Eliges una y el presentador abre una puerta perdedora. Si cambias, tu probabilidad de ganar es…",
+"choix": [
+"2/3",
+"1/2",
+"1/3",
+"1"
+],
+"rep": "2/3",
+"hint": "¿Qué probabilidad hay de que tu primera elección sea perdedora?",
+"expl": "Tu primera elección es perdedora con probabilidad 2/3; en ese caso, cambiar te hace ganar seguro. Así que cambiar gana 2 veces de cada 3."
+},
+"LG-LY-526": {
+"enonce": "Una familia tiene dos hijos y al menos uno es niño. ¿Qué probabilidad hay de que los dos sean niños?",
+"choix": [
+"1/3",
+"1/2",
+"1/4",
+"2/3"
+],
+"rep": "1/3",
+"hint": "Haz la lista de casos niño-niño, niño-niña, niña-niño, niña-niña y quita el que está excluido.",
+"expl": "Quedan 3 casos igual de probables: niño-niño, niño-niña, niña-niño. Solo uno tiene dos niños: 1/3."
+},
+"LG-LY-527": {
+"enonce": "En un grupo de 23 personas, la probabilidad de que al menos dos cumplan años el mismo día es de aproximadamente…",
+"choix": [
+"50 %",
+"6 %",
+"23 %",
+"90 %"
+],
+"rep": "50 %",
+"hint": "Cuenta las parejas de personas posibles: hay 253.",
+"expl": "Con 23 personas hay 253 parejas posibles. La probabilidad de que todos los cumpleaños sean distintos baja a un 49 %, así que hay un 50 % aproximadamente de coincidencia."
+},
+"LG-LY-528": {
+"enonce": "Se lanzan 3 monedas equilibradas. ¿Qué probabilidad hay de sacar exactamente 2 cruces?",
+"choix": [
+"3/8",
+"1/2",
+"2/3",
+"1/4"
+],
+"rep": "3/8",
+"hint": "Hay 8 resultados; ¿cuáles tienen exactamente 2 cruces?",
+"expl": "8 resultados igual de probables; XXC, XCX y CXX tienen exactamente 2 cruces: probabilidad 3/8."
+},
+"LG-LY-529": {
+"enonce": "Se lanza un dado 4 veces. ¿Qué probabilidad hay de sacar al menos un 6?",
+"choix": [
+"1 − (5/6)⁴",
+"4/6",
+"(1/6)⁴",
+"1 − (1/6)⁴"
+],
+"rep": "1 − (5/6)⁴",
+"hint": "Usa el suceso contrario: ningún 6.",
+"expl": "«Ningún 6» tiene probabilidad (5/6)⁴ porque los lanzamientos son independientes. Así que P(al menos un 6) = 1 − (5/6)⁴ ≈ 0,52."
+},
+"LG-LY-530": {
+"enonce": "Se sacan 2 cartas sin devolución de una baraja francesa de 32. ¿Qué probabilidad hay de sacar 2 ases?",
+"choix": [
+"3/248",
+"1/64",
+"1/8",
+"3/256"
+],
+"rep": "3/248",
+"hint": "En la 2.ª extracción quedan 3 ases entre 31 cartas.",
+"expl": "4/32 para el primer as y luego 3/31: 4/32 × 3/31 = 12/992 = 3/248."
+},
+"LG-LY-531": {
+"enonce": "Un código de 4 cifras. Si pruebas 3 códigos distintos al azar, ¿qué probabilidad hay de acertar?",
+"choix": [
+"3/10000",
+"1/10000",
+"3/1000",
+"1/3"
+],
+"rep": "3/10000",
+"hint": "¿Cuántos códigos de 4 cifras existen?",
+"expl": "Hay 10⁴ = 10 000 códigos igual de probables. 3 intentos distintos cubren 3 códigos: 3/10 000."
+},
+"LG-LY-532": {
+"enonce": "Se elige al azar un punto en un cuadrado de lado 2. ¿Qué probabilidad hay de que esté en el círculo inscrito?",
+"choix": [
+"π/4",
+"1/2",
+"π/2",
+"3/4"
+],
+"rep": "π/4",
+"hint": "Compara el área del círculo de radio 1 con el área del cuadrado.",
+"expl": "Área del círculo: π × 1² = π. Área del cuadrado: 4. Probabilidad = π/4 ≈ 0,785."
+},
+"LG-LY-533": {
+"enonce": "X es el resultado de un dado equilibrado de 6 caras. ¿Cuál es la esperanza de X?",
+"choix": [
+"3,5",
+"3",
+"4",
+"2,5"
+],
+"rep": "3,5",
+"hint": "Haz la media de los valores ponderada por sus probabilidades.",
+"expl": "E(X) = (1 + 2 + 3 + 4 + 5 + 6) × 1/6 = 21/6 = 3,5."
+},
+"LG-LY-534": {
+"enonce": "Dado: ganas 6 € si sacas un 6 y, si no, pierdes 1 €. ¿Cuál es la esperanza de ganancia?",
+"choix": [
+"1/6 €",
+"−1/6 €",
+"5/6 €",
+"0 €"
+],
+"rep": "1/6 €",
+"hint": "E = ganancia × probabilidad + pérdida × probabilidad.",
+"expl": "E = 6 × 1/6 + (−1) × 5/6 = 6/6 − 5/6 = 1/6 € por partida: el juego favorece al jugador."
+},
+"LG-LY-535": {
+"enonce": "Rifa: 100 papeletas a 2 €, un premio de 100 € y dos premios de 20 €. ¿Cuál es la esperanza de la ganancia neta de una papeleta?",
+"choix": [
+"−0,60 €",
+"1,40 €",
+"−2 €",
+"0 €"
+],
+"rep": "−0,60 €",
+"hint": "Calcula la esperanza de los premios y luego resta el precio de la papeleta.",
+"expl": "Premios: (100 + 20 + 20)/100 = 1,40 € de media. Ganancia neta: 1,40 − 2 = −0,60 €."
+},
+"LG-LY-536": {
+"enonce": "Muestra de tamaño 100: ¿cuánto se aleja como mucho la frecuencia de p, en el 95 % de los casos aproximadamente?",
+"choix": [
+"0,1",
+"0,01",
+"0,05",
+"0,2"
+],
+"rep": "0,1",
+"hint": "El margen vale aproximadamente 1/√n.",
+"expl": "En aproximadamente el 95 % de las muestras, la frecuencia está a menos de 1/√n de p: 1/√100 = 0,1."
+},
+"LG-LY-537": {
+"enonce": "¿Cuántos anagramas (palabras posibles, aunque no tengan sentido) se pueden formar con MATES?",
+"choix": [
+"120",
+"25",
+"60",
+"3125"
+],
+"rep": "120",
+"hint": "5 letras distintas: 5 opciones para la 1.ª posición, luego…",
+"expl": "5 letras distintas: 5 × 4 × 3 × 2 × 1 = 5! = 120 anagramas."
+},
+"LG-LY-538": {
+"enonce": "¿Cuántos anagramas distintos se pueden formar con la palabra ANNA?",
+"choix": [
+"6",
+"24",
+"12",
+"4"
+],
+"rep": "6",
+"hint": "Cambiar de sitio las dos A no crea una palabra nueva.",
+"expl": "4! = 24 permutaciones, pero cambiar las 2 A o las 2 N entre sí no cambia nada: 24 ÷ (2 × 2) = 6."
+},
+"LG-LY-539": {
+"enonce": "¿Cuántos subconjuntos (incluido el vacío) tiene un conjunto de 5 elementos?",
+"choix": [
+"32",
+"25",
+"120",
+"10"
+],
+"rep": "32",
+"hint": "Para cada elemento: se coge o no se coge.",
+"expl": "Cada elemento se coge o no: 2 opciones para cada uno de los 5, es decir, 2⁵ = 32 subconjuntos."
+},
+"LG-LY-540": {
+"enonce": "¿De cuántas formas se pueden elegir 2 delegados (sin orden) en una clase de 30?",
+"choix": [
+"435",
+"870",
+"60",
+"900"
+],
+"rep": "435",
+"hint": "Cuenta con orden y luego divide entre el número de órdenes posibles.",
+"expl": "Con orden: 30 × 29 = 870. Cada pareja se cuenta 2 veces: 870 ÷ 2 = 435."
+},
+"LG-LY-541": {
+"enonce": "Para ir de (0, 0) a (3, 2) dando solo pasos de una unidad hacia la derecha o hacia arriba, ¿cuántos caminos hay?",
+"choix": [
+"10",
+"6",
+"5",
+"32"
+],
+"rep": "10",
+"hint": "Un camino = 5 pasos, 2 de ellos hacia arriba: ¿dónde los colocas?",
+"expl": "Cada camino tiene 5 pasos, 2 hacia arriba. Elegir sus 2 posiciones entre 5: (5 × 4) ÷ 2 = 10 caminos."
+},
+"LG-LY-542": {
+"enonce": "8 equipos; cada uno juega 2 veces (ida y vuelta) contra cada uno de los demás. ¿Cuántos partidos hay?",
+"choix": [
+"56",
+"28",
+"64",
+"16"
+],
+"rep": "56",
+"hint": "Cada equipo recibe una vez en casa a cada uno de los otros 7.",
+"expl": "Cada equipo recibe a los otros 7: 8 × 7 = 56 partidos (28 parejas, que juegan 2 veces)."
+},
+"LG-LY-543": {
+"enonce": "Torneo por eliminatorias con 32 equipos. ¿Cuántos partidos hacen falta para tener un ganador?",
+"choix": [
+"31",
+"16",
+"32",
+"63"
+],
+"rep": "31",
+"hint": "Cada partido elimina exactamente a un equipo.",
+"expl": "Cada partido elimina a un equipo y hay que eliminar a 31: 31 partidos (16 + 8 + 4 + 2 + 1)."
+},
+"LG-LY-544": {
+"enonce": "¿Cuál es el contrarrecíproco de «Si n es par, entonces n² es par»?",
+"choix": [
+"Si n² es impar, entonces n es impar",
+"Si n² es par, entonces n es par",
+"Si n es impar, entonces n² es impar",
+"Si n es par, entonces n² es impar"
+],
+"rep": "Si n² es impar, entonces n es impar",
+"hint": "El contrarrecíproco de «A ⇒ B» es «no B ⇒ no A».",
+"expl": "El contrarrecíproco de A ⇒ B es no B ⇒ no A, siempre equivalente a la implicación. «Si n² es par…» sería el recíproco."
+},
+"LG-LY-545": {
+"enonce": "¿Cuál es la negación de «∀x ∈ ℝ, f(x) > 0»?",
+"choix": [
+"∃x ∈ ℝ, f(x) ≤ 0",
+"∀x ∈ ℝ, f(x) ≤ 0",
+"∃x ∈ ℝ, f(x) < 0",
+"∀x ∈ ℝ, f(x) < 0"
+],
+"rep": "∃x ∈ ℝ, f(x) ≤ 0",
+"hint": "«Para todo» pasa a ser «existe», y lo contrario de > es…",
+"expl": "Se intercambian ∀ y ∃ y se niega la propiedad: lo contrario de f(x) > 0 es f(x) ≤ 0 (no < 0)."
+},
+"LG-LY-546": {
+"enonce": "¿Cuál es la negación de «∃x ∈ ℝ, x² = −1»?",
+"choix": [
+"∀x ∈ ℝ, x² ≠ −1",
+"∃x ∈ ℝ, x² ≠ −1",
+"∀x ∈ ℝ, x² = 1",
+"∀x ∈ ℝ, x² = −1"
+],
+"rep": "∀x ∈ ℝ, x² ≠ −1",
+"hint": "«Existe» pasa a ser «para todo».",
+"expl": "Negar «existe x tal que P» da «para todo x, no P»: ∀x, x² ≠ −1 (que, por cierto, es verdadera)."
+},
+"LG-LY-548": {
+"enonce": "Para x real, «x = 2» es para «x² = 4» una condición…",
+"choix": [
+"suficiente pero no necesaria",
+"necesaria pero no suficiente",
+"necesaria y suficiente",
+"ni necesaria ni suficiente"
+],
+"rep": "suficiente pero no necesaria",
+"hint": "¿x = 2 implica x² = 4? ¿Y x² = 4 implica x = 2?",
+"expl": "x = 2 ⇒ x² = 4, así que es suficiente. Pero x = −2 también da x² = 4: no es necesaria."
+},
+"LG-LY-549": {
+"enonce": "Para un entero, «ser divisible entre 2» es para «ser divisible entre 6» una condición…",
+"choix": [
+"necesaria pero no suficiente",
+"suficiente pero no necesaria",
+"necesaria y suficiente",
+"ni necesaria ni suficiente"
+],
+"rep": "necesaria pero no suficiente",
+"hint": "¿Un múltiplo de 6 es par? ¿Un número par es múltiplo de 6?",
+"expl": "Divisible entre 6 ⇒ divisible entre 2: condición necesaria. Pero 4 es par sin ser múltiplo de 6: no es suficiente."
+},
+"LG-LY-550": {
+"enonce": "Para x real, ¿qué equivalencia es verdadera?",
+"choix": [
+"x² = 9 ⇔ x = 3 o x = −3",
+"x² = 9 ⇔ x = 3",
+"x² > 4 ⇔ x > 2",
+"√(x²) = x ⇔ x ≠ 0"
+],
+"rep": "x² = 9 ⇔ x = 3 o x = −3",
+"hint": "No olvides los números negativos.",
+"expl": "x² = 9 tiene dos soluciones, 3 y −3. Las demás olvidan los negativos: x = −3 da x² > 4 sin que x > 2."
+},
+"LG-LY-551": {
+"enonce": "¿Qué número es un contraejemplo de «para todo real x, x² > 9 ⇒ x > 3»?",
+"choix": [
+"−4",
+"4",
+"−3",
+"0"
+],
+"rep": "−4",
+"hint": "Busca un x con x² > 9 pero x ≤ 3.",
+"expl": "(−4)² = 16 > 9, pero −4 no es > 3: la implicación es falsa. Para −3, x² = 9 no es > 9."
+},
+"LG-LY-552": {
+"enonce": "Una implicación «P ⇒ Q» solo es falsa cuando…",
+"choix": [
+"P es verdadera y Q falsa",
+"P es falsa y Q verdadera",
+"P y Q son falsas",
+"P y Q son verdaderas"
+],
+"rep": "P es verdadera y Q falsa",
+"hint": "Una promesa «si P, entonces Q», ¿en qué caso se incumple?",
+"expl": "«P ⇒ Q» solo se incumple si P ocurre sin Q. Si P es falsa, la implicación es verdadera sea cual sea Q."
+},
+"LG-LY-553": {
+"enonce": "¿Cuántas parejas de valores (P, Q) hacen verdadera la implicación «P ⇒ Q»?",
+"choix": [
+"3",
+"1",
+"2",
+"4"
+],
+"rep": "3",
+"hint": "Hay 4 parejas posibles; solo una hace falsa la implicación.",
+"expl": "De las 4 parejas (V, V), (V, F), (F, V), (F, F), solo (V, F) hace falsa P ⇒ Q: 3 la hacen verdadera."
+},
+"LG-LY-555": {
+"enonce": "¿Por qué n(n + 1) siempre es par para un entero n?",
+"choix": [
+"Uno de los dos enteros consecutivos es par",
+"n² siempre es par",
+"n + 1 siempre es par",
+"Un producto de enteros siempre es par"
+],
+"rep": "Uno de los dos enteros consecutivos es par",
+"hint": "Distingue el caso de n par y el de n impar.",
+"expl": "Distinción de casos: si n es par, n(n + 1) también; si n es impar, n + 1 es par. El producto siempre es par."
+},
+"LG-LY-556": {
+"enonce": "Si n es un entero impar, n² − 1 siempre es divisible entre…",
+"choix": [
+"8",
+"3",
+"6",
+"5"
+],
+"rep": "8",
+"hint": "Factoriza n² − 1 y fíjate en n − 1 y n + 1.",
+"expl": "n² − 1 = (n − 1)(n + 1): dos pares consecutivos, uno de ellos múltiplo de 4. El producto es múltiplo de 8 (8, 24, 48…)."
+},
+"LG-LY-557": {
+"enonce": "Para saber si 97 es primo, ¿cuál es el mayor número primo que basta con probar?",
+"choix": [
+"7",
+"47",
+"11",
+"13"
+],
+"rep": "7",
+"hint": "Si 97 = a × b, uno de los dos factores es como mucho √97.",
+"expl": "Un posible divisor sería ≤ √97 ≈ 9,8. Se prueban 2, 3, 5 y 7: ninguno divide a 97, así que 97 es primo."
+},
+"LG-LY-558": {
+"enonce": "¿Cuál es la cifra de las unidades de 2²⁰²⁶?",
+"choix": [
+"4",
+"2",
+"6",
+"8"
+],
+"rep": "4",
+"hint": "Las unidades de 2, 4, 8, 16, 32… se repiten en ciclos.",
+"expl": "Las unidades siguen el ciclo 2, 4, 8, 6, de longitud 4. 2026 = 4 × 506 + 2: es la 2.ª del ciclo, así que 4."
+},
+"LG-LY-559": {
+"enonce": "¿Cuántos enteros hacen falta como mínimo para estar seguro de que dos tienen el mismo resto al dividir entre 4?",
+"choix": [
+"5",
+"4",
+"8",
+"3"
+],
+"rep": "5",
+"hint": "¿Cuántos restos posibles hay al dividir entre 4?",
+"expl": "Solo hay 4 restos posibles (0, 1, 2, 3). Con 5 enteros, dos comparten resto a la fuerza: principio del palomar."
+},
+"LG-LY-560": {
+"enonce": "A = {1, 2, 3, 4} y B = {3, 4, 5}. ¿Cuántos elementos tiene A ∪ B?",
+"choix": [
+"5",
+"7",
+"2",
+"4"
+],
+"rep": "5",
+"hint": "En una unión, los elementos comunes no se cuentan dos veces.",
+"expl": "A ∪ B = {1, 2, 3, 4, 5}: 5 elementos. Es 4 + 3 − 2, porque 3 y 4 están en los dos conjuntos."
+},
+"LG-LY-561": {
+"enonce": "¿Cuál es la intersección de los intervalos [1, 5] y [3, 8]?",
+"choix": [
+"[3, 5]",
+"[1, 8]",
+"[1, 3]",
+"(5, 8]"
+],
+"rep": "[3, 5]",
+"hint": "Busca los números reales que están a la vez en los dos intervalos.",
+"expl": "Un real está en los dos si es ≥ 3 y ≤ 5: la intersección es [3, 5]. [1, 8] es la unión."
+},
+"LG-LY-562": {
+"enonce": "En Python: s = 0 y luego «for i in range(5): s = s + i». ¿Cuánto vale s al final?",
+"choix": [
+"10",
+"15",
+"5",
+"4"
+],
+"rep": "10",
+"hint": "range(5) da i = 0, 1, 2, 3, 4.",
+"expl": "range(5) recorre 0, 1, 2, 3, 4 (sin el 5): s = 0 + 1 + 2 + 3 + 4 = 10."
+},
+"LG-LY-563": {
+"enonce": "n = 1 y luego «mientras n < 100: n = n × 3». ¿Cuál es el valor final de n?",
+"choix": [
+"243",
+"81",
+"100",
+"729"
+],
+"rep": "243",
+"hint": "Escribe los valores sucesivos de n y comprueba la condición cada vez.",
+"expl": "n toma los valores 1, 3, 9, 27, 81, 243. Con 81 la condición se cumple, se pasa a 243 y el bucle se detiene."
+},
+"LG-LY-564": {
+"enonce": "A dice: «B miente». B dice: «C miente». C dice: «A y B mienten». ¿Quién dice la verdad?",
+"choix": [
+"Solo B",
+"Solo A",
+"Solo C",
+"A y C"
+],
+"rep": "Solo B",
+"hint": "Supón que B miente y busca una contradicción.",
+"expl": "Si B mintiera, C diría la verdad, así que A y B mentirían; pero entonces «B miente» sería verdad: contradicción. B dice la verdad, A y C mienten."
+},
+"LG-LY-565": {
+"enonce": "Caballeros: siempre dicen la verdad; pícaros: siempre mienten. A dice «B es pícaro» y B dice «A y yo somos iguales». ¿Conclusión?",
+"choix": [
+"A caballero, B pícaro",
+"A pícaro, B caballero",
+"Dos caballeros",
+"Dos pícaros"
+],
+"rep": "A caballero, B pícaro",
+"hint": "Prueba la hipótesis «A es pícaro».",
+"expl": "Si A fuera pícaro, B sería caballero y diría la verdad: serían iguales, contradicción. A es caballero y B pícaro (y B, efectivamente, miente)."
+},
+"LG-LY-566": {
+"enonce": "«Ningún reptil tiene pelo. Algunos animales con pelo nadan.» ¿Qué conclusión es segura?",
+"choix": [
+"Algunos nadadores no son reptiles",
+"Ningún reptil nada",
+"Todos los nadadores tienen pelo",
+"Algunos reptiles nadan"
+],
+"rep": "Algunos nadadores no son reptiles",
+"hint": "¿Qué se sabe de los animales con pelo que nadan?",
+"expl": "Los animales con pelo que nadan no pueden ser reptiles: así que hay nadadores que no son reptiles. Lo demás no se puede deducir."
+},
+"LG-LY-567": {
+"enonce": "«Todos los A son B. Algunos B son C.» ¿Qué se puede concluir sobre A y C?",
+"choix": [
+"Nada seguro",
+"Algunos A son C",
+"Todos los A son C",
+"Ningún A es C"
+],
+"rep": "Nada seguro",
+"hint": "Los B que son C, ¿son forzosamente A?",
+"expl": "Los B que son C pueden estar todos fuera de A. Ejemplo: todos los gatos son animales y algunos animales vuelan."
+},
+"LG-LY-568": {
+"enonce": "¿Se puede dibujar sin levantar el lápiz (ni repasar) una figura en la que 4 vértices tienen un número impar de trazos?",
+"choix": [
+"No: hacen falta 0 o 2 vértices impares",
+"Sí, empezando por un vértice impar",
+"Sí, siempre es posible",
+"No: todos tienen que ser impares"
+],
+"rep": "No: hacen falta 0 o 2 vértices impares",
+"hint": "Cada vez que pasas por un vértice, entras y vuelves a salir.",
+"expl": "Salvo en la salida y la llegada, en cada vértice se entra y se sale: el número de trazos es par. Se permiten como mucho 2 vértices impares (teorema de Euler)."
+},
+"LG-LY-569": {
+"enonce": "Verdadero o falso: «Existe un real y tal que, para todo real x, y > x»",
+"choix": [
+"Falso: x = y + 1 la contradice",
+"Verdadero: basta con tomar un y muy grande",
+"Verdadero: porque ℝ es infinito",
+"Falso: porque y tiene que ser entero"
+],
+"rep": "Falso: x = y + 1 la contradice",
+"hint": "Si te dan un y, ¿puedes encontrar un x mayor?",
+"expl": "Para cualquier y, el real x = y + 1 cumple x > y: ningún real es mayor que todos los demás. El orden de ∃ y ∀ importa."
+},
+"MA-3E-001": {
+"enonce": "¿Qué dice el teorema de Bayes sobre P(A|B)?",
+"choix": [
+"P(A|B) = P(A)/P(B)",
+"P(A|B) = P(B|A)·P(A)/P(B)",
+"P(A|B) = P(A)·P(B)"
+],
+"rep": "P(A|B) = P(B|A)·P(A)/P(B)",
+"hint": "Sirve para invertir las probabilidades condicionadas."
+},
+"MA-3E-005": {
+"enonce": "Una función f dos veces derivable en un intervalo I es convexa en I si y solo si…",
+"choix": [
+"f' ≥ 0 en I",
+"f'' ≥ 0 en I",
+"f ≥ 0 en I"
+],
+"rep": "f'' ≥ 0 en I",
+"hint": "Convexa = curva en forma de «cuenco», por encima de sus tangentes: ¿cómo cambia la pendiente de las tangentes cuando x aumenta?"
+},
+"MA-3E-006": {
+"enonce": "¿Qué representa la desviación típica de una serie estadística?",
+"choix": [
+"El valor central",
+"El valor más frecuente",
+"La dispersión alrededor de la media"
+],
+"rep": "La dispersión alrededor de la media",
+"hint": "Desviación pequeña = valores agrupados. Grande = valores muy repartidos."
+},
+"MA-3E-008": {
+"enonce": "¿Qué es el determinante de una matriz 2×2 [[a, b], [c, d]]?",
+"choix": [
+"a + d",
+"ab + cd",
+"ad − bc"
+],
+"rep": "ad − bc",
+"hint": "La matriz es invertible si y solo si este número no es cero."
+},
+"MA-3E-010": {
+"enonce": "¿Qué dice el teorema de los valores intermedios (Bolzano)?",
+"choix": [
+"f es derivable",
+"Si f es continua en [a, b] y f(a) < 0 < f(b), entonces ∃c: f(c) = 0",
+"f alcanza su máximo"
+],
+"rep": "Si f es continua en [a, b] y f(a) < 0 < f(b), entonces ∃c: f(c) = 0",
+"hint": "Una función continua no puede «saltar» de un valor a otro sin pasar por todos los valores intermedios."
+},
+"MA-4E-001": {
+"enonce": "Deriva f(x) = x³ + 2x",
+"choix": [
+"3x + 2",
+"3x² + 2",
+"x² + 2"
+],
+"rep": "3x² + 2",
+"hint": "Regla: la derivada de xⁿ es n·xⁿ⁻¹."
+},
+"MA-4E-002": {
+"enonce": "¿Cuánto vale lím(x→∞) de 1/x?",
+"choix": [
+"0",
+"1",
+"∞"
+],
+"rep": "0",
+"hint": "Cuanto más crece x, ¿a qué se acerca 1/x?"
+},
+"MA-4E-004": {
+"enonce": "∫₀¹ x dx = ?",
+"choix": [
+"1/2",
+"1",
+"2"
+],
+"rep": "1/2",
+"hint": "Una primitiva de x es x²/2. Evalúala entre 0 y 1."
+},
+"MA-4E-005": {
+"enonce": "Si A y B son independientes, P(A ∩ B) = ?",
+"choix": [
+"P(A) + P(B)",
+"P(A) × P(B)",
+"P(A)/P(B)"
+],
+"rep": "P(A) × P(B)",
+"hint": "Independencia: que ocurra A no cambia P(B)."
+},
+"MA-4E-006": {
+"enonce": "¿Qué significa una matriz 3×2?",
+"choix": [
+"2 filas y 3 columnas",
+"3 filas y 2 columnas",
+"2 coeficientes que valen 3"
+],
+"rep": "3 filas y 2 columnas",
+"hint": "Por convenio se escribe filas × columnas."
+},
+"MA-4E-007": {
+"enonce": "sen²(x) + cos²(x) = ?",
+"choix": [
+"0",
+"1",
+"2"
+],
+"rep": "1",
+"hint": "Es la identidad fundamental de la trigonometría, que viene de Pitágoras."
+},
+"MA-4E-008": {
+"enonce": "e⁰ = ?",
+"choix": [
+"0",
+"1",
+"e"
+],
+"rep": "1",
+"hint": "Cualquier número distinto de cero elevado a 0 da siempre lo mismo."
+},
+"MA-4E-009": {
+"enonce": "¿Cuál es la derivada de ln(x)?",
+"choix": [
+"1/x",
+"ln(x)/x",
+"x"
+],
+"rep": "1/x",
+"hint": "Es una derivada fundamental que hay que saberse."
+},
+"MA-4E-010": {
+"enonce": "¿Para qué valor del discriminante Δ tiene una ecuación de segundo grado dos soluciones reales distintas?",
+"choix": [
+"Δ < 0",
+"Δ = 0",
+"Δ > 0"
+],
+"rep": "Δ > 0",
+"hint": "Las soluciones son (−b ± √Δ)/2a: ¿cuándo existe √Δ y no es cero?"
+},
+"MA-4E-015": {
+"enonce": "¿Cuánto vale cos(0°)?",
+"choix": [
+"0",
+"1",
+"no está definido"
+],
+"rep": "1",
+"hint": "Mira la circunferencia goniométrica."
+},
+"MA-4E-017": {
+"enonce": "Resuelve el sistema: x + y = 5 y x − y = 1",
+"choix": [
+"x = 3, y = 2",
+"x = 2, y = 3",
+"x = 4, y = 1"
+],
+"rep": "x = 3, y = 2",
+"hint": "Suma las dos ecuaciones."
+},
+"MA-4E-024": {
+"enonce": "En unos ejes de coordenadas, dos rectas no verticales son paralelas si y solo si tienen…",
+"choix": [
+"la misma ordenada en el origen",
+"la misma pendiente",
+"ordenadas en el origen opuestas"
+],
+"rep": "la misma pendiente",
+"hint": "y = mx + n: ¿qué número fija la inclinación de la recta?"
+},
+"MA-4E-025": {
+"enonce": "Resuelve la inecuación: 2x + 1 > 7",
+"choix": [
+"x > 3",
+"x < 3",
+"x = 3"
+],
+"rep": "x > 3",
+"hint": "Mismo método que una ecuación, pero cuidado con el sentido."
+},
+"MA-5E-008": {
+"enonce": "En un triángulo, las tres medianas se cortan en un punto llamado…",
+"choix": [
+"ortocentro",
+"baricentro",
+"circuncentro"
+],
+"rep": "baricentro",
+"hint": "Es el punto de equilibrio del triángulo."
+},
+"MA-5E-009": {
+"enonce": "log₁₀(1000) = ?",
+"choix": [
+"2",
+"3",
+"100"
+],
+"rep": "3",
+"hint": "El logaritmo decimal da el exponente: ¿10 elevado a cuánto da 1000?"
+},
+"MA-5E-010": {
+"enonce": "¿Cuánto vale la suma de los n primeros enteros: 1 + 2 + … + n?",
+"choix": [
+"n²",
+"n(n + 1)/2",
+"n(n − 1)"
+],
+"rep": "n(n + 1)/2",
+"hint": "Gauss de niño: 1 + 100, 2 + 99, 3 + 98… ¿cuántas parejas que valen 101 hay?"
+},
+"MA-6E-028": {
+"enonce": "¿Cuánto es 4! (factorial de 4)?",
+"choix": [
+"8",
+"16",
+"24"
+],
+"rep": "24",
+"hint": "4! = 4 × 3 × 2 × 1 = ¿?"
+},
+"MA-LY-002": {
+"enonce": "¿Qué dice el último teorema de Fermat, demostrado por Wiles en 1995?",
+"choix": [
+"Todo entero es suma de 4 cuadrados",
+"xⁿ + yⁿ = zⁿ no tiene solución entera no nula para n > 2",
+"Todo polinomio tiene n raíces complejas"
+],
+"rep": "xⁿ + yⁿ = zⁿ no tiene solución entera no nula para n > 2",
+"hint": "Fermat lo anotó hacia 1637 en el margen de un libro; el artículo de Wiles tiene más de 100 páginas."
+},
+"MA-LY-004": {
+"enonce": "¿Qué transformación conserva las distancias en un espacio euclídeo?",
+"choix": [
+"Homotecia",
+"Proyección",
+"Isometría (giro, simetría, traslación)"
+],
+"rep": "Isometría (giro, simetría, traslación)",
+"hint": "Iso = igual, metría = medida. La forma y el tamaño se conservan."
+},
+"MA-LY-011": {
+"enonce": "¿Cuál es la derivada de f(x) = x³ − 2x + 1?",
+"choix": [
+"3x² − 2",
+"3x² + 1",
+"x² − 2",
+"3x³ − 2"
+],
+"rep": "3x² − 2",
+"hint": "La derivada de xⁿ es n·xⁿ⁻¹."
+},
+"MA-LY-012": {
+"enonce": "Calcula el límite de (3x² − 2x)/(x² + 1) cuando x → +∞",
+"choix": [
+"0",
+"1",
+"3",
+"+∞"
+],
+"rep": "3",
+"hint": "Divide entre x², el término dominante."
+},
+"MA-LY-013": {
+"enonce": "∫₀¹ 2x dx = ?",
+"choix": [
+"0",
+"1",
+"2",
+"4"
+],
+"rep": "1",
+"hint": "Una primitiva de 2x es x²: evalúala entre 0 y 1."
+},
+"MA-LY-014": {
+"enonce": "Si P(A) = 0,3, P(B) = 0,4 y A y B son independientes, P(A ∩ B) = ?",
+"choix": [
+"0,12",
+"0,58",
+"0,70",
+"0,28"
+],
+"rep": "0,12",
+"hint": "P(A ∩ B) = P(A) × P(B) si son independientes."
+},
+"MA-LY-015": {
+"enonce": "ln(e³) = ?",
+"choix": [
+"3",
+"e³",
+"1/3",
+"9"
+],
+"rep": "3",
+"hint": "ln y exp son funciones inversas."
+},
+"MA-LY-016": {
+"enonce": "La sucesión (uₙ) definida por u₀ = 1, uₙ₊₁ = 2uₙ es…",
+"choix": [
+"aritmética de diferencia 2",
+"geométrica de razón 2",
+"aritmética de diferencia 1",
+"ni lo uno ni lo otro"
+],
+"rep": "geométrica de razón 2",
+"hint": "Mira si uₙ₊₁ − uₙ o uₙ₊₁/uₙ es constante."
+},
+"MA-LY-017": {
+"enonce": "¿Cuál es el discriminante de 2x² − 3x + 1 = 0?",
+"choix": [
+"1",
+"7",
+"−1",
+"17"
+],
+"rep": "1",
+"hint": "Δ = b² − 4ac"
+},
+"MA-LY-018": {
+"enonce": "f(x) = x² es creciente en…",
+"choix": [
+"(−∞, 0]",
+"[0, +∞)",
+"(−∞, +∞)",
+"[−1, 1]"
+],
+"rep": "[0, +∞)",
+"hint": "La parábola sube a la derecha del vértice."
+},
+"MA-LY-019": {
+"enonce": "cos(π/3) = ?",
+"choix": [
+"√3/2",
+"1/2",
+"√2/2",
+"0"
+],
+"rep": "1/2",
+"hint": "Piensa en un triángulo equilátero."
+},
+"MA-LY-022": {
+"enonce": "∫ eˣ dx = ?",
+"choix": [
+"eˣ + C",
+"eˣ⁺¹/(x + 1) + C",
+"x·eˣ + C",
+"1/eˣ + C"
+],
+"rep": "eˣ + C",
+"hint": "¿Cuál es la derivada de eˣ?"
+},
+"MA-LY-023": {
+"enonce": "¿Cuántas soluciones tiene x² + 1 = 0 en ℝ?",
+"choix": [
+"0",
+"1",
+"2",
+"infinitas"
+],
+"rep": "0",
+"hint": "x² ≥ 0 siempre."
+},
+"MA-LY-024": {
+"enonce": "La distribución normal estándar (centrada y reducida) tiene una media de…",
+"choix": [
+"0",
+"1",
+"−1",
+"0,5"
+],
+"rep": "0",
+"hint": "«Centrada» y «reducida» se refieren cada una a un parámetro de la distribución: ¿cuál corresponde a «centrada»?"
+},
+"MA-LY-026": {
+"enonce": "Un vector director de la recta y = 3x − 2 es…",
+"choix": [
+"(1, 3)",
+"(3, 1)",
+"(−2, 0)",
+"(0, −2)"
+],
+"rep": "(1, 3)",
+"hint": "Pendiente = coeficiente de x: si avanzas 1 en x, ¿cuánto subes?"
+},
+"MA-LY-028": {
+"enonce": "La derivada de sen(x) es…",
+"choix": [
+"cos(x)",
+"−cos(x)",
+"sen(x)",
+"−sen(x)"
+],
+"rep": "cos(x)",
+"hint": "Derivadas trigonométricas básicas."
+},
+"MA-LY-029": {
+"enonce": "Una progresión aritmética con término inicial u₀ = 2 y diferencia 5: u₄ = ?",
+"choix": [
+"22",
+"17",
+"27",
+"20"
+],
+"rep": "22",
+"hint": "uₙ = u₀ + n × d"
+},
+"MA-LY-030": {
+"enonce": "La ecuación de una circunferencia de centro O(0, 0) y radio 3 es…",
+"choix": [
+"x² + y² = 9",
+"x² + y² = 3",
+"x + y = 3",
+"x² + y² = 6"
+],
+"rep": "x² + y² = 9",
+"hint": "Un punto M(x, y) está en la circunferencia si OM = 3: eleva esa igualdad al cuadrado."
+},
+"MA-LY-031": {
+"enonce": "¿Cuál es el límite de sen(x)/x cuando x → 0?",
+"choix": [
+"0",
+"1",
+"+∞",
+"indeterminado"
+],
+"rep": "1",
+"hint": "Es un límite notable fundamental."
+},
+"MA-LY-033": {
+"enonce": "¿Cuánto vale la integral ∫₀² x² dx?",
+"choix": [
+"4/3",
+"8/3",
+"4",
+"2"
+],
+"rep": "8/3",
+"hint": "Una primitiva de x² es x³/3."
+},
+"MA-LY-034": {
+"enonce": "¿Cuántos términos tiene el desarrollo de (a + b)⁴?",
+"choix": [
+"4",
+"5",
+"6",
+"8"
+],
+"rep": "5",
+"hint": "Escribe los términos a⁴, a³b, … hasta b⁴."
+},
+"MA-LY-035": {
+"enonce": "C(5, 2) = ?",
+"choix": [
+"10",
+"20",
+"5",
+"15"
+],
+"rep": "10",
+"hint": "C(n, k) = n! / (k! × (n − k)!)"
+},
+"MA-LY-036": {
+"enonce": "El dominio de ln(x) es…",
+"choix": [
+"(−∞, +∞)",
+"(0, +∞)",
+"[0, +∞)",
+"(−∞, 0)"
+],
+"rep": "(0, +∞)",
+"hint": "¿Existe ln(0)? ¿Y el logaritmo de un número negativo?"
+},
+"MA-LY-037": {
+"enonce": "tan(π/4) = ?",
+"choix": [
+"0",
+"1",
+"√2",
+"1/√2"
+],
+"rep": "1",
+"hint": "sen(π/4) = cos(π/4)"
+},
+"MA-LY-038": {
+"enonce": "La derivada de eˣ es…",
+"choix": [
+"eˣ",
+"x·eˣ⁻¹",
+"eˣ⁺¹",
+"ln(x)"
+],
+"rep": "eˣ",
+"hint": "La exponencial tiene una propiedad muy especial con su derivada."
+},
+"MA-LY-039": {
+"enonce": "Resuelve |x − 3| < 2",
+"choix": [
+"1 < x < 5",
+"x < 1 o x > 5",
+"−5 < x < −1",
+"x > 1"
+],
+"rep": "1 < x < 5",
+"hint": "|x − 3| < 2 ⇔ −2 < x − 3 < 2"
+},
+"MA-LY-040": {
+"enonce": "La varianza de una variable aleatoria es V(X) = E(X²) − ?",
+"choix": [
+"[E(X)]²",
+"E(X)",
+"E(X²)",
+"2·E(X)"
+],
+"rep": "[E(X)]²",
+"hint": "Fórmula de König-Huygens."
+},
+"MA-LY-041": {
+"enonce": "∫ 1/x dx = ?",
+"choix": [
+"ln|x| + C",
+"1/x² + C",
+"x·ln(x) + C",
+"1/(2x²) + C"
+],
+"rep": "ln|x| + C",
+"hint": "¿Qué función tiene como derivada 1/x?"
+},
+"MA-LY-042": {
+"enonce": "Una función es par si…",
+"choix": [
+"f(−x) = f(x)",
+"f(−x) = −f(x)",
+"f(x + 1) = f(x)",
+"f'(x) > 0"
+],
+"rep": "f(−x) = f(x)",
+"hint": "Su gráfica es simétrica respecto al eje de ordenadas."
+},
+"MA-LY-043": {
+"enonce": "El producto escalar de (2, 1) y (3, −2) es…",
+"choix": [
+"4",
+"6",
+"−4",
+"1"
+],
+"rep": "4",
+"hint": "En una base ortonormal: x × x' + y × y'."
+},
+"MA-LY-046": {
+"enonce": "Deriva f(x) = (3x + 1)² con la regla de la cadena",
+"choix": [
+"6(3x + 1)",
+"2(3x + 1)",
+"6x + 1",
+"3(3x + 1)"
+],
+"rep": "6(3x + 1)",
+"hint": "Regla de la cadena: (u²)' = 2u × u'."
+},
+"MA-LY-047": {
+"enonce": "ln(a × b) = ?",
+"choix": [
+"ln(a) + ln(b)",
+"ln(a) × ln(b)",
+"ln(a) − ln(b)",
+"ln(a/b)"
+],
+"rep": "ln(a) + ln(b)",
+"hint": "Propiedad del logaritmo."
+},
+"MA-LY-048": {
+"enonce": "P(A|B) = P(A ∩ B)/P(B) es la fórmula de…",
+"choix": [
+"la probabilidad condicionada",
+"la independencia",
+"la probabilidad total",
+"la varianza"
+],
+"rep": "la probabilidad condicionada",
+"hint": "Se limita el espacio muestral a los resultados en los que B ocurre."
+},
+"MA-LY-049": {
+"enonce": "cos(2x) = ?",
+"choix": [
+"cos²(x) − sen²(x)",
+"2sen(x)cos(x)",
+"sen²(x) − cos²(x)",
+"cos(x) + cos(x)"
+],
+"rep": "cos²(x) − sen²(x)",
+"hint": "Fórmula del ángulo doble."
+},
+"MA-LY-050": {
+"enonce": "La derivada de cos(x) es…",
+"choix": [
+"−sen(x)",
+"sen(x)",
+"cos(x)",
+"−cos(x)"
+],
+"rep": "−sen(x)",
+"hint": "Fíjate en el signo: cos(x) empieza bajando a partir de x = 0."
+},
+"MA-LY-051": {
+"enonce": "Si f'(a) = 0 y f''(a) < 0, entonces en a, f tiene un…",
+"choix": [
+"máximo local",
+"mínimo local",
+"punto de inflexión",
+"cero"
+],
+"rep": "máximo local",
+"hint": "f'' < 0 significa que la curva es cóncava, en forma de «colina»."
+},
+"MA-LY-052": {
+"enonce": "¿Cuál es la ecuación paramétrica de la recta que pasa por (1, 2) con vector director (3, 4)?",
+"choix": [
+"x = 1 + 3t, y = 2 + 4t",
+"x = 3 + t, y = 4 + t",
+"x = 1 + 4t, y = 2 + 3t",
+"x = 2 + 3t, y = 1 + 4t"
+],
+"rep": "x = 1 + 3t, y = 2 + 4t",
+"hint": "Punto + t × vector director."
+},
+"MA-LY-056": {
+"enonce": "Resuelve ln(2x − 1) = 0",
+"choix": [
+"x = 0",
+"x = 1",
+"x = 1/2",
+"x = e"
+],
+"rep": "x = 1",
+"hint": "ln(u) = 0 ⇔ u = 1"
+},
+"MA-LY-057": {
+"enonce": "Progresión geométrica u₀ = 3, razón r = 2: u₃ = ?",
+"choix": [
+"24",
+"12",
+"18",
+"48"
+],
+"rep": "24",
+"hint": "uₙ = u₀ × rⁿ"
+},
+"MA-LY-058": {
+"enonce": "La ecuación de la tangente a f en x = a es…",
+"choix": [
+"y = f'(a)(x − a) + f(a)",
+"y = f(a)x + f'(a)",
+"y = f'(x) + a",
+"y = f(a) + f(x)"
+],
+"rep": "y = f'(a)(x − a) + f(a)",
+"hint": "Punto de tangencia + pendiente."
+},
+"MA-LY-059": {
+"enonce": "¿Cuál es la derivada de x·sen(x)?",
+"choix": [
+"sen(x) + x·cos(x)",
+"x·cos(x)",
+"cos(x) − x·sen(x)",
+"sen(x)·cos(x)"
+],
+"rep": "sen(x) + x·cos(x)",
+"hint": "Regla del producto: (uv)' = u'v + uv'."
+},
+"MA-LY-060": {
+"enonce": "¿Cuál es el límite de (eˣ − 1)/x cuando x → 0?",
+"choix": [
+"0",
+"1",
+"e",
+"∞"
+],
+"rep": "1",
+"hint": "Límite notable de la exponencial."
+},
+"MA-LY-062": {
+"enonce": "Resuelve eˣ > 5",
+"choix": [
+"x > ln(5)",
+"x > 5",
+"x > 5/e",
+"x > e⁵"
+],
+"rep": "x > ln(5)",
+"hint": "Aplica ln a los dos lados."
+},
+"MA-LY-063": {
+"enonce": "El área bajo f(x) = 2 entre x = 0 y x = 3 es…",
+"choix": [
+"2",
+"3",
+"6",
+"9"
+],
+"rep": "6",
+"hint": "Es el área de un rectángulo."
+},
+"MA-LY-064": {
+"enonce": "El periodo de sen(2x) es…",
+"choix": [
+"π",
+"2π",
+"π/2",
+"4π"
+],
+"rep": "π",
+"hint": "Periodo = 2π/ω; aquí ω = 2."
+},
+"MA-LY-065": {
+"enonce": "Completa: u⃗ · v⃗ = ‖u⃗‖ × ‖v⃗‖ × cos(θ) define el producto…",
+"choix": [
+"escalar",
+"vectorial",
+"matricial",
+"tensorial"
+],
+"rep": "escalar",
+"hint": "Es muy útil para demostrar que dos vectores son perpendiculares."
+},
+"MA-LY-070": {
+"enonce": "La derivada de f(x) = 1/x es…",
+"choix": [
+"−1/x²",
+"1/x²",
+"ln(x)",
+"−x²"
+],
+"rep": "−1/x²",
+"hint": "f(x) = x⁻¹: deriva con la regla de xⁿ."
+},
+"MA-LY-071": {
+"enonce": "¿Qué significa un coeficiente de correlación lineal r = 1?",
+"choix": [
+"correlación lineal perfecta positiva",
+"correlación nula",
+"correlación perfecta negativa",
+"correlación débil"
+],
+"rep": "correlación lineal perfecta positiva",
+"hint": "r ∈ [−1, 1]: el signo da el sentido y |r|, la calidad del ajuste."
+},
+"MA-LY-072": {
+"enonce": "∫ sen(x) dx = ?",
+"choix": [
+"−cos(x) + C",
+"cos(x) + C",
+"sen(x) + C",
+"−sen(x) + C"
+],
+"rep": "−cos(x) + C",
+"hint": "Busca una función cuya derivada sea sen(x), y vigila el signo."
+},
+"MA-LY-075": {
+"enonce": "En una base ortonormal, el módulo de (3, 4) es…",
+"choix": [
+"5",
+"7",
+"12",
+"25"
+],
+"rep": "5",
+"hint": "Usa Pitágoras: √(x² + y²)."
+},
+"MA-LY-076": {
+"enonce": "Resuelve x² − 5x + 6 = 0",
+"choix": [
+"x = 2 o x = 3",
+"x = −2 o x = −3",
+"x = 1 o x = 6",
+"x = 5 o x = 1"
+],
+"rep": "x = 2 o x = 3",
+"hint": "Calcula Δ = b² − 4ac, o busca dos números que sumen 5 y multiplicados den 6."
+},
+"MA-LY-077": {
+"enonce": "La recta y = mx + n es paralela al eje de abscisas si…",
+"choix": [
+"m = 0",
+"m = 1",
+"n = 0",
+"m = n"
+],
+"rep": "m = 0",
+"hint": "¿Qué número fija la inclinación de la recta?"
+},
+"MA-LY-079": {
+"enonce": "La derivada de una constante es…",
+"choix": [
+"0",
+"1",
+"la propia constante",
+"no está definida"
+],
+"rep": "0",
+"hint": "Una constante no varía."
+},
+"MA-LY-080": {
+"enonce": "P(Ā) = 1 − P(A) es la fórmula…",
+"choix": [
+"del suceso contrario",
+"de la unión",
+"de la intersección",
+"de Bayes"
+],
+"rep": "del suceso contrario",
+"hint": "Ā reúne todos los resultados que no son A."
+},
+"MA-LY-081": {
+"enonce": "Desarrolla cos(a + b) = ?",
+"choix": [
+"cos(a)cos(b) − sen(a)sen(b)",
+"cos(a)cos(b) + sen(a)sen(b)",
+"sen(a)cos(b) − cos(a)sen(b)",
+"cos(a) + cos(b)"
+],
+"rep": "cos(a)cos(b) − sen(a)sen(b)",
+"hint": "Fórmula de la suma de ángulos."
+},
+"MA-LY-082": {
+"enonce": "La sucesión definida por u₀ = 1, uₙ₊₁ = uₙ + 3 es…",
+"choix": [
+"aritmética de diferencia 3",
+"geométrica de razón 3",
+"constante",
+"decreciente"
+],
+"rep": "aritmética de diferencia 3",
+"hint": "¿Se suma o se multiplica para pasar de un término al siguiente?"
+},
+"MA-LY-083": {
+"enonce": "f(x) = 1/(x − 2) tiene una asíntota vertical en…",
+"choix": [
+"x = 2",
+"y = 0",
+"x = 0",
+"y = 1"
+],
+"rep": "x = 2",
+"hint": "¿Dónde se anula el denominador?"
+},
+"MA-LY-085": {
+"enonce": "Resuelve sen(x) = 1/2 en [0, 2π]",
+"choix": [
+"x = π/6 o x = 5π/6",
+"x = π/3 o x = 2π/3",
+"x = π/4 o x = 3π/4",
+"x = π/2"
+],
+"rep": "x = π/6 o x = 5π/6",
+"hint": "El seno es positivo en los cuadrantes I y II."
+},
+"MA-LY-087": {
+"enonce": "Para demostrar que √2 es irracional, ¿qué método se usa?",
+"choix": [
+"reducción al absurdo",
+"inducción",
+"demostración directa",
+"contrarrecíproco"
+],
+"rep": "reducción al absurdo",
+"hint": "Se supone que √2 = p/q con p/q irreducible y se demuestra que p y q son los dos pares."
+},
+"MA-LY-088": {
+"enonce": "El número i se define por…",
+"choix": [
+"i² = −1",
+"i = −1",
+"i = 1/√2",
+"i = √2"
+],
+"rep": "i² = −1",
+"hint": "Es la unidad imaginaria."
+},
+"MA-LY-089": {
+"enonce": "El módulo euclídeo de un vector (a, b) es…",
+"choix": [
+"√(a² + b²)",
+"a + b",
+"a² + b²",
+"√(a + b)"
+],
+"rep": "√(a² + b²)",
+"hint": "Piensa en Pitágoras."
+},
+"MA-LY-090": {
+"enonce": "Para una variable aleatoria binomial B(n, p), E(X) = ?",
+"choix": [
+"np",
+"n + p",
+"n/p",
+"p/n"
+],
+"rep": "np",
+"hint": "Esperanza de la distribución binomial."
+},
+"MA-LY-091": {
+"enonce": "Deriva f(x) = e^(2x + 1)",
+"choix": [
+"2e^(2x + 1)",
+"e^(2x + 1)",
+"2e^(2x)",
+"e^(2x + 1) + 2"
+],
+"rep": "2e^(2x + 1)",
+"hint": "(e^u)' = u' × e^u"
+},
+"MA-LY-092": {
+"enonce": "Un punto de inflexión es donde f'' cambia de…",
+"choix": [
+"signo",
+"valor",
+"derivada",
+"dominio"
+],
+"rep": "signo",
+"hint": "Alrededor de ese punto, la curva pasa de convexa a cóncava (o al revés)."
+},
+"MA-LY-094": {
+"enonce": "El conjunto de los números naturales se escribe…",
+"choix": [
+"ℕ",
+"ℤ",
+"ℚ",
+"ℝ"
+],
+"rep": "ℕ",
+"hint": "0, 1, 2, 3… sin los negativos."
+},
+"MA-LY-095": {
+"enonce": "Resuelve |2x − 6| = 4",
+"choix": [
+"x = 1 o x = 5",
+"x = 5",
+"x = −1 o x = 1",
+"x = 4 o x = 6"
+],
+"rep": "x = 1 o x = 5",
+"hint": "2x − 6 = 4 o 2x − 6 = −4"
+},
+"MA-LY-096": {
+"enonce": "La derivada de ln(u(x)) es…",
+"choix": [
+"u'(x)/u(x)",
+"1/u(x)",
+"u'(x)·ln(u(x))",
+"ln(u'(x))"
+],
+"rep": "u'(x)/u(x)",
+"hint": "Regla de la cadena aplicada a ln."
+},
+"MA-LY-097": {
+"enonce": "(2 + 3i)(2 − 3i) = ?",
+"choix": [
+"13",
+"4 − 9i",
+"4 + 9i",
+"1"
+],
+"rep": "13",
+"hint": "(a + bi)(a − bi) = a² + b²"
+},
+"MA-LY-099": {
+"enonce": "P(A ∪ B) = P(A) + P(B) − ?",
+"choix": [
+"P(A ∩ B)",
+"P(A)·P(B)",
+"P(Ā)",
+"0"
+],
+"rep": "P(A ∩ B)",
+"hint": "Fórmula de inclusión-exclusión."
+},
+"MA-LY-100": {
+"enonce": "La derivada de f(x) = √x es…",
+"choix": [
+"1/(2√x)",
+"√x/2",
+"2√x",
+"1/√x"
+],
+"rep": "1/(2√x)",
+"hint": "f(x) = x^(1/2): deriva con la regla de xⁿ."
+},
+"MA-LY-101": {
+"enonce": "Resuelve e^(2x) = e^(x + 3)",
+"choix": [
+"x = 3",
+"x = 1",
+"x = −3",
+"x = 3/2"
+],
+"rep": "x = 3",
+"hint": "Misma base: iguala los exponentes."
+},
+"MA-LY-102": {
+"enonce": "En coordenadas polares (r, θ) → cartesianas: x = ?",
+"choix": [
+"r·cos(θ)",
+"r·sen(θ)",
+"θ·cos(r)",
+"r/cos(θ)"
+],
+"rep": "r·cos(θ)",
+"hint": "Sitúa el punto en la circunferencia de radio r: su abscisa es su proyección sobre el eje horizontal."
+}
+}
