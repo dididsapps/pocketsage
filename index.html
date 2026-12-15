@@ -1105,7 +1105,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=173">
+<link rel="stylesheet" href="css/jeux.css?v=174">
 </head>
 <body>
 
@@ -1674,11 +1674,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=173"></script>
-<script src="js/jeux-cerveau.js?v=173"></script>
-<script src="js/coach-voix.js?v=173"></script>
-<script src="js/monde-interieur.js?v=173"></script>
-<script src="js/monde-plus.js?v=173"></script>
+<script src="js/jeux.js?v=174"></script>
+<script src="js/jeux-cerveau.js?v=174"></script>
+<script src="js/coach-voix.js?v=174"></script>
+<script src="js/monde-interieur.js?v=174"></script>
+<script src="js/monde-plus.js?v=174"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -9735,7 +9735,7 @@ function _ttsUnlock(){
 // modifié depuis l'enregistrement, l'empreinte ne correspond plus → voix du téléphone.
 let _atxP=null,_atxTok=0;const _atxBuf=new Map();
 function _atxMan(){if(!_atxP){const g=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
-  _atxP=Promise.all([g('data/audio_textes.json'),g('data/audio_maths.json'),g('data/audio_qmap.json')]).then(([a,m,q])=>{for(const f in (m||{})){a[f]=Object.assign(a[f]||{},m[f]);}Object.defineProperty(a,'_q',{value:q||{}});return a;});}return _atxP;}
+  _atxP=Promise.all([g('data/audio_textes.json'),g('data/audio_maths.json'),g('data/audio_qmap.json'),g('data/audio_de.json')]).then(([a,m,q,de])=>{if(de&&de.de)a.de=de.de;for(const f in (m||{})){a[f]=Object.assign(a[f]||{},m[f]);}Object.defineProperty(a,'_q',{value:q||{}});return a;});}return _atxP;}
 // question affichée : un texte qui existe dans deux langues (« la radio ») est lu avec la voix choisie pour CETTE question
 let _ttsQid=null;
 setTimeout(()=>{try{_atxMan();}catch(e){}},4000);
@@ -9744,7 +9744,7 @@ function _atxHash(t){let a=0x811c9dc5,b=5381;for(const ch of t){const c=ch.codeP
 function _atxFind(man,txt,lang){
   const h=_atxHash(_atxNorm(txt));const L=String(lang||'').slice(0,2).toUpperCase();
   if(_ttsQid&&man&&man._q){const k=man._q[_ttsQid+'|'+h];if(k)return k;}
-  const order=L==='EN'?['en','fr','es']:L==='ES'?['es','fr','en']:['fr','en','es'];
+  const order=L==='EN'?['en','fr','es']:L==='ES'?['es','fr','en']:L==='DE'?['de']:['fr','en','es'];
   for(const f of order){const k=man&&man[f]&&man[f][h];if(k)return f+'/'+k;}
   return null;
 }
@@ -14448,7 +14448,11 @@ function mkNext(){
 
 function _itemLang(item){
   // Détecte la langue cible d'un item selon son type ou cat
-  return _TYPE_TO_LANG[item.type]||_TYPE_TO_LANG[item.cat]||'FR';
+  const l=_TYPE_TO_LANG[item.type]||_TYPE_TO_LANG[item.cat];if(l)return l;
+  // banques de langues (drapeau) : choix dans la langue apprise, sauf « Que veut dire … ? » (choix en français)
+  const fl={'🇩🇪':'DE','🇮🇹':'IT','🇧🇷':'PT','🇵🇹':'PT','🇷🇺':'RU','🇺🇦':'UK','🇸🇦':'AR','🇨🇳':'ZH'}[item.cat];
+  if(fl&&!/^\s*Que veut dire/i.test(item.enonce||''))return fl;
+  return 'FR';
 }
 const _CHOICE_COLORS=['#F4F3FF','#F4F3FF','#F4F3FF','#F4F3FF'];   // neutre : le vert et le rouge ne servent qu'au résultat
 const _CHOICE_BORDERS=['#6C63FF','#6C63FF','#6C63FF','#6C63FF'];
@@ -19193,16 +19197,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=173"></script>
-<script src="js/questions-plus.js?v=173"></script>
-<script src="js/parcours-data.js?v=173"></script>
-<script src="js/parcours.js?v=173"></script>
-<script src="js/fiches.js?v=173"></script>
-<script src="js/relax.js?v=173"></script>
-<script src="js/ccm.js?v=173"></script>
-<script src="js/sport-illus.js?v=173"></script>
-<script src="js/savoirs-langue.js?v=173"></script>
-<script src="js/i18n-ui.js?v=173"></script>
+<script src="js/questions-plus-data.js?v=174"></script>
+<script src="js/questions-plus.js?v=174"></script>
+<script src="js/parcours-data.js?v=174"></script>
+<script src="js/parcours.js?v=174"></script>
+<script src="js/fiches.js?v=174"></script>
+<script src="js/relax.js?v=174"></script>
+<script src="js/ccm.js?v=174"></script>
+<script src="js/sport-illus.js?v=174"></script>
+<script src="js/savoirs-langue.js?v=174"></script>
+<script src="js/i18n-ui.js?v=174"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
