@@ -4,7 +4,7 @@
 (function(){
   const V=((document.currentScript&&document.currentScript.src.match(/[?&]v=(\d+)/))||[])[1]||'';
   const CDN=()=>(window.AUDIO_CDN||'https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev');
-  const MAT={FR:['📝','Français','#E8590C'],MA:['🔢','Maths','#3B82F6'],QM:['🌱','Questionner le monde','#10B981'],SC:['🔬','Sciences','#10B981'],
+  const MAT={FR:['📝','Français','#E8590C'],MA:['🔢','Maths','#3B82F6'],QM:['🌱','Questionner le monde','#047857'],SC:['🔬','Sciences','#047857'],
     SVT:['🧬','SVT','#16A34A'],PC:['⚗️','Physique-chimie','#0EA5E9'],TE:['⚙️','Technologie','#64748B'],HI:['📜','Histoire','#B45309'],GE:['🌍','Géographie','#0D9488'],
     SES:['📈','SES','#7C3AED'],ESC:['🔭','Ens. scientifique','#0891B2'],PHI:['💭','Philosophie','#9333EA'],HGG:['🗺️','HGGSP','#A16207'],AN:['🇬🇧','Anglais','#DC2626'],ES:['🇪🇸','Espagnol','#D97706']};
   const ORDRE=['FR','MA','QM','SC','SVT','PC','TE','HI','GE','HGG','SES','ESC','PHI','AN','ES'];
@@ -29,7 +29,7 @@
   function lire(f,btn){if(btn.classList.contains('on')){stopVoix();return;}stopVoix();btn.classList.add('on');
     const fin=()=>{btn.classList.remove('on');try{_hlStop();}catch(e){}},L=lang();
     const txt=morceaux(f).map(x=>/[.!?…:]$/.test(x.trim())?x:x+'.').join(' ');
-    const device=()=>{audio=null;try{ttsSpeak(txt,L);}catch(e){}setTimeout(fin,1500);};
+    const device=()=>{audio=null;try{ttsSpeak(txt,L);}catch(e){}let t0=Date.now();const iv=setInterval(()=>{const parle=window.speechSynthesis&&(speechSynthesis.speaking||speechSynthesis.pending);if(!btn.classList.contains('on')||(!parle&&Date.now()-t0>1500)){clearInterval(iv);fin();}},400);};
     if(L==='FR'&&VOIX.includes(cl)&&mat!=='AN'&&mat!=='ES'){const a=new Audio(`${CDN()}/audio/fiches/${f.id}.mp3`);audio=a;a.onended=fin;
       a.play().then(()=>{try{if(_hlWanted('FR'))_hlGet('fiches/'+f.id).then(st=>{if(audio===a&&st)_hlStart([...document.querySelectorAll('#fiches-c .fi-lu')],st,()=>(audio===a&&!a.ended)?a.currentTime:null,true);});}catch(e){}}).catch(device);}
     else device();}
@@ -40,7 +40,7 @@
     const choix=APP2FI[ca]||['CP'];if(!cl||!choix.includes(cl)||classeApp)cl=choix[0];
     mat=code||mat;fiche=null;show('fiches');await rendre();
   };
-  window.fichesDispo=async function(classeApp,code){const ix=await getIndex();return (APP2FI[classeApp]||[]).some(c=>(ix[c]||[]).includes(code));};
+  window.fichesDispo=async function(classeApp,code){if(!LANGUES_FICHES.includes(lang()))return false;const ix=await getIndex();return (APP2FI[classeApp]||[]).some(c=>(ix[c]||[]).includes(code));};
 
   async function rendre(){
     const c=document.getElementById('fiches-c');if(!c)return;stopVoix();c.innerHTML='<p class="fi-vide">Chargement…</p>';
@@ -62,7 +62,7 @@
       b.textContent=m[0]+' '+m[1];b.onclick=()=>{try{sndTap();}catch(e){}mat=k;rendre();};tb.appendChild(b);});
     c.appendChild(tb);
     const d=data[mat],m=MAT[mat]||['📄',mat,'#6C63FF'],st=etat();
-    const fs=d.fiches||[],nbOk=fs.filter(f=>st[f.id]&&st[f.id].s===3).length;
+    const fs=d.fiches||[],nbOk=fs.filter(f=>st[f.id]&&st[f.id].s>=((f.quiz||[]).length||3)).length;
     const h=document.createElement('div');h.className='fi-head';h.style.setProperty('--fc',m[2]);
     h.innerHTML=`<div class="fi-h1">${m[0]} ${esc(d.matiere||m[1])} · ${esc(NOMCL[cl])}</div><div class="fi-h2">${fs.length} fiches · ${nbOk} réussies sans faute</div>
       <div class="fi-prog"><div style="width:${fs.length?Math.round(nbOk*100/fs.length):0}%"></div></div>
@@ -71,7 +71,7 @@
     const axes=[];fs.forEach(f=>{let a=axes.find(x=>x.n===f.axe);if(!a)axes.push(a={n:f.axe,l:[]});a.l.push(f);});
     axes.forEach(a=>{const s=document.createElement('div');s.className='fi-axe';s.innerHTML=`<div class="fi-axt">${esc(a.n)}</div>`;
       a.l.forEach(f=>{const r=st[f.id];const b=document.createElement('button');b.className='fi-card';b.style.setProperty('--fc',m[2]);
-        b.innerHTML=`<span class="fi-ce">${esc(f.emoji||'📄')}</span><span class="fi-ct"><b>${esc(f.titre)}</b><small>${esc(f.en_une_phrase)}</small></span><span class="fi-cs">${r?(r.s===3?'⭐':r.s+'/3'):'›'}</span>`;
+        b.innerHTML=`<span class="fi-ce">${esc(f.emoji||'📄')}</span><span class="fi-ct"><b>${esc(f.titre)}</b><small>${esc(f.en_une_phrase)}</small></span><span class="fi-cs">${r?(r.s>=((f.quiz||[]).length||3)?'⭐':r.s+'/'+((f.quiz||[]).length||3)):'›'}</span>`;
         b.onclick=()=>{try{sndTap();}catch(e){}fiche=f.id;rendre();};s.appendChild(b);});
       c.appendChild(s);});
   }
@@ -89,41 +89,45 @@
       <button class="fi-btn fi-voix">🔊 Écouter la fiche</button>
       ${bloc('💡 Comprendre','',pp(f.comprendre))}
       ${bloc('📌 À retenir','fi-ret',li(f.essentiel))}
-      ${bloc('🖼️ Image pour retenir','',pp(f.image_mentale))}
       ${bloc('📐 Règle ou méthode','fi-reg',pp(f.regle_ou_methode))}
       ${bloc('✏️ Exemples','',li(f.exemples))}
+      ${PETITS.includes(cl)&&(f.image_mentale||f.piege||f.astuce_memoire)?'<button class="fi-btn2b fi-plus" style="width:100%;margin:6px 0">➕ Encore plus</button><div class="fi-plusc" hidden>':'<div>'}
+      ${bloc('🖼️ Image pour retenir','',pp(f.image_mentale))}
       ${bloc('⚠️ Le piège','fi-pie',pp(f.piege))}
-      ${bloc('🧠 Astuce','',pp(f.astuce_memoire))}
+      ${bloc('🧠 Astuce','',pp(f.astuce_memoire))}</div>
       <div class="fi-quiz"></div>
       <div class="fi-nav">${i>0?'<button class="fi-btn2b" data-n="-1">‹ Fiche précédente</button>':'<span></span>'}${i<fs.length-1?'<button class="fi-btn2b" data-n="1">Fiche suivante ›</button>':''}</div>`;
     c.appendChild(w);c.scrollTop=0;try{document.querySelector('#scr-fiches .sc').scrollTop=0;}catch(e){}
     w.querySelector('.fi-back').onclick=()=>{fiche=null;rendre();};
     w.querySelector('.fi-voix').onclick=e=>lire(f,e.currentTarget);
+    const pl=w.querySelector('.fi-plus');if(pl)pl.onclick=()=>{try{sndTap();}catch(e){}w.querySelector('.fi-plusc').hidden=false;pl.remove();};
     w.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{fiche=fs[i+ +b.dataset.n].id;rendre();});
     quiz(w.querySelector('.fi-quiz'),f);
   }
 
   function quiz(el,f){
     const qs=f.quiz||[];let n=0,ok=0;
-    const intro=()=>{el.innerHTML=`<div class="fi-qt">🎯 Je me teste</div><p class="fi-qi">Cache la fiche dans ta tête et réponds sans regarder : c’est comme ça qu’on retient le mieux !</p><button class="fi-btn">C’est parti (3 questions)</button>`;
+    const intro=()=>{el.innerHTML=`<div class="fi-qt">🎯 Je me teste</div><p class="fi-qi">Cache la fiche dans ta tête et réponds sans regarder : c’est comme ça qu’on retient le mieux !</p><button class="fi-btn">C’est parti (${qs.length} questions)</button>`;
       el.querySelector('button').onclick=()=>{try{stopVoix();}catch(e){}q();};};
     const q=()=>{const x=qs[n];if(!x)return fin();const ch=[...x.choix].sort(()=>Math.random()-.5);
       el.innerHTML=`<div class="fi-qt">🎯 Question ${n+1}/${qs.length}</div><div class="fi-qq">${esc(x.q)}</div><div class="fi-ch"></div><div class="fi-ex"></div>`;
       const box=el.querySelector('.fi-ch');
-      ch.forEach(v=>{const b=document.createElement('button');b.textContent=v;b.onclick=()=>{
-        const bon=v===x.rep;if(bon)ok++;try{bon?sndOk():sndBad();}catch(e){}
-        box.querySelectorAll('button').forEach(z=>{z.disabled=true;if(z.textContent===x.rep)z.classList.add('ok');else if(z===b)z.classList.add('ko');});
+      ch.forEach(v=>{const b=document.createElement('button');b.textContent=v;b.dataset.v=v;b.onclick=()=>{
+        const bon=v===x.rep;if(bon)ok++;try{bon?sndOK():sndKO();}catch(e){}
+        box.querySelectorAll('button').forEach(z=>{z.disabled=true;if(z.dataset.v===x.rep)z.classList.add('ok');else if(z===b)z.classList.add('ko');});
         el.querySelector('.fi-ex').innerHTML=`<p><b>${bon?'Bravo !':'Pas tout à fait.'}</b> ${esc(x.expl)}</p><button class="fi-btn">${n<qs.length-1?'Question suivante':'Voir mon résultat'}</button>`;
         el.querySelector('.fi-ex button').onclick=()=>{n++;q();};};box.appendChild(b);});};
     const fin=()=>{const st=etat(),av=st[f.id];st[f.id]={s:Math.max(ok,av?av.s:0),d:Date.now()};try{saveApp();}catch(e){}
-      try{if(ok&&typeof addScore==='function')addScore(ok);}catch(e){}
-      el.innerHTML=`<div class="fi-qt">${ok===qs.length?'⭐ Parfait !':'💪 Résultat'}</div><p class="fi-qi">${ok}/${qs.length} bonnes réponses. ${ok===qs.length?'Tu maîtrises cette fiche.':'Relis la partie « À retenir » puis réessaie demain : revoir après une nuit aide à mieux retenir.'}</p><button class="fi-btn">Recommencer</button>`;
+      const gain=Math.max(0,ok-(av?av.s:0));   // étoiles seulement pour un progrès (pas de points en refaisant la même fiche)
+      try{if(gain&&typeof addScore==='function'){addScore(gain);toast('⭐ +'+gain,'success');}}catch(e){}
+      el.innerHTML=`<div class="fi-qt">${ok===qs.length?'⭐ Parfait !':'💪 Résultat'}</div><p class="fi-qi">${ok}/${qs.length} bonnes réponses.</p><p class="fi-qi">${ok===qs.length?'Tu maîtrises cette fiche.':'Relis la partie « À retenir » puis réessaie demain : revoir après une nuit aide à mieux retenir.'}</p><button class="fi-btn">Recommencer</button>`;
       el.querySelector('button').onclick=()=>{n=0;ok=0;q();};};
     if(qs.length)intro();
   }
   // Entrée depuis Savoirs : onglet « 📄 Fiches » et bandeau en haut des onglets Maths / Géo / Sciences / Histoire
   const TAB2={maths:['MA'],geo:['GE','QM'],sci:['QM','SC','SVT','PC','ESC'],hist:['HI','QM']};
   window.fichesEntree=async function(el){
+    if(!LANGUES_FICHES.includes(lang())){el.innerHTML='';return;}
     const ca=typeof _selClasse==='function'?_selClasse():'CP',ix=await getIndex();
     const cls=(APP2FI[ca]||[]).filter(c=>(ix[c]||[]).length);
     el.innerHTML='';const w=document.createElement('div');w.className='fi-entree';
@@ -134,7 +138,7 @@
       b.textContent=m[0]+' '+m[1]+(cls.length>1?' · '+NOMCL[c]:'');b.onclick=()=>{try{sndTap();}catch(e){}cl=c;mat=k;fiche=null;document.querySelectorAll('.nb').forEach(x=>x.classList.remove('active'));show('fiches');rendre();};box.appendChild(b);}));
     el.appendChild(w);};
   window.fichesBanniere=async function(el,k){
-    try{const ca=_selClasse(),ix=await getIndex();let hit=null;
+    try{if(!LANGUES_FICHES.includes(lang()))return;const ca=_selClasse(),ix=await getIndex();let hit=null;
       for(const c of (APP2FI[ca]||[]))for(const code of (TAB2[k]||[]))if(!hit&&(ix[c]||[]).includes(code))hit=[c,code];
       if(!hit||el.querySelector('.fi-ban'))return;const m=MAT[hit[1]];
       const b=document.createElement('button');b.className='fi-ban';b.style.setProperty('--fc',m[2]);

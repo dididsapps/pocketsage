@@ -3,6 +3,10 @@
 .tts-b,.hintbtn{min-height:44px}
 button.ok::after{content:' ✓';font-weight:900}
 button.ko::after{content:' ✗';font-weight:900}
+
+/* Fiches : cibles 44 px, résultat lisible sans couleur */
+.fi-back,.fi-cl,.fi-mat,.fi-btn2b{min-height:44px}
+.fi-ch button.ok::after{content:' ✓';font-weight:900}.fi-ch button.ko::after{content:' ✗';font-weight:900}
 </style></head><body>
 <!DOCTYPE html>
 <html lang="fr">
@@ -1101,7 +1105,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=171">
+<link rel="stylesheet" href="css/jeux.css?v=172">
 </head>
 <body>
 
@@ -1670,11 +1674,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=171"></script>
-<script src="js/jeux-cerveau.js?v=171"></script>
-<script src="js/coach-voix.js?v=171"></script>
-<script src="js/monde-interieur.js?v=171"></script>
-<script src="js/monde-plus.js?v=171"></script>
+<script src="js/jeux.js?v=172"></script>
+<script src="js/jeux-cerveau.js?v=172"></script>
+<script src="js/coach-voix.js?v=172"></script>
+<script src="js/monde-interieur.js?v=172"></script>
+<script src="js/monde-plus.js?v=172"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -9100,6 +9104,7 @@ function beep(f,d,t='sine',v=0.28){
     o.start();o.stop(ac.currentTime+d);}catch(e){}
 }
 function sndTap(){beep(440,.05,'sine',.12);}
+function addScore(n){try{const p=P();if(!p||!n)return;p.score=(p.score||0)+n;saveApp();}catch(e){}}
 function sndOK(){beep(523,.08,'sine',.25);setTimeout(()=>beep(659,.08,'sine',.22),90);setTimeout(()=>beep(784,.18,'sine',.2),180);}
 function sndKO(){beep(220,.12,'sawtooth',.18);setTimeout(()=>beep(180,.18,'sawtooth',.12),130);}
 function sndStar(){beep(880,.07,'sine',.22);setTimeout(()=>beep(1046,.07,'sine',.18),75);setTimeout(()=>beep(1318,.14,'sine',.18),150);}
@@ -19179,16 +19184,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=171"></script>
-<script src="js/questions-plus.js?v=171"></script>
-<script src="js/parcours-data.js?v=171"></script>
-<script src="js/parcours.js?v=171"></script>
-<script src="js/fiches.js?v=171"></script>
-<script src="js/relax.js?v=171"></script>
-<script src="js/ccm.js?v=171"></script>
-<script src="js/sport-illus.js?v=171"></script>
-<script src="js/savoirs-langue.js?v=171"></script>
-<script src="js/i18n-ui.js?v=171"></script>
+<script src="js/questions-plus-data.js?v=172"></script>
+<script src="js/questions-plus.js?v=172"></script>
+<script src="js/parcours-data.js?v=172"></script>
+<script src="js/parcours.js?v=172"></script>
+<script src="js/fiches.js?v=172"></script>
+<script src="js/relax.js?v=172"></script>
+<script src="js/ccm.js?v=172"></script>
+<script src="js/sport-illus.js?v=172"></script>
+<script src="js/savoirs-langue.js?v=172"></script>
+<script src="js/i18n-ui.js?v=172"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
