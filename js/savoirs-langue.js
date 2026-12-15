@@ -54,6 +54,8 @@
         if (t && !t.omettre && Array.isArray(t.choix) && t.choix.includes(t.rep)) {
           if (!q._fr) q._fr = {};
           for (const c of CHAMPS) if (t[c] != null) { if (!(c in q._fr)) q._fr[c] = q[c]; q[c] = t[c]; }
+          // pas d'explication dans cette langue : on n'affiche pas l'explication française
+          if (t.expl == null && q.expl) { if (!('expl' in q._fr)) q._fr.expl = q.expl; q.expl = ''; }
           q._lg = lg;
         } else q._masque = lg;
       }
