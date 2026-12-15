@@ -747,7 +747,12 @@ body.car .nb .ni-hz{color:#AAAACC}
   transition:transform .45s cubic-bezier(.4,0,.2,1);
   box-shadow:0 6px 20px rgba(0,0,0,.18)}
 .mem-card.flipped,.mem-card.matched{transform:rotateY(180deg)}
-.mem-card.matched{opacity:.85}
+.mem-card.matched{opacity:.85;box-shadow:0 0 0 3px #2ecc71,0 0 14px rgba(46,204,113,.6)}
+button.mem-card{border:0;padding:0;background:none;font:inherit;color:inherit;display:block;width:100%}
+.mem-card.shake{animation:memShake .3s}
+@keyframes memShake{0%,100%{transform:rotateY(180deg) translateX(0)}25%{transform:rotateY(180deg) translateX(-5px)}75%{transform:rotateY(180deg) translateX(5px)}}
+.mem-card.matched::after{content:'✨';position:absolute;left:50%;top:10%;font-size:22px;pointer-events:none;animation:memEtoile .6s ease-out forwards}
+@keyframes memEtoile{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-20px)}}
 .mem-card-front,.mem-card-back{
   position:absolute;inset:0;border-radius:14px;
   display:flex;align-items:center;justify-content:center;
@@ -1091,7 +1096,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=161">
+<link rel="stylesheet" href="css/jeux.css?v=162">
 </head>
 <body>
 
@@ -1660,11 +1665,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=161"></script>
-<script src="js/jeux-cerveau.js?v=161"></script>
-<script src="js/coach-voix.js?v=161"></script>
-<script src="js/monde-interieur.js?v=161"></script>
-<script src="js/monde-plus.js?v=161"></script>
+<script src="js/jeux.js?v=162"></script>
+<script src="js/jeux-cerveau.js?v=162"></script>
+<script src="js/coach-voix.js?v=162"></script>
+<script src="js/monde-interieur.js?v=162"></script>
+<script src="js/monde-plus.js?v=162"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -19166,16 +19171,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=161"></script>
-<script src="js/questions-plus.js?v=161"></script>
-<script src="js/parcours-data.js?v=161"></script>
-<script src="js/parcours.js?v=161"></script>
-<script src="js/fiches.js?v=161"></script>
-<script src="js/relax.js?v=161"></script>
-<script src="js/ccm.js?v=161"></script>
-<script src="js/sport-illus.js?v=161"></script>
-<script src="js/savoirs-langue.js?v=161"></script>
-<script src="js/i18n-ui.js?v=161"></script>
+<script src="js/questions-plus-data.js?v=162"></script>
+<script src="js/questions-plus.js?v=162"></script>
+<script src="js/parcours-data.js?v=162"></script>
+<script src="js/parcours.js?v=162"></script>
+<script src="js/fiches.js?v=162"></script>
+<script src="js/relax.js?v=162"></script>
+<script src="js/ccm.js?v=162"></script>
+<script src="js/sport-illus.js?v=162"></script>
+<script src="js/savoirs-langue.js?v=162"></script>
+<script src="js/i18n-ui.js?v=162"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

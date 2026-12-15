@@ -203,7 +203,9 @@ function updateGameScore(s){
   document.getElementById('game-score').textContent=s;
 }
 
-function endGame(finalScore){
+function endGame(finalScore,maxScore){
+  // « Excellent » : 70 % du maximum du jeu quand il est connu, sinon 50 points
+  const top=maxScore?finalScore>=0.7*maxScore:finalScore>=50;
   _gClearAll();
   // Record time played
   const elapsed=GAME.startMs?Date.now()-GAME.startMs:0;
@@ -221,15 +223,15 @@ function endGame(finalScore){
   // Show game over
   const inner=document.getElementById('game-inner');
   inner.innerHTML=`<div class="game-over">
-    <div class="go-emoji">${finalScore>=50?'🏆':'🎮'}</div>
-    <h2>${finalScore>=50?'Excellent !':'Bien joué !'}</h2>
+    <div class="go-emoji">${top?'🏆':'🎮'}</div>
+    <h2>${top?'Excellent !':'Bien joué !'}</h2>
     <div class="go-score">Score : ${finalScore}</div>
     <div class="go-hs">${isNew?'🎉 Nouveau record !':'Record : '+getHighscore(GAME.id)}</div>
     ${starsEarned>0?`<div style="color:var(--y);font-weight:800;margin-bottom:12px">+${starsEarned} ⭐</div>`:''}
     ${isDailyFull()?jeuxTimeUpHTML():`<button class="go-btn" style="background:var(--v);color:#fff" onclick="startGame('${GAME.id}')">🔄 Rejouer</button>
     <button class="go-btn" style="background:var(--bg);color:var(--tl)" onclick="openJeux()">← Jeux</button>`}
   </div>`;
-  if(finalScore>=50){celebrate();sndStar();senseiDance();}
+  if(top){celebrate();sndStar();senseiDance();}
 }
 
 function quitGame(){
@@ -257,23 +259,27 @@ function setGameTimer(seconds,onEnd){
 function buildMemory(){
   const age=P()?P().age:8;
   const pairs=age<7?4:age<11?6:8;
-  const emojis=['🐶','🐱','🐭','🐹','🐰','🦊','🐻','🐼','🦁','🐯','🐸','🐧','🦋','🌸','🍕','🎸','🚀','🌈','⚡','🎯'].slice(0,pairs);
-  const cards=[...emojis,...emojis].sort(()=>Math.random()-.5);
+  // petits : des animaux bien différents (🐭 et 🐹 se ressemblent trop)
+  const emojis=(age<7?['🐶','🐸','🦁','🐧']:['🐶','🐱','🐭','🐹','🐰','🦊','🐻','🐼','🦁','🐯','🐸','🐧','🦋','🌸','🍕','🎸','🚀','🌈','⚡','🎯']).slice(0,pairs);
+  const cards=[...emojis,...emojis];
+  for(let i=cards.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[cards[i],cards[j]]=[cards[j],cards[i]];}   // mélange équitable
   let flipped=[],matched=[],moves=0,score=0,busy=false;
-  const cols=pairs<=4?3:pairs<=6?4:5;
+  const cols=4;   // 2×4, 3×4 ou 4×4 : grille toujours complète
+  const maxScore=20*pairs;   // 10 par paire + bonus si peu de coups
   const inner=document.getElementById('game-inner');
-  inner.innerHTML=`<p style="text-align:center;font-size:13px;color:var(--tl);font-weight:700;margin-bottom:6px">Paires : <span id="mem-pairs">0</span>/${pairs} · Coups : <span id="mem-moves">0</span></p>
+  inner.innerHTML=`<p style="text-align:center;font-size:15px;font-weight:800;margin-bottom:4px">Touche 2 cartes pour trouver les paires pareilles !</p>
+  <p style="text-align:center;font-size:13px;color:var(--tl);font-weight:700;margin-bottom:6px">Paires : <span id="mem-pairs">0</span>/${pairs} · Coups : <span id="mem-moves">0</span></p>
   <div class="mem-grid" style="grid-template-columns:repeat(${cols},1fr)">
-  ${cards.map((e,i)=>`<div class="mem-card" id="mc${i}" onclick="memClick(${i})">
-    <div class="mem-card-front"></div>
-    <div class="mem-card-back">${e}</div>
-  </div>`).join('')}
+  ${cards.map((e,i)=>`<button type="button" class="mem-card" id="mc${i}" onclick="memClick(${i})" aria-label="Carte cachée">
+    <span class="mem-card-front" aria-hidden="true"></span>
+    <span class="mem-card-back" aria-hidden="true">${e}</span>
+  </button>`).join('')}
   </div>`;
 
   window.memClick=function(i){
     if(busy||flipped.length>=2||flipped.includes(i)||matched.includes(i))return;
     const el=document.getElementById('mc'+i);
-    el.classList.add('flipped');flipped.push(i);sndTap();
+    el.classList.add('flipped');el.setAttribute('aria-label',cards[i]);flipped.push(i);sndTap();
     if(flipped.length===2){
       busy=true;
       moves++;document.getElementById('mem-moves').textContent=moves;
@@ -287,17 +293,22 @@ function buildMemory(){
         score+=10;updateGameScore(score);
         document.getElementById('mem-pairs').textContent=matched.length/2;
         flipped=[];busy=false;
-        if(matched.length===cards.length)_gTimeout(()=>endGame(score),700);
+        if(matched.length===cards.length){
+          score+=Math.max(0,3*pairs-moves)*5;updateGameScore(score);   // bonus mémoire : moins de coups = plus de points
+          _gTimeout(()=>endGame(score,maxScore),700);
+        }
       } else {
+        sndKO();   // le son tout de suite, pour relier l'erreur aux deux cartes
+        [a,b].forEach(k=>document.getElementById('mc'+k).classList.add('shake'));
         _gTimeout(()=>{
-          document.getElementById('mc'+a).classList.remove('flipped');
-          document.getElementById('mc'+b).classList.remove('flipped');
-          flipped=[];sndKO();busy=false;
+          [a,b].forEach(k=>{const c=document.getElementById('mc'+k);c.classList.remove('flipped','shake');c.setAttribute('aria-label','Carte cachée');});
+          flipped=[];busy=false;
         },1000);
       }
     }
   };
   document.getElementById('game-timer-disp').style.display='none';
+  if(age<7){try{const t='Touche 2 cartes pour trouver les paires pareilles !';ttsSpeak(window.i18nUI?i18nUI.t(t):t);}catch(e){}}   // les petits ne lisent pas encore
 }
 
 // ════════════════════════════════════════════
