@@ -1105,7 +1105,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=180">
+<link rel="stylesheet" href="css/jeux.css?v=181">
 </head>
 <body>
 
@@ -1674,11 +1674,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=180"></script>
-<script src="js/jeux-cerveau.js?v=180"></script>
-<script src="js/coach-voix.js?v=180"></script>
-<script src="js/monde-interieur.js?v=180"></script>
-<script src="js/monde-plus.js?v=180"></script>
+<script src="js/jeux.js?v=181"></script>
+<script src="js/jeux-cerveau.js?v=181"></script>
+<script src="js/coach-voix.js?v=181"></script>
+<script src="js/monde-interieur.js?v=181"></script>
+<script src="js/monde-plus.js?v=181"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -14635,7 +14635,8 @@ function qStat(item,ok,chosen){
     clearTimeout(_qstT);_qstT=setTimeout(qStatEnvoi,Object.keys(pend).length>=40?500:30000);
   }catch(e){}}
 function qStatEnvoi(){
-  try{const pend=_qstGet(QST_PEND),ids=Object.keys(pend);if(!ids.length||!navigator.onLine||location.protocol==='file:')return;
+  try{if(localStorage.getItem('psa3_stats_off')==='1'){localStorage.removeItem(QST_PEND);return;}   // coupé par le parent
+    const pend=_qstGet(QST_PEND),ids=Object.keys(pend);if(!ids.length||!navigator.onLine||location.protocol==='file:')return;
     const lot={},reste={};ids.forEach((id,i)=>{(i<80?lot:reste)[id]=pend[id].map(x=>typeof x==='number'?Math.min(20,x):x);});
     const body=JSON.stringify({v:1,q:lot});
     const ok=navigator.sendBeacon?navigator.sendBeacon('/api/stats',new Blob([body],{type:'application/json'})):(fetch('/api/stats',{method:'POST',body,keepalive:true,headers:{'content-type':'application/json'}}),true);
@@ -16466,6 +16467,10 @@ function _showParentPanel(){
   html+=`<label style="flex:1;min-width:120px;display:flex;align-items:center;justify-content:center;gap:4px;padding:10px;border-radius:10px;background:#FFF0D6;color:#CC7000;cursor:pointer;font-weight:700">📂 Importer<input type="file" accept=".json" style="display:none" onchange="importBackup(event)"></label>`;
   html+=`<button onclick="changePin()" style="flex:1;min-width:120px;padding:10px;border-radius:10px;border:none;background:#FFEAEA;color:#CC2222;cursor:pointer;font-weight:700">🔑 Changer PIN</button>`;
   html+=`</div>`;
+  // ── Statistiques anonymes et effacement des données ──
+  {const off=localStorage.getItem('psa3_stats_off')==='1';
+   html+=`<label style="display:flex;gap:8px;align-items:center;font-size:13px;cursor:pointer;margin:14px 0 4px;min-height:44px"><input type="checkbox" ${off?'':'checked'} onchange="try{localStorage.setItem('psa3_stats_off',this.checked?'0':'1');}catch(e){}" style="width:22px;height:22px"><span><b>📊 Statistiques anonymes</b><br><small style="color:#777">Nombre de réussites et d'erreurs par question, sans prénom ni identifiant, pour améliorer les contenus.</small></span></label>`;}
+  html+=`<button onclick="effacerToutesDonnees()" style="width:100%;min-height:44px;margin-top:10px;padding:10px;border-radius:10px;border:2px solid #CC2222;background:#fff;color:#CC2222;cursor:pointer;font-weight:800">🗑️ Supprimer toutes les données</button>`;
   // ── Bloc présentation + feedback ──────────────────────────
   html+=`<div style="margin-top:14px;padding:14px 16px;background:rgba(108,99,255,.08);border-radius:14px;border:1.5px solid rgba(108,99,255,.18)">`;
   html+=`<div style="font-size:13px;font-weight:800;color:#6C63FF;margin-bottom:10px">📖 Présentation & Feedback</div>`;
@@ -16589,6 +16594,17 @@ function changePin(){
   </div>`;
   document.body.appendChild(dlg);
   document.getElementById('pin-new1').focus();
+}
+// Efface tout ce que l'appli garde sur cet appareil (profils, progression, ville, photos, réglages, code)
+function effacerToutesDonnees(){
+  const d=document.createElement('div');d.id='del-dlg';d.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:9999;display:flex;align-items:center;justify-content:center';
+  d.innerHTML=`<div style="background:#fff;border-radius:20px;padding:24px;width:300px;max-width:92vw;text-align:center"><div style="font-size:34px">🗑️</div><div style="font-weight:800;font-size:16px;margin:6px 0">Supprimer toutes les données ?</div><div style="font-size:13px;color:#555;margin-bottom:14px">Tous les profils, la progression, la ville, les photos et les réglages de cet appareil seront effacés. C'est définitif (pensez à « Exporter » avant si besoin).</div><div style="display:flex;gap:10px"><button style="flex:1;min-height:44px;border:none;border-radius:10px;background:#eee;font-weight:700" onclick="this.closest('#del-dlg').remove()">Annuler</button><button id="del-ok" style="flex:1;min-height:44px;border:none;border-radius:10px;background:#CC2222;color:#fff;font-weight:800">Tout supprimer</button></div></div>`;
+  document.body.appendChild(d);
+  d.querySelector('#del-ok').onclick=async()=>{
+    try{Object.keys(localStorage).forEach(k=>{if(/^(psa|ps_|pocketsage)/i.test(k))localStorage.removeItem(k);});}catch(e){}
+    try{sessionStorage.clear();}catch(e){}
+    try{if(window.indexedDB&&indexedDB.databases){const L=await indexedDB.databases();L.forEach(x=>x.name&&indexedDB.deleteDatabase(x.name));}}catch(e){}
+    location.reload();};
 }
 function confirmChangePin(){
   const v1=document.getElementById('pin-new1').value;
@@ -19239,16 +19255,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=180"></script>
-<script src="js/questions-plus.js?v=180"></script>
-<script src="js/parcours-data.js?v=180"></script>
-<script src="js/parcours.js?v=180"></script>
-<script src="js/fiches.js?v=180"></script>
-<script src="js/relax.js?v=180"></script>
-<script src="js/ccm.js?v=180"></script>
-<script src="js/sport-illus.js?v=180"></script>
-<script src="js/savoirs-langue.js?v=180"></script>
-<script src="js/i18n-ui.js?v=180"></script>
+<script src="js/questions-plus-data.js?v=181"></script>
+<script src="js/questions-plus.js?v=181"></script>
+<script src="js/parcours-data.js?v=181"></script>
+<script src="js/parcours.js?v=181"></script>
+<script src="js/fiches.js?v=181"></script>
+<script src="js/relax.js?v=181"></script>
+<script src="js/ccm.js?v=181"></script>
+<script src="js/sport-illus.js?v=181"></script>
+<script src="js/savoirs-langue.js?v=181"></script>
+<script src="js/i18n-ui.js?v=181"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
