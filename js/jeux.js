@@ -381,9 +381,11 @@ const QUIZ_DATA=[
 // questions du quiz : celles de la classe de l'enfant (banque des Savoirs), sinon la petite liste ci-dessus
 function _quizClasse(){
   try{
-    const p=P();if(!p||!p.classe)return null;
+    const p=P();if(!p)return null;
+    // le profil enregistre l'âge : la classe est la plus haute de son âge (même règle que les Savoirs)
+    const cl=p.classe||(typeof _ageToClasses==='function'?_ageToClasses(p.age).slice(-1)[0]:null);if(!cl)return null;
     const D=(typeof DATA!=='undefined')?DATA:window.DATA,out=[];
-    (function tab(o,prof){if(!o||prof>3)return;if(Array.isArray(o)){o.forEach(q=>{if(q&&q.id&&/^(MA|SC|GE|HI|LG)-/.test(q.id)&&q.classe===p.classe&&!q._masque&&Array.isArray(q.choix)&&q.choix.length>=3&&q.choix.includes(q.rep)&&String(q.enonce||'').length<110)out.push({q:q.enonce,a:String(q.rep),c:q.choix.map(String)});});return;}if(typeof o==='object')for(const k in o)tab(o[k],prof+1);})(D,0);
+    (function tab(o,prof){if(!o||prof>3)return;if(Array.isArray(o)){o.forEach(q=>{if(q&&q.id&&/^(MA|SC|GE|HI|LG)-/.test(q.id)&&q.classe===cl&&!q._masque&&Array.isArray(q.choix)&&q.choix.length>=3&&q.choix.includes(q.rep)&&String(q.enonce||'').length<110)out.push({q:q.enonce,a:String(q.rep),c:q.choix.map(String)});});return;}if(typeof o==='object')for(const k in o)tab(o[k],prof+1);})(D,0);
     return out.length>=10?out:null;
   }catch(e){return null;}
 }
@@ -444,11 +446,11 @@ function buildMastermind(){
   function render(){
     inner.innerHTML=`${curRow===0?HELP:''}
     <div class="mm-colors">${PALETTE.map((c,i)=>`<button type="button" class="mm-color-btn${c===selected?' cur':''}" onclick="mmSel('${c}')" aria-label="${NOMS[c]}">${c}<small style="display:block;font-size:10px;font-weight:800">${i+1}</small></button>`).join('')}</div>
-    <div id="mm-rows">${renderRows()}</div>
-    <div style="display:flex;gap:8px;justify-content:center;margin-top:8px">
+    <div style="display:flex;gap:8px;justify-content:center;margin:8px 0">
       <button class="adv-continue-btn" style="padding:12px 24px;font-size:14px" onclick="mmPlace()">Placer</button>
       <button class="adv-continue-btn" style="padding:12px 24px;font-size:14px;background:var(--c)" onclick="mmCheck()">Valider</button>
-    </div>`;
+    </div>
+    <div id="mm-rows">${renderRows()}</div>`;
     window.mmSel=function(c){selected=c;render();};
     window.mmPlace=function(){
       const libre=grid[curRow].indexOf('');if(libre<0)return;
