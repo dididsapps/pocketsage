@@ -63,9 +63,9 @@ body.night #scr-game .game-inner{
   box-shadow:0 6px 0 rgba(0,0,0,.22),inset 0 -6px 0 rgba(0,0,0,.12),inset 0 6px 10px rgba(255,255,255,.35);
 }
 #scr-game .calc-btn:nth-child(4n+1){background:#6C63FF}
-#scr-game .calc-btn:nth-child(4n+2){background:#FF9F1C}
-#scr-game .calc-btn:nth-child(4n+3){background:#06B98A}
-#scr-game .calc-btn:nth-child(4n+4){background:#FF5C8A}
+#scr-game .calc-btn:nth-child(4n+2){background:#B45309}
+#scr-game .calc-btn:nth-child(4n+3){background:#047857}
+#scr-game .calc-btn:nth-child(4n+4){background:#BE185D}
 #scr-game .calc-btn.ok{background:#06D6A0!important;animation:gOk .45s ease}
 #scr-game .calc-btn.ko{background:#E63946!important;animation:gKo .4s ease}
 #scr-game .calc-input-row:has(.ok) .calc-btn:not(.ok):not(.ko){opacity:.4}
@@ -90,9 +90,9 @@ body.night #scr-game .quiz-q{background:#2A1E0A;color:#F5E6C8;box-shadow:0 6px 0
   box-shadow:0 6px 0 rgba(0,0,0,.2),inset 0 6px 10px rgba(255,255,255,.25);
 }
 #scr-game .quiz-btn:nth-child(4n+1){background:#6C63FF}
-#scr-game .quiz-btn:nth-child(4n+2){background:#FF9F1C}
-#scr-game .quiz-btn:nth-child(4n+3){background:#06B98A}
-#scr-game .quiz-btn:nth-child(4n+4){background:#FF5C8A}
+#scr-game .quiz-btn:nth-child(4n+2){background:#B45309}
+#scr-game .quiz-btn:nth-child(4n+3){background:#047857}
+#scr-game .quiz-btn:nth-child(4n+4){background:#BE185D}
 #scr-game .quiz-btn.correct{background:#06D6A0!important;color:#fff!important;animation:gOk .45s ease}
 #scr-game .quiz-btn.wrong{background:#E63946!important;color:#fff!important;animation:gKo .4s ease}
 #scr-game .quiz-choices:has(.correct) .quiz-btn:not(.correct):not(.wrong){opacity:.4}
@@ -405,3 +405,4 @@ body.night .coach-len-btn{background:#2A1E0A;color:#F5E6C8}body.night .coach-len
 /* micro en train de redémarrer : point gris, pas de pulsation */
 #hf-badge.hf-off .hf-dot{background:#9aa3b2;animation:none}
 #hf-badge.hf-off{opacity:.85}
+#scr-game button.mm-slot,#scr-game button.mm-color-btn{border:0;padding:0;font:inherit;color:inherit;cursor:pointer}

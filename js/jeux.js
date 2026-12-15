@@ -223,8 +223,8 @@ function endGame(finalScore,maxScore){
   // Show game over
   const inner=document.getElementById('game-inner');
   inner.innerHTML=`<div class="game-over">
-    <div class="go-emoji">${top?'🏆':'🎮'}</div>
-    <h2>${top?'Excellent !':'Bien joué !'}</h2>
+    <div class="go-emoji">${top?'🏆':(maxScore&&!finalScore?'💪':'🎮')}</div>
+    <h2>${top?'Excellent !':(maxScore&&!finalScore?'Presque ! Retente ta chance !':'Bien joué !')}</h2>
     <div class="go-score">Score : ${finalScore}</div>
     <div class="go-hs">${isNew?'🎉 Nouveau record !':'Record : '+getHighscore(GAME.id)}</div>
     ${starsEarned>0?`<div style="color:var(--y);font-weight:800;margin-bottom:12px">+${starsEarned} ⭐</div>`:''}
@@ -314,35 +314,45 @@ function buildMemory(){
 // ════════════════════════════════════════════
 // GAME 2 — CALCUL ÉCLAIR
 // ════════════════════════════════════════════
+function _melange(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function buildCalcul(){
   const age=P()?P().age:8;
   let score=0,streak=0,total=15;
   const inner=document.getElementById('game-inner');
   function genQ(){
-    const ops=age<7?['+']:age<10?['+','-']:['+',' -','×'];
+    const ops=age<7?['+']:age<10?['+','−']:['+','−','×'];
     const op=ops[Math.floor(Math.random()*ops.length)];
     let a,b,ans;
     if(op==='+'){a=Math.floor(Math.random()*(age<7?6:age<10?20:50))+1;b=Math.floor(Math.random()*(age<7?6:age<10?20:50))+1;ans=a+b;}
-    else if(op==='-'||op===' -'){a=Math.floor(Math.random()*30)+10;b=Math.floor(Math.random()*a)+1;ans=a-b;}
+    else if(op==='−'){a=Math.floor(Math.random()*30)+10;b=Math.floor(Math.random()*a)+1;ans=a-b;}
     else{a=Math.floor(Math.random()*9)+2;b=Math.floor(Math.random()*9)+2;ans=a*b;}
-    const wrong=[ans-1,ans+1,ans+2,ans-2].filter(x=>x!==ans&&x>0);
-    const choices=[ans,...wrong.slice(0,3)].sort(()=>Math.random()-.5);
+    // 3 erreurs tirées au hasard autour du résultat (et, pour ×, une table voisine) : la position ne trahit plus la réponse
+    const cand=new Set();
+    if(op==='×'){cand.add(a*(b+1));if(b>2)cand.add(a*(b-1));}
+    for(let d=-3;d<=3;d++)if(d)cand.add(ans+d);
+    const wrong=_melange([...cand].filter(x=>x!==ans&&x>0)).slice(0,3);
+    const choices=_melange([ans,...wrong]);
     return{label:`${a} ${op} ${b} = ?`,ans,choices};
   }
-  let q=genQ();let remaining=total;let canClick=true;
+  let q=genQ();let remaining=total;let canClick=true;let barInt=null;
+  const temps=age<8?15:8;   // « Éclair » : chaque calcul a son temps, avec un bonus de rapidité
   function render(){
-    inner.innerHTML=`<div class="calc-big">${q.label}</div>
+    if(barInt)clearInterval(barInt);
+    let t=temps;
+    inner.innerHTML=`<div class="quiz-timer-bar-wrap"><div class="quiz-timer-bar" id="ctbar" style="width:100%"></div></div>
+      <div class="calc-big">${q.label}</div>
       <p class="calc-streak">🔥 Série : ${streak} · Restant : ${remaining}</p>
       <div class="calc-input-row">${q.choices.map(c=>`<button class="calc-btn" onclick="calcAns(${c})">${c}</button>`).join('')}</div>`;
     window.calcAns=function(v){
-      if(!canClick)return;canClick=false;
+      if(!canClick)return;canClick=false;clearInterval(barInt);
       const btns=document.querySelectorAll('.calc-btn');
       btns.forEach(b=>{if(Number(b.textContent)===q.ans)b.classList.add('ok');});
-      if(v===q.ans){sndOK();streak++;score+=10+Math.min(streak,5)*2;updateGameScore(score);}
+      if(v===q.ans){sndOK();streak++;score+=10+Math.min(streak,5)*2+Math.round(4*t/temps);updateGameScore(score);}
       else{sndKO();streak=0;btns.forEach(b=>{if(Number(b.textContent)===v)b.classList.add('ko');});}
       remaining--;
-      _gTimeout(()=>{canClick=true;if(remaining<=0)endGame(score);else{q=genQ();render();}},700);
+      _gTimeout(()=>{canClick=true;if(remaining<=0)endGame(score,total*24);else{q=genQ();render();}},v===null?1200:700);
     };
+    barInt=_gInterval(()=>{t--;const bar=document.getElementById('ctbar');if(!bar){clearInterval(barInt);return;}bar.style.width=(t/temps*100)+'%';if(t<=0){clearInterval(barInt);if(canClick)calcAns(null);}},1000);
   }
   render();
   document.getElementById('game-timer-disp').style.display='none';
@@ -363,34 +373,47 @@ const QUIZ_DATA=[
   {q:'Combien font 12 × 12 ?',a:'144',c:['144','132','148','140']},
   {q:'Où se trouve la Tour Eiffel ?',a:'Paris',c:['Rome','Paris','Londres','Madrid']},
   {q:'Combien font 100 ÷ 4 ?',a:'25',c:['20','25','30','22']},
-  {q:'Quel gaz respirons-nous ?',a:'Oxygène',c:['Azote','CO2','Oxygène','Hydrogène']},
-  {q:'Combien de jours dans une année ?',a:'365',c:['364','365','366','360']},
-  {q:'Quel est le fleuve le plus long du monde ?',a:'Nil',c:['Amazone','Nil','Congo','Yangtsé']},
+  {q:'Quel gaz notre corps garde-t-il quand on respire ?',a:'Oxygène',c:['Azote','Hélium','Oxygène','Hydrogène']},
+  {q:'Combien de jours dans une année non bissextile ?',a:'365',c:['364','365','300','360']},
+  {q:'Quel fleuve traverse l\'Égypte ?',a:'Nil',c:['Seine','Nil','Danube','Rhin']},
   {q:'Combien font 9 × 9 ?',a:'81',c:['81','72','88','80']},
 ];
+// questions du quiz : celles de la classe de l'enfant (banque des Savoirs), sinon la petite liste ci-dessus
+function _quizClasse(){
+  try{
+    const p=P();if(!p||!p.classe)return null;
+    const D=(typeof DATA!=='undefined')?DATA:window.DATA,out=[];
+    (function tab(o,prof){if(!o||prof>3)return;if(Array.isArray(o)){o.forEach(q=>{if(q&&q.id&&/^(MA|SC|GE|HI|LG)-/.test(q.id)&&q.classe===p.classe&&!q._masque&&Array.isArray(q.choix)&&q.choix.length>=3&&q.choix.includes(q.rep)&&String(q.enonce||'').length<110)out.push({q:q.enonce,a:String(q.rep),c:q.choix.map(String)});});return;}if(typeof o==='object')for(const k in o)tab(o[k],prof+1);})(D,0);
+    return out.length>=10?out:null;
+  }catch(e){return null;}
+}
 function buildQuizRapid(){
-  const qs=[...QUIZ_DATA].sort(()=>Math.random()-.5).slice(0,10);
+  const age=P()?P().age:9;
+  const qs=_melange(_quizClasse()||QUIZ_DATA).slice(0,10);
+  const duree=age<8?20:age<10?15:10;
   let idx=0,score=0,canAns=true;
   const inner=document.getElementById('game-inner');
   let barInt;
   function renderQ(){
     if(barInt)clearInterval(barInt);
-    if(idx>=qs.length){endGame(score);return;}
-    const q=qs[idx];let t=10,canClick=true;
+    if(idx>=qs.length){endGame(score,qs.length*20);return;}
+    const q=qs[idx];let t=duree,canClick=true;
+    const ch=_melange(q.c);   // la bonne réponse change de place
     inner.innerHTML=`<div class="quiz-timer-bar-wrap"><div class="quiz-timer-bar" id="qtbar" style="width:100%"></div></div>
       <p style="text-align:center;font-size:12px;color:var(--tl);font-weight:700">${idx+1}/${qs.length}</p>
       <div class="quiz-q">${q.q}</div>
-      <div class="quiz-choices">${q.c.map(ch=>`<button class="quiz-btn" onclick="qAns('${ch}')">${ch}</button>`).join('')}</div>`;
-    window.qAns=function(v){
+      <div class="quiz-choices">${ch.map((c,i)=>`<button class="quiz-btn" onclick="qAns(${i})">${c}</button>`).join('')}</div>`;
+    window.qAns=function(i){
+      const v=i===null?null:ch[i];
       if(!canClick)return;canClick=false;clearInterval(barInt);
       document.querySelectorAll('.quiz-btn').forEach(b=>{
         if(b.textContent===q.a)b.classList.add('correct');
         else if(b.textContent===v&&v!==q.a)b.classList.add('wrong');
       });
-      if(v===q.a){sndOK();score+=10+Math.max(0,t)*1;updateGameScore(score);}else{sndKO();}
-      _gTimeout(()=>{idx++;renderQ();},900);
+      if(v===q.a){sndOK();score+=10+Math.round(10*Math.max(0,t)/duree);updateGameScore(score);}else{sndKO();}
+      _gTimeout(()=>{idx++;renderQ();},v===null?1200:900);   // temps écoulé : on laisse voir la bonne réponse
     };
-    barInt=_gInterval(()=>{t--;const _qb=document.getElementById('qtbar');if(!_qb){clearInterval(barInt);return;}_qb.style.width=(t/10*100)+'%';if(t<=0){clearInterval(barInt);if(canClick){canClick=false;sndKO();_gTimeout(()=>{idx++;renderQ();},700);}}},1000);
+    barInt=_gInterval(()=>{t--;const _qb=document.getElementById('qtbar');if(!_qb){clearInterval(barInt);return;}_qb.style.width=(t/duree*100)+'%';if(t<=0){clearInterval(barInt);if(canClick)qAns(null);}},1000);
   }
   renderQ();
   document.getElementById('game-timer-disp').style.display='none';
@@ -400,23 +423,27 @@ function buildQuizRapid(){
 // GAME 4 — MASTERMIND
 // ════════════════════════════════════════════
 function buildMastermind(){
+  const age=P()?P().age:10;
   const COLORS=['🔴','🔵','🟡','🟢','🟠','🟣'];
-  const CODE=Array.from({length:4},()=>COLORS[Math.floor(Math.random()*COLORS.length)]);
+  const NOMS={'🔴':'Rouge','🔵':'Bleu','🟡':'Jaune','🟢':'Vert','🟠':'Orange','🟣':'Violet'};
+  // avant 10 ans : 4 couleurs toutes différentes parmi 5 ; après : 6 couleurs, répétitions possibles
+  const PALETTE=age<10?COLORS.slice(0,5):COLORS;
+  const CODE=age<10?_melange(PALETTE).slice(0,4):Array.from({length:4},()=>COLORS[Math.floor(Math.random()*COLORS.length)]);
   let curRow=0,curSlot=0,selected=COLORS[0];
   const maxRows=8;const grid=Array.from({length:maxRows},()=>Array(4).fill(''));
   const inner=document.getElementById('game-inner');
   let score=80;
   const HELP=`<div style="background:var(--vl);border-radius:12px;padding:10px 14px;margin-bottom:10px;font-size:12px;line-height:1.6;color:var(--t)">
     <b>🎯 Comment jouer ?</b><br>
-    Trouve le code secret de 4 couleurs en 8 essais.<br>
-    1️⃣ Sélectionne une couleur en haut → clique Placer → répète 4×<br>
+    Trouve le code secret de 4 couleurs en 8 essais.${age<10?' Les 4 couleurs sont toutes différentes.':' Une couleur peut revenir plusieurs fois.'}<br>
+    1️⃣ Choisis une couleur en haut, puis touche une case vide (ou « Placer »). Touche une case remplie pour l'effacer.<br>
     2️⃣ Clique Valider pour voir les indices :<br>
     <span style="background:#333;border-radius:50%;display:inline-block;width:10px;height:10px"></span> Bonne couleur, bonne position &nbsp;
     <span style="background:#aaa;border-radius:50%;display:inline-block;width:10px;height:10px"></span> Bonne couleur, mauvaise position
   </div>`;
   function render(){
     inner.innerHTML=`${curRow===0?HELP:''}
-    <div class="mm-colors">${COLORS.map(c=>`<div class="mm-color-btn${c===selected?' cur':''}" onclick="mmSel('${c}')">${c}</div>`).join('')}</div>
+    <div class="mm-colors">${PALETTE.map((c,i)=>`<button type="button" class="mm-color-btn${c===selected?' cur':''}" onclick="mmSel('${c}')" aria-label="${NOMS[c]}">${c}<small style="display:block;font-size:10px;font-weight:800">${i+1}</small></button>`).join('')}</div>
     <div id="mm-rows">${renderRows()}</div>
     <div style="display:flex;gap:8px;justify-content:center;margin-top:8px">
       <button class="adv-continue-btn" style="padding:12px 24px;font-size:14px" onclick="mmPlace()">Placer</button>
@@ -424,8 +451,13 @@ function buildMastermind(){
     </div>`;
     window.mmSel=function(c){selected=c;render();};
     window.mmPlace=function(){
-      if(curSlot>=4)return;
-      grid[curRow][curSlot]=selected;curSlot++;
+      const libre=grid[curRow].indexOf('');if(libre<0)return;
+      grid[curRow][libre]=selected;curSlot=grid[curRow].filter(Boolean).length;
+      document.getElementById('mm-rows').innerHTML=renderRows();
+    };
+    // un seul geste : toucher une case vide y pose la couleur choisie ; toucher une case pleine l'efface
+    window.mmSlot=function(si){
+      const row=grid[curRow];row[si]=row[si]?'':selected;curSlot=row.filter(Boolean).length;
       document.getElementById('mm-rows').innerHTML=renderRows();
     };
     window.mmCheck=function(){
@@ -435,12 +467,16 @@ function buildMastermind(){
       const codeCopy=[...CODE],rowCopy=[...row];
       for(let i=0;i<4;i++){if(rowCopy[i]===codeCopy[i]){black++;codeCopy[i]=null;rowCopy[i]=null;}}
       for(let i=0;i<4;i++){if(rowCopy[i]){const j=codeCopy.indexOf(rowCopy[i]);if(j>=0){white++;codeCopy[j]=null;}}}
-      if(black===4){updateGameScore(score);endGame(score);return;}
+      if(black===4){
+        curRow++;document.getElementById('mm-rows').innerHTML=renderRows();sndOK();   // on voit la ligne gagnante
+        updateGameScore(score);_gTimeout(()=>endGame(score,80),1200);return;
+      }
       score=Math.max(0,score-8);updateGameScore(score);
       curRow++;curSlot=0;
       if(curRow>=maxRows){
-        inner.innerHTML+=`<div style="text-align:center;padding:12px;font-size:14px;font-weight:700;color:var(--c)">Code : ${CODE.join(' ')}</div>`;
-        endGame(score);return;
+        document.getElementById('mm-rows').innerHTML=renderRows();sndKO();
+        inner.insertAdjacentHTML('afterbegin',`<div style="text-align:center;padding:12px;font-size:16px;font-weight:800;color:var(--c)">Presque ! Le code était : ${CODE.join(' ')}</div>`);
+        updateGameScore(0);_gTimeout(()=>endGame(0,80),3000);return;   // on laisse le temps de voir le code
       }
       render();
     };
@@ -457,7 +493,7 @@ function buildMastermind(){
         hints=`<div class="mm-hints">${hArr.map(h=>`<div class="mm-hint ${h}"></div>`).join('')}</div>`;
       }
       return `<div class="mm-row" style="opacity:${isActive||isDone?1:.4}">
-        ${row.map((c,si)=>`<div class="mm-slot${isActive&&si===curSlot-1?' selected':''}" style="${c?'':'background:var(--bg)'}">${c||''}</div>`).join('')}
+        ${row.map((c,si)=>isActive?`<button type="button" class="mm-slot" onclick="mmSlot(${si})" aria-label="${c?NOMS[c]+', toucher pour effacer':'Case vide'}" style="border:0;font:inherit;${c?'':'background:var(--bg)'}">${c||''}</button>`:`<div class="mm-slot" style="${c?'':'background:var(--bg)'}">${c||''}</div>`).join('')}
         ${hints}
       </div>`;
     }).join('');
@@ -472,42 +508,40 @@ function buildMastermind(){
 const PAIRES_DATA=[
   ['Chien','Dog'],['Chat','Cat'],['Maison','House'],['Pomme','Apple'],['Livre','Book'],
   ['École','School'],['Voiture','Car'],['Eau','Water'],['Soleil','Sun'],['Lune','Moon'],
-  ['Arbre','Tree'],['Fleur','Flower'],['Table','Table'],['Chaise','Chair'],['Porte','Door'],
+  ['Arbre','Tree'],['Fleur','Flower'],['Fenêtre','Window'],['Chaise','Chair'],['Porte','Door'],
 ];
 function buildPaires(){
-  const pairs=PAIRES_DATA.sort(()=>Math.random()-.5).slice(0,6);
-  const fr=pairs.map(p=>p[0]).sort(()=>Math.random()-.5);
-  const en=pairs.map(p=>p[1]).sort(()=>Math.random()-.5);
-  let selFr=null,score=0,matched=[];
+  const pairs=_melange(PAIRES_DATA).slice(0,6);
+  const fr=_melange(pairs.map(p=>p[0]));
+  const en=_melange(pairs.map(p=>p[1]));
+  let selFr=null,selEn=null,score=0,erreurs=0,matched=[];
+  const dire=w=>{try{if(!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(w);u.lang='en-GB';speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}};
   const inner=document.getElementById('game-inner');
   function render(){
     inner.innerHTML=`<div class="pairs-grid">
       <div><h4>🇫🇷 Français</h4>${fr.map((w,i)=>`<button class="pair-btn${matched.includes('fr'+i)?' matched':''}" id="pfr${i}" onclick="pairSel('fr',${i})">${w}</button>`).join('')}</div>
       <div><h4>🇬🇧 Anglais</h4>${en.map((w,i)=>`<button class="pair-btn${matched.includes('en'+i)?' matched':''}" id="pen${i}" onclick="pairSel('en',${i})">${w}</button>`).join('')}</div>
     </div>`;
+    // on peut commencer par un mot français OU anglais ; le mot anglais est prononcé
     window.pairSel=function(lang,i){
       if(matched.includes(lang+i))return;
       const el=document.getElementById(`p${lang}${i}`);
-      if(lang==='fr'){
-        if(selFr!==null)document.getElementById(`pfr${selFr}`).classList.remove('selected');
-        selFr=i;el.classList.add('selected');
+      if(lang==='en')dire(en[i]);
+      if(lang==='fr'){if(selFr!==null)document.getElementById(`pfr${selFr}`).classList.remove('selected');selFr=i;}
+      else{if(selEn!==null)document.getElementById(`pen${selEn}`).classList.remove('selected');selEn=i;}
+      el.classList.add('selected');
+      if(selFr===null||selEn===null)return;
+      const frEl=document.getElementById(`pfr${selFr}`),enEl=document.getElementById(`pen${selEn}`);
+      if(pairs.find(p=>p[0]===fr[selFr]&&p[1]===en[selEn])){
+        sndOK();score+=15;updateGameScore(Math.max(0,score-5*erreurs));
+        matched.push('fr'+selFr,'en'+selEn);
+        frEl.className='pair-btn matched';enEl.className='pair-btn matched';selFr=selEn=null;
+        if(matched.length===pairs.length*2)_gTimeout(()=>endGame(Math.max(0,score-5*erreurs),pairs.length*15),500);
+        else render();
       } else {
-        if(selFr===null)return;
-        const frWord=fr[selFr],enWord=en[i];
-        const match=pairs.find(p=>p[0]===frWord&&p[1]===enWord);
-        if(match){
-          sndOK();score+=15;updateGameScore(score);
-          matched.push('fr'+selFr,'en'+i);
-          document.getElementById(`pfr${selFr}`).className='pair-btn matched';
-          el.className='pair-btn matched';selFr=null;
-          if(matched.length===pairs.length*2)_gTimeout(()=>endGame(score),500);
-          else render();
-        } else {
-          sndKO();el.classList.add('wrong');
-          document.getElementById(`pfr${selFr}`).className='pair-btn';
-          selFr=null;
-          _gTimeout(()=>{el.classList.remove('wrong');render();},600);
-        }
+        sndKO();erreurs++;updateGameScore(Math.max(0,score-5*erreurs));
+        frEl.classList.add('wrong');enEl.classList.add('wrong');selFr=selEn=null;
+        _gTimeout(()=>render(),600);
       }
     };
   }
