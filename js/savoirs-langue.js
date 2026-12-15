@@ -19,6 +19,8 @@
       return String((p && p.native) || window._uiLang || 'FR').slice(0, 2).toUpperCase();
     } catch (e) { return 'FR'; }
   }
+  function paysProfil() { try { const p = (typeof P === 'function') ? P() : null; return String((p && p.pays) || ''); } catch (e) { return ''; } }
+  function cle() { return langue() + '|' + paysProfil(); }   // la langue ET le pays décident du contenu
   function tableaux(o, out, prof) {   // tous les tableaux de questions de DATA
     if (!o || prof > 3) return out;
     if (Array.isArray(o)) { if (o.length && o[0] && typeof o[0] === 'object' && 'id' in o[0]) out.push(o); return out; }
@@ -36,14 +38,14 @@
   }
 
   async function appliquer() {
-    const lg = langue();
-    if (applique === lg) return;
+    const lg = langue(), k = cle();
+    if (applique === k) return;
     if (applique) retablir();
     if (lg === 'FR' || absent[lg]) return;
     let tr = null;
     try { const r = await fetch('data/savoirs/' + lg.toLowerCase() + '.json'); if (r.ok) tr = await r.json(); } catch (e) { }
     if (!tr) { absent[lg] = 1; return; }   // pas encore de contenu dans cette langue : on garde le français
-    applique = lg;
+    applique = k;
     window._savoirsLangue = lg;
     for (const arr of tableaux((typeof DATA !== 'undefined' ? DATA : window.DATA), [], 0)) {
       for (const q of arr) {
@@ -57,6 +59,10 @@
       }
     }
     for (const q of (tr._nouvelles || [])) {
+      // histoire-géo propre à un pays (ex. HI-ES-… = Espagne) : seulement pour un enfant scolarisé dans ce pays
+      const mp = /^(HI|GE)-([A-Z]{2})-/.exec(String(q.id));
+      if (mp) { let pays = ''; try { const p = (typeof P === 'function') ? P() : null; pays = String((p && p.pays) || '').toUpperCase(); } catch (e) { }
+        if (pays && pays !== mp[2]) continue; }
       const mod = MODULE_DE[String(q.id).split('-')[0]];
       if (!mod || !Array.isArray(D()[mod]) || !Array.isArray(q.choix) || !q.choix.includes(q.rep)) continue;
       D()[mod].push(Object.assign({}, q, { _ajout: lg, _lg: lg }));
@@ -69,7 +75,7 @@
     return items.filter(q => !q || !q._masque);
   };
   window.savoirsLangue = { appliquer };
-  setInterval(() => { const lg = langue(); if (lg !== (applique || 'FR')) appliquer(); }, 2000);
+  setInterval(() => { if (langue() === 'FR' ? !!applique : (cle() !== applique && !absent[langue()])) appliquer(); }, 2000);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(appliquer, 300));
   else setTimeout(appliquer, 300);
 })();
