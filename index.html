@@ -1096,7 +1096,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=169">
+<link rel="stylesheet" href="css/jeux.css?v=170">
 </head>
 <body>
 
@@ -1665,11 +1665,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=169"></script>
-<script src="js/jeux-cerveau.js?v=169"></script>
-<script src="js/coach-voix.js?v=169"></script>
-<script src="js/monde-interieur.js?v=169"></script>
-<script src="js/monde-plus.js?v=169"></script>
+<script src="js/jeux.js?v=170"></script>
+<script src="js/jeux-cerveau.js?v=170"></script>
+<script src="js/coach-voix.js?v=170"></script>
+<script src="js/monde-interieur.js?v=170"></script>
+<script src="js/monde-plus.js?v=170"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -11390,7 +11390,8 @@ const HOME_MODS=[
 
 (function initSetup(){
   loadApp();
-  if(APP.profiles.length>0){show('home');buildHome();return;}
+  // les boutons de l'écran de création servent aussi pour « ajouter un profil » : on les branche toujours
+  if(APP.profiles.length>0){_brancherSetup();show('home');buildHome();return;}
   // Auto-detect language from browser & apply i18n to setup screen
   try{
     var bl=(navigator.language||navigator.userLanguage||'fr').toLowerCase().split('-')[0];
@@ -11402,6 +11403,16 @@ const HOME_MODS=[
   updateAgeSlider(8);
   // Grille d'avatars
   buildAvatarGrid();
+  _brancherSetup();
+  document.querySelector('[data-nat="FR"]').classList.add('sel');
+  // Masquer le bouton Français dès le départ (langue maternelle par défaut = FR)
+  const frBtn=document.getElementById('lang-btn-FR');
+  if(frBtn){frBtn.style.display='none';}
+  // Sensei idle salue à l'arrivée
+  setTimeout(()=>senseiAnim('sensei-bravo',1200,'🎓'),600);
+})();
+
+function _brancherSetup(){
   // Langue maternelle
   document.querySelectorAll('[data-nat]').forEach(b=>{
     b.onclick=()=>{sndTap();document.querySelectorAll('[data-nat]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');_setupNative=b.dataset.nat;
@@ -11410,18 +11421,12 @@ const HOME_MODS=[
       if(frBtn){frBtn.style.display=(b.dataset.nat==='FR')?'none':'';}
     };
   });
-  document.querySelector('[data-nat="FR"]').classList.add('sel');
-  // Masquer le bouton Français dès le départ (langue maternelle par défaut = FR)
-  const frBtn=document.getElementById('lang-btn-FR');
-  if(frBtn){frBtn.style.display='none';}
   // Langues étrangères
   document.querySelectorAll('[data-lang]').forEach(b=>{
     b.onclick=()=>{sndTap();b.classList.toggle('sel');const l=b.dataset.lang;
       if(_setupLangs.includes(l))_setupLangs=_setupLangs.filter(x=>x!==l);else _setupLangs.push(l);};
   });
-  // Sensei idle salue à l'arrivée
-  setTimeout(()=>senseiAnim('sensei-bravo',1200,'🎓'),600);
-})();
+}
 
 function createProfile(){
   const n=document.getElementById('inp-name').value.trim();
@@ -11525,7 +11530,8 @@ function addProfile(){
   document.querySelectorAll('[data-nat]').forEach(b=>b.classList.remove('sel'));
   document.querySelector('[data-nat="FR"]').classList.add('sel');
   document.querySelectorAll('[data-lang]').forEach(b=>b.classList.remove('sel'));
-  _setupAge='';_setupNative='FR';_setupLangs=[];_setupAvatarIdx=0;
+  _setupAge='8';_setupNative='FR';_setupLangs=[];_setupAvatarIdx=0;
+  try{updateAgeSlider(8);}catch(e){}   // âge par défaut : sans lui, aucun avatar ne correspond à l'âge
   // Réinitialiser visibilité bouton FR (masqué si langue maternelle = FR par défaut)
   const frBtnReset=document.getElementById('lang-btn-FR');
   if(frBtnReset)frBtnReset.style.display='none';
@@ -19171,16 +19177,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=169"></script>
-<script src="js/questions-plus.js?v=169"></script>
-<script src="js/parcours-data.js?v=169"></script>
-<script src="js/parcours.js?v=169"></script>
-<script src="js/fiches.js?v=169"></script>
-<script src="js/relax.js?v=169"></script>
-<script src="js/ccm.js?v=169"></script>
-<script src="js/sport-illus.js?v=169"></script>
-<script src="js/savoirs-langue.js?v=169"></script>
-<script src="js/i18n-ui.js?v=169"></script>
+<script src="js/questions-plus-data.js?v=170"></script>
+<script src="js/questions-plus.js?v=170"></script>
+<script src="js/parcours-data.js?v=170"></script>
+<script src="js/parcours.js?v=170"></script>
+<script src="js/fiches.js?v=170"></script>
+<script src="js/relax.js?v=170"></script>
+<script src="js/ccm.js?v=170"></script>
+<script src="js/sport-illus.js?v=170"></script>
+<script src="js/savoirs-langue.js?v=170"></script>
+<script src="js/i18n-ui.js?v=170"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
