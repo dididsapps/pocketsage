@@ -213,8 +213,8 @@
 "enonce": "Regla: «Si A es verdad, entonces B es verdad». Sabemos que B es falso. Entonces A es...",
 "choix": [
 "falso",
-"verdad",
-"quizás verdad"
+"verdadero",
+"quizás verdadero"
 ],
 "rep": "falso",
 "hint": "Imagina que A fuera verdad: ¿qué pasaría con B? ¿Es posible?"
@@ -2604,7 +2604,7 @@
 ],
 "rep": "2",
 "hint": "Haz 3 grupos de 3 monedas.",
-"expl": "Se comparan dos grupos de 3: así se sabe qué grupo tiene la pesada. Después se comparan 2 monedas de ese grupo: 2 pesadas."
+"expl": "Se comparan dos grupos de 3: así se sabe qué grupo tiene la moneda más pesada. Después se comparan 2 monedas de ese grupo: 2 pesadas."
 },
 "LG-3E-547": {
 "enonce": "¿Cuál es la cifra de las unidades de 7¹⁰⁰?",
@@ -2735,14 +2735,14 @@
 "hint": "Una frase del tipo «P o no P» siempre es verdadera."
 },
 "LG-6-097": {
-"enonce": "Si lanzas dos monedas, ¿qué probabilidad hay de sacar dos cruces?",
+"enonce": "Si lanzas dos monedas, ¿qué probabilidad hay de sacar dos caras?",
 "choix": [
 "1/4",
 "1/2",
 "1/3"
 ],
 "rep": "1/4",
-"hint": "Escribe todos los resultados posibles: CC, CX, XC, XX."
+"hint": "Escribe todos los resultados posibles (C = cara, X = cruz): CC, CX, XC, XX."
 },
 "LG-6-104": {
 "enonce": "La probabilidad de lluvia es 1/2 el lunes y 1/3 el martes, de forma independiente. ¿Qué probabilidad hay de que llueva los dos días?",

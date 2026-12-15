@@ -1106,7 +1106,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=182">
+<link rel="stylesheet" href="css/jeux.css?v=183">
 </head>
 <body>
 
@@ -1810,11 +1810,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=182"></script>
-<script src="js/jeux-cerveau.js?v=182"></script>
-<script src="js/coach-voix.js?v=182"></script>
-<script src="js/monde-interieur.js?v=182"></script>
-<script src="js/monde-plus.js?v=182"></script>
+<script src="js/jeux.js?v=183"></script>
+<script src="js/jeux-cerveau.js?v=183"></script>
+<script src="js/coach-voix.js?v=183"></script>
+<script src="js/monde-interieur.js?v=183"></script>
+<script src="js/monde-plus.js?v=183"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -2803,7 +2803,7 @@ suites:[
 {id:"LG-6-024",classe:"Lycée",cat:"🧠",enonce:"Selon Zénon, le mouvement est impossible (Achille ne rattrape jamais la tortue). Quelle est la réfutation mathématique moderne ?",rep:"Les séries infinies convergeant vers une limite finie résolvent le paradoxe",choix:["Les séries infinies convergeant vers une limite finie résolvent le paradoxe","On ne peut pas prouver le mouvement","Zénon avait raison mathématiquement"],diff:5,hint:"1/2 + 1/4 + 1/8 + … = 1 : une infinité de pas peut avoir une somme finie."},
 {id:"LG-6-027",classe:"Sup",cat:"🧠",enonce:"Frege a fondé la logique moderne. Quelle distinction fondamentale a-t-il introduite ?",rep:"Sens (Sinn) vs référence (Bedeutung) d'un terme",choix:["Sens (Sinn) vs référence (Bedeutung) d'un terme","Vrai vs faux","Induction vs déduction"],diff:5,hint:"« L'étoile du matin » et « l'étoile du soir » désignent toutes deux Vénus, sans vouloir dire la même chose."},
 {id:"LG-6-028",classe:"Lycée",cat:"🧠",enonce:"En théorie de la décision, l'espérance mathématique est...",rep:"La somme des valeurs pondérées par leurs probabilités",choix:["La somme des valeurs pondérées par leurs probabilités","La valeur la plus probable","La valeur maximale possible"],diff:5,hint:"Jeu : on gagne 10 € avec une probabilité 0,5 et 0 € sinon ; en moyenne on gagne 5 €. Comment obtient-on ce 5 ?"},
-{id:"LG-6-029",classe:"Lycée",cat:"🧠",enonce:"'Modus tollens' : Si P→Q et NON Q, alors...",rep:"NON P",choix:["NON P","P","Q est faux et P est faux en même temps"],diff:4,hint:"Si la conséquence est fausse, la condition peut-elle être vraie ?"},
+{id:"LG-6-029",classe:"Lycée",cat:"🧠",enonce:"'Modus tollens' : Si P→Q et NON Q, alors...",rep:"NON P",choix:["NON P","P","P et Q en même temps"],diff:4,hint:"Si la conséquence est fausse, la condition peut-elle être vraie ?"},
 {id:"LG-6-030",classe:"Sup",cat:"🧠",enonce:"La 'dualité' en logique propositionnelle : si on échange ET/OU et 0/1, l'algèbre de Boole...",rep:"Reste valide — les théorèmes duals sont aussi vrais",choix:["Reste valide — les théorèmes duals sont aussi vrais","Devient fausse","Perd toute signification"],diff:5,hint:"De Morgan est une illustration de cette dualité : ¬(A∧B) ↔ ¬A∨¬B."},
 {id:"LG-6-031",classe:"CE2",cat:"🧠",type:"LogiqueModule",enonce:"Si tous les chats sont des animaux et Felix est un chat, que peut-on conclure ?",rep:"Felix est un animal",choix:["Felix est un animal","Felix est un chien","Felix est un insecte"],diff:3,hint:"Felix fait partie des chats, et tous les chats font partie des animaux.",periode:2},
 {id:"LG-6-033",classe:"GS",cat:"🧠",type:"LogiqueModule",enonce:"Carré, triangle, carré, triangle... Quelle forme vient ensuite ?",rep:"carré",choix:["carré", "cercle", "rectangle"],diff:3,hint:"La suite alterne carré et triangle",periode:1},
@@ -4975,7 +4975,7 @@ sciences:[
 {id:"SC-6E-027",classe:"Sup",cat:"🔬",enonce:"Qu'est-ce que la théorie de l'information quantique ?",rep:"Utilise les états quantiques pour stocker et traiter l'information",choix:["La physique des données numériques","La théorie des réseaux","Utilise les états quantiques pour stocker et traiter l'information"],diff:5,hint:"Les ordinateurs quantiques exploitent la superposition et l'intrication ; pour certains problèmes, ils pourraient être bien plus rapides."},
 {id:"SC-6E-028",classe:"Lycée",cat:"⚡",enonce:"Qu'est-ce que la théorie du chaos ?",rep:"Petites variations initiales → résultats radicalement différents",choix:["L'étude du désordre pur","La thermodynamique du désordre","Petites variations initiales → résultats radicalement différents"],diff:5,hint:"Météo : impossible à prévoir plus de 2 semaines. Les équations sont déterministes mais imprévisibles."},
 {id:"SC-6E-029",classe:"Sup",cat:"⚗️",enonce:"Qu'est-ce que la physique de la matière condensée ?",rep:"Étude des propriétés des solides et liquides à l'échelle quantique",choix:["La géologie","La chimie des matériaux","Étude des propriétés des solides et liquides à l'échelle quantique"],diff:5,hint:"Transistors, supraconducteurs, graphène, cristaux liquides : tout vient de la physique de la matière condensée."},
-{id:"SC-6E-030",classe:"Sup",cat:"🌍",enonce:"Qu'est-ce que le problème difficile de la conscience (Chalmers) ?",rep:"Pourquoi des processus physiques produisent une expérience subjective ?",choix:["Comment le cerveau calcule","La localisation de la conscience dans le cerveau","Pourquoi des processus physiques produisent une expérience subjective ?"],diff:5,hint:"Les 'qualia' : le rouge que tu vois est-il le même que le mien ? La science ne peut pas encore répondre."},
+{id:"SC-6E-030",classe:"Sup",cat:"🌍",enonce:"Qu'est-ce que le problème difficile de la conscience (Chalmers) ?",rep:"Pourquoi des processus physiques produisent une expérience subjective",choix:["Comment le cerveau calcule","La localisation de la conscience dans le cerveau","Pourquoi des processus physiques produisent une expérience subjective"],diff:5,hint:"Les 'qualia' : le rouge que tu vois est-il le même que le mien ? La science ne peut pas encore répondre."},
 {id:"SC-5E-001",classe:"Sup",cat:"🔬",enonce:"Qu'est-ce que la biologie des systèmes ?",rep:"Étude des interactions globales plutôt que des composants seuls",choix:["La biologie cellulaire avancée","L'étude des systèmes d'organes","Étude des interactions globales plutôt que des composants seuls"],diff:5,hint:"Le tout est plus que la somme des parties. Une cellule ne se comprend pas en isolant ses protéines."},
 {id:"SC-5E-002",classe:"Sup",cat:"⚗️",enonce:"Qu'est-ce que la chimie computationnelle ?",rep:"Simule et prédit les structures et réactions moléculaires par ordinateur",choix:["La programmation de robots chimiques","L'analyse de données chimiques","Simule et prédit les structures et réactions moléculaires par ordinateur"],diff:5,hint:"Prix Nobel 2013 pour les simulations moléculaires de protéines."},
 {id:"SC-5E-003",classe:"Sup",cat:"🌍",enonce:"Qu'est-ce que la cosmologie observationnelle ?",rep:"Étude de l'univers via CMB, supernovae, lentilles gravitationnelles",choix:["L'astronomie optique","La physique théorique de l'univers","Étude de l'univers via CMB, supernovae, lentilles gravitationnelles"],diff:5,hint:"Le fond diffus cosmologique (CMB) = 'photo' de l'univers à 380 000 ans après le Big Bang."},
@@ -5024,11 +5024,11 @@ sciences:[
 {id:"SC-3E-008",classe:"Sup",cat:"⚡",enonce:"Qu'est-ce que la magnétoencéphalographie (MEG) ?",rep:"Mesure les champs magnétiques des neurones avec une précision ms",choix:["Une IRM améliorée","Une technique d'électroencéphalographie","Mesure les champs magnétiques des neurones avec une précision ms"],diff:5,hint:"MEG : résolution temporelle de la milliseconde. Cartographie l'activité cérébrale en temps réel."},
 {id:"SC-3E-009",classe:"Sup",cat:"🔬",enonce:"Qu'est-ce que la biologie évolutive du développement (Evo-Devo) ?",rep:"Comment les gènes du développement créent la diversité morphologique",choix:["L'évolution des cellules souches","La biologie du développement classique","Comment les gènes du développement créent la diversité morphologique"],diff:5,hint:"Les gènes Hox contrôlent le plan corporel. Une mutation dans ces gènes peut donner des pattes à la place d'antennes."},
 {id:"SC-LY-002",classe:"Sup",cat:"⚗️",enonce:"Qu'est-ce que la chimie hors équilibre thermodynamique et son rôle dans la vie ?",rep:"La vie maintient son ordre en dissipant continuellement de l'énergie",choix:["La chimie des réactions à l'équilibre", "Les réactions explosives", "La vie maintient son ordre en dissipant continuellement de l'énergie"],diff:5,hint:"Schrödinger (1944) : 'Qu'est-ce que la vie ?' — un système qui se nourrit d'entropie négative."},
-{id:"SC-LY-003",classe:"Lycée",cat:"🌍",enonce:"Qu'est-ce que le problème de l'origine de la vie (abiogenèse) ?",rep:"Comment des molécules ont formé les premières cellules autoréplicantes ?",choix:["Comment les dinosaures sont apparus", "Comment la vie vient de l'espace", "Comment des molécules ont formé les premières cellules autoréplicantes ?"],diff:5,hint:"Hypothèses : monde ARN, cheminées hydrothermales, molécules apportées par les météorites. Question non résolue."},
+{id:"SC-LY-003",classe:"Lycée",cat:"🌍",enonce:"Qu'est-ce que le problème de l'origine de la vie (abiogenèse) ?",rep:"Comment des molécules ont formé les premières cellules autoréplicantes",choix:["Comment les dinosaures sont apparus", "Comment la vie vient de l'espace", "Comment des molécules ont formé les premières cellules autoréplicantes"],diff:5,hint:"Hypothèses : monde ARN, cheminées hydrothermales, molécules apportées par les météorites. Question non résolue."},
 {id:"SC-LY-004",classe:"Sup",cat:"⚡",enonce:"Qu'est-ce que le principe holographique, illustré par la dualité AdS/CFT ?",rep:"Une théorie avec gravité dans un volume équivaut à une théorie sans gravité sur son bord",choix:["Les hologrammes physiques", "La téléportation quantique", "Une théorie avec gravité dans un volume équivaut à une théorie sans gravité sur son bord"],diff:5,hint:"Maldacena (1997) : l'intérieur d'un espace courbe est équivalent à une théorie de champ sur son bord. L'univers comme hologramme ?"},
 {id:"SC-LY-005",classe:"Sup",cat:"🔬",enonce:"Qu'est-ce que la « panspermie dirigée » (Crick et Orgel, 1973) ?",rep:"L'ensemencement volontaire de la Terre par une civilisation extraterrestre",choix:["L'ensemencement volontaire de la Terre par une civilisation extraterrestre", "Le transport accidentel de microbes par des météorites", "Une théorie de l'évolution des virus"],diff:5,hint:"Francis Crick, codécouvreur de la structure de l'ADN, a spéculé sur une origine intentionnelle."},
 {id:"SC-LY-007",classe:"Sup",cat:"🌍",enonce:"Qu'est-ce que la neuroscience computationnelle ?",rep:"Modèles mathématiques et informatiques du fonctionnement du cerveau",choix:["L'IA inspirée du cerveau","L'imagerie cérébrale","Modèles mathématiques et informatiques du fonctionnement du cerveau"],diff:5,hint:"Le Blue Brain Project (2005) a d'abord simulé une colonne corticale de rat."},
-{id:"SC-LY-008",classe:"Sup",cat:"⚡",enonce:"Qu'est-ce que le problème de la hiérarchie en physique des particules ?",rep:"Pourquoi la masse du boson de Higgs est si faible comparée à l'échelle de Planck ?",choix:["La classification des particules","L'organisation du Modèle Standard","Pourquoi la masse du boson de Higgs est si faible comparée à l'échelle de Planck ?"],diff:5,hint:"Comparez les 125 GeV du Higgs aux ~10¹⁹ GeV de l'échelle de Planck."},
+{id:"SC-LY-008",classe:"Sup",cat:"⚡",enonce:"Qu'est-ce que le problème de la hiérarchie en physique des particules ?",rep:"Pourquoi la masse du boson de Higgs est si faible comparée à l'échelle de Planck",choix:["La classification des particules","L'organisation du Modèle Standard","Pourquoi la masse du boson de Higgs est si faible comparée à l'échelle de Planck"],diff:5,hint:"Comparez les 125 GeV du Higgs aux ~10¹⁹ GeV de l'échelle de Planck."},
 {id:"SC-LY-009",classe:"Lycée",cat:"🔬",enonce:"Qu'est-ce que la symbiogenèse (Margulis) ?",rep:"Les organites sont d'anciennes bactéries englobées (endosymbiose)",choix:["L'évolution par hybridation","La symbiose animale-plante","Les organites sont d'anciennes bactéries englobées (endosymbiose)"],diff:5,hint:"L'ADN des mitochondries est différent de celui du noyau. Elles avaient leur propre vie."},
 {id:"SC-LY-010",classe:"Sup",cat:"⚗️",enonce:"Qu'est-ce que le principe de correspondance de Bohr ?",rep:"Les prédictions quantiques se réduisent aux classiques pour les grands objets",choix:["La dualité onde-corpuscule","Le principe d'incertitude","Les prédictions quantiques se réduisent aux classiques pour les grands objets"],diff:5,hint:"Pour n très grand, les niveaux d'énergie quantiques ressemblent à un système classique continu."},
 {id:"SC-6-002",classe:"6ème",cat:"🔬",type:"SciencesModule",enonce:"Quel savant hollandais du XVIIe siècle a été le premier à observer des bactéries au microscope ?",rep:"van Leeuwenhoek",choix:["van Leeuwenhoek", "Pasteur", "Newton"],diff:3,hint:"Il fabriquait lui-même des lentilles très puissantes.",periode:2},
@@ -12464,6 +12464,8 @@ async function openMod(mod){
     }catch(e){console.error('subcats error:',e);subs=[];}
     if(!subs||!subs.length){toast('Aucun contenu pour '+cfg.title,'err');return;}
     if(CLASS_MODS.includes(mod)){const cl=_selClasse();subs=subs.filter(sc=>sc.isTables||sc.isFiches||!sc.d||!sc.d.length||sc.d.some(i=>_classeFits(i,cl)));}
+    // langue maternelle sans cette matière (ex. histoire pas encore adaptée en espagnol) : onglet masqué
+    if(window._savoirsLangue&&window.savoirsVisibles)subs=subs.filter(sc=>sc.isTables||(sc.isFiches&&window._savoirsLangue==='EN')||(!sc.isFiches&&(!Array.isArray(sc.d)||!sc.d.length||savoirsVisibles(sc.d).length)));
     try{renderTabs(subs,mod);}catch(e){console.error('renderTabs:',e);}
     // Slider d'âge — injecté dans #mod-age-bar si présent
     try{
@@ -19391,16 +19393,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=182"></script>
-<script src="js/questions-plus.js?v=182"></script>
-<script src="js/parcours-data.js?v=182"></script>
-<script src="js/parcours.js?v=182"></script>
-<script src="js/fiches.js?v=182"></script>
-<script src="js/relax.js?v=182"></script>
-<script src="js/ccm.js?v=182"></script>
-<script src="js/sport-illus.js?v=182"></script>
-<script src="js/savoirs-langue.js?v=182"></script>
-<script src="js/i18n-ui.js?v=182"></script>
+<script src="js/questions-plus-data.js?v=183"></script>
+<script src="js/questions-plus.js?v=183"></script>
+<script src="js/parcours-data.js?v=183"></script>
+<script src="js/parcours.js?v=183"></script>
+<script src="js/fiches.js?v=183"></script>
+<script src="js/relax.js?v=183"></script>
+<script src="js/ccm.js?v=183"></script>
+<script src="js/sport-illus.js?v=183"></script>
+<script src="js/savoirs-langue.js?v=183"></script>
+<script src="js/i18n-ui.js?v=183"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
