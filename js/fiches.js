@@ -16,7 +16,7 @@
   const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   // langue maternelle du profil (comme le reste de l'appli) ; les langues qui ont leurs propres fiches n'affichent pas les fiches françaises
   const lang=()=>{try{const p=P();return String((p&&p.native)||window._uiLang||'FR').slice(0,2).toUpperCase();}catch(e){return 'FR';}};
-  const LANGUES_FICHES=['FR','EN'];
+  const LANGUES_FICHES=['FR','EN','ES'];
 
   async function getIndex(){if(index)return index;try{index=await (await fetch('data/fiches/index.json?v='+V)).json();}catch(e){index={};}return index;}
   async function charger(c){const L=lang(),k=L+'/'+c;if(cache[k])return cache[k];

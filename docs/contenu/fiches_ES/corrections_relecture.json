@@ -1,0 +1,552 @@
+{
+ "GS": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-GS-22",
+    "champ": "quiz[2].q",
+    "avant": "Pones una cuchara al lado de cada plato y sobran dos platos sin cuchara. ¿Qué hay más?",
+    "apres": "Pones una cuchara al lado de cada plato y sobran dos platos sin cuchara. ¿De qué hay más?",
+    "raison": "« ¿Qué hay más? » incorrect : il faut « ¿De qué hay más? »",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-GS-06",
+    "champ": "quiz[1].q",
+    "avant": "En triángulo, estrella, triángulo, estrella, ¿qué grupo se repite?",
+    "apres": "En la serie triángulo, estrella, triángulo, estrella, ¿qué grupo se repite?",
+    "raison": "Tournure « En triángulo, estrella… » maladroite",
+    "type": "langue"
+   },
+   {
+    "id": "REV-QM-GS-06",
+    "champ": "exemples[0]",
+    "avant": "Quieres tomarte una sopa. Elige un objeto que pueda sujetarla. La cuchara sirve.",
+    "apres": "Quieres tomarte una sopa. Elige un objeto que pueda llevarla. La cuchara sirve.",
+    "raison": "« sujetar » la sopa ne se dit pas ; « llevarla »",
+    "type": "langue"
+   },
+   {
+    "id": "REV-QM-GS-25",
+    "champ": "exemples[1]",
+    "avant": "Una piedra no come ni crece como una planta.",
+    "apres": "Una piedra no se alimenta ni crece como una planta.",
+    "raison": "« no come ni crece como una planta » laisse croire que la plante mange ; fidèle au FR « ne se nourrit pas »",
+    "type": "fait"
+   },
+   {
+    "id": "REV-QM-GS-24",
+    "champ": "quiz[2].q",
+    "avant": "¿Qué orden es el correcto para un pato?",
+    "apres": "¿Cuál es el orden correcto en la vida de un pato?",
+    "raison": "« ¿Qué orden es el correcto para un pato? » peu naturel",
+    "type": "langue"
+   }
+  ],
+  "reprises_seconde_relecture": []
+ },
+ "CP": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-CP-21",
+    "champ": "piege",
+    "avant": "Lo que falta no es el diez: es el número que completas.",
+    "apres": "Lo que falta no es el diez: es el número que añades para llegar a diez.",
+    "raison": "« el número que completas » était ambigu (on dirait le nombre de départ)",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-CP-21",
+    "champ": "quiz[2].q",
+    "avant": "En un estuche caben 10 lápices y hay 4. ¿Cuántos faltan para llenarlo?",
+    "apres": "En un estuche caben 10 lápices y hay 3. ¿Cuántos faltan para llenarlo?",
+    "raison": "la paire 4/6 reprenait l'exemple 6 + 4 = 10",
+    "type": "quiz"
+   },
+   {
+    "id": "REV-MA-CP-21",
+    "champ": "quiz[2].choix",
+    "avant": [
+     "4",
+     "6",
+     "5"
+    ],
+    "apres": [
+     "3",
+     "7",
+     "6"
+    ],
+    "raison": "choix adaptés au nouveau nombre",
+    "type": "quiz"
+   },
+   {
+    "id": "REV-MA-CP-21",
+    "champ": "quiz[2].rep",
+    "avant": "6",
+    "apres": "7",
+    "raison": "réponse adaptée : 3 + 7 = 10",
+    "type": "quiz"
+   },
+   {
+    "id": "REV-MA-CP-21",
+    "champ": "quiz[2].expl",
+    "avant": "Cuatro y seis hacen diez.",
+    "apres": "Tres y siete hacen diez.",
+    "raison": "explication adaptée",
+    "type": "quiz"
+   },
+   {
+    "id": "REV-MA-CP-04",
+    "champ": "comprendre",
+    "avant": "Sabes comparar dos lápices poniéndolos uno al lado del otro. Con una regla también puedes saber cuánto miden. Los centímetros son una unidad que usamos todos.",
+    "apres": "Sabes comparar dos lápices poniéndolos uno al lado del otro. Con una regla también puedes saber cuánto miden. El centímetro es una unidad que usamos todos.",
+    "raison": "accord maladroit (« Los centímetros son una unidad »)",
+    "type": "langue"
+   },
+   {
+    "id": "REV-QM-CP-24",
+    "champ": "quiz[2].q",
+    "avant": "Te pones de cuclillas para atarte los cordones. ¿Qué articulación doblas?",
+    "apres": "Te pones de cuclillas. ¿Qué articulación de la pierna doblas?",
+    "raison": "pour lacer ses chaussures on plie aussi coude et poignet : deux bonnes réponses possibles",
+    "type": "quiz"
+   }
+  ],
+  "reprises_seconde_relecture": [
+   {
+    "id": "REV-QM-CP-24",
+    "champ": "quiz[2].q",
+    "avant": "Te pones de cuclillas. ¿Qué articulación de la pierna doblas?",
+    "apres": "Te pones en cuclillas. ¿Qué articulación de la pierna doblas?",
+    "raison": "« de cuclillas » : en Espagne la locution correcte est « en cuclillas »"
+   }
+  ]
+ },
+ "CE1": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-CE1-22",
+    "champ": "astuce_memoire",
+    "avant": "¿Faltan unidades? Abre una decena: así haces las restas llevando.",
+    "apres": "¿Faltan unidades? Abre una decena: ¡son diez unidades más!",
+    "raison": "« restas llevando » désigne en Espagne la méthode par compensation, pas l'échange d'une dizaine enseigné ici",
+    "type": "fait"
+   },
+   {
+    "id": "REV-QM-CE1-08",
+    "champ": "quiz[2].q",
+    "avant": "En un paisaje de costa hay una playa y un paseo marítimo. ¿Por qué hay dos tipos de elementos?",
+    "apres": "En un paisaje de costa hay una playa y un paseo marítimo. ¿Qué tipo de elemento es cada uno?",
+    "raison": "« ¿Por qué…? » ne correspond pas aux choix proposés ; question reformulée",
+    "type": "langue"
+   }
+  ],
+  "reprises_seconde_relecture": []
+ },
+ "CE2": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-CE2-23",
+    "champ": "image_mentale",
+    "avant": "Imagina un paquete de 1 kg de arroz y mil granitos de 1 g.",
+    "apres": "Imagina un paquete de 1 kg de arroz y mil clips, que pesan más o menos 1 g cada uno.",
+    "raison": "un grain de riz pèse ~0,02 g, pas 1 g ; remplacé par des trombones (~1 g)",
+    "type": "fait"
+   },
+   {
+    "id": "REV-MA-CE2-25",
+    "champ": "piege",
+    "avant": "No basta con contar cuadros: tienes que quedarte también enfrente del punto.",
+    "apres": "No basta con contar cuadros: el punto nuevo también tiene que quedar justo enfrente.",
+    "raison": "tournure maladroite (« quedarte »)",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-CE2-25",
+    "champ": "quiz[2].expl",
+    "avant": "Además, tienen que estar enfrente y a la misma distancia.",
+    "apres": "Para ser simétricos, también tienen que estar uno enfrente del otro y a la misma distancia del eje.",
+    "raison": "explication qui commençait par « Además », peu claire seule",
+    "type": "langue"
+   },
+   {
+    "id": "REV-QM-CE2-04",
+    "champ": "quiz[2].expl",
+    "avant": "La bombilla floja deja el camino cortado.",
+    "apres": "Con la bombilla desenroscada, el camino de la corriente queda cortado.",
+    "raison": "cohérence avec la question (desenroscada, pas floja)",
+    "type": "langue"
+   },
+   {
+    "id": "REV-QM-CE2-24",
+    "champ": "astuce_memoire",
+    "avant": "Pre, Antigua, Media, Moderna y Contemporánea: de las cuevas a hoy.",
+    "apres": "Prehistoria, Edad Antigua, Media, Moderna y Contemporánea: de las cuevas a hoy.",
+    "raison": "« Pre » seul sonne mal à l'oral",
+    "type": "langue"
+   },
+   {
+    "id": "REV-QM-CE2-07",
+    "champ": "quiz[0].choix / quiz[0].rep",
+    "avant": "Para producir alimentos y otras plantas",
+    "apres": "Para cultivar plantas, como trigo o verduras",
+    "raison": "« alimentos y otras plantas » laissait croire que tous les aliments sont des plantes",
+    "type": "quiz"
+   }
+  ],
+  "reprises_seconde_relecture": [
+   {
+    "id": "REV-MA-CE2-25",
+    "champ": "quiz[2].q",
+    "avant": "Dos puntos están a cada lado del eje, pero no uno enfrente del otro. ¿Son simétricos seguro?",
+    "apres": "Dos puntos están a cada lado del eje, pero no uno enfrente del otro. ¿Son simétricos respecto a ese eje?",
+    "raison": "« ¿Son simétricos seguro? » tournure orale maladroite ; question clarifiée"
+   }
+  ]
+ },
+ "CM1": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-CM1-01",
+    "champ": "essentiel[2]",
+    "avant": "Las cifras se agrupan de tres en tres, separadas por un espacio.",
+    "apres": "A partir de cinco cifras, se agrupan de tres en tres, separadas por un espacio.",
+    "raison": "En Espagne, pas d'espace dans les nombres à 4 chiffres (cohérent avec 7000 dans le quiz)",
+    "type": "notation"
+   },
+   {
+    "id": "REV-MA-CM1-18",
+    "champ": "exemples[0]",
+    "avant": "Un punto está a tres cuadritos a la izquierda de un eje vertical. Pon su simétrico a tres cuadritos a la derecha, enfrente. Al doblar, los puntos coinciden.",
+    "apres": "Un punto está a tres cuadraditos a la izquierda de un eje vertical. Pon su simétrico a tres cuadraditos a la derecha, enfrente. Al doblar, los puntos coinciden.",
+    "raison": "« cuadraditos » (usage d'Espagne, cohérent avec la fiche 15)",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-CM1-18",
+    "champ": "quiz[0].choix[1]",
+    "avant": "Un punto a dos cuadritos",
+    "apres": "Un punto a dos cuadraditos",
+    "raison": "Idem cuadraditos",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-CM1-18",
+    "champ": "quiz[1].q",
+    "avant": "Un punto está a cinco cuadritos a la derecha de un eje vertical. ¿Dónde está su simétrico?",
+    "apres": "Un punto está a cinco cuadraditos a la derecha de un eje vertical. ¿Dónde está su simétrico?",
+    "raison": "Idem cuadraditos",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-CM1-18",
+    "champ": "quiz[1].choix",
+    "avant": [
+     "A cuatro cuadritos a la izquierda",
+     "A cinco cuadritos a la izquierda, enfrente",
+     "A cinco cuadritos a la derecha"
+    ],
+    "apres": [
+     "A cuatro cuadraditos a la izquierda",
+     "A cinco cuadraditos a la izquierda, enfrente",
+     "A cinco cuadraditos a la derecha"
+    ],
+    "raison": "Idem cuadraditos",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-CM1-18",
+    "champ": "quiz[1].rep",
+    "avant": "A cinco cuadritos a la izquierda, enfrente",
+    "apres": "A cinco cuadraditos a la izquierda, enfrente",
+    "raison": "Idem cuadraditos (rep alignée sur le choix)",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-CM1-20",
+    "champ": "quiz[2].q",
+    "avant": "Lunes: 7 libros; viernes: 9 libros. ¿Cuántos faltaron el lunes para igualar al viernes?",
+    "apres": "Lunes: 7 libros; viernes: 9 libros. ¿Cuántos libros más tendrían que haberse prestado el lunes para igualar al viernes?",
+    "raison": "Tournure « cuántos faltaron el lunes » ambiguë et peu naturelle",
+    "type": "langue"
+   },
+   {
+    "id": "REV-SC-CM1-11",
+    "champ": "piege",
+    "avant": "En este dibujo, la flecha no va del que come a su comida.",
+    "apres": "Cuidado: la flecha no va del que come a su comida, sino de la comida al que se la come.",
+    "raison": "« En este dibujo » renvoyait à un dessin absent ; formulation clarifiée",
+    "type": "langue"
+   }
+  ],
+  "reprises_seconde_relecture": []
+ },
+ "CM2": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-CM2-16",
+    "champ": "astuce_memoire",
+    "avant": "El doble de cosas, el doble de euros; el triple, el triple.",
+    "apres": "El doble de cosas, el doble de euros; el triple de cosas, el triple de euros.",
+    "raison": "« el triple, el triple » incomplet et peu naturel",
+    "type": "langue"
+   },
+   {
+    "id": "REV-SC-CM2-01",
+    "champ": "quiz[2].expl",
+    "avant": "Mismo volumen no significa misma masa: el hierro pesa mucho más que la madera.",
+    "apres": "Mismo volumen no significa misma masa: a igual tamaño, el hierro tiene mucha más masa que la madera.",
+    "raison": "« el hierro pesa más que la madera » sans « à volume égal » entretient une idée fausse",
+    "type": "fait"
+   },
+   {
+    "id": "REV-SC-CM2-03",
+    "champ": "quiz[2].choix",
+    "avant": [
+     "Aumenta",
+     "Disminuye",
+     "Constante"
+    ],
+    "apres": [
+     "Cada vez mayor",
+     "Cada vez menor",
+     "Constante"
+    ],
+    "raison": "choix accordés à « ¿Cómo es su velocidad? » (verbes conjugués incohérents)",
+    "type": "langue"
+   },
+   {
+    "id": "REV-SC-CM2-13",
+    "champ": "quiz[0].choix",
+    "avant": [
+     "El clima por sí solo",
+     "El tiempo atmosférico",
+     "Una especie animal"
+    ],
+    "apres": [
+     "El clima",
+     "El tiempo atmosférico",
+     "Una especie animal"
+    ],
+    "raison": "« por sí solo » maladroit et inutile",
+    "type": "langue"
+   }
+  ],
+  "reprises_seconde_relecture": []
+ },
+ "6E": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-6E-01",
+    "champ": "comprendre",
+    "avant": "Ya sabes leer números separando sus cifras en grupos de tres. Después de los millones vienen los millares de millones. La posición de cada cifra indica su valor.",
+    "apres": "Ya sabes leer números separando sus cifras en grupos de tres. Después de los millones vienen los miles de millones. La posición de cada cifra indica su valor.",
+    "raison": "« millares de millones » remplacé par « miles de millones », forme usuelle",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-6E-01",
+    "champ": "image_mentale",
+    "avant": "Imagina cajas de tres cifras: millares de millones, millones, millares y unidades.",
+    "apres": "Imagina cajas de tres cifras: miles de millones, millones, millares y unidades.",
+    "raison": "idem : « miles de millones »",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-6E-01",
+    "champ": "quiz[1].expl",
+    "avant": "El 5 está en el grupo de los millares de millones: se lee «cinco mil cuarenta millones».",
+    "apres": "El 5 está en el grupo de los miles de millones: se lee «cinco mil cuarenta millones».",
+    "raison": "idem : « miles de millones »",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-6E-01",
+    "champ": "quiz[0]",
+    "avant": {
+     "q": "¿Cuántos millones hay en mil millones?",
+     "choix": [
+      "100",
+      "1000",
+      "10"
+     ],
+     "rep": "1000",
+     "expl": "Mil millones son mil veces un millón."
+    },
+    "apres": {
+     "q": "¿Cuántos millones hay en tres mil millones?",
+     "choix": [
+      "300",
+      "3000",
+      "30"
+     ],
+     "rep": "3000",
+     "expl": "Mil millones son 1000 millones, así que tres mil millones son 3000 millones."
+    },
+    "raison": "la question recopiait l'exemple/essentiel « 1000 millones = mil millones » : nombre changé",
+    "type": "quiz"
+   },
+   {
+    "id": "REV-MA-6E-06",
+    "champ": "en_une_phrase",
+    "avant": "Redondear es dar un valor cercano hasta el orden de unidades que te piden.",
+    "apres": "Redondear es dar un valor cercano al número, con la precisión que te piden: unidades, décimas…",
+    "raison": "formulation maladroite (« orden de unidades »)",
+    "type": "langue"
+   },
+   {
+    "id": "REV-SC-6E-07",
+    "champ": "essentiel[2]",
+    "avant": "Después de la fecundación, la polinización puede dar lugar a semillas.",
+    "apres": "Si después hay fecundación, se pueden formar semillas.",
+    "raison": "phrase ambiguë (la pollinisation « après la fécondation ») : ordre des étapes clarifié",
+    "type": "fait"
+   }
+  ],
+  "reprises_seconde_relecture": []
+ },
+ "5E": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-5E-12",
+    "champ": "quiz[1].q",
+    "avant": "¿Cómo son sus lados opuestos?",
+    "apres": "¿Cómo son los lados opuestos de un paralelogramo?",
+    "raison": "« sus » sans antécédent : la question doit se comprendre seule",
+    "type": "langue"
+   },
+   {
+    "id": "REV-MA-5E-14",
+    "champ": "quiz[0].choix",
+    "avant": "1/2 seguro",
+    "apres": "1/2",
+    "raison": "distracteur maladroit (« seguro » ambigu)",
+    "type": "langue"
+   },
+   {
+    "id": "REV-TE-5E-07",
+    "champ": "quiz[0].choix",
+    "avant": "La pila está rota seguro",
+    "apres": "Seguro que la pila está gastada",
+    "raison": "tournure peu naturelle : une pile est « gastada », pas « rota »",
+    "type": "langue"
+   }
+  ],
+  "reprises_seconde_relecture": []
+ },
+ "4E": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-4E-26",
+    "champ": "exemples[1]",
+    "avant": "En esa misma configuración, si el triángulo pequeño es la mitad del grande y BC = 8 cm, entonces MN = 4 cm.",
+    "apres": "En esa misma configuración, si el triángulo pequeño es una reducción de razón 1/2 del grande y BC = 8 cm, entonces MN = 4 cm.",
+    "raison": "« la moitié du grand » était ambigu (aire ou longueurs) ; on précise la razón de semejanza comme dans le FR (échelle 1/2)",
+    "type": "fait"
+   },
+   {
+    "id": "REV-MA-4E-26",
+    "champ": "quiz[2].q",
+    "avant": "Si el triángulo pequeño es un tercio del grande y BC = 15 cm, ¿cuánto mide MN?",
+    "apres": "Si el triángulo pequeño es una reducción de razón 1/3 del grande y BC = 15 cm, ¿cuánto mide MN?",
+    "raison": "« un tiers du grand » ambigu (l'aire serait 1/9) ; on précise la razón 1/3",
+    "type": "quiz"
+   },
+   {
+    "id": "REV-SVT-4E-08",
+    "champ": "axe",
+    "avant": "Seres vivos",
+    "apres": "Ecología y sostenibilidad",
+    "raison": "fiche sur populations et interactions entre espèces : axe LOMLOE le plus proche",
+    "type": "structure"
+   }
+  ],
+  "reprises_seconde_relecture": []
+ },
+ "3E": {
+  "corrections_relecteur": [
+   {
+    "id": "REV-MA-3E-03",
+    "champ": "piege",
+    "avant": "En notación científica, la parte decimal es mayor o igual que 1 y menor que 10: 73 × 10⁵ no está en notación científica.",
+    "apres": "En notación científica, el número que multiplica a la potencia de 10 es mayor o igual que 1 y menor que 10: 73 × 10⁵ no está en notación científica.",
+    "raison": "« parte decimal » est faux (partie décimale de 7,3 = 0,3) : il s'agit du nombre devant la puissance de 10",
+    "type": "fait"
+   },
+   {
+    "id": "REV-MA-3E-24",
+    "champ": "quiz[1]",
+    "avant": {
+     "q": "Un triángulo rectángulo tiene una hipotenusa de 10 cm y un cateto de 6 cm. ¿Cuánto mide el otro cateto?",
+     "choix": [
+      "16 cm",
+      "8 cm",
+      "4 cm"
+     ],
+     "rep": "8 cm",
+     "expl": "10² − 6² = 64 y √64 = 8."
+    },
+    "apres": {
+     "q": "Un triángulo rectángulo tiene una hipotenusa de 25 cm y un cateto de 7 cm. ¿Cuánto mide el otro cateto?",
+     "choix": [
+      "32 cm",
+      "24 cm",
+      "18 cm"
+     ],
+     "rep": "24 cm",
+     "expl": "25² − 7² = 625 − 49 = 576 y √576 = 24."
+    },
+    "raison": "Le quiz reprenait le triangle 6-8-10 de l'exemple : nouveaux nombres (7-24-25)",
+    "type": "quiz"
+   },
+   {
+    "id": "REV-SVT-3E-10",
+    "champ": "astuce_memoire",
+    "avant": "Ramas primas, no una escalera: antepasado común, no «más evolucionado».",
+    "apres": "Ramas hermanas, no una escalera: antepasado común, no «más evolucionado».",
+    "raison": "« ramas primas » n'est pas naturel ; on dit « grupos/ramas hermanas »",
+    "type": "langue"
+   },
+   {
+    "id": "REV-SVT-3E-12",
+    "champ": "comprendre",
+    "avant": "Cuando se atraviesa una barrera como la piel, actúan las células de defensa (los glóbulos blancos o leucocitos). Algunas reaccionan rápido contra cualquier invasor y otras reconocen elementos extraños concretos. Las respuestas colaboran para frenar o eliminar al agente infeccioso.",
+    "apres": "Cuando un agente infeccioso atraviesa una barrera como la piel, actúan las células de defensa (los glóbulos blancos o leucocitos). Algunas reaccionan rápido contra cualquier invasor y otras reconocen elementos extraños concretos. Las respuestas colaboran para frenar o eliminar al agente infeccioso.",
+    "raison": "Tournure impersonnelle ambiguë : sujet précisé",
+    "type": "langue"
+   },
+   {
+    "id": "REV-SVT-3E-14",
+    "champ": "quiz[2].q",
+    "avant": "En este caso, ¿quién o qué es resistente al antibiótico?",
+    "apres": "Si un antibiótico deja de funcionar contra una infección bacteriana, ¿quién o qué se ha hecho resistente?",
+    "raison": "Question non autonome (« En este caso » ne renvoie à rien)",
+    "type": "quiz"
+   },
+   {
+    "id": "REV-SVT-3E-15",
+    "champ": "comprendre",
+    "avant": "Retiras la mano muy rápido de algo que quema. Unos receptores detectan el estímulo y viajan impulsos nerviosos. El encéfalo y la médula espinal procesan la información y ordenan algunas respuestas, que realizan los efectores, como los músculos.",
+    "apres": "Retiras la mano muy rápido de algo que quema. Unos receptores detectan el estímulo y por los nervios viajan impulsos nerviosos. El encéfalo y la médula espinal procesan la información y ordenan algunas respuestas, que realizan los efectores, como los músculos.",
+    "raison": "Phrase bancale : précise où voyagent les influx",
+    "type": "langue"
+   },
+   {
+    "id": "REV-SVT-3E-15",
+    "champ": "exemples[0]",
+    "avant": "Una persona toca una sartén muy caliente. Sus receptores se estimulan y viajan impulsos nerviosos. Los músculos retiran la mano: es un acto reflejo.",
+    "apres": "Una persona toca una sartén muy caliente. Sus receptores se estimulan y por los nervios viajan impulsos nerviosos. Los músculos retiran la mano: es un acto reflejo.",
+    "raison": "Phrase bancale : précise où voyagent les influx",
+    "type": "langue"
+   },
+   {
+    "id": "REV-TE-3E-05",
+    "champ": "quiz[2].q",
+    "avant": "En ese invernadero, ¿qué elemento es una salida que actúa sobre el entorno?",
+    "apres": "En un invernadero automático, ¿qué elemento es una salida que actúa sobre el entorno?",
+    "raison": "Question non autonome (renvoyait au quiz précédent)",
+    "type": "quiz"
+   }
+  ],
+  "reprises_seconde_relecture": []
+ }
+}

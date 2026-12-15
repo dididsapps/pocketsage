@@ -1106,7 +1106,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=187">
+<link rel="stylesheet" href="css/jeux.css?v=188">
 </head>
 <body>
 
@@ -1812,11 +1812,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=187"></script>
-<script src="js/jeux-cerveau.js?v=187"></script>
-<script src="js/coach-voix.js?v=187"></script>
-<script src="js/monde-interieur.js?v=187"></script>
-<script src="js/monde-plus.js?v=187"></script>
+<script src="js/jeux.js?v=188"></script>
+<script src="js/jeux-cerveau.js?v=188"></script>
+<script src="js/coach-voix.js?v=188"></script>
+<script src="js/monde-interieur.js?v=188"></script>
+<script src="js/monde-plus.js?v=188"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -12374,7 +12374,7 @@ async function openMod(mod){
     if(!subs||!subs.length){toast('Aucun contenu pour '+cfg.title,'err');return;}
     if(CLASS_MODS.includes(mod)){const cl=_selClasse();subs=subs.filter(sc=>sc.isTables||sc.isFiches||!sc.d||!sc.d.length||sc.d.some(i=>_classeFits(i,cl)));}
     // langue maternelle sans cette matière (ex. histoire pas encore adaptée en espagnol) : onglet masqué
-    if(window._savoirsLangue&&window.savoirsVisibles)subs=subs.filter(sc=>sc.isTables||(sc.isFiches&&window._savoirsLangue==='EN')||(!sc.isFiches&&(!Array.isArray(sc.d)||!sc.d.length||savoirsVisibles(sc.d).length)));
+    if(window._savoirsLangue&&window.savoirsVisibles)subs=subs.filter(sc=>sc.isTables||(sc.isFiches&&['EN','ES'].includes(window._savoirsLangue))||(!sc.isFiches&&(!Array.isArray(sc.d)||!sc.d.length||savoirsVisibles(sc.d).length)));
     try{renderTabs(subs,mod);}catch(e){console.error('renderTabs:',e);}
     // Slider d'âge — injecté dans #mod-age-bar si présent
     try{
@@ -19304,16 +19304,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=187"></script>
-<script src="js/questions-plus.js?v=187"></script>
-<script src="js/parcours-data.js?v=187"></script>
-<script src="js/parcours.js?v=187"></script>
-<script src="js/fiches.js?v=187"></script>
-<script src="js/relax.js?v=187"></script>
-<script src="js/ccm.js?v=187"></script>
-<script src="js/sport-illus.js?v=187"></script>
-<script src="js/savoirs-langue.js?v=187"></script>
-<script src="js/i18n-ui.js?v=187"></script>
+<script src="js/questions-plus-data.js?v=188"></script>
+<script src="js/questions-plus.js?v=188"></script>
+<script src="js/parcours-data.js?v=188"></script>
+<script src="js/parcours.js?v=188"></script>
+<script src="js/fiches.js?v=188"></script>
+<script src="js/relax.js?v=188"></script>
+<script src="js/ccm.js?v=188"></script>
+<script src="js/sport-illus.js?v=188"></script>
+<script src="js/savoirs-langue.js?v=188"></script>
+<script src="js/i18n-ui.js?v=188"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
