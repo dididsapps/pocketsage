@@ -565,34 +565,43 @@ const ANA_WORDS=[
   {w:'LUNE',h:'Satellite de la Terre'},
 ];
 function buildAnagrammes(){
-  const words=[...ANA_WORDS].sort(()=>Math.random()-.5).slice(0,5);
+  const age=P()?P().age:8;
+  const words=_melange(ANA_WORDS).slice(0,5);
   let idx=0,score=0;
   const inner=document.getElementById('game-inner');
   function nextWord(){
-    if(idx>=words.length){endGame(score);return;}
+    if(idx>=words.length){endGame(score,words.length*20);return;}
     const word=words[idx].w;const hint=words[idx].h;
-    const shuffled=[...word].sort(()=>Math.random()-.5);
+    let shuffled=_melange([...word]);
+    for(let k=0;k<20&&shuffled.join('')===word;k++)shuffled=_melange([...word]);   // jamais le mot déjà rangé
     let answer=[];let usedIdx=[];
     function render(){
-      inner.innerHTML=`<p style="text-align:center;font-size:12px;color:var(--tl);font-weight:700">Mot ${idx+1}/${words.length} · Indice : ${hint}</p>
+      inner.innerHTML=`<p style="text-align:center;font-size:12px;color:var(--tl);font-weight:700">Mot ${idx+1}/${words.length}</p>
+        <div style="display:flex;align-items:center;justify-content:center;gap:8px;background:var(--vl);border-radius:12px;padding:8px 12px;margin:4px 0 10px;font-size:16px;font-weight:800">💡 <span>${hint}</span><button type="button" onclick="anaLire()" aria-label="Lire l'indice" style="border:0;background:none;font-size:22px;min-width:44px;min-height:44px;cursor:pointer">🔊</button></div>
         <div class="ana-answer" id="ana-ans">${answer.map((l,i)=>`<div class="ana-slot filled" onclick="anaRemove(${i})">${l}</div>`).join('')}${Array(word.length-answer.length).fill('<div class="ana-slot"></div>').join('')}</div>
         <div class="ana-word">${shuffled.map((l,i)=>`<div class="ana-letter${usedIdx.includes(i)?' used':''}" onclick="anaAdd(${i},'${l}')">${l}</div>`).join('')}</div>
         <div style="display:flex;gap:8px;justify-content:center">
-          <button class="adv-continue-btn" style="padding:10px 20px;font-size:14px" onclick="anaValidate()">✓ Valider</button>
           <button class="adv-continue-btn" style="padding:10px 20px;font-size:14px;background:var(--tl)" onclick="anaClear()">✕ Effacer</button>
         </div>`;
-      window.anaAdd=function(i,l){if(usedIdx.includes(i)||answer.length>=word.length)return;usedIdx.push(i);answer.push(l);render();};
+      window.anaLire=function(){try{ttsSpeak(window.i18nUI?i18nUI.t(hint):hint);}catch(e){}};
+      // validation automatique dès que toutes les cases sont remplies
+      window.anaAdd=function(i,l){if(usedIdx.includes(i)||answer.length>=word.length)return;usedIdx.push(i);answer.push(l);render();if(answer.length===word.length)anaValidate();};
       window.anaRemove=function(i){if(i>=answer.length)return;usedIdx.splice(usedIdx.findIndex((_,j)=>j>=i),1);answer.splice(i,1);render();};
       window.anaClear=function(){answer=[];usedIdx=[];render();};
       window.anaValidate=function(){
         if(answer.join('')===word){sndOK();score+=20;updateGameScore(score);celebrate();idx++;_gTimeout(nextWord,600);}
-        else{sndKO();inner.querySelectorAll('.ana-slot.filled').forEach(e=>e.style.color='var(--c)');_gTimeout(()=>{answer=[];usedIdx=[];render();},800);}
+        else{
+          // on garde les lettres justes du début, on retire les autres
+          let k=0;while(k<answer.length&&answer[k]===word[k])k++;
+          sndKO();inner.querySelectorAll('.ana-slot.filled').forEach((e,j)=>{if(j>=k)e.style.color='var(--c)';});
+          _gTimeout(()=>{answer=answer.slice(0,k);usedIdx=usedIdx.slice(0,k);render();},800);
+        }
       };
     }
     render();
   }
   nextWord();
-  setGameTimer(60,()=>endGame(score));
+  setGameTimer(age<8?90:60,()=>endGame(score,words.length*20));
 }
 
 // ════════════════════════════════════════════
@@ -602,13 +611,19 @@ const MOTCACHE_DATA=[
   {words:['CHAT','CHIEN','LAPIN','VACHE','POULE'],theme:'Animaux'},
   {words:['ROUGE','BLEU','VERT','JAUNE','NOIR'],theme:'Couleurs'},
   {words:['POMME','POIRE','CERISE','RAISIN','BANANE'],theme:'Fruits'},
+  {words:['LIVRE','STYLO','CAHIER','REGLE','GOMME'],theme:'École'},
+  {words:['MAIN','PIED','BRAS','NEZ','TETE'],theme:'Corps'},
+  {words:['PLUIE','NEIGE','VENT','SOLEIL','NUAGE'],theme:'Météo'},
 ];
 function buildMotCache(){
+  const age=P()?P().age:9;
   const data=MOTCACHE_DATA[Math.floor(Math.random()*MOTCACHE_DATA.length)];
-  const SIZE=10;const words=data.words;
-  const grid=Array.from({length:SIZE},()=>Array(SIZE).fill(''));
-  const placed=[];
-  const dirs=[[0,1],[1,0],[1,1],[0,-1],[-1,0]];
+  const SIZE=age<10?8:10;const words=data.words;
+  let grid=Array.from({length:SIZE},()=>Array(SIZE).fill(''));
+  let placed=[];
+  // avant 9 ans : seulement de gauche à droite et de haut en bas
+  const dirs=age<9?[[0,1],[1,0]]:[[0,1],[1,0],[1,1],[0,-1],[-1,0]];
+  const debut=Date.now();
   function placeWord(word){
     for(let t=0;t<50;t++){
       const dir=dirs[Math.floor(Math.random()*dirs.length)];
@@ -624,35 +639,43 @@ function buildMotCache(){
     }
     return false;
   }
-  words.forEach(placeWord);
+  // si un mot ne trouve pas sa place, on recommence toute la grille (sinon la partie ne pourrait pas finir)
+  for(let essai=0;essai<30;essai++){
+    grid=Array.from({length:SIZE},()=>Array(SIZE).fill(''));placed=[];
+    if(words.every(w=>placeWord(w)))break;
+  }
   const ALPHA='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
   for(let r=0;r<SIZE;r++)for(let c=0;c<SIZE;c++)if(!grid[r][c])grid[r][c]=ALPHA[Math.floor(Math.random()*ALPHA.length)];
   let selecting=false,selStart=null,selCells=[],foundWords=[],foundCells=[];
   let score=0;
   const inner=document.getElementById('game-inner');
   function render(){
-    inner.innerHTML=`<div class="wg-wrap">
-      <div class="wg-grid" style="grid-template-columns:repeat(${SIZE},1fr)" id="wg">
+    inner.innerHTML=`<p style="text-align:center;font-size:15px;font-weight:800;margin-bottom:6px">${data.theme} : glisse le doigt sur les lettres d'un mot.</p><div class="wg-wrap">
+      <div class="wg-grid" style="grid-template-columns:repeat(${SIZE},1fr);touch-action:none;${SIZE<=8?'font-size:18px':''}" id="wg">
       ${grid.map((row,r)=>row.map((c,col)=>{
         const idx2=r*SIZE+col;const isSel=selCells.some(([a,b])=>a===r&&b===col);
         const isFound=foundCells.some(([a,b])=>a===r&&b===col);
-        return `<div class="wg-cell${isSel?' selecting':''}${isFound?' found':''}" data-r="${r}" data-c="${col}" onpointerdown="wgDown(event,${r},${col})" onpointermove="wgMove(event,${r},${col})" onpointerup="wgUp()">${c}</div>`;
+        return `<div class="wg-cell${isSel?' selecting':''}${isFound?' found':''}" data-r="${r}" data-c="${col}">${c}</div>`;
       }).join('')).join('')}
       </div>
     </div>
     <div class="wg-words">${words.map(w=>`<span class="wg-word${foundWords.includes(w)?' found':''}">${w}</span>`).join('')}</div>`;
-    window.wgDown=function(e,r,c){e.preventDefault();selecting=true;selStart=[r,c];selCells=[[r,c]];render();};
-    window.wgMove=function(e,r,c){
-      if(!selecting)return;e.preventDefault();
-      if(!selStart)return;
-      const dr=r-selStart[0],dc=c-selStart[1];
+    // au doigt : on suit le geste sur toute la grille (la case sous le doigt est retrouvée à chaque mouvement)
+    const wg=document.getElementById('wg');
+    const caseSous=e=>{const el=document.elementFromPoint(e.clientX,e.clientY);return el&&el.classList&&el.classList.contains('wg-cell')?[+el.dataset.r,+el.dataset.c]:null;};
+    const peindre=()=>wg.querySelectorAll('.wg-cell').forEach(el=>el.classList.toggle('selecting',selCells.some(([a,b])=>a===+el.dataset.r&&b===+el.dataset.c)));
+    wg.onpointerdown=e=>{const rc=caseSous(e);if(!rc)return;e.preventDefault();try{wg.setPointerCapture(e.pointerId);}catch(_){}selecting=true;selStart=rc;selCells=[rc];peindre();};
+    wg.onpointermove=e=>{
+      if(!selecting||!selStart)return;e.preventDefault();
+      const rc=caseSous(e);if(!rc)return;
+      const dr=rc[0]-selStart[0],dc=rc[1]-selStart[1];
       const len=Math.max(Math.abs(dr),Math.abs(dc));
-      if(len===0){selCells=[[r,c]];render();return;}
+      if(dr!==0&&dc!==0&&Math.abs(dr)!==Math.abs(dc))return;
       const sr=Math.sign(dr),sc=Math.sign(dc);
-      if(dr!==0&&dc!==0&&Math.abs(dr)!==Math.abs(dc)){return;}
       selCells=[];for(let i=0;i<=len;i++)selCells.push([selStart[0]+sr*i,selStart[1]+sc*i]);
-      render();
+      peindre();
     };
+    wg.onpointerup=wg.onpointercancel=()=>wgUp();
     window.wgUp=function(){
       if(!selecting)return;selecting=false;
       const word=selCells.map(([r,c])=>grid[r][c]).join('');
@@ -661,7 +684,11 @@ function buildMotCache(){
       if(match&&!foundWords.includes(match.word)){
         foundWords.push(match.word);foundCells.push(...match.cells);
         score+=20;updateGameScore(score);sndOK();
-        if(foundWords.length===words.length)_gTimeout(()=>endGame(score),600);
+        if(foundWords.length===words.length){
+          const bonus=Math.max(0,Math.round(50-(Date.now()-debut)/6000));   // bonus de rapidité (≈ 5 min max)
+          score+=bonus;updateGameScore(score);
+          _gTimeout(()=>endGame(score,words.length*20+50),600);
+        }
       }else{sndKO();}
       selCells=[];render();
     };
@@ -678,16 +705,18 @@ function buildSnake(){
   const CW=W*CELL,CH=H*CELL;
   const inner=document.getElementById('game-inner');
   inner.innerHTML=`
-    <div id="sn-wrap" class="g-board" style="width:${CW}px">
+    <div id="sn-wrap" class="g-board" style="width:${CW}px;position:relative">
       <canvas id="snake-canvas" width="${CW}" height="${CH}" style="display:block;width:100%;height:auto"></canvas>
+      <div class="snake-q" id="snake-q" style="display:none;position:absolute;left:8px;right:8px;top:50%;transform:translateY(-50%);margin:0;z-index:2;box-shadow:0 8px 30px rgba(0,0,0,.35)"></div>
     </div>
-    <p class="g-help">Touche le haut, le bas, la gauche ou la droite du terrain pour tourner (ou glisse le doigt).</p>
-    <div class="snake-q" id="snake-q" style="display:none"></div>`;
+    <p class="g-help">Touche le haut, le bas, la gauche ou la droite du terrain pour tourner (ou glisse le doigt).</p>`;
   const canvas=document.getElementById('snake-canvas');const ctx=canvas.getContext('2d');
   let snake=[{x:5,y:10},{x:4,y:10},{x:3,y:10}],dir={x:1,y:0},nextDir={x:1,y:0};
   let food={x:16,y:10},score=0,loop,paused=false;
   let curQ=null,foodIsQ=false;
-  const QUESTIONS=[...QUIZ_DATA].sort(()=>Math.random()-.5);let qIdx=0;
+  const QUESTIONS=_melange(_quizClasse()||QUIZ_DATA);let qIdx=0;   // questions de la classe de l'enfant
+  const age=P()?P().age:9;
+  let vitesse=age<8?280:age<11?220:190,pommes=0;   // plus lent pour les petits, puis accélère doucement
   function getQ(){return QUESTIONS[qIdx%QUESTIONS.length];}
   function placeFood(){do{food={x:Math.floor(Math.random()*(W-2))+1,y:Math.floor(Math.random()*(H-2))+1};}while(snake.some(s=>s.x===food.x&&s.y===food.y));foodIsQ=Math.random()>.4;}
   function draw(){
@@ -700,10 +729,11 @@ function buildSnake(){
     }else{
       // Herbe en damier + bordure de sable
       for(let y=0;y<H;y++)for(let x=0;x<W;x++){
-        const edge=x===0||y===0||x===W-1||y===H-1;
-        ctx.fillStyle=edge?((x+y)%2?'#F2D49B':'#EBC985'):((x+y)%2?'#8FD16A':'#83C85E');
+        ctx.fillStyle=(x+y)%2?'#8FD16A':'#83C85E';
         ctx.fillRect(x*CELL,y*CELL,CELL,CELL);
       }
+      // clôture : le bord du terrain est bien la limite
+      ctx.strokeStyle='#8B5A2B';ctx.lineWidth=4;ctx.strokeRect(2,2,CW-4,CH-4);
       ctx.fillStyle='rgba(255,255,255,.18)';
       for(let i=0;i<14;i++){const gx=((i*97)%(W-2)+1)*CELL+4,gy=((i*53)%(H-2)+1)*CELL+5;ctx.fillRect(gx,gy,2,5);ctx.fillRect(gx+4,gy+1,2,4);}
     }
@@ -732,6 +762,8 @@ function buildSnake(){
     if(head.x<0||head.x>=W||head.y<0||head.y>=H||snake.some(s=>s.x===head.x&&s.y===head.y)){clearInterval(loop);endGame(score);return;}
     snake.unshift(head);
     if(head.x===food.x&&head.y===food.y){
+      pommes++;
+      if(pommes%3===0&&vitesse>120){vitesse=Math.max(120,vitesse-5);clearInterval(loop);loop=_gInterval(step,vitesse);}
       if(foodIsQ){paused=true;showSnakeQ();}
       else{score+=5;updateGameScore(score);placeFood();}
     } else {snake.pop();}
@@ -740,8 +772,10 @@ function buildSnake(){
   function showSnakeQ(){
     curQ=getQ();qIdx++;
     const qDiv=document.getElementById('snake-q');qDiv.style.display='block';
-    qDiv.innerHTML=`<p>${curQ.q}</p><div class="snake-choices">${curQ.c.map(c=>`<button class="snake-choice" onclick="snAns('${c}')">${c}</button>`).join('')}</div>`;
-    window.snAns=function(v){
+    const ch=_melange(curQ.c);
+    qDiv.innerHTML=`<p>${curQ.q}</p><div class="snake-choices">${ch.map((c,i)=>`<button class="snake-choice" onclick="snAns(${i})">${c}</button>`).join('')}</div>`;
+    window.snAns=function(i){
+      const v=ch[i];
       if(v===curQ.a){sndOK();score+=15;updateGameScore(score);placeFood();}else{sndKO();if(snake.length>1)snake.pop();placeFood();}
       qDiv.style.display='none';paused=false;
     };
@@ -750,7 +784,7 @@ function buildSnake(){
   const D={u:[0,-1],d:[0,1],l:[-1,0],r:[1,0]};
   _gPad(document.getElementById('sn-wrap'),{center:false,swipe:true,on:z=>{if(D[z])snDir(...D[z]);}});
   window._gKeyFn=e=>{const m={ArrowUp:'u',ArrowDown:'d',ArrowLeft:'l',ArrowRight:'r'}[e.key];if(!m)return false;snDir(...D[m]);};
-  placeFood();draw();loop=_gInterval(step,190);
+  placeFood();draw();loop=_gInterval(step,vitesse);
   document.getElementById('game-timer-disp').style.display='none';
 }
 
@@ -902,7 +936,8 @@ function buildSort(){
     return b;
   }
   let bottles=makeBottles();
-  let selected=null,moves=0,score=0;
+  let selected=null,moves=0,score=0,historique=[];
+  const SYMB=['●','▲','■','★','♥','◆','✿','☾'];   // un symbole par couleur (daltonisme)
 
   function topColor(b){const bt=bottles[b];return bt.length?bt[bt.length-1]:null;}
   function canPour(from,to){
@@ -936,7 +971,9 @@ function buildSort(){
         💧 Remplis chaque tube d'une seule couleur !
         ${stuck?'<br><b style="color:var(--c)">⚠️ Bloqué — mélange relancé !</b>':''}
         <br><b>Coups : ${moves}</b>
-        <button onclick="wsReset()" style="margin-left:8px;font-size:11px;padding:3px 10px;border-radius:20px;border:1.5px solid var(--v);background:var(--vl);color:var(--v);cursor:pointer;font-weight:700">🔄 Relancer</button>
+        <span style="display:inline-flex;gap:8px;margin-left:8px;vertical-align:middle">
+        <button onclick="wsAnnuler()" ${historique.length?'':'disabled'} aria-label="Annuler le dernier coup" style="min-height:44px;min-width:44px;font-size:14px;padding:6px 12px;border-radius:22px;border:1.5px solid var(--v);background:var(--vl);color:var(--v);cursor:pointer;font-weight:700;${historique.length?'':'opacity:.4'}">↩️ Annuler</button>
+        <button onclick="wsReset()" style="min-height:44px;font-size:14px;padding:6px 14px;border-radius:22px;border:1.5px solid var(--v);background:var(--vl);color:var(--v);cursor:pointer;font-weight:700">🔄 Relancer</button></span>
       </div>
       <div class="ws-bottles" style="flex-wrap:wrap;gap:8px;justify-content:center;max-width:100%">`;
 
@@ -959,7 +996,7 @@ function buildSort(){
           ${isTop?'border-radius:0':''}
           ${li===layers.length-1?'border-radius:0 0 19px 19px':''}
           box-shadow:inset 0 ${isTop?2:-1}px 0 rgba(255,255,255,${isTop?.35:.1});
-          position:relative">
+          position:relative;display:flex;align-items:center;justify-content:center;color:rgba(0,0,0,.55);font-size:13px;font-weight:900">${SYMB[c%SYMB.length]}
           ${isTop?`<div style="position:absolute;top:2px;left:50%;transform:translateX(-50%);
             width:60%;height:3px;background:rgba(255,255,255,.4);border-radius:2px"></div>`:''}
         </div>`;
@@ -972,7 +1009,8 @@ function buildSort(){
     html+=`</div></div>`;
     inner.innerHTML=html;
 
-    window.wsReset=function(){bottles=makeBottles();selected=null;moves=0;score=0;render();};
+    window.wsReset=function(){bottles=makeBottles();selected=null;moves=0;score=0;historique=[];render();};
+    window.wsAnnuler=function(){if(!historique.length)return;bottles=historique.pop();moves=Math.max(0,moves-1);selected=null;sndTap();render();};
     window.wsTap=function(bi){
       if(checkWin())return;
       if(selected===null){
@@ -983,21 +1021,22 @@ function buildSort(){
         selected=null;render();
       } else {
         if(canPour(selected,bi)){
+          historique.push(bottles.map(b=>[...b]));if(historique.length>30)historique.shift();
           const tc=topColor(selected);
           let poured=0;
           while(bottles[selected].length&&topColor(selected)===tc&&bottles[bi].length<WS_TUBE_SIZE){
             bottles[bi].push(bottles[selected].pop());poured++;
           }
-          moves++;score+=poured*5;updateGameScore(score);sndOK();
+          moves++;sndOK();   // pendant la partie, on ne compte que les coups
           selected=null;
           _gTimeout(()=>{
             render();
             if(checkWin()){
-              const fs=Math.max(50,300-moves*5);updateGameScore(fs);
-              _gTimeout(()=>endGame(fs),700);
+              const fs=Math.max(20,300-moves*5);updateGameScore(fs);
+              _gTimeout(()=>endGame(fs,300),700);
             } else if(isStuck()){
               // Relance auto si bloqué
-              _gTimeout(()=>{bottles=makeBottles();selected=null;render();toast('🔄 Puzzle relancé — tu étais bloqué !');},1200);
+              _gTimeout(()=>{bottles=makeBottles();selected=null;moves=0;historique=[];render();toast('🔄 Puzzle relancé — tu étais bloqué !');},1200);
             }
           },90);
         } else {
@@ -1014,7 +1053,8 @@ function buildSort(){
 // GAME 10 — PUZZLE COULISSANT (TAQUIN)
 // ════════════════════════════════════════════
 function buildTaquin(){
-  const N=4;const total=N*N;
+  const age=P()?P().age:9;
+  const N=age<9?3:4;const total=N*N;   // 3×3 pour les plus jeunes
   let board=Array.from({length:total-1},(_, i)=>i+1);board.push(0);
   // Shuffle
   for(let i=0;i<200;i++){
@@ -1027,18 +1067,21 @@ function buildTaquin(){
   let moves=0;let score=0;
   const inner=document.getElementById('game-inner');
   function isWin(){return board.every((v,i)=>v===(i<total-1?i+1:0));}
-  const TAQUIN_COLORS=['linear-gradient(135deg,#FF6B6B,#FF9F9F)','linear-gradient(135deg,#FF9F1C,#FFD166)','linear-gradient(135deg,#06D6A0,#4FC3F7)','linear-gradient(135deg,#6C63FF,#9B93FF)','linear-gradient(135deg,#F48FB1,#FF6B6B)','linear-gradient(135deg,#4FC3F7,#06D6A0)','linear-gradient(135deg,#FFD166,#FF9F1C)','linear-gradient(135deg,#9B93FF,#6C63FF)','linear-gradient(135deg,#06D6A0,#A5D6A7)'];
+  const TAQUIN_COLORS=['linear-gradient(135deg,#D64545,#FF6B6B)','linear-gradient(135deg,#C2410C,#EA580C)','linear-gradient(135deg,#047857,#0E9F8E)','linear-gradient(135deg,#6C63FF,#8B83FF)','linear-gradient(135deg,#BE185D,#E0457B)','linear-gradient(135deg,#0369A1,#0E8AC4)','linear-gradient(135deg,#A16207,#CA8A04)','linear-gradient(135deg,#5B4BD6,#6C63FF)','linear-gradient(135deg,#15803D,#16A34A)']   // tons assez foncés pour des chiffres blancs lisibles;
   function render(){
     inner.innerHTML=`<div class="taquin-wrap">
       <p style="font-size:12px;color:var(--tl);font-weight:700">Coups : ${moves} · Remets dans l'ordre !</p>
       <div class="taquin-grid" style="grid-template-columns:repeat(${N},1fr)">${board.map((v,i)=>`<div class="taquin-cell${v===0?' empty':''}" onclick="taqMove(${i})" style="${v?'background:'+TAQUIN_COLORS[(v-1)%TAQUIN_COLORS.length]:''}">${v||''}</div>`).join('')}</div>
     </div>`;
+    // toucher une case sur la même ligne ou colonne que le trou fait glisser toutes les cases entre les deux
     window.taqMove=function(i){
       const z=board.indexOf(0);
-      const canMove=(i===z-1&&z%N>0)||(i===z+1&&z%N<N-1)||(i===z-N)||(i===z+N);
-      if(!canMove)return;
-      [board[z],board[i]]=[board[i],board[z]];moves++;sndTap();render();
-      if(isWin()){score=Math.max(0,200-moves*3);updateGameScore(score);_gTimeout(()=>endGame(score),400);}
+      const memeLigne=Math.floor(i/N)===Math.floor(z/N),memeCol=i%N===z%N;
+      if(i===z||(!memeLigne&&!memeCol))return;
+      const pas=memeLigne?(i>z?1:-1):(i>z?N:-N);
+      let t=z;while(t!==i){[board[t],board[t+pas]]=[board[t+pas],board[t]];t+=pas;}
+      moves++;sndTap();render();
+      if(isWin()){score=50+Math.max(0,150-moves*2);updateGameScore(score);_gTimeout(()=>endGame(score,200),400);}
     };
   }
   render();
