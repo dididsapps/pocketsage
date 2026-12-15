@@ -1,4 +1,9 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+/* Savoirs : boutons tactiles 44 px, résultat lisible sans couleur (daltonisme) */
+.tts-b,.hintbtn{min-height:44px}
+button.ok::after{content:' ✓';font-weight:900}
+button.ko::after{content:' ✗';font-weight:900}
+</style></head><body>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -1047,7 +1052,7 @@ button.mem-card{border:0;padding:0;background:none;font:inherit;color:inherit;di
   display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
   padding-bottom:80px;opacity:0;transition:opacity .35s ease;
   visibility:hidden;transition-property:opacity}
-#react-overlay.on{pointer-events:auto;visibility:visible;opacity:1}
+#react-overlay.on{pointer-events:none;visibility:visible;opacity:1}
 .rov-bubble{background:white;border-radius:24px;padding:14px 24px;font-size:22px;font-weight:900;
   color:#2D2D44;box-shadow:0 8px 32px rgba(0,0,0,.25);text-align:center;margin-bottom:12px;
   transform:scale(0);transition:transform .35s cubic-bezier(.34,1.56,.64,1);border:3px solid transparent}
@@ -1096,7 +1101,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=170">
+<link rel="stylesheet" href="css/jeux.css?v=171">
 </head>
 <body>
 
@@ -1665,11 +1670,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=170"></script>
-<script src="js/jeux-cerveau.js?v=170"></script>
-<script src="js/coach-voix.js?v=170"></script>
-<script src="js/monde-interieur.js?v=170"></script>
-<script src="js/monde-plus.js?v=170"></script>
+<script src="js/jeux.js?v=171"></script>
+<script src="js/jeux-cerveau.js?v=171"></script>
+<script src="js/coach-voix.js?v=171"></script>
+<script src="js/monde-interieur.js?v=171"></script>
+<script src="js/monde-plus.js?v=171"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -3197,7 +3202,7 @@ maths:[
 {id:"MA-CE2-005",classe:"CM2",cat:"📐",enonce:"L'aire d'un rectangle 5 cm × 3 cm vaut…",rep:"15 cm²",choix:["8 cm²","15 cm²","16 cm²"],diff:3,hint:"Aire = longueur × largeur.",periode:3},
 {id:"MA-CE2-006",classe:"CE2",cat:"🔢",enonce:"9 × 9 = ?",rep:"81",choix:["72","81","90"],diff:3,hint:"9 × 9, c'est 10 × 9 moins 9.",periode:3},
 {id:"MA-CE2-007",classe:"CE2",cat:"🔢",enonce:"1 000 - 237 = ?",rep:"763",choix:["763","773","863"],diff:3,hint:"Complète 237 jusqu'à 240, puis jusqu'à 300, puis jusqu'à 1 000.",periode:2},
-{id:"MA-CE2-008",classe:"CE2",cat:"🔢",enonce:"Quel est le résultat de 48 ÷ 6 ?",rep:"8",choix:["6","8","9"],diff:3,hint:"6 × ? = 48. Table de 6 : 6,12,18,24,30,36,42,48.",periode:4},
+{id:"MA-CE2-008",classe:"CE2",cat:"🔢",enonce:"Quel est le résultat de 48 ÷ 6 ?",rep:"8",choix:["6","8","9"],diff:3,hint:"Cherche combien de fois 6 il faut pour arriver à 48 : récite ta table de 6.",periode:4},
 {id:"MA-CE2-009",classe:"CE2",cat:"🔢",enonce:"3 × 25 = ?",rep:"75",choix:["65","70","75"],diff:3,hint:"25 × 3 = 25+25+25 ou bien 25×4=100, 100-25=75.",periode:3},
 {id:"MA-CE2-010",classe:"CE2",cat:"🔢",enonce:"Quel nombre est à la fois multiple de 2 et de 3 : 14, 15, 18 ?",rep:"18",choix:["14","15","18"],diff:3,hint:"Un multiple de 2 est pair. Lequel des nombres pairs est dans la table de 3 ?",periode:3},
 {id:"MA-CE2-011",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Combien font 9 × 7 ?",rep:"63",choix:["54","56","63","72"],diff:2,hint:"La table de 9 !",periode:3},
@@ -3761,7 +3766,7 @@ geo:[
 {id:"GE-GS-081",classe:"CM1",cat:"🌍",type:"Géographie",enonce:"Quel pays est célèbre pour ses pyramides mayas ?",rep:"le Mexique",choix:["le Brésil", "le Mexique", "l'Argentine"],diff:1,hint:"On y parle espagnol et on y mange des tacos !",periode:1},
 {id:"GE-GS-082",classe:"CE2",cat:"🌍",type:"Géographie",enonce:"Dans quel pays se trouve Venise ?",rep:"en Italie",choix:["en France","en Italie","en Croatie"],diff:1,hint:"Cette ville est dans le même pays que Rome et la tour de Pise.",periode:1},
 {id:"GE-GS-088",classe:"CM1",cat:"🌍",type:"Géographie",enonce:"Dans quel pays coule la plus grande partie de l'Amazone ?",rep:"au Brésil",choix:["en Argentine","au Brésil","au Mexique"],diff:1,hint:"Forêt tropicale !",periode:1},
-{id:"GE-GS-089",classe:"CE2",cat:"🌍",type:"Géographie",enonce:"Quel pays est connu pour sa pizza et ses pâtes ?",rep:"l'Italie",choix:["l'Espagne","l'Italie","la Grèce"],diff:1,hint:"Mamma mia !",periode:1},
+{id:"GE-GS-089",classe:"CE2",cat:"🌍",type:"Géographie",enonce:"Quel pays est connu pour sa pizza et ses pâtes ?",rep:"l'Italie",choix:["l'Espagne","l'Italie","la Grèce"],diff:1,hint:"Pense à la forme d'une botte sur la carte de l'Europe.",periode:1},
 {id:"GE-GS-092",classe:"CM2",cat:"🌍",type:"Géographie",enonce:"Quelle est la capitale du Maroc ?",rep:"Rabat",choix:["Casablanca", "Rabat", "Marrakech"],diff:1,hint:"Ce n'est pas la plus grande ville du pays !",periode:1},
 {id:"GE-GS-096",classe:"CM2",cat:"🌍",type:"Géographie",enonce:"Quelle est la capitale du Brésil ?",rep:"Brasília",choix:["Rio de Janeiro","Brasília","São Paulo"],diff:1,hint:"Pas Rio !",periode:1},
 {id:"GE-GS-097",classe:"CM1",cat:"🌍",type:"Géographie",enonce:"Quel pays est voisin de la France et connu pour ses montres ?",rep:"la Suisse",choix:["l'Autriche", "la Suisse", "la Belgique"],diff:1,hint:"On y trouve de hautes montagnes et du bon chocolat !",periode:1},
@@ -11114,7 +11119,7 @@ const I18N={
     ok1:'🎉 Excellent !',ok2:'🌟 Bravo !',ok3:'⭐ Parfait !',ok4:'🏆 Super !',
     ko1:'😅 Presque !',ko2:'💪 Réessaie !',ko3:'🤔 Pas tout à fait…',ko4:'✊ Courage !',
     score_perfect:'Parfait !',score_great:'Excellent !',score_good:'Bien joué !',score_keep:'Continue !',
-    correct:'🎉 Bravo ! C\'est la bonne réponse !',wrong:'🤔 Pas tout à fait… Lis l\'indice !',
+    correct:'🎉 Bravo ! C\'est la bonne réponse !',wrong:'🤔 Pas tout à fait ! La bonne réponse est marquée ✓.',
     // Nav
     nav_home:'Accueil',nav_langues:'Langues',nav_savoirs:'Savoirs',nav_jeux:'Jeux',nav_night:'Nuit',nav_back:'Continuer !',
   },
@@ -11147,7 +11152,7 @@ const I18N={
     ok1:'🎉 Excellent!',ok2:'🌟 Well done!',ok3:'⭐ Perfect!',ok4:'🏆 Super!',
     ko1:'😅 Almost!',ko2:'💪 Try again!',ko3:'🤔 Not quite…',ko4:'✊ Keep going!',
     score_perfect:'Perfect!',score_great:'Excellent!',score_good:'Well done!',score_keep:'Keep going!',
-    correct:'🎉 Great! That\'s the right answer!',wrong:'🤔 Not quite… Read the hint!',
+    correct:'🎉 Great! That\'s the right answer!',wrong:'🤔 Not quite! The right answer is marked ✓.',
     nav_home:'Home',nav_langues:'Languages',nav_savoirs:'Knowledge',nav_jeux:'Games',nav_night:'Night',nav_back:'Continue!',
   },
   ES:{
@@ -11179,7 +11184,7 @@ const I18N={
     ok1:'🎉 ¡Excelente!',ok2:'🌟 ¡Bravo!',ok3:'⭐ ¡Perfecto!',ok4:'🏆 ¡Genial!',
     ko1:'😅 ¡Casi!',ko2:'💪 ¡Inténtalo!',ko3:'🤔 No del todo…',ko4:'✊ ¡Ánimo!',
     score_perfect:'¡Perfecto!',score_great:'¡Excelente!',score_good:'¡Bien hecho!',score_keep:'¡Continúa!',
-    correct:'🎉 ¡Genial! ¡Es la respuesta correcta!',wrong:'🤔 No del todo… ¡Lee la pista!',
+    correct:'🎉 ¡Genial! ¡Es la respuesta correcta!',wrong:'🤔 ¡No del todo! La respuesta correcta está marcada con ✓.',
     nav_home:'Inicio',nav_langues:'Idiomas',nav_savoirs:'Saber',nav_jeux:'Juegos',nav_night:'Noche',nav_back:'¡Continuar!',
   },
   DE:{
@@ -11211,7 +11216,7 @@ const I18N={
     ok1:'🎉 Ausgezeichnet!',ok2:'🌟 Bravo!',ok3:'⭐ Perfekt!',ok4:'🏆 Super!',
     ko1:'😅 Fast!',ko2:'💪 Versuch es!',ko3:'🤔 Nicht ganz…',ko4:'✊ Weiter!',
     score_perfect:'Perfekt!',score_great:'Ausgezeichnet!',score_good:'Gut gemacht!',score_keep:'Weiter so!',
-    correct:'🎉 Super! Das ist die richtige Antwort!',wrong:'🤔 Nicht ganz… Lies den Hinweis!',
+    correct:'🎉 Super! Das ist die richtige Antwort!',wrong:'🤔 Nicht ganz! Die richtige Antwort ist mit ✓ markiert.',
     nav_home:'Start',nav_langues:'Sprachen',nav_savoirs:'Wissen',nav_jeux:'Spiele',nav_night:'Nacht',nav_back:'Weiter!',
   },
   AR:{
@@ -11243,7 +11248,7 @@ const I18N={
     ok1:'🎉 ممتاز!',ok2:'🌟 أحسنت!',ok3:'⭐ مثالي!',ok4:'🏆 رائع!',
     ko1:'😅 تقريبا!',ko2:'💪 حاول مجددا!',ko3:'🤔 ليس تماما…',ko4:'✊ استمر!',
     score_perfect:'مثالي!',score_great:'ممتاز!',score_good:'أحسنت!',score_keep:'استمر!',
-    correct:'🎉 رائع! هذه الإجابة الصحيحة!',wrong:'🤔 ليس تماما… اقرأ التلميح!',
+    correct:'🎉 رائع! هذه الإجابة الصحيحة!',wrong:'🤔 ليس تمامًا! الإجابة الصحيحة عليها علامة ✓.',
     nav_home:'الرئيسية',nav_langues:'اللغات',nav_savoirs:'المعرفة',nav_jeux:'ألعاب',nav_night:'ليل',nav_back:'استمر!',
   },
   IT:{
@@ -11416,6 +11421,7 @@ function _brancherSetup(){
   // Langue maternelle
   document.querySelectorAll('[data-nat]').forEach(b=>{
     b.onclick=()=>{sndTap();document.querySelectorAll('[data-nat]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');_setupNative=b.dataset.nat;
+      try{window._uiLang=_setupNative;applyI18nSetup();applyI18nNav();}catch(e){}   // le formulaire passe dans la langue choisie
       // Masquer/afficher le bouton Français selon si c'est la langue maternelle
       const frBtn=document.getElementById('lang-btn-FR');
       if(frBtn){frBtn.style.display=(b.dataset.nat==='FR')?'none':'';}
@@ -12396,7 +12402,7 @@ function renderList(items,mod,tabMeta){
     const diff=Math.min(3,Math.max(1,parseInt(item.diff)||1));
     const t2=item.enonce||item.situation||item.nom||item.titre||'Exercice';
     const short=t2.length>58?t2.slice(0,55)+'…':t2;
-    d.innerHTML=`<div class="ecl"><div class="ecn">${item.type||item.cat||''} · ${mod==='langues'&&item.classe?langNivOfClasse(item.classe):item.age?ageLbl(item.age):item.classe||''}</div><div class="ect">${short}</div><div class="ecb"><span class="bd bd${diff}">${['','Facile','Intermédiaire','Avancé'][diff]}</span></div></div><div>${done?'✅':'▶️'}</div>`;
+    d.innerHTML=`<div class="ecl"><div class="ecn">${(item.type&&!/Module$/.test(item.type)?item.type:item.cat)||''} · ${mod==='langues'&&item.classe?langNivOfClasse(item.classe):item.age?ageLbl(item.age):item.classe||''}</div><div class="ect">${short}</div><div class="ecb"><span class="bd bd${diff}">${['','Facile','Intermédiaire','Avancé'][diff]}</span></div></div><div>${done?'✅':done===false?'🔁':'▶️'}</div>`;
     d.onclick=()=>{sndTap();startEx(item,mod,idx,items);};
     el.appendChild(d);
   });
@@ -14316,7 +14322,7 @@ function renderDefis(items){
 // ════════════════════════════════════════════
 function startEx(item,mod,idx,list){
   APP.curEx={item,mod,idx,list};
-  document.getElementById('ex-htit').textContent=item.type||'Exercice';
+  document.getElementById('ex-htit').textContent=(item.type&&!/Module$/.test(item.type)?item.type:(MCFG[mod]&&MCFG[mod].title))||'Exercice';
   document.getElementById('ex-hsc').textContent='⭐ '+(P()?P().score:0);
   document.getElementById('ex-prog').style.width=Math.round((idx+1)/list.length*100)+'%';
   _ttsText=item.enonce||item.situation||'';
@@ -14389,7 +14395,7 @@ function mkCard(item){
   const mathViz=isMath?_mathVisual(qTxt):'';
   d.innerHTML=`<div class="extl" style="display:flex;align-items:center;gap:6px">
     <span style="background:${cat.bg};color:${cat.col};border-radius:8px;padding:2px 7px;font-size:16px">${cat.ic}</span>
-    <span>${item.type||''} ${item.cat?'· '+item.cat:''}</span>
+    <span>${item.type&&!/Module$/.test(item.type)?item.type:''} ${item.classe?'· '+item.classe:''}</span>
   </div>
   <div class="tts-row"><button class="tts-b" id="mk-tts-b">🔊 Écouter</button></div>
   ${mathViz?`<div class="exq" style="display:none">${qTxt}</div>${mathViz}`:`<div class="exq">${qTxt}</div>`}`;
@@ -14405,8 +14411,8 @@ function mkHint(item){
   const t=document.createElement('div');t.className='hinttxt';t.textContent=item.hint||'Réfléchis bien !';
   const hintTxt=item.hint||'Réfléchis bien !';
   b.onclick=()=>{sndTap();t.classList.toggle('show');b.innerHTML=t.classList.contains('show')?'💡 Cacher l\'indice':'💡 Voir l\'indice';};
-  const sp=document.createElement('button');sp.className='tts-choice-btn';sp.textContent='🔊';
-  sp.onclick=(e)=>{e.stopPropagation();_ttsCurrentId=null;ttsRead(hintTxt,'FR');sndTap();};
+  const sp=document.createElement('button');sp.className='tts-choice-btn';sp.textContent='🔊';sp.style.minWidth='44px';sp.style.minHeight='44px';
+  sp.onclick=(e)=>{e.stopPropagation();_ttsCurrentId=null;let lg='FR';try{lg=(P()&&P().native)||'FR';}catch(_){}ttsRead(hintTxt,lg);sndTap();};
   row.appendChild(b);row.appendChild(sp);
   w.appendChild(row);w.appendChild(t);return w;
 }
@@ -14419,12 +14425,8 @@ function mkNext(){
     if(idx+1<list.length){
       startEx(list[idx+1],mod,idx+1,list);
     } else {
-      // Fin de la liste — retour au domaine
-      const cfg=MCFG[mod];
-      const label=cfg?cfg.emoji+' '+cfg.title:'Retour';
-      b.textContent=label;
-      b.style.background='var(--m)';
-      b.onclick=()=>{sndTap();if(mod)openMod(mod);else goHome();};
+      // Fin de la liste : écran de bilan (étoiles, réussites)
+      try{showFinal(list,mod);}catch(e){if(mod)openMod(mod);else goHome();}
     }
   };
   return b;
@@ -14434,8 +14436,8 @@ function _itemLang(item){
   // Détecte la langue cible d'un item selon son type ou cat
   return _TYPE_TO_LANG[item.type]||_TYPE_TO_LANG[item.cat]||'FR';
 }
-const _CHOICE_COLORS=['#E3F2FD','#FFF8E1','#FCE4EC','#E8F5E9'];
-const _CHOICE_BORDERS=['#1565C0','#F57F17','#C62828','#2E7D32'];
+const _CHOICE_COLORS=['#F4F3FF','#F4F3FF','#F4F3FF','#F4F3FF'];   // neutre : le vert et le rouge ne servent qu'au résultat
+const _CHOICE_BORDERS=['#6C63FF','#6C63FF','#6C63FF','#6C63FF'];
 const _CHOICE_LETTERS=['A','B','C','D'];
 let _choiceIdx=0;
 // Mélange l'ordre des réponses à chaque affichage (dans les données, la bonne réponse est
@@ -14538,7 +14540,7 @@ function renderPol(item,c){
 
 function ans(ok,btn,cont,item,c){
   if(cont.dataset.a)return;cont.dataset.a='1';
-  cont.querySelectorAll('button').forEach(b=>{if(String(b.textContent)===String(item.rep))b.classList.add('ok');});
+  cont.querySelectorAll('button').forEach(b=>{if(String(b.dataset.v!==undefined?b.dataset.v:b.textContent)===String(item.rep))b.classList.add('ok');});
   if(!ok){btn.classList.add('ko');sndKO();senseiKO();}
   else{sndOK();senseiOK();}
   qStat(item,ok,btn&&(btn.dataset.v||btn.textContent));
@@ -14551,11 +14553,11 @@ function ans(ok,btn,cont,item,c){
 
 // Explication montrée après la réponse (toujours après une erreur ; après une bonne réponse si la question est difficile)
 function mkExpl(item,ok,c){
-  if(!item||!item.expl||c.querySelector('.q-expl'))return;
-  if(ok&&(parseInt(item.diff)||1)<3)return;
+  if(!item||c.querySelector('.q-expl'))return;
+  if(ok&&(!item.expl||(parseInt(item.diff)||1)<3))return;
   const ex=document.createElement('div');ex.className='q-expl';
   ex.style.cssText='background:var(--ml);border-radius:11px;padding:11px;margin-top:9px;font-size:13px;font-weight:600;color:var(--t);line-height:1.5';
-  ex.textContent='💡 '+item.expl;
+  ex.textContent=item.expl?'💡 '+item.expl:'✅ La bonne réponse était : '+item.rep;
   const res=c.querySelector('.resbanner');if(res&&res.nextSibling)c.insertBefore(ex,res.nextSibling);else c.appendChild(ex);
 }
 // Question ratée : elle revient une fois en fin de série (et reste dans « Revoir mes erreurs »)
@@ -19177,16 +19179,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=170"></script>
-<script src="js/questions-plus.js?v=170"></script>
-<script src="js/parcours-data.js?v=170"></script>
-<script src="js/parcours.js?v=170"></script>
-<script src="js/fiches.js?v=170"></script>
-<script src="js/relax.js?v=170"></script>
-<script src="js/ccm.js?v=170"></script>
-<script src="js/sport-illus.js?v=170"></script>
-<script src="js/savoirs-langue.js?v=170"></script>
-<script src="js/i18n-ui.js?v=170"></script>
+<script src="js/questions-plus-data.js?v=171"></script>
+<script src="js/questions-plus.js?v=171"></script>
+<script src="js/parcours-data.js?v=171"></script>
+<script src="js/parcours.js?v=171"></script>
+<script src="js/fiches.js?v=171"></script>
+<script src="js/relax.js?v=171"></script>
+<script src="js/ccm.js?v=171"></script>
+<script src="js/sport-illus.js?v=171"></script>
+<script src="js/savoirs-langue.js?v=171"></script>
+<script src="js/i18n-ui.js?v=171"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
