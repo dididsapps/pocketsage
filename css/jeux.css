@@ -334,7 +334,7 @@ body.night .coach-len-btn{background:#2A1E0A;color:#F5E6C8}body.night .coach-len
 
 /* ── Mon Monde : commandes, fabrication, ateliers, album, animal, famille (13/11/2026) ── */
 #mp-rail{position:absolute;right:6px;top:64px;z-index:15;display:flex;flex-direction:column;gap:6px}
-#mp-rail button{position:relative;width:42px;height:42px;border-radius:14px;border:0;background:rgba(255,255,255,.92);font-size:21px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+#mp-rail button{position:relative;width:44px;height:44px;border-radius:14px;border:0;background:rgba(255,255,255,.92);font-size:21px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
 #mp-rail button i{position:absolute;top:4px;right:4px;width:10px;height:10px;border-radius:50%;background:#e63946;border:2px solid #fff}
 #mp-rail .mp-lvl{background:#ffd166;color:#3d2b00;font-weight:900;border-radius:10px;padding:4px 6px;font-size:12px;text-align:center}
 .mp-ov{position:fixed;inset:0;z-index:9500;background:rgba(10,14,25,.55);display:flex;align-items:flex-end;justify-content:center}
@@ -410,3 +410,6 @@ body.night .coach-len-btn{background:#2A1E0A;color:#F5E6C8}body.night .coach-len
 #scr-game .mcell.ok::after{content:'✓';color:#fff;font-weight:900;font-size:1.3em}
 #scr-game .mcell.ko::after{content:'✗';color:#fff;font-weight:900;font-size:1.3em}
 #scr-game .schulte .mcell.ok::after{content:none}
+
+/* Ateliers : cibles tactiles 44 px */
+.mp-x{min-width:44px;min-height:44px}.mp-tabs button{min-height:44px}.fam-list button{min-width:44px;min-height:44px}

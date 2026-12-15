@@ -11,7 +11,7 @@ function toast(t){try{A().msg(t);}catch(e){}}
 function age(){try{const p=window.P&&window.P();return +(p&&p.age)||8;}catch(e){return 8;}}
 function rnd(n){return Math.floor(Math.random()*n);}
 function pick(a){return a[rnd(a.length)];}
-function say(t,l){try{ttsSpeak(t,l||'fr-FR');}catch(e){}}
+function say(t,l){try{let L=l;if(!L){const p=P();L=(p&&p.native)||'FR';}ttsSpeak(window.i18nUI?window.i18nUI.t(t):t,L);}catch(e){}}
 function star(){try{sndStar();}catch(e){}}
 function coins(n){const w=W();w.coins+=n;save();}
 function joie(n){const L=W().life;if(L)L.joie=Math.max(0,Math.min(100,L.joie+n));try{A().panel();}catch(e){}}
@@ -56,7 +56,7 @@ function openOrders(tab){
     <p class="mp-hint">Livre une commande puis réponds à la question pour gagner le bonus !</p>`}`);
   o.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{o.remove();openOrders(b.dataset.t);});
   o.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{e.orders[+b.dataset.n]=newOrder();save();o.remove();openOrders();});
-  o.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const i=+b.dataset.d,od=e.orders[i];if(!canDeliver(od))return;Object.entries(od.lines).forEach(([g,q])=>e.inv[g]-=q);o.remove();quizOrder(od,i);});
+  o.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const i=+b.dataset.d,od=e.orders[i];if(!canDeliver(od))return;o.remove();quizOrder(od,i);});
 }
 function quizOrder(od,i){
   const e=X(),young=age()<7,lines=Object.entries(od.lines);
@@ -64,7 +64,7 @@ function quizOrder(od,i){
   const q=young?`Combien d’objets as-tu livrés en tout ?<br><big>${lines.map(([g,q])=>`${G[g][0]}×${q}`).join(' + ')}</big>`:`Combien vaut la commande ?<br><big>${lines.map(([g,q])=>`${q} ${G[g][0]} × ${G[g][2]}🪙`).join(' + ')}</big>`;
   const opts=[...new Set([right,right+1+rnd(3),Math.max(1,right-1-rnd(3)),right+5])].slice(0,3).sort(()=>Math.random()-.5);
   const o=modal(`<h3>🚚 Commande livrée à ${od.who} !</h3><p class="mp-q">${q}</p><div class="mp-opts">${opts.map(v=>`<button data-v="${v}">${v}${young?'':' 🪙'}</button>`).join('')}</div>`);
-  o.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{const ok=+b.dataset.v===right;const gain=od.val+(ok?od.bonus:0);coins(gain);xp(ok?12:8);joie(6);
+  o.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{if(o._fait)return;o._fait=1;if(!canDeliver(od)){o.remove();return;}Object.entries(od.lines).forEach(([g,q])=>e.inv[g]-=q);const ok=+b.dataset.v===right;const gain=od.val+(ok?od.bonus:0);coins(gain);xp(ok?12:8);joie(6);
     e.orders[i]=newOrder();save();if(ok)star();
     const rv=right+(young?'':' 🪙'),res=ok?`C’était bien ${rv} !`:`La bonne réponse était ${rv}.`,gt=ok?`Tu gagnes ${gain} 🪙 (bonus compris)`:`Tu gagnes ${gain} 🪙`;
     o.querySelector('.mp-box').innerHTML=`<h3>${ok?'🎉 Bravo !':'🙂 Presque !'}</h3><p class="mp-q">${res}</p><p class="mp-q"><b>${gt}</b></p><div class="mp-opts"><button class="mp-close">Super !</button></div>`;
@@ -133,7 +133,8 @@ function openAtelier(type){
   o.querySelector('#at-clear').onclick=()=>{placed.length=0;render();};
   o.querySelector('#at-ok').onclick=()=>{
     let ok=false,why='';
-    if(type==='caisse'){const s=placed.reduce((a,b)=>a+b,0),need=given-price;ok=s===need;why=s<need?`Tu rends ${s} 🪙, il manque ${need-s} 🪙.`:`Tu rends ${s} 🪙, c’est ${s-need} 🪙 de trop.`;}
+    if(type==='caisse'){const s=placed.reduce((a,b)=>a+b,0),need=given-price;ok=s===need;why=s<need?`Tu rends ${s} 🪙, il manque ${need-s} 🪙.`:`Tu rends ${s} 🪙, c’est ${s-need} 🪙 de trop.`;
+      if(!ok&&(o._err=(o._err||0)+1)>=2)why+=` Astuce : pars du prix et compte jusqu’à la somme donnée : ${price} + ${need} = ${given}. Tu dois rendre ${need} 🪙.`;}
     else if(type==='burger'){ok=placed.length===seq.length&&placed.every((x,i)=>x===seq[i]);why='Regarde bien l’ordre, du bas vers le haut.';}
     else{const cnt={};placed.forEach(p=>{const n=p.n||p;cnt[n]=(cnt[n]||0)+1;});const keys=new Set([...Object.keys(cnt),...Object.keys(want)]);ok=[...keys].every(k=>(cnt[k]||0)===(want[k]||0));
       const k1=[...keys].find(k=>(cnt[k]||0)!==(want[k]||0));if(k1){const nom=window.i18nUI?window.i18nUI.t(lab(k1,2)):lab(k1,2);why=`Compte encore les ${nom} : il y en a ${cnt[k1]||0}, il en faut ${want[k1]||0}.`;}}
@@ -165,12 +166,13 @@ window.w3Fish=(c,r)=>{
   const o=modal(`<h3>🎣 La pêche</h3><div class="fish-water"><div class="bob" id="bob"></div><div class="fish-msg" id="fmsg">Attends que le bouchon plonge…</div></div><div class="mp-opts"><button id="pull">🎣 Tirer !</button></div>`,'mp-fishbox');
   let state='wait',t0=0;const bob=o.querySelector('#bob'),msg=o.querySelector('#fmsg');
   const arm=setTimeout(()=>{state='bite';t0=performance.now();bob.classList.add('bite');msg.textContent='❗ Ça mord ! Vite !';try{sndTap();}catch(e){}
-    setTimeout(()=>{if(state==='bite'){state='miss';bob.classList.remove('bite');msg.textContent='Oh, le poisson est parti… 🐟💨';}},950);},1500+Math.random()*2800);
+    setTimeout(()=>{if(state==='bite'){state='miss';bob.classList.remove('bite');msg.textContent='Oh, le poisson est parti… 🐟💨';}},age()<7?1500:age()<=10?1200:950);},1500+Math.random()*2800);
   o.querySelector('#pull').onclick=()=>{if(state==='bite'){state='done';const f=Math.random()<.12?pick(ALB.poissons.slice(3)):pick(ALB.poissons.slice(0,3).concat(ALB.poissons.slice(5,8)));gotIt('poissons',f);
       msg.innerHTML=`Tu as attrapé : <b>${f[1]} ${f[2][0]}</b> !`;o.querySelector('#pull').textContent='🎣 Encore';o.querySelector('#pull').onclick=()=>{o.remove();window.w3Fish(c,r);};}
     else if(state==='wait'){clearTimeout(arm);state='miss';msg.textContent='Trop tôt ! Le poisson a eu peur 😅';o.querySelector('#pull').textContent='🎣 Réessayer';o.querySelector('#pull').onclick=()=>{o.remove();window.w3Fish(c,r);};}};
 };
-function photos(){try{return JSON.parse(localStorage.getItem('psa3_photos')||'[]');}catch(e){return [];}}
+function phCle(){try{const k=window.w3Cle?window.w3Cle():'psa3_world3';return k==='psa3_world3'?'psa3_photos':'psa3_photos'+k.slice(11);}catch(e){return 'psa3_photos';}}
+function photos(){try{return JSON.parse(localStorage.getItem(phCle())||'[]');}catch(e){return [];}}
 function openAlbum(tab){
   tab=tab||'poissons';const e=X(),tabs=[['poissons','🐠 Poissons'],['insectes','🐞 Insectes'],['fleurs','🌷 Fleurs'],['photos','📸 Photos']];
   const total=Object.values(ALB).reduce((s,a)=>s+a.length,0),found=Object.keys(e.album).length;
@@ -201,22 +203,24 @@ window.w3Hooks.overlay.push((ctx,cv)=>{if(!cv)return;const k=weather(),w=cv.widt
 // ── Photo ──────────────────────────────────────────────────────────────
 function snap(){const cv=W()&&W().canvas;if(!cv)return;let url='';try{url=cv.toDataURL('image/jpeg',.9);}catch(e){toast('Photo impossible ici 😕');return;}
   try{const im=new Image();im.onload=()=>{const sc=Math.min(1,720/im.width),c2=document.createElement('canvas');c2.width=im.width*sc;c2.height=im.height*sc;c2.getContext('2d').drawImage(im,0,0,c2.width,c2.height);
-    const ph=photos();ph.unshift(c2.toDataURL('image/jpeg',.72));while(ph.length>6)ph.pop();try{localStorage.setItem('psa3_photos',JSON.stringify(ph));}catch(e){}};im.src=url;}catch(e){}
+    const ph=photos();ph.unshift(c2.toDataURL('image/jpeg',.72));while(ph.length>6)ph.pop();try{localStorage.setItem(phCle(),JSON.stringify(ph));}catch(e){}};im.src=url;}catch(e){}
   const fl=document.createElement('div');fl.className='mp-flash';document.body.appendChild(fl);setTimeout(()=>fl.remove(),400);try{sndTap();}catch(e){}
   const o=modal(`<h3>📸 Belle photo !</h3><img class="mp-photo" src="${url}" alt=""><div class="mp-opts"><a class="mp-dl" download="ma-ville.jpg" href="${url}">💾 Enregistrer</a><button class="mp-close sec">Fermer</button></div><p class="mp-hint">Elle est aussi rangée dans 📖 Album → 📸 Photos.</p>`);
+  const dl=o.querySelector('.mp-dl');if(dl&&navigator.canShare)dl.onclick=async ev=>{try{const bl=await (await fetch(url)).blob(),fi=new File([bl],'ma-ville.jpg',{type:'image/jpeg'});
+    if(navigator.canShare({files:[fi]})){ev.preventDefault();await navigator.share({files:[fi],title:'Ma ville'});}}catch(e){}};
   o.querySelector('.mp-close').onclick=()=>o.remove();}
 
 // ── Animal de compagnie ────────────────────────────────────────────────
 const PET={pos:null,dir:1};
 function pet(){return X().pet;}
-function petDecay(){const p=pet();if(!p)return;const now=Date.now(),d=(now-(p.last||now))/60000;if(d>=1){p.faim=Math.max(0,p.faim-2*d);p.joie=Math.max(0,p.joie-1.5*d);p.last=now;}}
+function petDecay(){const p=pet();if(!p)return;const now=Date.now(),d=(now-(p.last||now))/60000;if(d>=1){p.faim=Math.max(Math.min(p.faim,30),p.faim-0.2*d);p.joie=Math.max(Math.min(p.joie,30),p.joie-0.15*d);p.last=now;}}
 function openPet(){
   const p=pet();
   if(!p){const o=modal(`<h3>🐾 Adopter un compagnon</h3><div class="mp-opts big"><button data-p="chien">🐕<small>Un chien</small></button><button data-p="chat">🐈<small>Un chat</small></button></div><input class="mp-in" id="pn" maxlength="16" placeholder="Son nom (ex. Caramel)">`);
     o.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{X().pet={type:b.dataset.p,name:(o.querySelector('#pn').value.trim()||(b.dataset.p==='chien'?'Rex':'Minou')),faim:80,joie:80,last:Date.now()};save();o.remove();star();toast(`🐾 Bienvenue à ${X().pet.name} !`);openPet();});return;}
   petDecay();const em=p.type==='chien'?'🐕':'🐈';
   const o=modal(`<h3>${em} ${p.name}</h3><div class="pet-big">${em}</div>
-    <div class="pet-bars"><span>🍖 Faim <i><em style="width:${Math.round(p.faim)}%"></em></i></span><span>❤️ Bonheur <i><em style="width:${Math.round(p.joie)}%;background:#f72585"></em></i></span></div>
+    <div class="pet-bars"><span>🍖 Ventre plein <i><em style="width:${Math.round(p.faim)}%"></em></i></span><span>❤️ Bonheur <i><em style="width:${Math.round(p.joie)}%;background:#f72585"></em></i></span></div>
     <div class="mp-opts"><button data-a="feed">🍖 Nourrir (2🪙)</button><button data-a="pet">🤗 Caresser</button><button data-a="walk">🦮 Jouer</button></div><p class="mp-hint">${p.name} te suit partout en mode 🚶 Ma vie !</p>`);
   o.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;if(a==='feed'){if(W().coins<2){toast('Pas assez de 🪙');return;}W().coins-=2;p.faim=Math.min(100,p.faim+35);}
     if(a==='pet'){p.joie=Math.min(100,p.joie+15);joie(5);}if(a==='walk'){p.joie=Math.min(100,p.joie+25);p.faim=Math.max(0,p.faim-5);joie(8);}
@@ -278,7 +282,7 @@ function rail(){const wrap=document.getElementById('world3-wrap');if(!wrap)retur
   if(!r){r=document.createElement('div');r.id='mp-rail';wrap.appendChild(r);}
   const e=X(),ready=orders().some(canDeliver),lv=window.w3Level();
   r.innerHTML=(LEVELS_ON?`<div class="mp-lvl">Niv. ${lv.level}</div>`:'')+
-   `<button data-r="orders" title="Commandes">📋${ready?'<i></i>':''}</button><button data-r="album" title="Album">📖</button><button data-r="family" title="Famille">👨‍👩‍👧</button><button data-r="pet" title="Animal">${e.pet?(e.pet.type==='chien'?'🐕':'🐈'):'🐾'}</button><button data-r="photo" title="Photo">📸</button>`;
+   `<button data-r="orders" title="Commandes" aria-label="Commandes">📋${ready?'<i></i>':''}</button><button data-r="album" title="Album" aria-label="Album">📖</button><button data-r="family" title="Famille" aria-label="Famille">👨‍👩‍👧</button><button data-r="pet" title="Animal" aria-label="Animal">${e.pet?(e.pet.type==='chien'?'🐕':'🐈'):'🐾'}</button><button data-r="photo" title="Photo" aria-label="Photo">📸</button>`;
   r.querySelectorAll('[data-r]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const k=b.dataset.r;if(k==='orders')openOrders();if(k==='album')openAlbum();if(k==='family')openFamily();if(k==='pet')openPet();if(k==='photo')snap();});}
 let railT=0;window.w3Hooks.draw.push(()=>{if(++railT%90===1||!document.getElementById('mp-rail'))rail();});
 window.__plus={openOrders,openAlbum,openFamily,openPet,openAtelier,snap,X};

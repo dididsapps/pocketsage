@@ -1105,7 +1105,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=175">
+<link rel="stylesheet" href="css/jeux.css?v=176">
 </head>
 <body>
 
@@ -1674,11 +1674,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=175"></script>
-<script src="js/jeux-cerveau.js?v=175"></script>
-<script src="js/coach-voix.js?v=175"></script>
-<script src="js/monde-interieur.js?v=175"></script>
-<script src="js/monde-plus.js?v=175"></script>
+<script src="js/jeux.js?v=176"></script>
+<script src="js/jeux-cerveau.js?v=176"></script>
+<script src="js/coach-voix.js?v=176"></script>
+<script src="js/monde-interieur.js?v=176"></script>
+<script src="js/monde-plus.js?v=176"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -16859,15 +16859,23 @@ let W3 = {
 };
 
 function w3Key(c,r){ return c+','+r; }
+// Une ville par profil : le 1er profil garde l'ancienne sauvegarde, les autres ont la leur
+function w3Cle(){try{const p=P();if(!p)return 'psa3_world3';
+  if(!p.wid){p.wid=(APP.profiles.findIndex(x=>x&&x.wid==='0')<0&&APP.profiles.indexOf(p)===0)?'0':Date.now().toString(36)+Math.random().toString(36).slice(2,6);saveApp();}
+  return p.wid==='0'?'psa3_world3':'psa3_world3_'+p.wid;}catch(e){return 'psa3_world3';}}
+window.w3Cle=w3Cle;
 function w3Save(){
   try{
     const s={life:W3.life?{faim:W3.life.faim,energie:W3.life.energie,joie:W3.life.joie,day:W3.life.day,missions:W3.life.missions,bonus:W3.life.bonus,pos:W3.life.pos,libre:W3.life.libre}:null,coins:W3.coins,grid:W3.grid,cars:W3.cars.map(c=>({...c})),boats:W3.boats.map(b=>({...b})),anchoredBoats:W3.anchoredBoats||{},harvestTotal:W3.harvestTotal,stats:W3.stats,earnings:W3.earnings,extra:W3.extra||{}};
-    localStorage.setItem('psa3_world3',JSON.stringify(s));
+    localStorage.setItem(w3Cle(),JSON.stringify(s));
   }catch(e){}
 }
 function w3Load(){
   try{
-    const s=JSON.parse(localStorage.getItem('psa3_world3')||'null');W3.extra=(s&&s.extra)||{};
+    const k=w3Cle();
+    if(W3._cle&&W3._cle!==k){Object.assign(W3,{coins:500,grid:{},cars:[],boats:[],anchoredBoats:{},life:null,harvestTotal:0,stats:{},earnings:{},floats:[]});}  // autre profil : ville vierge
+    W3._cle=k;
+    const s=JSON.parse(localStorage.getItem(k)||'null');W3.extra=(s&&s.extra)||{};
     if(!s)return;
     W3.coins=s.coins||500;
     if(s.life)W3.life=s.life;
@@ -19201,9 +19209,9 @@ window.w3Msg=w3Msg;
 window.worldStopRender=function(){if(W3.raf){cancelAnimationFrame(W3.raf);W3.raf=null;}};
 window.transferCoinsToWorld=function(n){
   try{
-    const s=JSON.parse(localStorage.getItem('psa3_world3')||'{}');
+    const s=JSON.parse(localStorage.getItem(w3Cle())||'{}');
     s.coins=(s.coins||W3.coins)+n;
-    localStorage.setItem('psa3_world3',JSON.stringify(s));
+    localStorage.setItem(w3Cle(),JSON.stringify(s));
     W3.coins=s.coins;
     w3UpdateHUD();
   }catch(e){}
@@ -19213,16 +19221,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=175"></script>
-<script src="js/questions-plus.js?v=175"></script>
-<script src="js/parcours-data.js?v=175"></script>
-<script src="js/parcours.js?v=175"></script>
-<script src="js/fiches.js?v=175"></script>
-<script src="js/relax.js?v=175"></script>
-<script src="js/ccm.js?v=175"></script>
-<script src="js/sport-illus.js?v=175"></script>
-<script src="js/savoirs-langue.js?v=175"></script>
-<script src="js/i18n-ui.js?v=175"></script>
+<script src="js/questions-plus-data.js?v=176"></script>
+<script src="js/questions-plus.js?v=176"></script>
+<script src="js/parcours-data.js?v=176"></script>
+<script src="js/parcours.js?v=176"></script>
+<script src="js/fiches.js?v=176"></script>
+<script src="js/relax.js?v=176"></script>
+<script src="js/ccm.js?v=176"></script>
+<script src="js/sport-illus.js?v=176"></script>
+<script src="js/savoirs-langue.js?v=176"></script>
+<script src="js/i18n-ui.js?v=176"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
