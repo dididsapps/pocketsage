@@ -1095,6 +1095,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .modal-ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:800;display:none;
   align-items:center;justify-content:center;padding:20px}
 .modal-ov.on{display:flex}
+.legal-txt h2{font-size:18px;margin:0 0 8px}.legal-txt h3{font-size:15px;margin:16px 0 6px}.legal-txt ul{padding-left:18px}
 .modal-box{background:#fff;border-radius:20px;padding:24px;max-width:440px;width:100%;
   max-height:80vh;overflow-y:auto}
 .modal-box h3{font-size:18px;font-weight:800;margin-bottom:12px}
@@ -1105,7 +1106,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=181">
+<link rel="stylesheet" href="css/jeux.css?v=182">
 </head>
 <body>
 
@@ -1123,19 +1124,80 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 
 <!-- PRIVACY MODAL -->
 <div class="modal-ov" id="privacy-modal">
-<div class="modal-box">
-  <h3>🔒 Politique de confidentialité</h3>
-  <p><strong>PocketSage Academy</strong> respecte votre vie privée et celle de vos enfants.</p>
-  <ul>
-    <li>✅ Aucune donnée personnelle collectée</li>
-    <li>✅ Aucun tracking, aucune pub, aucun cookie tiers</li>
-    <li>✅ Tout reste sur votre appareil (localStorage)</li>
-    <li>✅ Pas de compte requis</li>
-    <li>✅ Conforme RGPD (Europe) et COPPA (USA)</li>
-    <li>⚠️ Les vidéos YouTube s'ouvrent dans votre navigateur et sont soumises à la politique de Google</li>
-  </ul>
-  <p>Les polices et sons sont 100% intégrés — aucune requête externe n'est effectuée par l'application elle-même.</p>
-  <p><strong>Contact :</strong> contact@pocketsage.org</p>
+<div class="modal-box" style="max-height:85vh;overflow:auto;font-size:13.5px;line-height:1.55">
+<h2>Politique de confidentialité</h2>
+<p>Version provisoire du 15 décembre 2026 (bêta). Elle sera complétée à la création de la société éditrice.</p>
+<p>PocketSage Academy (« l'application ») est une application éducative pour les enfants, utilisée sous la responsabilité d'un parent ou d'un adulte. Cette politique explique quelles données l'application utilise, où elles se trouvent et quels sont vos droits. Elle décrit le fonctionnement réel de l'application.</p>
+
+<h3>1. Qui est responsable</h3>
+<p>Le responsable du traitement est l'éditeur de PocketSage Academy. Son identité complète (société, adresse, immatriculation) sera indiquée ici dès la création de la société éditrice.</p>
+<p>Contact pour toute question sur vos données : contact@pocketsage.org</p>
+
+<h3>2. Pas de compte, pas de publicité, pas de traceur</h3>
+<ul>
+<li>Aucun compte n'est nécessaire pour utiliser l'application.</li>
+<li>L'application n'affiche aucune publicité et ne contient aucune régie publicitaire.</li>
+<li>L'application n'utilise aucun cookie publicitaire, aucun pixel de suivi et aucun outil de mesure d'audience tiers.</li>
+<li>Nous ne vendons et ne louons aucune donnée.</li>
+</ul>
+
+<h3>3. Les données qui restent sur votre appareil</h3>
+<p>Les informations suivantes sont enregistrées uniquement dans le stockage local du navigateur ou de l'appareil (localStorage). Elles ne nous sont pas envoyées et nous n'y avons pas accès :</p>
+<ul>
+<li>les profils des enfants : prénom ou surnom, âge, avatar, langue choisie, progression, étoiles et réussites ;</li>
+<li>le jeu « Mon Monde » : la ville, les pièces gagnées, les photos ou images ajoutées à l'album et les prénoms de famille choisis par l'enfant ;</li>
+<li>les réglages de l'Espace parents : code parental, limites de temps, réglages du soir, choix du micro et du son ;</li>
+<li>une copie locale des statistiques de réponses, visible par les parents.</li>
+</ul>
+<p>Nous vous conseillons d'utiliser un prénom ou un surnom, et de ne pas saisir le nom de famille de l'enfant.</p>
+
+<h3>4. Les statistiques anonymes envoyées par le quiz</h3>
+<p>Pour savoir quelles questions sont trop difficiles ou mal formulées, l'application envoie de temps en temps à notre serveur (adresse /api/stats) un lot de compteurs par question :</p>
+<ul>
+<li>l'identifiant de la question (par exemple MA-CP-012) ;</li>
+<li>le nombre de réponses et le nombre d'erreurs ;</li>
+<li>le numéro de la mauvaise réponse choisie, le cas échéant ;</li>
+<li>l'avis éventuel donné sur la question (trop facile, trop dure, pas claire).</li>
+</ul>
+<p>Ces envois ne contiennent ni prénom, ni âge, ni profil, ni identifiant d'appareil. Les compteurs sont additionnés à ceux de tous les utilisateurs et ne permettent pas d'identifier un enfant. Notre serveur n'enregistre pas l'adresse IP avec ces compteurs.</p>
+<p>Base légale : notre intérêt légitime à améliorer la qualité pédagogique des contenus.</p>
+
+<h3>5. Hébergement et transfert hors de l'Union européenne</h3>
+<p>L'application et ses fichiers (sons, images) sont hébergés par Cloudflare, Inc. (services Cloudflare Pages et Cloudflare R2), 101 Townsend Street, San Francisco, CA 94107, États-Unis. Pour afficher l'application, l'appareil se connecte aux serveurs de Cloudflare, qui reçoivent techniquement l'adresse IP et des informations de connexion, comme pour tout site web. Ces données peuvent être traitées hors de l'Union européenne, notamment aux États-Unis. Ce transfert est encadré par les garanties prévues par le RGPD (cadre de protection des données UE–États-Unis, auquel Cloudflare adhère).</p>
+<p>Le pays de connexion est utilisé pour bloquer l'accès depuis certains pays où l'application n'est pas proposée. Il n'est pas enregistré par nous.</p>
+
+<h3>6. Micro et reconnaissance vocale</h3>
+<p>Certaines activités (dialogues avec Sensei, prononciation) proposent de parler au micro. La reconnaissance vocale est assurée par le navigateur ou le système de l'appareil, et non par nous. Selon l'appareil, la voix peut être envoyée à Google ou à Apple pour être transformée en texte, selon leurs propres politiques de confidentialité. Nous ne recevons ni n'enregistrons la voix.</p>
+<p>Le micro n'est utilisé qu'après l'autorisation de l'appareil. Vous pouvez le désactiver à tout moment avec l'interrupteur micro de l'Espace parents ; les activités restent alors utilisables en touchant les réponses.</p>
+
+<h3>7. Vidéos</h3>
+<p>Certaines vidéos sont lues depuis YouTube en mode de confidentialité renforcée (youtube-nocookie.com). Leur lecture est soumise à la politique de confidentialité de Google.</p>
+
+<h3>8. Abonnement</h3>
+<p>L'abonnement Famille n'est pas encore proposé. Quand il le sera, le paiement sera traité par la boutique (App Store, Google Play) ou par un prestataire de paiement : nous ne recevrons pas vos coordonnées bancaires. Cette section sera alors complétée.</p>
+
+<h3>9. Enfants</h3>
+<p>L'application est conçue pour respecter les règles de protection des données des enfants, notamment le RGPD en Europe et la loi COPPA aux États-Unis. Nous ne demandons aux enfants aucune information permettant de les contacter, et aucune donnée sur l'enfant n'est envoyée à nos serveurs. L'Espace parents, protégé par un code, est réservé aux adultes.</p>
+
+<h3>10. Durée de conservation</h3>
+<ul>
+<li>Données sur l'appareil : jusqu'à ce que vous les supprimiez.</li>
+<li>Statistiques anonymes par question : conservées tant qu'elles servent à améliorer les contenus ; elles ne se rapportent à personne.</li>
+<li>Messages envoyés à contact@pocketsage.org : le temps de traiter votre demande et le suivi qui en découle.</li>
+</ul>
+
+<h3>11. Vos droits et la suppression des données</h3>
+<p>Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation sur vos données, ainsi que du droit de les récupérer.</p>
+<ul>
+<li>Les données enregistrées sur l'appareil sont sous votre contrôle : le bouton « Supprimer toutes les données » de l'Espace parents efface tous les profils, la progression, la ville et les réglages de cet appareil. Désinstaller l'application ou effacer les données du site dans le navigateur a le même effet.</li>
+<li>Les statistiques anonymes ne sont reliées à aucune personne : nous ne pouvons pas retrouver celles d'un enfant en particulier.</li>
+<li>Pour toute demande, écrivez à contact@pocketsage.org. Nous répondons dans un délai d'un mois.</li>
+</ul>
+<p>Vous pouvez aussi adresser une réclamation à l'autorité de protection des données de votre pays (par exemple la CNIL en France ou l'APDP à Monaco).</p>
+
+<h3>12. Modifications</h3>
+<p>En cas de changement important de cette politique, nous vous en informerons dans l'application avant qu'il s'applique.</p>
+
   <button class="modal-close" onclick="closePrivacy()">Compris ✓</button>
 </div>
 </div>
@@ -1604,53 +1666,127 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
     <button id="legal-tab-priv" onclick="legalTab('priv')"
       style="flex:1;padding:9px;border:none;border-radius:12px 0 0 12px;background:var(--v);color:#fff;font-weight:800;cursor:pointer;font-size:13px">Confidentialité</button>
     <button id="legal-tab-cgv" onclick="legalTab('cgv')"
-      style="flex:1;padding:9px;border:none;border-radius:0 12px 12px 0;background:var(--vl);color:var(--v);font-weight:800;cursor:pointer;font-size:13px">CGV</button>
+      style="flex:1;padding:9px;border:none;border-radius:0 12px 12px 0;background:var(--vl);color:var(--v);font-weight:800;cursor:pointer;font-size:13px">Conditions</button>
   </div>
   <div class="sc">
     <div id="legal-priv">
-      <div style="background:var(--w);border-radius:16px;padding:18px;margin-bottom:12px;box-shadow:var(--sh)">
-        <div style="font-size:22px;margin-bottom:6px">🔒</div>
-        <div style="font-weight:800;margin-bottom:4px">Aucune donnée personnelle transmise</div>
-        <div style="color:var(--tl);font-size:13px">Vos données ne quittent jamais votre appareil.</div>
-      </div>
-      <div style="background:var(--w);border-radius:16px;padding:18px;margin-bottom:12px;box-shadow:var(--sh)">
-        <div style="font-size:22px;margin-bottom:6px">📱</div>
-        <div style="font-weight:800;margin-bottom:4px">Stockage 100 % local</div>
-        <div style="color:var(--tl);font-size:13px">Tout est stocké localement sur votre appareil (localStorage).</div>
-      </div>
-      <div style="background:var(--w);border-radius:16px;padding:18px;margin-bottom:12px;box-shadow:var(--sh)">
-        <div style="font-size:22px;margin-bottom:6px">🚫</div>
-        <div style="font-weight:800;margin-bottom:4px">Zéro publicité, zéro tracking</div>
-        <div style="color:var(--tl);font-size:13px">Aucun cookie tiers, aucun pixel de suivi, aucune régie publicitaire.</div>
-      </div>
-      <div style="background:var(--w);border-radius:16px;padding:18px;margin-bottom:12px;box-shadow:var(--sh)">
-        <div style="font-size:22px;margin-bottom:6px">👨‍👩‍👧</div>
-        <div style="font-weight:800;margin-bottom:4px">Conçu pour les enfants</div>
-        <div style="color:var(--tl);font-size:13px">Conforme RGPD (UE) et COPPA (USA).</div>
-      </div>
-      <div style="background:var(--w);border-radius:16px;padding:18px;margin-bottom:12px;box-shadow:var(--sh)">
-        <div style="font-size:22px;margin-bottom:6px">📧</div>
-        <div style="font-weight:800;margin-bottom:4px">Contact</div>
-        <div style="color:var(--tl);font-size:13px">contact@pocketsage.org</div>
-      </div>
-      <div style="background:var(--w);border-radius:16px;padding:18px;margin-bottom:12px;box-shadow:var(--sh)">
-        <div style="font-size:22px;margin-bottom:6px">🗑️</div>
-        <div style="font-weight:800;margin-bottom:4px">Suppression des données</div>
-        <div style="color:var(--tl);font-size:13px">Effacez le cache de votre navigateur pour supprimer toutes les données.</div>
-      </div>
+<div class="legal-txt" style="background:var(--w);border-radius:16px;padding:18px;box-shadow:var(--sh);font-size:13.5px;line-height:1.55;color:var(--t)"><h2>Politique de confidentialité</h2>
+<p>Version provisoire du 15 décembre 2026 (bêta). Elle sera complétée à la création de la société éditrice.</p>
+<p>PocketSage Academy (« l'application ») est une application éducative pour les enfants, utilisée sous la responsabilité d'un parent ou d'un adulte. Cette politique explique quelles données l'application utilise, où elles se trouvent et quels sont vos droits. Elle décrit le fonctionnement réel de l'application.</p>
+
+<h3>1. Qui est responsable</h3>
+<p>Le responsable du traitement est l'éditeur de PocketSage Academy. Son identité complète (société, adresse, immatriculation) sera indiquée ici dès la création de la société éditrice.</p>
+<p>Contact pour toute question sur vos données : contact@pocketsage.org</p>
+
+<h3>2. Pas de compte, pas de publicité, pas de traceur</h3>
+<ul>
+<li>Aucun compte n'est nécessaire pour utiliser l'application.</li>
+<li>L'application n'affiche aucune publicité et ne contient aucune régie publicitaire.</li>
+<li>L'application n'utilise aucun cookie publicitaire, aucun pixel de suivi et aucun outil de mesure d'audience tiers.</li>
+<li>Nous ne vendons et ne louons aucune donnée.</li>
+</ul>
+
+<h3>3. Les données qui restent sur votre appareil</h3>
+<p>Les informations suivantes sont enregistrées uniquement dans le stockage local du navigateur ou de l'appareil (localStorage). Elles ne nous sont pas envoyées et nous n'y avons pas accès :</p>
+<ul>
+<li>les profils des enfants : prénom ou surnom, âge, avatar, langue choisie, progression, étoiles et réussites ;</li>
+<li>le jeu « Mon Monde » : la ville, les pièces gagnées, les photos ou images ajoutées à l'album et les prénoms de famille choisis par l'enfant ;</li>
+<li>les réglages de l'Espace parents : code parental, limites de temps, réglages du soir, choix du micro et du son ;</li>
+<li>une copie locale des statistiques de réponses, visible par les parents.</li>
+</ul>
+<p>Nous vous conseillons d'utiliser un prénom ou un surnom, et de ne pas saisir le nom de famille de l'enfant.</p>
+
+<h3>4. Les statistiques anonymes envoyées par le quiz</h3>
+<p>Pour savoir quelles questions sont trop difficiles ou mal formulées, l'application envoie de temps en temps à notre serveur (adresse /api/stats) un lot de compteurs par question :</p>
+<ul>
+<li>l'identifiant de la question (par exemple MA-CP-012) ;</li>
+<li>le nombre de réponses et le nombre d'erreurs ;</li>
+<li>le numéro de la mauvaise réponse choisie, le cas échéant ;</li>
+<li>l'avis éventuel donné sur la question (trop facile, trop dure, pas claire).</li>
+</ul>
+<p>Ces envois ne contiennent ni prénom, ni âge, ni profil, ni identifiant d'appareil. Les compteurs sont additionnés à ceux de tous les utilisateurs et ne permettent pas d'identifier un enfant. Notre serveur n'enregistre pas l'adresse IP avec ces compteurs.</p>
+<p>Base légale : notre intérêt légitime à améliorer la qualité pédagogique des contenus.</p>
+
+<h3>5. Hébergement et transfert hors de l'Union européenne</h3>
+<p>L'application et ses fichiers (sons, images) sont hébergés par Cloudflare, Inc. (services Cloudflare Pages et Cloudflare R2), 101 Townsend Street, San Francisco, CA 94107, États-Unis. Pour afficher l'application, l'appareil se connecte aux serveurs de Cloudflare, qui reçoivent techniquement l'adresse IP et des informations de connexion, comme pour tout site web. Ces données peuvent être traitées hors de l'Union européenne, notamment aux États-Unis. Ce transfert est encadré par les garanties prévues par le RGPD (cadre de protection des données UE–États-Unis, auquel Cloudflare adhère).</p>
+<p>Le pays de connexion est utilisé pour bloquer l'accès depuis certains pays où l'application n'est pas proposée. Il n'est pas enregistré par nous.</p>
+
+<h3>6. Micro et reconnaissance vocale</h3>
+<p>Certaines activités (dialogues avec Sensei, prononciation) proposent de parler au micro. La reconnaissance vocale est assurée par le navigateur ou le système de l'appareil, et non par nous. Selon l'appareil, la voix peut être envoyée à Google ou à Apple pour être transformée en texte, selon leurs propres politiques de confidentialité. Nous ne recevons ni n'enregistrons la voix.</p>
+<p>Le micro n'est utilisé qu'après l'autorisation de l'appareil. Vous pouvez le désactiver à tout moment avec l'interrupteur micro de l'Espace parents ; les activités restent alors utilisables en touchant les réponses.</p>
+
+<h3>7. Vidéos</h3>
+<p>Certaines vidéos sont lues depuis YouTube en mode de confidentialité renforcée (youtube-nocookie.com). Leur lecture est soumise à la politique de confidentialité de Google.</p>
+
+<h3>8. Abonnement</h3>
+<p>L'abonnement Famille n'est pas encore proposé. Quand il le sera, le paiement sera traité par la boutique (App Store, Google Play) ou par un prestataire de paiement : nous ne recevrons pas vos coordonnées bancaires. Cette section sera alors complétée.</p>
+
+<h3>9. Enfants</h3>
+<p>L'application est conçue pour respecter les règles de protection des données des enfants, notamment le RGPD en Europe et la loi COPPA aux États-Unis. Nous ne demandons aux enfants aucune information permettant de les contacter, et aucune donnée sur l'enfant n'est envoyée à nos serveurs. L'Espace parents, protégé par un code, est réservé aux adultes.</p>
+
+<h3>10. Durée de conservation</h3>
+<ul>
+<li>Données sur l'appareil : jusqu'à ce que vous les supprimiez.</li>
+<li>Statistiques anonymes par question : conservées tant qu'elles servent à améliorer les contenus ; elles ne se rapportent à personne.</li>
+<li>Messages envoyés à contact@pocketsage.org : le temps de traiter votre demande et le suivi qui en découle.</li>
+</ul>
+
+<h3>11. Vos droits et la suppression des données</h3>
+<p>Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation sur vos données, ainsi que du droit de les récupérer.</p>
+<ul>
+<li>Les données enregistrées sur l'appareil sont sous votre contrôle : le bouton « Supprimer toutes les données » de l'Espace parents efface tous les profils, la progression, la ville et les réglages de cet appareil. Désinstaller l'application ou effacer les données du site dans le navigateur a le même effet.</li>
+<li>Les statistiques anonymes ne sont reliées à aucune personne : nous ne pouvons pas retrouver celles d'un enfant en particulier.</li>
+<li>Pour toute demande, écrivez à contact@pocketsage.org. Nous répondons dans un délai d'un mois.</li>
+</ul>
+<p>Vous pouvez aussi adresser une réclamation à l'autorité de protection des données de votre pays (par exemple la CNIL en France ou l'APDP à Monaco).</p>
+
+<h3>12. Modifications</h3>
+<p>En cas de changement important de cette politique, nous vous en informerons dans l'application avant qu'il s'applique.</p>
+</div>
     </div>
     <div id="legal-cgv" hidden>
-      <div style="background:var(--w);border-radius:16px;padding:20px;box-shadow:var(--sh)">
-        <div style="font-weight:800;font-size:16px;margin-bottom:14px">Conditions Générales de Vente</div>
-        <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:10px">
-          <li style="color:var(--tl);font-size:13px;padding-bottom:10px;border-bottom:1px solid rgba(0,0,0,.06)">📱 <b>Application PocketSage Academy</b> — Version gratuite</li>
-          <li style="color:var(--tl);font-size:13px;padding-bottom:10px;border-bottom:1px solid rgba(0,0,0,.06)">👨‍👩‍👧 Utilisation personnelle et familiale uniquement</li>
-          <li style="color:var(--tl);font-size:13px;padding-bottom:10px;border-bottom:1px solid rgba(0,0,0,.06)">📚 Contenu éducatif fourni à titre indicatif</li>
-          <li style="color:var(--tl);font-size:13px;padding-bottom:10px;border-bottom:1px solid rgba(0,0,0,.06)">🏢 <b>Éditeur :</b> PocketSage — contact@pocketsage.org</li>
-          <li style="color:var(--tl);font-size:13px;padding-bottom:10px;border-bottom:1px solid rgba(0,0,0,.06)">🖥️ <b>Hébergement :</b> OVHcloud, France</li>
-          <li style="color:var(--tl);font-size:13px">⚠️ Mise à jour des CGV possible sans préavis</li>
-        </ul>
-      </div>
+<div class="legal-txt" style="background:var(--w);border-radius:16px;padding:18px;box-shadow:var(--sh);font-size:13.5px;line-height:1.55;color:var(--t)"><h2>Conditions générales d'utilisation</h2>
+<p>Version provisoire du 15 décembre 2026 (bêta). Elle sera complétée à la création de la société éditrice.</p>
+
+<h3>1. Objet</h3>
+<p>Les présentes conditions encadrent l'utilisation gratuite de l'application PocketSage Academy, éditée par l'éditeur de PocketSage Academy (« nous »). L'abonnement Famille payant, quand il sera proposé, sera régi par des conditions générales de vente.</p>
+
+<h3>2. Qui accepte ces conditions</h3>
+<p>L'application est destinée aux enfants à partir de 4 ans, sous la responsabilité d'un parent ou d'un adulte responsable. C'est cet adulte qui installe l'application, crée les profils et accepte les présentes conditions. Il accompagne l'enfant et règle son temps d'écran dans l'Espace parents.</p>
+
+<h3>3. Accès gratuit</h3>
+<p>L'application est accessible gratuitement, sans compte, avec certaines limites, par exemple un temps de mini-jeux limité chaque jour. Une connexion internet est nécessaire pour certains contenus (sons, vidéos). Nous pouvons faire évoluer les contenus et fonctions gratuits.</p>
+
+<h3>4. Usage autorisé</h3>
+<ul>
+<li>L'application est réservée à un usage personnel et familial, non commercial.</li>
+<li>Il est interdit de copier, extraire ou revendre les contenus, de contourner les protections (code parental, limites) ou de perturber le fonctionnement du service.</li>
+<li>Une utilisation en classe ou en structure collective nécessite notre accord : contact@pocketsage.org.</li>
+</ul>
+
+<h3>5. Contenu éducatif</h3>
+<p>Les contenus sont rédigés avec soin pour accompagner les apprentissages. Ils ne remplacent ni l'école, ni un enseignant. Les activités de relaxation, de respiration et de sport sont des moments de détente et ne constituent ni un soin, ni un avis médical. En cas de doute sur la santé de l'enfant, consultez un professionnel. Si vous trouvez une erreur, signalez-la à contact@pocketsage.org.</p>
+
+<h3>6. Activités physiques</h3>
+<p>Les activités sportives se pratiquent sous la surveillance d'un adulte, dans un espace dégagé. L'enfant doit s'arrêter dès qu'il ressent une douleur.</p>
+
+<h3>7. Liens et vidéos</h3>
+<p>Certaines vidéos sont fournies par YouTube. Nous ne contrôlons pas les services tiers et ne sommes pas responsables de leurs contenus.</p>
+
+<h3>8. Disponibilité et responsabilité</h3>
+<p>Nous faisons de notre mieux pour que l'application fonctionne sans interruption, sans pouvoir le garantir. Les données étant enregistrées sur l'appareil, nous ne pouvons pas les récupérer en cas de perte, de changement d'appareil ou d'effacement du navigateur. Notre responsabilité ne peut être écartée en cas de faute de notre part, ni dans les cas où la loi l'interdit.</p>
+
+<h3>9. Données personnelles</h3>
+<p>Voir la politique de confidentialité.</p>
+
+<h3>10. Modifications</h3>
+<p>Nous pouvons modifier ces conditions. Les changements importants seront signalés dans l'application avant leur entrée en vigueur. Si vous ne les acceptez pas, vous pouvez cesser d'utiliser l'application et supprimer vos données.</p>
+
+<h3>11. Droit applicable</h3>
+<p>Si vous êtes un consommateur résidant dans l'Union européenne, vous gardez la protection des règles impératives de votre pays. Contact : contact@pocketsage.org.</p>
+</div>
+<p style="font-size:12px;color:var(--tl);text-align:center;margin:12px 6px 90px">Les conditions de vente seront publiées avec l'abonnement Famille.</p>
+    </div>
     </div>
   </div>
 </div>
@@ -1674,11 +1810,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=181"></script>
-<script src="js/jeux-cerveau.js?v=181"></script>
-<script src="js/coach-voix.js?v=181"></script>
-<script src="js/monde-interieur.js?v=181"></script>
-<script src="js/monde-plus.js?v=181"></script>
+<script src="js/jeux.js?v=182"></script>
+<script src="js/jeux-cerveau.js?v=182"></script>
+<script src="js/coach-voix.js?v=182"></script>
+<script src="js/monde-interieur.js?v=182"></script>
+<script src="js/monde-plus.js?v=182"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -19255,16 +19391,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=181"></script>
-<script src="js/questions-plus.js?v=181"></script>
-<script src="js/parcours-data.js?v=181"></script>
-<script src="js/parcours.js?v=181"></script>
-<script src="js/fiches.js?v=181"></script>
-<script src="js/relax.js?v=181"></script>
-<script src="js/ccm.js?v=181"></script>
-<script src="js/sport-illus.js?v=181"></script>
-<script src="js/savoirs-langue.js?v=181"></script>
-<script src="js/i18n-ui.js?v=181"></script>
+<script src="js/questions-plus-data.js?v=182"></script>
+<script src="js/questions-plus.js?v=182"></script>
+<script src="js/parcours-data.js?v=182"></script>
+<script src="js/parcours.js?v=182"></script>
+<script src="js/fiches.js?v=182"></script>
+<script src="js/relax.js?v=182"></script>
+<script src="js/ccm.js?v=182"></script>
+<script src="js/sport-illus.js?v=182"></script>
+<script src="js/savoirs-langue.js?v=182"></script>
+<script src="js/i18n-ui.js?v=182"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
