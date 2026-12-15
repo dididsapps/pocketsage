@@ -1,0 +1,44 @@
+{
+ "sans_explication": {
+  "LG-CE1-008": {
+   "enonce": "Inducción: hemos visto 100 cisnes blancos y concluimos que «todos los cisnes son blancos». Esta conclusión es…",
+   "probleme": "Deux réponses défendables : l'indice affirme que des cygnes noirs existent en Australie, donc la conclusion « todos los cisnes son blancos » est effectivement fausse ; le choix « falsa » devient défendable à côté de « probable pero no segura » (même problème dans la version française).",
+   "correction_proposee": "Remplacer le choix « falsa » par « una deducción segura » (ou « imposible »), ou reformuler l'énoncé : « Desde el punto de vista lógico, antes de conocer otros cisnes, esta conclusión era… » et retirer de l'indice la mention des cygnes noirs d'Australie.",
+   "avis_relecteur": "confirmé",
+   "explication_proposee_apres_correction": null
+  },
+  "SC-CM2-026": {
+   "enonce": "¿Cuál es la fórmula química del agua?",
+   "probleme": "Parmi les choix figure « OH₂ », qui décrit exactement la même molécule que H₂O (2 H et 1 O ; l'écriture OH₂ est même utilisée en chimie pour l'eau ligand). Seul l'usage d'écrire H en premier départage les deux : un élève de 2.º ESO pourrait contester. L'explication rédigée reste juste pour H₂O.",
+   "correction_proposee": "Remplacer le choix « OH₂ » par une formule réellement fausse, par exemple « H₃O » ou « HO₂ » (garder HO, H₂O, H₂O₂). Si la question est gardée telle quelle, ajouter à l'explication : «Por convenio, se escribe primero el hidrógeno: H₂O.»",
+   "explication_proposee_apres_correction": "Una molécula de agua tiene 2 átomos de hidrógeno y 1 de oxígeno, por eso su fórmula es H₂O. H₂O₂ es otra sustancia distinta: el agua oxigenada."
+  }
+ },
+ "a_revoir_explication_fournie": {
+  "LG-CE1-001": {
+   "enonce": "Todos los mamíferos amamantan a sus crías. Las ballenas amamantan a sus crías. Las ballenas son…",
+   "probleme": "Raisonnement fautif dans l'énoncé : de « Todos los mamíferos amamantan » et « Las ballenas amamantan », on ne peut pas déduire logiquement que les baleines sont des mammifères (affirmation du conséquent, exactement la falacia expliquée en LG-6-005 et LG-CE2-093). L'explication rattrape en affirmant « solo los mamíferos amamantan », mais l'énoncé enseigne un sophisme dans un module de logique. Réponse factuellement juste ; à corriger dans l'énoncé (même problème probable en FR).",
+   "correction_proposee": "Énoncé : « Solo los mamíferos amamantan a sus crías. Las ballenas amamantan a sus crías. Las ballenas son… » (indice : « Solo los mamíferos amamantan → las ballenas amamantan → entonces… »). L'explication actuelle peut rester."
+  },
+  "LG-CM2-032": {
+   "enonce": "Tengo 3 vestidos y 4 pantalones. ¿Cuántos conjuntos distintos puedo hacer?",
+   "probleme": "Formulation : « 3 vestidos y 4 pantalones » — on ne porte pas un pantalon avec une robe, la combinaison est bizarre (la réponse 12 reste juste).",
+   "correction_proposee": "Remplacer par « Tengo 3 camisetas y 4 pantalones. ¿Cuántos conjuntos distintos puedo hacer? » et l'explication par « Cada una de las 3 camisetas puede ir con los 4 pantalones: 3 × 4 = 12 conjuntos. Sumar 3 + 4 no cuenta todas las combinaciones. »"
+  },
+  "SC-GS-128": {
+   "enonce": "¿Qué verdura es naranja y acaba en punta?",
+   "probleme": "Ambiguïté mineure : le distracteur « el boniato » a une chair orange et une forme souvent allongée qui s'effile aux extrémités ; un enfant peut hésiter. La carotte reste la meilleure réponse (indice des lapins), l'explication est juste.",
+   "correction_proposee": "Remplacer « el boniato » par « la patata » (ou « el tomate »)."
+  },
+  "SC-CM1-030": {
+   "enonce": "En Francia, ¿cuál es la primera fuente de electricidad renovable?",
+   "probleme": "La question parle encore de la France (non adaptée à l'Espagne). Juste telle quelle : l'hydroélectricité est la première source renouvelable en France.",
+   "correction_proposee": "Garder telle quelle, ou l'adapter à l'Espagne (la réponse deviendrait alors l'éolien, et l'explication serait à réécrire)."
+  },
+  "MA-LY-040": {
+   "enonce": "La varianza de una variable aleatoria es V(X) = E(X²) − ?",
+   "probleme": "L'indice cite la « fórmula de König-Huygens », nom français peu employé en Espagne (l'explication ne l'utilise pas).",
+   "correction_proposee": "Dans l'indice, écrire « fórmula abreviada de la varianza »."
+  }
+ }
+}

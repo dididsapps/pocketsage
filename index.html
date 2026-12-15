@@ -1106,7 +1106,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=189">
+<link rel="stylesheet" href="css/jeux.css?v=190">
 </head>
 <body>
 
@@ -1812,11 +1812,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=189"></script>
-<script src="js/jeux-cerveau.js?v=189"></script>
-<script src="js/coach-voix.js?v=189"></script>
-<script src="js/monde-interieur.js?v=189"></script>
-<script src="js/monde-plus.js?v=189"></script>
+<script src="js/jeux.js?v=190"></script>
+<script src="js/jeux-cerveau.js?v=190"></script>
+<script src="js/coach-voix.js?v=190"></script>
+<script src="js/monde-interieur.js?v=190"></script>
+<script src="js/monde-plus.js?v=190"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -2388,7 +2388,7 @@ suites:[
 {id:"LG-CE1-002",classe:"Lycée",cat:"🧠",enonce:"Si P alors Q. P est vrai. Q est...",rep:"vrai",choix:["vrai","faux","peut-être vrai"],diff:2,hint:"Exemple : « S'il pleut, je prends mon parapluie. » Il pleut.",expl:"Si « P alors Q » est vrai et que P est vrai, alors Q est forcément vrai : c'est le modus ponens. S'il pleut, je prends mon parapluie ; il pleut, donc je prends mon parapluie."},
 {id:"LG-CE1-004",classe:"CE1",cat:"🧠",enonce:"On dessine un cercle « animaux ». On met le chat et le chien dans ce cercle. Où met-on la rose ?",rep:"en dehors du cercle",choix:["en dehors du cercle", "dans le cercle", "à moitié dans le cercle"],diff:3,hint:"Une rose n'est pas un animal.",periode:1,expl:"Le cercle ne contient que des animaux. La rose est une plante, pas un animal : on la met donc en dehors du cercle."},
 {id:"LG-CE1-006",classe:"Lycée",cat:"🧠",enonce:"Raisonnement par l'absurde : 'Si 2 était impair...' Pourquoi ce raisonnement ?",rep:"Pour montrer qu'une hypothèse mène à une contradiction",choix:["Pour montrer qu'une hypothèse mène à une contradiction", "Pour prouver que 2 est un nombre impair", "Pour donner un exemple de nombre pair"],diff:4,hint:"On suppose exprès quelque chose de faux : où cela doit-il mener ?",expl:"Dans un raisonnement par l'absurde, on suppose le contraire de ce qu'on veut prouver. Si cette hypothèse mène à une contradiction, elle est fausse, et ce qu'on voulait prouver est donc vrai."},
-{id:"LG-CE1-008",classe:"Lycée",cat:"🧠",enonce:"Induction : on a vu 100 cygnes blancs. On conclut que 'tous les cygnes sont blancs'. Cette conclusion est...",rep:"Probable mais non certaine",choix:["Probable mais non certaine", "Certaine et définitive", "Fausse dès le départ"],diff:4,hint:"L'induction ne garantit pas — un seul cygne noir suffit à la réfuter (Australie !).",expl:"L'induction généralise à partir de cas observés : elle rend la conclusion probable, mais jamais certaine. La découverte de cygnes noirs en Australie a d'ailleurs réfuté cette conclusion."},
+{id:"LG-CE1-008",classe:"Lycée",cat:"🧠",enonce:"Induction : on a vu 100 cygnes blancs. On conclut que 'tous les cygnes sont blancs'. Cette conclusion est...",rep:"Probable mais non certaine",choix:["Probable mais non certaine", "Certaine et définitive", "Impossible"],diff:4,hint:"L'induction ne garantit pas — un seul cygne noir suffit à la réfuter (Australie !).",expl:"L'induction généralise à partir de cas observés : elle rend la conclusion probable, mais jamais certaine. La découverte de cygnes noirs en Australie a d'ailleurs réfuté cette conclusion."},
 {id:"LG-CE1-010",classe:"Lycée",cat:"🧠",enonce:"« J'ai vu 50 corbeaux noirs, donc tous les corbeaux sont noirs. » Ce raisonnement est une…",rep:"Induction",choix:["Induction","Déduction","Abduction"],diff:3,hint:"On part de cas observés pour en tirer une règle générale : quel nom porte ce type de raisonnement ?",expl:"On part de cas particuliers observés pour en tirer une règle générale : c'est une induction. La déduction fait l'inverse, en tirant une conclusion certaine d'une règle déjà admise."},
 {id:"LG-CE1-011",classe:"CE2",cat:"🧠",enonce:"2 garçons et 3 filles. Combien de duos différents (1 garçon + 1 fille) peut-on former ?",rep:"6",choix:["6", "5", "3"],diff:3,hint:"Chaque garçon peut faire équipe avec chacune des 3 filles.",periode:3,expl:"Chacun des 2 garçons peut faire équipe avec chacune des 3 filles : 2 × 3 = 6 duos."},
 {id:"LG-CE1-012",classe:"Lycée",cat:"🧠",enonce:"Vrai ou faux : 'Si A alors B' est équivalent à 'Si B alors A'.",rep:"Faux",choix:["Faux","Vrai","Parfois vrai"],diff:4,hint:"'Si pluie alors mouillé' ≠ 'Si mouillé alors pluie' (on peut être mouillé autrement).",expl:"« Si A alors B » n'équivaut pas à sa réciproque « si B alors A ». S'il pleut, on est mouillé ; mais être mouillé ne prouve pas qu'il pleut, car on peut sortir de la douche."},
@@ -3352,7 +3352,7 @@ maths:[
 {id:"MA-CE2-038",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Quel est le résultat de 9 × 8 ?",rep:"72",choix:["63","72","81"],diff:2,hint:"Table de 9 ou de 8",periode:3,expl:"9 × 8, c'est 10 × 8 moins 8 : 80 − 8 = 72."},
 {id:"MA-CE2-039",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Combien font 56 ÷ 7 ?",rep:"8",choix:["7","8","9"],diff:1,hint:"7 × ? = 56",periode:4,expl:"Dans la table de 7, 7 × 8 = 56 : donc 56 ÷ 7 = 8."},
 {id:"MA-CE2-040",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Quel nombre est entre 499 et 501 ?",rep:"500",choix:["500","498","502"],diff:1,hint:"Le nombre juste entre les deux",periode:1,expl:"Après 499 vient 500, puis 501 : 500 est le seul nombre entier entre les deux."},
-{id:"MA-CE2-041",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Combien font 4 × 25 ?",rep:"100",choix:["80","100","120"],diff:1,hint:"25 + 25 + 25 + 25 = ?",periode:3,expl:"25 + 25 = 50 et 50 + 50 = 100 : 4 × 25 = 100, comme 4 pièces de 25 centimes font 1 €."},
+{id:"MA-CE2-041",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Combien font 4 × 25 ?",rep:"100",choix:["80","100","120"],diff:1,hint:"25 + 25 + 25 + 25 = ?",periode:3,expl:"25 + 25 = 50 et 50 + 50 = 100 : 4 × 25 = 100, comme 4 × 25 cm font 1 mètre."},
 {id:"MA-CE2-042",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Quel est le double de 64 ?",rep:"128",choix:["118","128","148"],diff:2,hint:"64 × 2",periode:1,expl:"Le double de 64 : 60 + 60 = 120 et 4 + 4 = 8, donc 128."},
 {id:"MA-CE2-043",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Combien font 10 000 − 1 ?",rep:"9 999",choix:["9 998", "9 999", "10 001"],diff:1,hint:"Juste avant dix mille.",periode:2,expl:"10 000 − 1, c'est le nombre juste avant dix mille : 9 999."},
 {id:"MA-CE2-044",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Quel est le dixième du nombre 80 ?",rep:"8",choix:["8","80","800"],diff:1,hint:"80 ÷ 10",periode:4,expl:"Le dixième, c'est partager en 10 parts égales : 80 ÷ 10 = 8."},
@@ -3372,7 +3372,7 @@ maths:[
 {id:"MA-CE2-064",classe:"CM1",cat:"🔢",type:"Maths",enonce:"Quel est l'arrondi de 347 à la centaine près ?",rep:"300",choix:["300","350","400"],diff:2,hint:"347 est entre 300 et 400 : regarde le chiffre des dizaines.",periode:1,expl:"347 est entre 300 et 400. Le chiffre des dizaines est 4, plus petit que 5 : 347 est plus proche de 300, donc l'arrondi est 300."},
 {id:"MA-CE2-066",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Dans une classe de 27 élèves, 3 groupes se forment. Combien d'élèves par groupe ?",rep:"9",choix:["7","8","9"],diff:1,hint:"27 ÷ 3",periode:3,expl:"On partage 27 élèves en 3 groupes égaux : 27 ÷ 3 = 9, car 3 × 9 = 27."},
 {id:"MA-CE2-067",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Combien font 8 × 8 ?",rep:"64",choix:["56","64","72"],diff:1,hint:"C'est dans la table de 8",periode:3,expl:"8 × 8, c'est le double de 8 × 4 : 32 + 32 = 64."},
-{id:"MA-CE2-068",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Quel est le quart de 100 ?",rep:"25",choix:["20","25","30"],diff:1,hint:"100 ÷ 4",periode:3,expl:"Le quart, c'est partager en 4 parts égales : 100 ÷ 4 = 25, comme 4 pièces de 25 centimes font 1 €."},
+{id:"MA-CE2-068",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Quel est le quart de 100 ?",rep:"25",choix:["20","25","30"],diff:1,hint:"100 ÷ 4",periode:3,expl:"Le quart, c'est partager en 4 parts égales : 100 ÷ 4 = 25, comme 4 × 25 cm font 1 mètre."},
 {id:"MA-CE2-069",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Combien font 500 + 250 + 150 ?",rep:"900",choix:["850","900","950"],diff:2,hint:"Additionne les centaines puis les dizaines",periode:1,expl:"500 + 250 = 750, puis 750 + 150 = 900."},
 {id:"MA-CE2-070",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Un triangle a ses 3 côtés de 8 cm chacun. Quel est son périmètre ?",rep:"24 cm",choix:["24 cm","32 cm","16 cm"],diff:2,hint:"8 + 8 + 8",periode:4,expl:"On additionne les 3 côtés : 8 + 8 + 8 = 24 cm, soit 3 × 8 = 24."},
 {id:"MA-CE2-071",classe:"CE2",cat:"🔢",type:"Maths",enonce:"Combien font 63 ÷ 9 ?",rep:"7",choix:["6","7","8"],diff:1,hint:"9 × ? = 63",periode:4,expl:"Dans la table de 9, 9 × 7 = 63 : donc 63 ÷ 9 = 7."},
@@ -4840,7 +4840,7 @@ sciences:[
 {id:"SC-CM2-023",classe:"CM2",cat:"🔬",type:"Sciences",enonce:"Qu'est-ce qu'un écosystème ?",rep:"Des êtres vivants et leur milieu",choix:["Un animal en voie d'extinction", "Des êtres vivants et leur milieu", "Une espèce protégée par la loi"],diff:2,hint:"Communauté de vie.",periode:4,expl:"Un écosystème regroupe des êtres vivants et le milieu où ils vivent, comme une forêt ou une mare. Tous y sont liés les uns aux autres."},
 {id:"SC-CM2-024",classe:"CM2",cat:"🔬",type:"Sciences",enonce:"Rôle du cœur ?",rep:"Pomper le sang",choix:["Filtrer le sang","Pomper le sang","Produire des globules"],diff:1,hint:"Pose la main sur ta poitrine : tu le sens battre environ 70 fois par minute. À quoi servent ces battements ?",periode:2,expl:"Le cœur est un muscle qui se contracte pour pomper le sang et l'envoyer dans tout le corps. Ce sont les reins qui filtrent le sang."},
 {id:"SC-CM2-025",classe:"4ème",cat:"🔬",type:"Sciences",enonce:"Qu'est-ce qu'un volcan effusif ?",rep:"Un volcan dont la lave coule doucement",choix:["Un volcan aux fortes explosions", "Un volcan dont la lave coule doucement", "Un volcan caché sous la mer"],diff:2,hint:"Pense aux volcans d'Hawaï ou au Piton de la Fournaise, à La Réunion.",periode:1,expl:"Un volcan effusif émet une lave très fluide qui s'écoule en coulées, sans grosses explosions, comme à Hawaï ou au Piton de la Fournaise. Un volcan explosif, lui, a une lave visqueuse qui provoque des explosions."},
-{id:"SC-CM2-026",classe:"4ème",cat:"🔬",type:"Sciences",enonce:"Quelle est la formule chimique de l'eau ?",rep:"H₂O",choix:["HO", "H₂O", "H₂O₂", "OH₂"],diff:3,hint:"H est le symbole de l'hydrogène, O celui de l'oxygène ; le petit chiffre compte les atomes.",periode:2,expl:"Une molécule d'eau est formée de 2 atomes d'hydrogène et d'1 atome d'oxygène, d'où la formule H₂O. H₂O₂ est un autre corps, l'eau oxygénée."},
+{id:"SC-CM2-026",classe:"4ème",cat:"🔬",type:"Sciences",enonce:"Quelle est la formule chimique de l'eau ?",rep:"H₂O",choix:["HO", "H₂O", "H₂O₂", "H₃O"],diff:3,hint:"H est le symbole de l'hydrogène, O celui de l'oxygène ; le petit chiffre compte les atomes.",periode:2,expl:"Une molécule d'eau est formée de 2 atomes d'hydrogène et d'1 atome d'oxygène, d'où la formule H₂O. H₂O₂ est un autre corps, l'eau oxygénée."},
 {id:"SC-CM2-027",classe:"CM2",cat:"🔬",type:"Sciences",enonce:"Quel est l'organe central du système nerveux ?",rep:"le cerveau",choix:["le cœur", "le foie", "le cerveau", "les poumons"],diff:3,hint:"Il contrôle tout !",periode:2,expl:"Le cerveau est l'organe central du système nerveux : il reçoit les messages des sens et commande les mouvements."},
 {id:"SC-CM2-028",classe:"6ème",cat:"🔬",type:"Sciences",enonce:"Comment s'appelle la reproduction sans partenaire ?",rep:"la reproduction asexuée",choix:["la reproduction sexuée", "la reproduction asexuée", "la fécondation", "la germination"],diff:3,hint:"Un seul parent !",periode:4,expl:"La reproduction asexuée se fait avec un seul parent, sans partenaire, comme le bouturage chez les plantes. La reproduction sexuée demande deux parents."},
 {id:"SC-CM2-035",classe:"Lycée",cat:"🔬",type:"Sciences",enonce:"Comment s'appelle l'ensemble des êtres vivants d'un milieu ?",rep:"la biocénose",choix:["le biotope", "la biocénose", "la biodiversité", "l'habitat"],diff:3,hint:"Communauté vivante !",expl:"La biocénose est l'ensemble des êtres vivants d'un milieu ; le biotope est le milieu physique (sol, eau, climat). Biotope et biocénose réunis forment un écosystème."},
@@ -19304,16 +19304,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=189"></script>
-<script src="js/questions-plus.js?v=189"></script>
-<script src="js/parcours-data.js?v=189"></script>
-<script src="js/parcours.js?v=189"></script>
-<script src="js/fiches.js?v=189"></script>
-<script src="js/relax.js?v=189"></script>
-<script src="js/ccm.js?v=189"></script>
-<script src="js/sport-illus.js?v=189"></script>
-<script src="js/savoirs-langue.js?v=189"></script>
-<script src="js/i18n-ui.js?v=189"></script>
+<script src="js/questions-plus-data.js?v=190"></script>
+<script src="js/questions-plus.js?v=190"></script>
+<script src="js/parcours-data.js?v=190"></script>
+<script src="js/parcours.js?v=190"></script>
+<script src="js/fiches.js?v=190"></script>
+<script src="js/relax.js?v=190"></script>
+<script src="js/ccm.js?v=190"></script>
+<script src="js/sport-illus.js?v=190"></script>
+<script src="js/savoirs-langue.js?v=190"></script>
+<script src="js/i18n-ui.js?v=190"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
