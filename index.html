@@ -1105,7 +1105,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=172">
+<link rel="stylesheet" href="css/jeux.css?v=173">
 </head>
 <body>
 
@@ -1674,11 +1674,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=172"></script>
-<script src="js/jeux-cerveau.js?v=172"></script>
-<script src="js/coach-voix.js?v=172"></script>
-<script src="js/monde-interieur.js?v=172"></script>
-<script src="js/monde-plus.js?v=172"></script>
+<script src="js/jeux.js?v=173"></script>
+<script src="js/jeux-cerveau.js?v=173"></script>
+<script src="js/coach-voix.js?v=173"></script>
+<script src="js/monde-interieur.js?v=173"></script>
+<script src="js/monde-plus.js?v=173"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -9105,6 +9105,8 @@ function beep(f,d,t='sine',v=0.28){
 }
 function sndTap(){beep(440,.05,'sine',.12);}
 function addScore(n){try{const p=P();if(!p||!n)return;p.score=(p.score||0)+n;saveApp();}catch(e){}}
+function sndCorrect(){try{sndOK();}catch(e){}}
+function sndWrong(){try{sndKO();}catch(e){}}
 function sndOK(){beep(523,.08,'sine',.25);setTimeout(()=>beep(659,.08,'sine',.22),90);setTimeout(()=>beep(784,.18,'sine',.2),180);}
 function sndKO(){beep(220,.12,'sawtooth',.18);setTimeout(()=>beep(180,.18,'sawtooth',.12),130);}
 function sndStar(){beep(880,.07,'sine',.22);setTimeout(()=>beep(1046,.07,'sine',.18),75);setTimeout(()=>beep(1318,.14,'sine',.18),150);}
@@ -10826,6 +10828,7 @@ function P(){return APP.profiles[APP.cur]||null;} // profil courant
 function show(id){
   try{
     if(typeof soirBloque==='function'&&soirBloque(id))return;
+    if(id!=='mod'){try{if(typeof _DLG!=='undefined'&&_DLG.sc)_dlgStop();}catch(e){}}
     document.body.classList.toggle('nuit-on',id==='nuit'||(id==='reader'&&!!document.querySelector('#scr-reader')));try{_soirTick(true);}catch(e){}
     if(id!=='game'&&typeof _gClearAll==='function')_gClearAll();
     if(id!=='relax'&&id!=='defi'){try{if(window.relaxArreter){relaxArreter();relaxStopSons();}}catch(e){}}
@@ -12548,7 +12551,7 @@ function _dlgChips(node,force){
   node.choices.forEach(c=>{
     const t=c.replace('{name}',name);
     const b=document.createElement('button');
-    b.style.cssText='background:var(--w);border:2px solid #6C63FF;color:#6C63FF;border-radius:20px;padding:8px 14px;font-weight:800;font-size:14px;font-family:var(--f);cursor:pointer';
+    b.style.cssText='min-height:44px;background:var(--w);border:2px solid #6C63FF;color:#6C63FF;border-radius:20px;padding:8px 14px;font-weight:800;font-size:14px;font-family:var(--f);cursor:pointer';
     b.textContent=t;
     b.onclick=()=>{sndTap();if(_DLG.listening)_DLG.listening.stop();_DLG.listening=null;_dlgHandle([{t,c:1}],true);};
     z.appendChild(b);
@@ -12569,7 +12572,9 @@ async function openDialogueHome(){
   if(!ok){el.innerHTML='<div style="text-align:center;padding:40px;color:var(--tl)">Connexion nécessaire pour charger les dialogues.</div>';return;}
   // Conversations choisies par NIVEAU (comme le reste du module Langues)
   const _p=P();const niv=(_p&&_p.langNiveau)||APP.langNiveau||'debutant';
-  const list=_DLG.data.scenarios.filter(s=>(s.niveau||'debutant')===niv);
+  const _grand=parseInt((_p&&_p.age)||'0')>10;
+  let list=_DLG.data.scenarios.filter(s=>(s.niveau||'debutant')===niv);
+  if(_grand){const l2=list.filter(s=>!s.petits);if(l2.length)list=l2.concat(list.filter(s=>s.petits));}   // les dialogues « petits » passent en fin de liste après 10 ans
   const scs=list.length?list:_DLG.data.scenarios;
   el.innerHTML=`
    <div style="padding:0 4px 90px">
@@ -12587,6 +12592,7 @@ async function openDialogueHome(){
     b.style.cssText='display:flex;align-items:center;gap:12px;text-align:left;background:var(--w);border:none;border-radius:18px;padding:14px;box-shadow:var(--sh);cursor:pointer;font-family:var(--f);color:var(--t)';
     const _ni=LANG_NIVEAUX.findIndex(n=>n.k===(s.niveau||'debutant'));const ageTxt=_ni<0?'':langNivName(_ni);
     b.innerHTML=`<span style="font-size:34px">${s.emoji}</span><span style="flex:1"><span style="display:block;font-weight:900;font-size:15px">${s.titre}</span><span style="display:block;font-size:12.5px;color:var(--tl);margin-top:2px">${s.desc}</span></span><span style="font-size:11px;font-weight:800;color:#6C63FF;white-space:nowrap">${ageTxt}</span>`;
+    const _dd=(_p&&_p.dlgDone||{})[s.id];if(_dd){const st=document.createElement('span');st.style.cssText='font-weight:900;color:#B7791F;font-size:13px;white-space:nowrap';st.textContent='⭐ '+_dd;b.appendChild(st);}
     b.onclick=()=>{sndTap();startDialogue(s.id);};
     box.appendChild(b);
   });
@@ -12594,12 +12600,13 @@ async function openDialogueHome(){
 
 function startDialogue(id){
   const sc=_DLG.data.scenarios.find(s=>s.id===id);if(!sc)return;
-  Object.assign(_DLG,{sc,node:null,miss:0,stars:0,turns:0,last:{},showFr:!!sc.petits});
+  const _natFR=((P()&&P().native)||'FR')==='FR';
+  Object.assign(_DLG,{sc,node:null,miss:0,stars:0,turns:0,last:{},showFr:_natFR&&!!sc.petits});
   const el=document.getElementById('elist');
   el.innerHTML=`
-   <div style="display:flex;flex-direction:column;height:calc(100vh - 230px);min-height:420px;padding:0 4px">
+   <div style="display:flex;flex-direction:column;height:calc(100vh - 230px);height:calc(100dvh - 230px);min-height:420px;padding:0 4px">
     <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
-      <button id="dlg-back" style="background:var(--w);border:none;border-radius:12px;padding:8px 12px;font-weight:800;box-shadow:var(--sh);cursor:pointer;font-family:var(--f);color:var(--t)">←</button>
+      <button id="dlg-back" aria-label="Retour" style="min-width:44px;min-height:44px;background:var(--w);border:none;border-radius:12px;padding:8px 12px;font-weight:800;box-shadow:var(--sh);cursor:pointer;font-family:var(--f);color:var(--t)">←</button>
       <div style="flex:1;font-weight:900;font-size:15px;color:var(--t)">${sc.emoji} ${sc.titre}</div>
       <div id="dlg-stars" style="font-weight:900;color:#F2A900">⭐ 0</div>
     </div>
@@ -12610,7 +12617,7 @@ function startDialogue(id){
     <div style="display:flex;gap:8px;justify-content:center;padding-bottom:10px">
       <button id="dlg-rep" title="Répéter" style="flex:1;max-width:90px;background:var(--w);border:none;border-radius:16px;padding:12px;font-size:20px;box-shadow:var(--sh);cursor:pointer">🔁</button>
       <button id="dlg-mic" style="flex:2;max-width:180px;background:#E74C3C;color:#fff;border:none;border-radius:16px;padding:12px;font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 4px 14px #E74C3C55">🎤</button>
-      <button id="dlg-fr" title="Traduction" style="flex:1;max-width:90px;background:var(--w);border:none;border-radius:16px;padding:12px;font-size:20px;box-shadow:var(--sh);cursor:pointer">🇫🇷</button>
+      <button id="dlg-fr" title="Traduction" style="${_natFR?'':'display:none;'}flex:1;max-width:90px;background:var(--w);border:none;border-radius:16px;padding:12px;font-size:20px;box-shadow:var(--sh);cursor:pointer">🇫🇷</button>
     </div>
    </div>`;
   _dlgEl('dlg-back').onclick=()=>{sndTap();_dlgStop();openDialogueHome();};
@@ -12679,7 +12686,7 @@ async function _dlgHandle(alts,tapped){
   if(said)_dlgBubble('me',said);
   const A=_dlgNormAll(alts);
   // Demandes universelles : répéter / je ne sais pas / en français
-  if(!tapped&&_dlgHas(A,g.repeat_keys)&&!(n.intents||[]).some(i=>_dlgHas(A,i.keys))){return _dlgAsk(true);}
+  if(!tapped&&said.split(/\s+/).length<=2&&_dlgHas(A,g.repeat_keys)&&!(n.intents||[]).some(i=>_dlgHas(A,i.keys))){return _dlgAsk(true);}
   // « je ne sais pas » : seulement pour une réponse courte qui ne correspond à rien de prévu
   // (en espagnol « no sé » sans accent = « no se » : « creo que no se deberían… » n'est pas un « je ne sais pas »)
   if(_dlgHas(A,g.dontknow_keys)&&said.split(/\s+/).length<=4&&!(n.intents||[]).some(i=>_dlgHas(A,i.keys))){await _dlgSay(_dlgPick(g.dontknow,'dk'));return _dlgHelp();}
@@ -12722,7 +12729,7 @@ function _dlgEnd(){
   const sc=_DLG.sc;if(!sc)return;
   _dlgGif('bravo');_dlgStatus('');
   try{sndStar();}catch(e){}
-  const p=P();if(p){p.score=(p.score||0)+_DLG.stars;p.dlgDone=p.dlgDone||{};p.dlgDone[sc.id]=Math.max(p.dlgDone[sc.id]||0,_DLG.stars);saveApp();}
+  const p=P();if(p){p.dlgDone=p.dlgDone||{};p.score=(p.score||0)+Math.max(0,_DLG.stars-(p.dlgDone[sc.id]||0));p.dlgDone[sc.id]=Math.max(p.dlgDone[sc.id]||0,_DLG.stars);saveApp();}
   const log=_dlgEl('dlg-log');
   if(log){
     const c=document.createElement('div');
@@ -12996,7 +13003,9 @@ function showPronoResult(score,said,item,micBtn,feedbackZone,attBar){
         _pronoState.idx++;
         _pronoState.attempts=0;
         if(_pronoState.idx>=_pronoState.items.length){
-          _pronoState.idx=0;_pronoState.score=0;
+          const el=document.getElementById('elist');
+          el.innerHTML=`<div style="text-align:center;padding:40px 20px;"><div style="font-size:60px;margin-bottom:16px;">🏆</div><div style="font-size:22px;font-weight:900;margin-bottom:10px;">Niveau terminé !</div><div style="color:var(--tl);margin-bottom:20px;">Score : ${_pronoState.score} / ${_pronoState.items.length}</div><button onclick="sndTap();_pronoState.idx=0;_pronoState.attempts=0;_pronoState.score=0;renderPrononcer({isProno:true})" style="min-height:44px;padding:14px 28px;border-radius:14px;border:none;background:var(--acc,#6C63FF);color:#fff;font-weight:900;font-family:var(--f);cursor:pointer">🔁 Recommencer</button></div>`;
+          return;
         }
         renderPrononcer({isProno:true});
       },3500);
@@ -19184,16 +19193,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=172"></script>
-<script src="js/questions-plus.js?v=172"></script>
-<script src="js/parcours-data.js?v=172"></script>
-<script src="js/parcours.js?v=172"></script>
-<script src="js/fiches.js?v=172"></script>
-<script src="js/relax.js?v=172"></script>
-<script src="js/ccm.js?v=172"></script>
-<script src="js/sport-illus.js?v=172"></script>
-<script src="js/savoirs-langue.js?v=172"></script>
-<script src="js/i18n-ui.js?v=172"></script>
+<script src="js/questions-plus-data.js?v=173"></script>
+<script src="js/questions-plus.js?v=173"></script>
+<script src="js/parcours-data.js?v=173"></script>
+<script src="js/parcours.js?v=173"></script>
+<script src="js/fiches.js?v=173"></script>
+<script src="js/relax.js?v=173"></script>
+<script src="js/ccm.js?v=173"></script>
+<script src="js/sport-illus.js?v=173"></script>
+<script src="js/savoirs-langue.js?v=173"></script>
+<script src="js/i18n-ui.js?v=173"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
