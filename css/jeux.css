@@ -406,3 +406,7 @@ body.night .coach-len-btn{background:#2A1E0A;color:#F5E6C8}body.night .coach-len
 #hf-badge.hf-off .hf-dot{background:#9aa3b2;animation:none}
 #hf-badge.hf-off{opacity:.85}
 #scr-game button.mm-slot,#scr-game button.mm-color-btn{border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+
+#scr-game .mcell.ok::after{content:'✓';color:#fff;font-weight:900;font-size:1.3em}
+#scr-game .mcell.ko::after{content:'✗';color:#fff;font-weight:900;font-size:1.3em}
+#scr-game .schulte .mcell.ok::after{content:none}

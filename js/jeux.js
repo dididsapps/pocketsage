@@ -169,7 +169,7 @@ function _gPad(wrap,opts){
   ov.addEventListener('pointerdown',e=>{e.preventDefault();sx=e.clientX;sy=e.clientY;const z=zone(e);first=z;flash(z);opts.on(z);
     if(opts.repeat&&opts.repeat.includes(z)){stop();rep0=_gTimeout(()=>{rep=_gInterval(()=>opts.on(z),z==='d'?55:85);},230);}});
   ov.addEventListener('pointerup',e=>{stop();
-    if(opts.swipe){const dx=e.clientX-sx,dy=e.clientY-sy;if(Math.max(Math.abs(dx),Math.abs(dy))>35){const z=Math.abs(dx)>Math.abs(dy)?(dx<0?'l':'r'):(dy<0?'u':'d');if(z!==first){flash(z);opts.on(z);}}}});
+    if(opts.swipe){const dx=e.clientX-sx,dy=e.clientY-sy;if(Math.max(Math.abs(dx),Math.abs(dy))>35){const z=Math.abs(dx)>Math.abs(dy)?(dx<0?'l':'r'):(dy<0?'u':'d');if(opts.onSwipe){flash(z);opts.onSwipe(z);}else if(z!==first){flash(z);opts.on(z);}}}});
   ov.addEventListener('pointercancel',stop);ov.addEventListener('pointerleave',stop);
   ov.addEventListener('contextmenu',e=>e.preventDefault());
   return ov;
@@ -805,10 +805,11 @@ function buildBlocs(){
       <div><b id="bl-lines">0</b><span>lignes</span></div>
       <div><b id="bl-level">1</b><span>niveau</span></div>
       <div class="blocs-next"><canvas id="bl-next" width="64" height="44"></canvas><span>suivant</span></div>
+      <button type="button" id="bl-pause" onclick="blPause()" aria-label="Pause" style="min-width:44px;min-height:44px;border:0;border-radius:12px;background:var(--vl);font-size:20px;cursor:pointer">⏸</button>
     </div>
-    <div id="bl-wrap" class="g-board" style="width:${BW}px"><canvas id="bl-canvas" width="${BW}" height="${BH}" style="display:block;width:100%;height:auto"></canvas></div>
-    <p class="g-help">Rond du milieu : tourner · côtés : déplacer · bas : descendre · haut : tout en bas</p>
-    <div class="snake-q" id="bl-q" style="display:none"></div>`;
+    <div id="bl-wrap" class="g-board" style="width:${BW}px;position:relative"><canvas id="bl-canvas" width="${BW}" height="${BH}" style="display:block;width:100%;height:auto"></canvas>
+      <div class="snake-q" id="bl-q" style="display:none;position:absolute;left:8px;right:8px;top:50%;transform:translateY(-50%);margin:0;z-index:3;box-shadow:0 8px 30px rgba(0,0,0,.35)"></div></div>
+    <p class="g-help">Rond du milieu ou haut : tourner · côtés : déplacer · bas : descendre · glisse vers le bas : tout en bas</p>`;
   const cv=document.getElementById('bl-canvas'),ctx=cv.getContext('2d');
   const nx=document.getElementById('bl-next').getContext('2d');
   const SH={I:[[0,0],[1,0],[2,0],[3,0]],O:[[0,0],[1,0],[0,1],[1,1]],T:[[0,0],[1,0],[2,0],[1,1]],
@@ -846,12 +847,14 @@ function buildBlocs(){
     cur=nxt;cur.x=3;cur.y=0;nxt=mk(rnd());drawNext();
     if(!fits(cur.c,cur.x,cur.y)){over=true;clearInterval(loop);draw();_gTimeout(()=>endGame(score),600);}
   }
-  const QS=[...QUIZ_DATA].sort(()=>Math.random()-.5);let qi=0;
+  const QS=_melange(_quizClasse()||QUIZ_DATA);let qi=0;   // questions de la classe de l'enfant
   function askQ(){
     paused=true;const q=QS[qi++%QS.length];const d=document.getElementById('bl-q');d.style.display='block';
-    d.innerHTML=`<p>⭐ Question bonus : ${q.q}</p><div class="snake-choices">${q.c.map(c=>`<button class="snake-choice" onclick="blAns(this,'${String(c).replace(/'/g,"\\'")}')">${c}</button>`).join('')}</div>`;
-    window.blAns=function(btn,v){if(v===q.a){sndOK();score+=20;updateGameScore(score);}else sndKO();d.style.display='none';paused=false;};
+    const ch=_melange(q.c);
+    d.innerHTML=`<p>⭐ Question bonus : ${q.q}</p><div class="snake-choices">${ch.map((c,i)=>`<button class="snake-choice" onclick="blAns(${i})">${c}</button>`).join('')}</div>`;
+    window.blAns=function(i){if(ch[i]===q.a){sndOK();score+=20;updateGameScore(score);}else sndKO();d.style.display='none';paused=false;};
   }
+  window.blPause=function(){if(over||document.getElementById('bl-q').style.display==='block')return;paused=!paused;const b=document.getElementById('bl-pause');if(b)b.textContent=paused?'▶️':'⏸';};
   function cell(c,x,y,col,a){
     const g=c===ctx?CELL:11;const px=x*g,py=y*g;
     c.globalAlpha=a||1;c.fillStyle=col;c.fillRect(px+1,py+1,g-2,g-2);
@@ -880,10 +883,11 @@ function buildBlocs(){
   function speed(){const base=age<7?950:age<11?800:650;return Math.max(140,base-(level-1)*70);}
   function restart(){if(loop)clearInterval(loop);loop=_gInterval(tick,speed());}
   function act(z){if(paused||over)return;
-    if(z==='m')rotate();else if(z==='l')move(-1);else if(z==='r')move(1);else if(z==='d')down();else if(z==='u')drop();
+    if(z==='m'||z==='u')rotate();else if(z==='l')move(-1);else if(z==='r')move(1);else if(z==='d')down();else if(z==='drop')drop();
     draw();}
-  _gPad(document.getElementById('bl-wrap'),{center:true,repeat:['l','r','d'],on:act});
-  window._gKeyFn=e=>{const m={ArrowLeft:'l',ArrowRight:'r',ArrowDown:'d',ArrowUp:'m',' ':'u'}[e.key];if(!m)return false;act(m);};
+  // haut = tourner (comme au clavier) ; la chute directe seulement en glissant le doigt vers le bas
+  _gPad(document.getElementById('bl-wrap'),{center:true,repeat:['l','r','d'],swipe:true,onSwipe:z=>act(z==='d'?'drop':z),on:act});
+  window._gKeyFn=e=>{const m={ArrowLeft:'l',ArrowRight:'r',ArrowDown:'d',ArrowUp:'m',' ':'drop'}[e.key];if(!m)return false;act(m);};
   drawNext();draw();restart();
   document.getElementById('game-timer-disp').style.display='none';
 }
@@ -1095,7 +1099,7 @@ function buildHanoi(){
   const age=P()?P().age:8;
   const disks=age<7?3:age<10?4:age<13?5:6;
   let pegs=[Array.from({length:disks},(_, i)=>disks-i),[],[]];
-  let selected=null;let moves=0;
+  let selected=null;let moves=0;const historique=[];
   // Emojis de couleurs pour chaque disque (du plus grand au plus petit)
   const DISK_COLORS=['#FF6B6B','#FF9F1C','#FFD166','#06D6A0','#6C63FF','#9B6BFF'];
   const DISK_LABELS=['🟥','🟧','🟨','🟩','🟦','🟪'];
@@ -1136,8 +1140,13 @@ function buildHanoi(){
         <div style="width:80%;height:6px;background:var(--tl);border-radius:3px;margin-top:4px"></div>
       </div>`;
     });
-    html+=`</div>`;
+    html+=`</div>
+    <div style="display:flex;gap:10px;justify-content:center;margin-top:10px">
+      <button onclick="hanoiAnnuler()" ${historique.length?'':'disabled'} style="min-height:44px;font-size:14px;padding:6px 14px;border-radius:22px;border:1.5px solid var(--v);background:var(--vl);color:var(--v);cursor:pointer;font-weight:700;${historique.length?'':'opacity:.4'}">↩️ Annuler</button>
+      <button onclick="startGame('hanoi')" style="min-height:44px;font-size:14px;padding:6px 14px;border-radius:22px;border:1.5px solid var(--v);background:var(--vl);color:var(--v);cursor:pointer;font-weight:700">🔄 Recommencer</button>
+    </div>`;
     inner.innerHTML=html;
+    window.hanoiAnnuler=function(){if(!historique.length)return;pegs=historique.pop();moves=Math.max(0,moves-1);selected=null;sndTap();render();};
     window.hanoiSel=function(pi){
       if(selected===null){
         if(pegs[pi].length===0){toast('⚠️ Tour vide !');return;}
@@ -1147,10 +1156,15 @@ function buildHanoi(){
       } else {
         const top=pegs[selected][pegs[selected].length-1];
         const dest=pegs[pi].length?pegs[pi][pegs[pi].length-1]:Infinity;
-        if(top<dest){pegs[pi].push(pegs[selected].pop());moves++;sndOK();}
+        if(top<dest){historique.push(pegs.map(p=>[...p]));pegs[pi].push(pegs[selected].pop());moves++;sndOK();}
         else{toast('❌ Impossible — disque trop grand !');sndKO();}
         selected=null;render();
-        if(isWin()){const sc=Math.max(0,400-moves*8);updateGameScore(sc);_gTimeout(()=>endGame(sc),400);}
+        if(isWin()){
+          // score selon les coups en trop par rapport au minimum (une partie parfaite vaut le maximum, quel que soit le nombre de disques)
+          const sc=Math.max(50,300-10*(moves-minMoves()));updateGameScore(sc);
+          if(moves===minMoves())inner.insertAdjacentHTML('afterbegin','<div style="text-align:center;font-size:20px;font-weight:900;margin-bottom:8px">🏅 Parfait, le minimum !</div>');
+          _gTimeout(()=>endGame(sc,300),moves===minMoves()?1400:400);
+        }
       }
     };
   }
@@ -1163,19 +1177,23 @@ function buildHanoi(){
 // Trouve l'anagramme avant que la bombe explose !
 // ════════════════════════════════════════════
 const BOMB_WORDS=[
-  'CHAT','CHIEN','MAISON','ARBRE','SOLEIL','LUNE','FLEUR','NUAGE','RIVIERE','MONTAGNE',
-  'LAPIN','TIGER','ÉCOLE','LIVRE','CRAYON','JARDIN','OISEAU','CHEMIN','ÉTOILE','FORÊT',
+  'CHAT','CHIEN','MAISON','ARBRE','SOLEIL','LUNE','FLEUR','NUAGE','RIVIÈRE','MONTAGNE',
+  'LAPIN','TIGRE','ÉCOLE','LIVRE','CRAYON','JARDIN','OISEAU','CHEMIN','ÉTOILE','FORÊT',
   'ENFANT','BATEAU','VOITURE','MUSIQUE','TABLEAU','BALLON','ORANGE','BOUGIE','CERISE','CLOCHE',
 ];
 function build2048(){
   const inner=document.getElementById('game-inner');
   let score=0,round=0,timer=null,timeLeft=0;
   const totalRounds=8;
-  function shuffle(s){return s.split('').sort(()=>Math.random()-.5).join('');}
+  const age=P()?P().age:9;
+  const tirage=_melange(BOMB_WORDS).slice(0,totalRounds);   // 8 mots différents
+  const sansAccent=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().trim();
+  function shuffle(s){return _melange([...s]).join('');}
   function nextRound(){
-    if(round>=totalRounds){clearInterval(timer);_gTimeout(()=>endGame(score),300);return;}
+    if(round>=totalRounds){clearInterval(timer);_gTimeout(()=>endGame(score,totalRounds*(10+45*5)),300);return;}
     round++;
-    const word=BOMB_WORDS[Math.floor(Math.random()*BOMB_WORDS.length)];
+    const word=tirage[round-1];
+    let tuiles=[],pris=[];   // avant 9 ans : des lettres à toucher plutôt que le clavier
     let scrambled=shuffle(word);
     while(scrambled===word&&word.length>2)scrambled=shuffle(word);
     timeLeft=45;
@@ -1193,20 +1211,26 @@ function build2048(){
           </div>
           <div style="font-size:20px">💣 <span id="bomb-time" style="font-weight:900;color:${col}">${timeLeft}s</span></div>
         </div>
-        <input id="bomb-inp" class="inp" placeholder="Tape le mot..." style="text-align:center;font-size:18px;font-weight:800;letter-spacing:4px" maxlength="${word.length}" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false">
-        <button class="adv-continue-btn" style="width:100%;margin-top:8px;font-size:16px" onclick="bombCheck()">✅ Valider</button>
+        ${age<9?`<div class="ana-answer">${[...word].map((_,i)=>`<div class="ana-slot${tuiles[i]?' filled':''}">${tuiles[i]||''}</div>`).join('')}</div>
+        <div class="ana-word">${[...scrambled].map((l,i)=>`<div class="ana-letter${pris.includes(i)?' used':''}" onclick="bombTuile(${i})">${l}</div>`).join('')}</div>
+        <button class="adv-continue-btn" style="width:100%;margin-top:8px;font-size:16px;background:var(--tl)" onclick="bombEfface()">✕ Effacer</button>`:`<input id="bomb-inp" class="inp" placeholder="Tape le mot..." style="text-align:center;font-size:18px;font-weight:800;letter-spacing:4px" maxlength="${word.length}" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false">
+        <button class="adv-continue-btn" style="width:100%;margin-top:8px;font-size:16px" onclick="bombCheck()">✅ Valider</button>`}
         <div id="bomb-msg" style="text-align:center;font-size:13px;font-weight:700;margin-top:8px;min-height:20px"></div>`;
       const inp=document.getElementById('bomb-inp');
       if(inp){inp.focus();inp.addEventListener('keydown',e=>{if(e.key==='Enter')window.bombCheck();});}
+      window.bombTuile=function(i){if(pris.includes(i)||tuiles.length>=word.length)return;pris.push(i);tuiles.push(scrambled[i]);renderRound();if(tuiles.length===word.length)bombCheck();};
+      window.bombEfface=function(){tuiles=[];pris=[];renderRound();};
       window.bombCheck=function(){
-        const val=(document.getElementById('bomb-inp').value||'').toUpperCase().trim();
-        if(val===word){
+        const el=document.getElementById('bomb-inp');
+        const val=el?el.value:tuiles.join('');
+        if(sansAccent(val)===sansAccent(word)){   // « ecole » est accepté pour « ÉCOLE »
           clearInterval(timer);
           const bonus=Math.round(timeLeft*5);score+=10+bonus;updateGameScore(score);
           document.getElementById('bomb-msg').innerHTML=`<span style="color:var(--m)">✅ Bravo ! +${10+bonus} pts (bonus temps : +${bonus})</span>`;
           _gTimeout(nextRound,900);
         } else {
           document.getElementById('bomb-msg').innerHTML=`<span style="color:var(--c)">❌ Pas tout à fait…</span>`;
+          if(!el){_gTimeout(()=>{tuiles=[];pris=[];renderRound();},700);}
         }
       };
     }
@@ -1216,7 +1240,7 @@ function build2048(){
       const tEl=document.getElementById('bomb-time');
       if(tEl)tEl.textContent=timeLeft+'s';
       // Mise à jour barre
-      const pct2=timeLeft/(Math.max(5,15-Math.floor(round/2)))*100;
+      const pct2=timeLeft/45*100;
       const col2=pct2>60?'#06D6A0':pct2>30?'#FFD166':'#FF6B6B';
       const bar=inner.querySelector('[style*="transition:width"]');
       if(bar){bar.style.width=pct2+'%';bar.style.background=col2;}

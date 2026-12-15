@@ -28,7 +28,8 @@ window.JEUX_EXTRA=window.JEUX_EXTRA||{};
 JEUX_EXTRA.simon=function(){
   const C=[{c:'#06D6A0',f:392},{c:'#FF5C8A',f:330},{c:'#FFD166',f:262},{c:'#3A86FF',f:196}];
   inner().innerHTML=info('Regarde, écoute… puis répète la suite !')+
-    `<p class="g-big" id="sm-msg">Prêt ?</p><div class="simon">${C.map((x,i)=>`<button class="simon-b" id="sm${i}" style="--c:${x.c}" data-i="${i}"></button>`).join('')}</div>`;
+    `<p class="g-big" id="sm-msg">Prêt ?</p><div class="simon">${C.map((x,i)=>`<button class="simon-b" id="sm${i}" style="--c:${x.c}" data-i="${i}" aria-label="${['Vert','Rose','Jaune','Bleu'][i]}"></button>`).join('')}</div>`;
+  const L=AGE()<7?4:AGE()<11?6:8;const maxSimon=10*L*(L+1)/2;   // objectif selon l'âge
   let seq=[],pos=0,listen=false,score=0;
   const light=i=>{const b=$('sm'+i);if(!b)return;b.classList.add('on');tone(C[i].f,.28);_gTimeout(()=>b&&b.classList.remove('on'),300);};
   function play(){
@@ -40,7 +41,9 @@ JEUX_EXTRA.simon=function(){
   }
   document.querySelectorAll('.simon-b').forEach(b=>b.addEventListener('pointerdown',e=>{
     e.preventDefault();if(!listen)return;const i=+b.dataset.i;light(i);
-    if(i!==seq[pos]){listen=false;sndKO();$('sm-msg').textContent=`Oups ! Suite de ${seq.length-1}`;_gTimeout(()=>endGame(score),900);return;}
+    if(i!==seq[pos]){listen=false;sndKO();$('sm-msg').textContent=`Oups ! Suite de ${seq.length-1}`;
+      const juste=seq[pos];_gTimeout(()=>{const b=$('sm'+juste);if(b){b.classList.add('on');_gTimeout(()=>b&&b.classList.remove('on'),600);}},350);   // montre la bonne couleur
+      _gTimeout(()=>endGame(score,maxSimon),1300);return;}
     pos++;if(pos===seq.length){listen=false;score+=10*seq.length;updateGameScore(score);sndOK();_gTimeout(play,700);}
   }));
   hideTimer();_gTimeout(play,500);
@@ -49,20 +52,21 @@ JEUX_EXTRA.simon=function(){
 // ── 2. GRILLE MÉMOIRE ───────────────────────────────────────────
 JEUX_EXTRA.grille=function(){
   const N=AGE()<7?3:AGE()<11?4:5;let k=AGE()<7?2:3,lives=3,score=0,phase='show',targets=[],found=0;
+  let maxGrille=0;for(let j=k;j<=6;j++)maxGrille+=10*j;   // « Excellent » : atteindre 6 cases
   inner().innerHTML=info('Mémorise les cases bleues, puis touche-les !')+
     `<p class="g-big" id="gr-msg"></p><div class="mgrid" id="gr" style="grid-template-columns:repeat(${N},1fr)"></div><p class="g-info" id="gr-lives"></p>`;
   function round(){
     phase='show';found=0;targets=shuffle([...Array(N*N).keys()]).slice(0,Math.min(k,N*N-1));
     $('gr-msg').textContent=k+' cases';$('gr-lives').textContent='❤️'.repeat(lives);
     $('gr').innerHTML=[...Array(N*N).keys()].map(i=>`<button class="mcell${targets.includes(i)?' lit':''}" data-i="${i}"></button>`).join('');
-    _gTimeout(()=>{document.querySelectorAll('.mcell').forEach(c=>c.classList.remove('lit'));phase='play';},900+k*250);
+    _gTimeout(()=>{document.querySelectorAll('.mcell').forEach(c=>c.classList.remove('lit'));phase='play';},AGE()<7?1500+k*400:900+k*250);
     document.querySelectorAll('.mcell').forEach(c=>c.addEventListener('pointerdown',e=>{
       e.preventDefault();if(phase!=='play'||c.classList.contains('ok'))return;
       if(targets.includes(+c.dataset.i)){c.classList.add('ok');tone(523,.1);found++;
         if(found===targets.length){phase='done';score+=10*k;updateGameScore(score);sndOK();k++;_gTimeout(round,700);}}
       else{c.classList.add('ko');sndKO();lives--;phase='done';
         targets.forEach(t=>document.querySelector(`.mcell[data-i="${t}"]`).classList.add('lit'));
-        if(lives<=0){_gTimeout(()=>endGame(score),1000);}else{k=Math.max(2,k-1);_gTimeout(round,1200);}}
+        if(lives<=0){_gTimeout(()=>endGame(score,maxGrille),1000);}else{k=Math.max(2,k-1);_gTimeout(round,1200);}}
     }));
   }
   hideTimer();round();
