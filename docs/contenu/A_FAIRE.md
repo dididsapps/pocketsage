@@ -64,7 +64,7 @@ Principe : les fiches suivent le PROGRAMME FRANÇAIS. Public visé : enfants sco
 - [ ] Phase 2 (seulement si les statistiques montrent des élèves scolarisés hors système français) : programmes locaux par pays, en commençant par le plus utilisé ; table d'équivalence des classes (CP = Year 2, 1.º Primaria…) ; maths/sciences réutilisables, histoire-géo et langue nationale à réécrire
 
 ## Dialogues avec Sensei en PT, AR, ZH, RU, UK (noté le 22/12)
-- [ ] **Janvier :** mettre en ligne la v193 préparée le 22/12 (appli + voix dans `gen_dialogues_mp3.py` + 5 fichiers `data/dialogues/`), ce qui lance la génération de 2 517 MP3 (≈ 67 600 caractères Google TTS)
-  - Code prêt mais pas en ligne : fichier « PocketSage dialogues 5 langues v193.patch » (à redonner à Claude)
+- [ ] **Janvier :** mettre en ligne la v194 préparée le 22/12 (appli + voix dans `gen_dialogues_mp3.py` + 5 fichiers `data/dialogues/`), ce qui lance la génération de 2 517 MP3 (≈ 67 600 caractères Google TTS)
+  - Code prêt mais pas en ligne : fichier « PocketSage dialogues 5 langues v194.patch » (à redonner à Claude)
   - Après génération : écouter quelques phrases (ukrainien, « Sensei » en arabe) et tester le micro, surtout en chinois
 
