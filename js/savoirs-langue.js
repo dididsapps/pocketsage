@@ -19,7 +19,7 @@
       return String((p && p.native) || window._uiLang || 'FR').slice(0, 2).toUpperCase();
     } catch (e) { return 'FR'; }
   }
-  function paysProfil() { try { const p = (typeof P === 'function') ? P() : null; return String((p && p.pays) || ({ FR: 'FR', EN: 'GB', ES: 'ES', IT: 'IT' })[langue()] || ''); } catch (e) { return ''; } }   // profils créés avant le champ : pays déduit de la langue
+  function paysProfil() { try { if (langue() === 'IT') return 'IT'; const p = (typeof P === 'function') ? P() : null; return String((p && p.pays) || ({ FR: 'FR', EN: 'GB', ES: 'ES', IT: 'IT' })[langue()] || ''); } catch (e) { return ''; } }   // profils créés avant le champ : pays déduit de la langue
   function cle() { return langue() + '|' + paysProfil(); }   // la langue ET le pays décident du contenu
   function tableaux(o, out, prof) {   // tous les tableaux de questions de DATA
     if (!o || prof > 3) return out;
