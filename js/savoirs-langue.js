@@ -74,7 +74,7 @@
     for (const q of (tr._nouvelles || [])) {
       // histoire-géo propre à un pays (ex. HI-ES-… = Espagne) : seulement pour un enfant scolarisé dans ce pays
       const mp = /^(HI|GE)-([A-Z]{2})-/.exec(String(q.id));
-      if (mp && !['GS','CP'].includes(mp[2]) && paysProfil().toUpperCase().replace('GB','UK') !== mp[2].replace('GB','UK')) continue;   // HI-ES-… : réservé à l'Espagne
+      if (mp && !['GS','CP'].includes(mp[2]) && paysProfil().toUpperCase().replace('GB','UK').replace('QC','CA') !== mp[2].replace('GB','UK').replace('QC','CA')) continue;   // HI-ES-… : réservé à l'Espagne ; HI-QC-… (Québec) : profil « Canada »
 
       const mod = MODULE_DE[String(q.id).split('-')[0]];
       if (!mod || !Array.isArray(D()[mod]) || !Array.isArray(q.choix) || !q.choix.includes(q.rep)) continue;
