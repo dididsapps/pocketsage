@@ -6915,7 +6915,7 @@
       "أراك تتحرك كثيرا! ماذا تريد أن تقول؟",
       "ما بك؟ هل تريد شيئا؟"
      ],
-     "fr": "Tu bouges beaucoup ! Qu'est-ce que tu veux dire ?",
+     "fr": "Tu bouges beaucoup ! Qu'est-ce que tu veux me dire ?",
      "choices": [
       "أين الحمام، من فضلك؟",
       "أريد الذهاب إلى الحمام",
@@ -7440,7 +7440,7 @@
         "ركبتي"
        ],
        "reply": [
-        "آه، هذا يؤلم! سنجد من يساعدك."
+        "آه، هذا يؤلم! أخبر شخصا كبيرا."
        ],
        "next": "n2"
       }
@@ -7606,10 +7606,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "أوه لا! لا تجد أهلك؟ ماذا تقول للشرطي؟",
-      "يا للأسف! هل ضاع أهلك؟ ماذا تقول للشرطي؟"
+      "أوه لا! لا تجد أهلك؟ ابق مكانك. ماذا تقول للشرطي؟",
+      "يا للأسف! هل ضاع أهلك؟ ابق مكانك. ماذا تقول للشرطي؟"
      ],
-     "fr": "Oh non ! Tu ne trouves plus tes parents ? Que dis-tu au policier ?",
+     "fr": "Oh non ! Tu ne trouves plus tes parents ? Reste où tu es. Que dis-tu au policier ?",
      "choices": [
       "أنا تائه",
       "أنا أبحث عن أمي",
@@ -7700,10 +7700,10 @@
     },
     "n4": {
      "say": [
-      "ما أشجعك! سننتظر هنا معا. ستأتي أمك قريبا.",
+      "ما أشجعك! ابق هنا. ستأتي أمك قريبا. لا تذهب أبدا مع شخص غريب.",
       "أحسنت! ابق هنا، ولا تذهب أبدا مع شخص غريب."
      ],
-     "fr": "Quel courage ! On reste ici ensemble, ta maman arrive.",
+     "fr": "Quel courage ! Reste ici, ta maman arrive. Ne pars jamais avec un inconnu.",
      "choices": [
       "شكرا!",
       "حاضر"
@@ -7737,14 +7737,14 @@
         "انتظر"
        ],
        "reply": [
-        "لا بأس! سأبقى معك حتى يصلوا."
+        "لا بأس! أحسنت!"
        ],
        "end": true
       }
      ],
      "any": {
       "reply": [
-       "لا بأس! سأبقى معك."
+       "أحسنت! ابق هنا."
       ],
       "end": true
      },
@@ -8308,7 +8308,7 @@
    "id": "AR-D24",
    "emoji": "😊",
    "titre": "Comment tu te sens ?",
-   "desc": "Dire comment on se sent (content, triste, fatigué, peur, en colère) et pourquoi.",
+   "desc": "Dire comment on se sent (content, triste, fatigué, effrayé, en colère) et pourquoi.",
    "niveau": "debutant",
    "age_min": 4,
    "age_max": 12,

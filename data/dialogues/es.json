@@ -4475,7 +4475,7 @@
         "tengo ganas"
        ],
        "reply": [
-        "¡Ah, pipí! Vale, no pasa nada. Vamos."
+        "¡Ah, pipí! Vale, no pasa nada."
        ],
        "next": "n2"
       },
@@ -4513,10 +4513,10 @@
     },
     "n2": {
      "say": [
-      "Mira: todo recto. La puerta a la derecha. ¿Vas por tu cuenta?",
-      "Todo recto, puerta a la derecha. ¿Vas tú o te acompaño?"
+      "Mira: todo recto. La puerta a la derecha. ¿Vas tú o pides a un adulto que te acompañe?",
+      "Todo recto, puerta a la derecha. ¿Vas tú o pides a un adulto que te acompañe?"
      ],
-     "fr": "Regarde : tout droit, la porte à droite. Tu y vas tout seul ou je t'accompagne ?",
+     "fr": "Regarde : tout droit, la porte à droite. Tu y vas tout seul, ou tu demandes à un adulte de venir avec toi ?",
      "choices": [
       "Voy yo",
       "Acompáñame, por favor"
@@ -4541,7 +4541,7 @@
         "tengo miedo"
        ],
        "reply": [
-        "¡Claro! Un adulto te acompaña."
+        "¡Claro! Pídele a un adulto que te acompañe."
        ],
        "next": "n3"
       },
@@ -4569,7 +4569,7 @@
      ],
      "any": {
       "reply": [
-       "¡Muy bien! Vamos."
+       "¡Muy bien! Adelante."
       ],
       "next": "n3"
      },
@@ -4947,10 +4947,10 @@
     },
     "n3": {
      "say": [
-      "Voy a avisar a un adulto. ¿Te sientes mejor?",
-      "Aviso a un adulto ahora. ¿Estás mejor?"
+      "Díselo a un adulto. ¿Te sientes mejor?",
+      "Avisa a un adulto, ¿vale? ¿Estás mejor?"
      ],
-     "fr": "Je préviens un adulte. Ça va mieux ?",
+     "fr": "Dis-le à un adulte. Ça va mieux ?",
      "choices": [
       "Sí, un poco mejor",
       "No, todavía me duele"
@@ -4978,7 +4978,7 @@
         "peor"
        ],
        "reply": [
-        "Calma, el adulto ya viene. Descansa."
+        "Calma. Díselo ahora a un adulto, te ayudará."
        ],
        "end": true
       },
@@ -4998,7 +4998,7 @@
      ],
      "any": {
       "reply": [
-       "Descansa un poco. El adulto ya viene."
+       "Descansa un poco y díselo a un adulto."
       ],
       "end": true
      },
@@ -5102,10 +5102,10 @@
     },
     "n4": {
      "say": [
-      "¡Qué valiente! Quédate aquí conmigo. Tu familia ya viene.",
+      "¡Qué valiente! Quédate aquí. Tu familia ya viene.",
       "¡Muy valiente! Quédate aquí. Nunca te vayas con un desconocido."
      ],
-     "fr": "Quel courage ! Reste ici avec moi, ta famille arrive.",
+     "fr": "Quel courage ! Reste ici, ta famille arrive. Ne pars jamais avec un inconnu.",
      "choices": [
       "Vale, gracias",
       "Gracias, Sensei"
@@ -5561,7 +5561,7 @@
    "id": "ES-D24",
    "emoji": "😊",
    "titre": "Comment tu te sens ?",
-   "desc": "Dire comment on se sent : content, triste, fatigué, peur, en colère.",
+   "desc": "Dire comment on se sent : content, triste, fatigué, effrayé, en colère.",
    "niveau": "debutant",
    "age_min": 4,
    "age_max": 12,

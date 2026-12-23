@@ -4145,7 +4145,7 @@
         "back"
        ],
        "reply": [
-        "Oh dear. Let's tell a grown-up."
+        "Oh dear. You should tell a grown-up."
        ],
        "next": "n2"
       }
@@ -4181,7 +4181,7 @@
         "im fine"
        ],
        "reply": [
-        "Okay. I'll stay with you anyway."
+        "Okay. I'm here."
        ],
        "next": "n3"
       },
@@ -4208,10 +4208,10 @@
     },
     "n3": {
      "say": [
-      "I'll tell a grown-up. Do you feel better?",
-      "A grown-up is coming. Do you feel better?"
+      "Tell a grown-up about it. Do you feel better?",
+      "Go and tell a grown-up. Do you feel better now?"
      ],
-     "fr": "Je préviens un adulte. Ça va mieux ?",
+     "fr": "Dis-le à un adulte. Ça va mieux ?",
      "choices": [
       "Yes, I feel better",
       "No, it still hurts"
@@ -4229,7 +4229,7 @@
         "nope"
        ],
        "reply": [
-        "Okay. The grown-up will help you soon."
+        "Okay. Tell a grown-up now. They will help you."
        ],
        "end": true
       },
@@ -4250,7 +4250,7 @@
      ],
      "any": {
       "reply": [
-       "Take care. The grown-up will be here soon."
+       "Take care, and tell a grown-up."
       ],
       "end": true
      },
@@ -4320,7 +4320,7 @@
      ],
      "any": {
       "reply": [
-       "Thank you. Now we can call them."
+       "Thank you. That helps a lot."
       ],
       "next": "n3"
      },
@@ -4348,10 +4348,10 @@
     },
     "n4": {
      "say": [
-      "You're so brave! Stay here. A grown-up is coming to help you.",
+      "You're so brave! Stay here. Never go off with a stranger.",
       "Well done, you're brave! Stay here. Never go off with a stranger."
      ],
-     "fr": "Bravo, tu as beaucoup de courage ! Reste ici, un adulte vient t'aider.",
+     "fr": "Bravo, tu as beaucoup de courage ! Reste ici. Ne pars jamais avec un inconnu.",
      "choices": [
       "Thank you, Sensei"
      ],
