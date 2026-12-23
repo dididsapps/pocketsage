@@ -70,6 +70,20 @@
       }
     }
     ajouter(tr, lg);
+    // variantes de pays au sein d'une même langue (Autriche pour l'allemand, Flandre pour le néerlandais) :
+    // data/savoirs/de-at.json et nl-be.json ne contiennent que les champs qui changent {ID:{enonce,choix,rep,hint,expl}}
+    const pv = paysProfil().toUpperCase();
+    const fo = (lg === 'DE' && pv === 'AT') ? 'de-at' : (lg === 'NL' && pv === 'BE') ? 'nl-be' : null;
+    if (fo && !absent[fo]) {
+      let ov = null;
+      try { const r = await fetch('data/savoirs/' + fo + '.json'); if (r.ok) ov = await r.json(); } catch (e) { }
+      if (!ov) absent[fo] = 1;
+      else if (applique === k) for (const arr of tableaux((typeof DATA !== 'undefined' ? DATA : window.DATA), [], 0)) for (const q of arr) {
+        const t = q && q.id && ov[q.id]; if (!t) continue;
+        if (!q._fr) q._fr = {};
+        for (const c of CHAMPS) if (t[c] != null) { if (!(c in q._fr)) q._fr[c] = q[c]; q[c] = t[c]; }
+      }
+    }
   }
   function ajouter(tr, lg) {   // questions propres à une langue ou à un pays
     for (const q of (tr._nouvelles || [])) {
