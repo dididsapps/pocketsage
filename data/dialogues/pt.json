@@ -20,7 +20,7 @@
   ],
   "move_on": [
    "Boa tentativa! Vamos continuar.",
-   "Muito bem por tentar! Vamos em frente."
+   "Valeu a tentativa! Vamos em frente."
   ],
   "dontknow": [
    "Tudo bem! Eu te ajudo.",
@@ -197,7 +197,16 @@
         "brava",
         "com raiva",
         "irritado",
-        "irritada"
+        "irritada",
+        "não muito bem",
+        "nao muito bem",
+        "não muito",
+        "nao muito",
+        "nada bem",
+        "não estou feliz",
+        "nao estou feliz",
+        "não tô feliz",
+        "nao to feliz"
        ],
        "reply": [
         "Ah! Não se preocupe, eu estou aqui. Vamos brincar juntos!",
@@ -442,6 +451,28 @@
      "intents": [
       {
        "keys": [
+        "não",
+        "nao",
+        "nenhum",
+        "nenhuma",
+        "não tenho",
+        "nao tenho",
+        "não tenho nenhum",
+        "nao tenho nenhum",
+        "infelizmente não",
+        "infelizmente nao",
+        "nunca tive",
+        "ainda não",
+        "ainda nao"
+       ],
+       "reply": [
+        "Não? Tudo bem. Eu tenho uma tartaruguinha!",
+        "Tá bom. Eu tenho uma tartaruguinha!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
         "cachorro",
         "cachorros",
         "cachorrinho",
@@ -548,28 +579,6 @@
        ],
        "reply": [
         "Uma tartaruga! Eu também tenho uma!"
-       ],
-       "next": "n5"
-      },
-      {
-       "keys": [
-        "não",
-        "nao",
-        "nenhum",
-        "nenhuma",
-        "não tenho",
-        "nao tenho",
-        "não tenho nenhum",
-        "nao tenho nenhum",
-        "infelizmente não",
-        "infelizmente nao",
-        "nunca tive",
-        "ainda não",
-        "ainda nao"
-       ],
-       "reply": [
-        "Não? Tudo bem. Eu tenho uma tartaruguinha!",
-        "Tá bom. Eu tenho uma tartaruguinha!"
        ],
        "next": "n5"
       },
@@ -750,7 +759,6 @@
       {
        "keys": [
         "chocolate",
-        "choco",
         "brigadeiro",
         "chocolatinho"
        ],
@@ -784,8 +792,7 @@
       {
        "keys": [
         "baunilha",
-        "creme",
-        "flocos"
+        "creme"
        ],
        "reply": [
         "Baunilha, um clássico!"
@@ -794,11 +801,10 @@
       },
       {
        "keys": [
-        "coco",
-        "côco"
+        "coco"
        ],
        "reply": [
-        "Coco! Que combinação com o calor!"
+        "Coco! Perfeito para o calor!"
        ],
        "next": "n3"
       },
@@ -834,7 +840,8 @@
         "milho verde",
         "pistache",
         "menta",
-        "napolitano"
+        "napolitano",
+        "flocos"
        ],
        "reply": [
         "Hummm, que sabor delicioso!"
@@ -907,7 +914,7 @@
       "Aqui está o seu sorvete! O que a gente diz?",
       "Pronto, o sorvete está aqui! O que se diz?"
      ],
-     "fr": "Voilà ! Qu'est-ce qu'on dit ?",
+     "fr": "Voilà ta glace ! Qu'est-ce qu'on dit ?",
      "choices": [
       "Obrigado!"
      ],
@@ -1069,7 +1076,20 @@
         "monótono",
         "monotono",
         "fiquei entediado",
-        "fiquei entediada"
+        "fiquei entediada",
+        "não foi bom",
+        "nao foi bom",
+        "não foi legal",
+        "nao foi legal",
+        "não foi muito bom",
+        "nao foi muito bom",
+        "ruim",
+        "foi ruim",
+        "péssimo",
+        "pessimo",
+        "horrível",
+        "horrivel",
+        "triste"
        ],
        "reply": [
         "Que pena. O próximo vai ser melhor!"
@@ -1144,8 +1164,7 @@
         "bicicleta",
         "bike",
         "treino",
-        "treinei",
-        "joguei"
+        "treinei"
        ],
        "reply": [
         "Esporte! Que legal!"
@@ -1162,7 +1181,6 @@
         "avô",
         "avós",
         "avos",
-        "visitei",
         "família",
         "familia",
         "tios",
@@ -1605,7 +1623,7 @@
        ],
        "reply": [
         "Obrigado! Até logo!",
-        "De nada! Até logo!"
+        "Valeu! Até logo!"
        ],
        "end": true
       }
@@ -2277,6 +2295,19 @@
       "Eu gosto de música"
      ],
      "intents": [
+      {
+       "keys": [
+        "não gosto",
+        "nao gosto",
+        "nada",
+        "não sei",
+        "nao sei"
+       ],
+       "reply": [
+        "Tudo bem! Eu gosto de conversar com você."
+       ],
+       "next": "n5"
+      },
       {
        "keys": [
         "gosto",
@@ -3210,7 +3241,7 @@
         "conversar",
         "falo",
         "lanche",
-        "como",
+        "eu como",
         "comer",
         "corro",
         "correr",
@@ -3355,7 +3386,7 @@
         "frutas"
        ],
        "reply": [
-        "Hum, bem docinha e fresquinha!",
+        "Hum, está tudo fresquinho hoje!",
         "Ótima escolha, essa fruta está uma delícia hoje!"
        ],
        "next": "n2"
@@ -3556,8 +3587,6 @@
         "e so isso",
         "é só",
         "e so",
-        "só",
-        "so",
         "isso mesmo",
         "já está",
         "ja esta",
@@ -3671,7 +3700,7 @@
         "telefone"
        ],
        "reply": [
-        "Obrigado! Aqui está a sua maquininha."
+        "É só passar o cartão aqui na maquininha. Obrigado!"
        ],
        "next": "n5"
       },
@@ -3791,7 +3820,7 @@
     "n1": {
      "say": [
       "Oi! Você precisa de ajuda? Aonde você quer ir?",
-      "Olá! Está perdido? Para onde você vai?"
+      "Olá! Precisa de ajuda? Para onde você vai?"
      ],
      "fr": "Salut ! Tu as besoin d'aide ? Où veux-tu aller ?",
      "choices": [
@@ -3859,7 +3888,7 @@
         "praca da se"
        ],
        "reply": [
-        "A praça? Siga sempre em frente e depois vire à esquerda."
+        "Para lá? Siga sempre em frente e depois vire à esquerda."
        ],
        "next": "n2"
       },
@@ -3873,7 +3902,7 @@
         "zoologico"
        ],
        "reply": [
-        "O parque? Siga sempre em frente e depois vire à esquerda."
+        "É fácil! Siga sempre em frente e depois vire à esquerda."
        ],
        "next": "n2"
       }
@@ -3944,7 +3973,7 @@
         "obrigado"
        ],
        "reply": [
-        "Ótimo! Você é rápido."
+        "Ótimo! Você entendeu rapidinho."
        ],
        "next": "n3"
       }
@@ -4067,7 +4096,7 @@
        ],
        "reply": [
         "De nada! Tenha um ótimo dia!",
-        "Imagina! Boa viagem!"
+        "Imagina! Bom passeio!"
        ],
        "end": true
       }
@@ -4143,12 +4172,11 @@
        "keys": [
         "garganta",
         "dor de garganta",
-        "doendo",
-        "dói",
-        "doi",
-        "dor",
         "engolir",
-        "rouco"
+        "estou rouco",
+        "estou rouca",
+        "rouquidão",
+        "rouquidao"
        ],
        "reply": [
         "Garganta doendo, entendi. Deixa eu olhar."
@@ -4164,7 +4192,15 @@
         "cabeça",
         "cabeca",
         "dor de cabeça",
-        "dor de cabeca"
+        "dor de cabeca",
+        "dor",
+        "dói",
+        "doi",
+        "doendo",
+        "barriga",
+        "dor de barriga",
+        "ouvido",
+        "dor de ouvido"
        ],
        "reply": [
         "Hum, entendi. Vamos examinar."
@@ -4219,7 +4255,7 @@
        ],
        "reply": [
         "Certo, obrigada por me contar.",
-        "Entendi, então começou há pouco tempo."
+        "Entendi, obrigada por explicar."
        ],
        "next": "n3"
       }
@@ -4298,7 +4334,7 @@
     },
     "n4": {
      "say": [
-      "Meu conselho: descanse, beba bastante água e agasalhe-se bem. Ficou claro?",
+      "Meu conselho: descanse, beba bastante água e se agasalhe bem. Ficou claro?",
       "Então, o que eu recomendo é descansar, beber água e se agasalhar. Entendeu?"
      ],
      "fr": "Mon conseil : repose-toi, bois beaucoup d'eau et couvre-toi bien. C'est clair ?",
@@ -4320,7 +4356,7 @@
         "de novo"
        ],
        "reply": [
-        "Claro, vou repetir: descanse, beba água e agasalhe-se."
+        "Claro, vou repetir: descanse, beba água e se agasalhe."
        ],
        "next": "n5"
       },
@@ -4614,7 +4650,7 @@
         "brigadeirao"
        ],
        "reply": [
-        "Hum, brigadeiro é a minha paixão!",
+        "Hum, comida de festa brasileira, a minha paixão!",
         "Coxinha e docinhos, que delícia!"
        ],
        "next": "n4"
@@ -4642,7 +4678,7 @@
         "sanduiche"
        ],
        "reply": [
-        "Que delícia! Pizza e bolo, ninguém resiste.",
+        "Que delícia! Ninguém resiste.",
         "Hum, que delícia! Já estou com água na boca."
        ],
        "next": "n4"
@@ -4659,7 +4695,7 @@
     "n4": {
      "say": [
       "Quais brincadeiras a gente pode fazer?",
-      "E que jogos a gente vai brincar na festa?"
+      "E do que a gente vai brincar na festa?"
      ],
      "fr": "À quels jeux pouvons-nous jouer ?",
      "choices": [
@@ -4734,7 +4770,6 @@
       {
        "keys": [
         "com certeza",
-        "certeza",
         "claro que sim",
         "sem dúvida",
         "sem duvida",
@@ -4767,7 +4802,9 @@
         "espero",
         "tomara",
         "não sei",
-        "nao sei"
+        "nao sei",
+        "não tenho certeza",
+        "nao tenho certeza"
        ],
        "reply": [
         "Tomara que sim! Pergunte aos seus pais."
@@ -4804,7 +4841,6 @@
         "vou",
         "eu vou",
         "eu venho",
-        "venho",
         "com prazer",
         "pode ser",
         "ok",
@@ -5106,7 +5142,7 @@
         "mais barato"
        ],
        "reply": [
-        "Sem problema, então ficará num quarto comum."
+        "Sem problema, então reservo um quarto sem vista."
        ],
        "next": "n5"
       },
@@ -5447,7 +5483,7 @@
         "folga"
        ],
        "reply": [
-        "Boa pergunta! Posso responder: o trabalho começa na segunda-feira, das nove às três."
+        "Boa pergunta! O trabalho começa na segunda-feira, das nove às três da tarde. O resto a gente combina depois."
        ],
        "end": true
       },
@@ -5510,22 +5546,11 @@
      "intents": [
       {
        "keys": [
-        "não concordo",
-        "nao concordo",
-        "discordo",
-        "sou contra",
-        "não acho",
-        "nao acho",
-        "não penso",
-        "nao penso",
-        "não sou a favor",
-        "nao sou a favor",
-        "acho que deve ter",
-        "deve ter lição",
-        "deve ter licao",
-        "ajuda a aprender",
-        "lição ajuda",
-        "licao ajuda"
+        "não deve ter",
+        "nao deve ter",
+        "não acho que deve ter",
+        "nao acho que deve ter",
+        "não precisa ter lição"
        ],
        "reply": [
         "Entendi, para você a prática ajuda a aprender."
@@ -5549,11 +5574,38 @@
         "não deveria ter",
         "nao deveria ter",
         "sem lição",
-        "sem licao"
+        "sem licao",
+        "não acho que deveria ter",
+        "nao acho que deveria ter",
+        "não deve ter",
+        "nao deve ter",
+        "não acho que deve ter",
+        "nao acho que deve ter",
+        "não precisa ter lição"
        ],
        "reply": [
         "Entendi, o descanso também é importante.",
         "Faz sentido, fim de semana é para recarregar as energias."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "não concordo",
+        "nao concordo",
+        "discordo",
+        "sou contra",
+        "não sou a favor",
+        "nao sou a favor",
+        "acho que deve ter",
+        "deve ter lição",
+        "deve ter licao",
+        "ajuda a aprender",
+        "lição ajuda",
+        "licao ajuda"
+       ],
+       "reply": [
+        "Entendi, para você a prática ajuda a aprender."
        ],
        "next": "n2"
       }
@@ -6001,8 +6053,9 @@
         "queria",
         "brinquei",
         "descansei",
-        "dançei",
-        "dancei"
+        "dancei",
+        "visitou",
+        "experimentou"
        ],
        "reply": [
         "Que experiência bacana!",
@@ -6043,7 +6096,11 @@
         "algo novo",
         "coisas novas",
         "prefiro novos",
-        "depende"
+        "depende",
+        "não tenho certeza",
+        "nao tenho certeza",
+        "não sei",
+        "nao sei"
        ],
        "reply": [
         "Boa ideia, o mundo é enorme e cheio de novidades!"
