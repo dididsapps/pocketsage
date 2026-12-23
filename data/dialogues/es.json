@@ -4457,7 +4457,7 @@
     "n1": {
      "say": [
       "¡Uy! ¿Qué pasa? ¿Qué necesitas?",
-      "Te noto con prisa. ¿Qué quieres decir?"
+      "Te noto con prisa. ¿Qué necesitas?"
      ],
      "fr": "Oh ! Que se passe-t-il ? De quoi as-tu besoin ?",
      "choices": [
@@ -4518,7 +4518,7 @@
      ],
      "fr": "Regarde : tout droit, la porte à droite. Tu y vas tout seul ou je t'accompagne ?",
      "choices": [
-      "Voy por mi cuenta",
+      "Voy yo",
       "Acompáñame, por favor"
      ],
      "intents": [
@@ -4533,10 +4533,15 @@
         "ven conmigo",
         "conmigo",
         "contigo",
-        "de la mano"
+        "de la mano",
+        "no quiero ir solo",
+        "no quiero ir sola",
+        "solo no",
+        "sola no",
+        "tengo miedo"
        ],
        "reply": [
-        "¡Claro! Vamos juntos."
+        "¡Claro! Un adulto te acompaña."
        ],
        "next": "n3"
       },
@@ -5014,10 +5019,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "¡Ay, no! ¿No encuentras a tu familia? ¿Qué le dices a un adulto?",
-      "¡Oh! ¿No ves a tu mamá o a tu papá? ¿Qué dices?"
+      "¡Ay, no! ¿No encuentras a tu familia? Quédate aquí. ¿Qué le dices a un policía?",
+      "¡Oh! ¿No ves a tu mamá o a tu papá? No te muevas. ¿Qué le dices a un dependiente?"
      ],
-     "fr": "Oh non ! Tu ne trouves plus tes parents ? Que dis-tu à un adulte ?",
+     "fr": "Oh non ! Tu ne trouves plus ta famille ? Reste ici. Que dis-tu à un policier ?",
      "choices": [
       "Me he perdido",
       "Busco a mi mamá",
@@ -5039,7 +5044,9 @@
         "madre",
         "padre",
         "padres",
-        "familia"
+        "familia",
+        "no encuentro",
+        "ayuda"
        ],
        "reply": [
         "¡Muy bien dicho! No te preocupes. Yo te ayudo."
@@ -5096,9 +5103,9 @@
     "n4": {
      "say": [
       "¡Qué valiente! Quédate aquí conmigo. Tu familia ya viene.",
-      "¡Muy valiente! Quédate aquí. Ya vienen a buscarte."
+      "¡Muy valiente! Quédate aquí. Nunca te vayas con un desconocido."
      ],
-     "fr": "Tu es très brave ! Reste ici avec moi, ta famille arrive.",
+     "fr": "Quel courage ! Reste ici avec moi, ta famille arrive.",
      "choices": [
       "Vale, gracias",
       "Gracias, Sensei"
@@ -5161,7 +5168,9 @@
         "jugamos",
         "me dejas jugar",
         "dejas jugar",
-        "jugar contigo"
+        "jugar contigo",
+        "jugar",
+        "juego"
        ],
        "reply": [
         "¡Claro! ¡Ven a jugar!",
@@ -5351,7 +5360,7 @@
       "Tu amigo dice: «¡No pasa nada!». Te presta un juguete. ¿Qué dices?",
       "«¡No pasa nada!», dice. Y te presta un juguete. ¿Qué dices?"
      ],
-     "fr": "Il dit : ce n'est pas grave ! Il te prête un jouet. Que dis-tu ?",
+     "fr": "Ton copain dit : ce n'est pas grave ! Il te prête un jouet. Que dis-tu ?",
      "choices": [
       "¡Gracias!",
       "Muchas gracias"
@@ -5365,7 +5374,7 @@
        ],
        "reply": [
         "¡Muy bien! Qué buenos modales.",
-        "¡Eso es! ¡Gracias!"
+        "¡Eso es! ¡Muy bien!"
        ],
        "next": "n3"
       }
@@ -5584,10 +5593,14 @@
         "estoy mal",
         "me siento mal",
         "muy mal",
-        "llorar"
+        "llorar",
+        "no me siento muy bien",
+        "no estoy muy bien",
+        "llorando",
+        "lloro"
        ],
        "reply": [
-        "Ay, qué pena. Estoy contigo."
+        "Ay, qué pena. Estoy contigo. Cuéntaselo también a mamá o a papá."
        ],
        "next": "n2"
       },
@@ -5618,7 +5631,7 @@
         "nerviosa"
        ],
        "reply": [
-        "Calma. Aquí estás a salvo."
+        "No pasa nada. Cuéntaselo a un adulto de confianza."
        ],
        "next": "n2"
       },
@@ -5685,10 +5698,10 @@
     },
     "n3": {
      "say": [
-      "¡Gracias por contármelo! ¿Quieres un abrazo o un juego?",
+      "¿Quieres un abrazo o un juego?",
       "Gracias por decírmelo. ¿Un abrazo o un juego?"
      ],
-     "fr": "Merci de me l'avoir dit ! Veux-tu un câlin ou un jeu ?",
+     "fr": "Tu veux un câlin ou un jeu ?",
      "choices": [
       "Un abrazo",
       "Un juego"

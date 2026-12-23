@@ -5638,10 +5638,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "Hallo! Du zappelst. Was möchtest du sagen?",
+      "Hallo! Du zappelst ja. Was brauchst du?",
       "Oh, du bist unruhig. Was brauchst du?"
      ],
-     "fr": "Tu bouges beaucoup. Qu'est-ce que tu veux dire ?",
+     "fr": "Salut ! Tu gigotes. De quoi as-tu besoin ?",
      "choices": [
       "Wo ist die Toilette?",
       "Ich muss auf die Toilette",
@@ -5723,10 +5723,13 @@
         "mitkommen",
         "mit mir",
         "kannst du mitkommen",
-        "bitte komm mit"
+        "bitte komm mit",
+        "nicht allein",
+        "nicht alleine",
+        "angst"
        ],
        "reply": [
-        "Natürlich! Ich komme mit dir."
+        "Natürlich! Ein Erwachsener kommt mit dir."
        ],
        "next": "n3"
       },
@@ -5852,7 +5855,7 @@
         "durstig"
        ],
        "reply": [
-        "Ach, du hast Durst! Das ist einfach."
+        "Ach, du hast Durst! Komm, wir trinken etwas."
        ],
        "next": "n2"
       }
@@ -6105,7 +6108,7 @@
         "hingefallen"
        ],
        "reply": [
-        "Oje, hingefallen? Das tut mir leid."
+        "Oje! Das tut mir leid."
        ],
        "next": "n2"
       }
@@ -6137,14 +6140,14 @@
         "nein danke",
         "nicht nötig",
         "nicht notig",
-        "es geht",
         "geht schon",
         "schon gut",
         "brauche keine hilfe",
-        "keine hilfe"
+        "keine hilfe",
+        "es geht schon"
        ],
        "reply": [
-        "Gut, wie du willst. Ich bleibe bei dir."
+        "Okay. Ich bleibe trotzdem bei dir."
        ],
        "next": "n3"
       },
@@ -6179,7 +6182,7 @@
     "n3": {
      "say": [
       "Ich rufe einen Erwachsenen. Geht es dir besser?",
-      "Ich hole einen Erwachsenen. Ist es besser?"
+      "Ich hole einen Erwachsenen. Geht es besser?"
      ],
      "fr": "Je préviens un adulte. Ça va mieux ?",
      "choices": [
@@ -6249,10 +6252,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "Oh nein! Du findest deine Eltern nicht? Was sagst du zu einem Erwachsenen?",
-      "Oje! Wo sind deine Eltern? Was sagst du zu einem Erwachsenen?"
+      "Oh nein! Du findest deine Eltern nicht? Bleib, wo du bist. Was sagst du zu einem Polizisten?",
+      "Oje! Wo sind deine Eltern? Bleib stehen. Was sagst du zu einer Verkäuferin?"
      ],
-     "fr": "Oh non ! Tu ne trouves plus tes parents ? Que dis-tu à un adulte ?",
+     "fr": "Oh non ! Tu ne trouves plus tes parents ? Reste où tu es. Que dis-tu à un policier ?",
      "choices": [
       "Ich habe mich verlaufen",
       "Ich suche meine Mama",
@@ -6344,7 +6347,7 @@
     "n4": {
      "say": [
       "Du bist sehr mutig! Bleib hier. Deine Eltern kommen gleich.",
-      "Das machst du super! Bleib hier, deine Eltern kommen gleich."
+      "Das machst du super! Bleib hier. Geh nie mit Fremden mit."
      ],
      "fr": "Bravo, tu as beaucoup de courage ! Reste ici, tes parents arrivent.",
      "choices": [
@@ -6400,7 +6403,7 @@
     "n1": {
      "say": [
       "Schau, da spielt ein Kind! Wie fragst du, ob du mitspielen darfst?",
-      "Ein Kind spielt dort. Wie fragst du: Darf ich mitspielen?"
+      "Ein Kind spielt dort. Was fragst du?"
      ],
      "fr": "Un enfant joue, comment lui demander de jouer ?",
      "choices": [
@@ -6537,7 +6540,6 @@
       {
        "keys": [
         "du bist dran",
-        "du",
         "du bist",
         "dein zug",
         "du darfst"
@@ -6586,7 +6588,7 @@
    "nodes": {
     "n1": {
      "say": [
-      "Du stößt ein Kind aus Versehen. Was sagst du?",
+      "Du rempelst aus Versehen ein Kind an. Was sagst du?",
       "Oje, du hast ein Kind angerempelt. Was sagst du?"
      ],
      "fr": "Tu pousses un copain sans faire exprès. Que dis-tu ?",
@@ -6912,10 +6914,13 @@
         "bin traurig",
         "nicht gut",
         "schlecht",
-        "weinen"
+        "weinen",
+        "nicht so gut",
+        "geht so",
+        "weine"
        ],
        "reply": [
-        "Oh, du bist traurig. Das tut mir leid."
+        "Oh, du bist traurig. Das tut mir leid. Sag es auch Mama oder Papa."
        ],
        "next": "n2"
       },
@@ -6946,7 +6951,7 @@
         "furchte"
        ],
        "reply": [
-        "Du hast Angst. Ich bin bei dir."
+        "Du hast Angst. Ich bin bei dir. Sag es einem Erwachsenen, dem du vertraust."
        ],
        "next": "n2"
       },

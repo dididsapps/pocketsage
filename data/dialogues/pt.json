@@ -12,7 +12,7 @@
   "retry": [
    "Como? Pode repetir?",
    "Hmm, não entendi. Mais uma vez?",
-   "Desculpe? Fala de novo, por favor!"
+   "Desculpa? Fala de novo, por favor!"
   ],
   "silence": [
    "Não estou te ouvindo. Fale um pouquinho mais alto!",
@@ -6120,10 +6120,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "Oi! Você precisa de alguma coisa? O que você quer dizer?",
+      "Oi! Você precisa de alguma coisa? Me fala!",
       "Oi! O que está acontecendo? Me diz!"
      ],
-     "fr": "Salut ! Tu as besoin de quelque chose ? Qu'est-ce que tu veux dire ?",
+     "fr": "Salut ! Tu as besoin de quelque chose ? Dis-moi !",
      "choices": [
       "Onde fica o banheiro?",
       "Preciso ir ao banheiro",
@@ -6167,13 +6167,13 @@
     },
     "n2": {
      "say": [
-      "O banheiro é aqui. Vai reto e a porta é à direita. Você vai, ou quer que eu vá junto?",
-      "Vai reto, a porta é à direita. Você vai, ou quer que eu vá junto?"
+      "O banheiro é por ali. Vai reto, a porta é à direita. Você consegue ir, ou quer um adulto junto?",
+      "Vai reto, a porta é à direita. Você consegue ir, ou quer um adulto junto?"
      ],
-     "fr": "Les toilettes sont ici. Tout droit, la porte est à droite. Tu y vas, ou tu veux que je vienne avec toi ?",
+     "fr": "Les toilettes sont par là. Tout droit, la porte est à droite. Tu y arrives, ou tu veux un adulte avec toi ?",
      "choices": [
       "Eu vou, sim",
-      "Vem comigo, por favor"
+      "Quero um adulto comigo"
      ],
      "intents": [
       {
@@ -6190,11 +6190,14 @@
         "com você",
         "com voce",
         "ajuda",
-        "me ajuda"
+        "me ajuda",
+        "adulto",
+        "um adulto",
+        "quero um adulto"
        ],
        "reply": [
-        "Claro! Eu vou com você!",
-        "Tudo bem, eu te acompanho!"
+        "Claro! Peça a um adulto para ir com você.",
+        "Muito bem! Com um adulto é mais seguro."
        ],
        "next": "n3"
       },
@@ -6211,7 +6214,7 @@
         "tudo bem"
        ],
        "reply": [
-        "Muito bem! Que grande!",
+        "Muito bem! Você consegue!",
         "Isso! Você já é grande!"
        ],
        "next": "n3"
@@ -6223,7 +6226,7 @@
       ],
       "next": "n3"
      },
-     "help": "Você pode dizer: Eu vou, sim. Ou: Vem comigo, por favor."
+     "help": "Você pode dizer: Eu vou, sim. Ou: Quero um adulto comigo."
     },
     "n3": {
      "say": [
@@ -6251,12 +6254,11 @@
         "agradeço",
         "agradeco",
         "gratidão",
-        "de nada",
         "tchau"
        ],
        "reply": [
         "De nada! Que educação!",
-        "De nada! Até já!"
+        "De nada! Até logo!"
        ],
        "end": true
       }
@@ -6385,7 +6387,7 @@
       "Você quer pão, fruta ou bolo? Diga: Eu queria pão, por favor.",
       "Pão, fruta ou bolo? O que você quer?"
      ],
-     "fr": "Tu veux du pain, un fruit ou un gâteau ?",
+     "fr": "Tu veux du pain, un fruit ou un gâteau ? Dis : Je voudrais du pain, s'il vous plaît.",
      "choices": [
       "Eu queria pão, por favor",
       "Eu queria uma fruta",
@@ -6450,7 +6452,7 @@
      ],
      "fr": "Voilà ! Qu'est-ce qu'on dit ?",
      "choices": [
-      "Valeu!"
+      "Obrigado!"
      ],
      "intents": [
       {
@@ -6544,7 +6546,7 @@
         "ouvido"
        ],
        "reply": [
-        "Ah, dor na garganta ou no dente. Que pena!"
+        "Ah, que dor! Que pena!"
        ],
        "next": "n2"
       },
@@ -6561,7 +6563,11 @@
         "dedo",
         "machuquei",
         "caí",
-        "cai"
+        "cai",
+        "dodói",
+        "dodoi",
+        "machucado",
+        "machucada"
        ],
        "reply": [
         "Ah, você se machucou. Que pena!"
@@ -6603,7 +6609,7 @@
         "nao precisa"
        ],
        "reply": [
-        "Tudo bem. Mas estou aqui se precisar."
+        "Tudo bem. Se doer, avise um adulto."
        ],
        "next": "n3"
       },
@@ -6635,10 +6641,10 @@
     },
     "n3": {
      "say": [
-      "Vou chamar um adulto. Você está melhor?",
-      "Já chamo um adulto. Está melhor?"
+      "Agora, conte para um adulto. Você está melhor?",
+      "Avise um adulto, tá? Está melhor?"
      ],
-     "fr": "Je préviens un adulte. Ça va mieux ?",
+     "fr": "Maintenant, dis-le à un adulte. Ça va mieux ?",
      "choices": [
       "Sim, melhor",
       "Não, ainda dói"
@@ -6660,10 +6666,14 @@
         "nao to bem",
         "mal",
         "dói muito",
-        "doi muito"
+        "doi muito",
+        "não estou melhor",
+        "nao estou melhor",
+        "não tô melhor",
+        "nao to melhor"
        ],
        "reply": [
-        "Calma, o adulto já vem. Respire fundo."
+        "Calma, respire fundo. Avise um adulto agora!"
        ],
        "end": true
       },
@@ -6693,7 +6703,7 @@
      ],
      "any": {
       "reply": [
-       "O adulto já vem. Está tudo bem!"
+       "Conte para um adulto, tá bom?"
       ],
       "end": true
      },
@@ -6714,10 +6724,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "Calma, tudo bem! Fique aqui. Você não acha seus pais? O que você diz a um adulto?",
-      "Calma, tudo bem! Você se perdeu? Fique aqui. O que se diz a um adulto?"
+      "Calma, tudo bem! Fique aqui. Não acha seus pais? O que você diz a um policial?",
+      "Calma! Você se perdeu? Fique aqui. O que você diz a um vendedor da loja?"
      ],
-     "fr": "Du calme, ça va aller ! Reste ici. Tu ne trouves plus tes parents ? Que dis-tu à un adulte ?",
+     "fr": "Du calme, ça va aller ! Reste ici. Tu ne trouves plus tes parents ? Que dis-tu à un policier ou à un vendeur ?",
      "choices": [
       "Eu me perdi",
       "Estou procurando minha mãe",
@@ -6762,7 +6772,7 @@
     },
     "n2": {
      "say": [
-      "Como sua mãe ou seu pai se chama?",
+      "Como se chama sua mãe ou seu pai?",
       "Qual é o nome da sua mãe ou do seu pai?"
      ],
      "fr": "Comment s'appelle ta maman ou ton papa ?",
@@ -6801,10 +6811,10 @@
     },
     "n4": {
      "say": [
-      "Você foi muito bem! Fique aqui, seus pais já vêm.",
+      "Muito bem! Fique aqui, seus pais já vêm. Nunca vá com estranhos.",
       "Que coragem! Fique aqui, já vão te buscar."
      ],
-     "fr": "Tu as très bien fait ! Reste ici, tes parents arrivent.",
+     "fr": "Tu as très bien fait ! Reste ici, tes parents arrivent. Ne pars jamais avec un inconnu.",
      "choices": [
       "Obrigado, Sensei",
       "Valeu!"
@@ -6841,7 +6851,7 @@
      ],
      "any": {
       "reply": [
-       "Muito bem! Tchau, até logo!"
+       "Muito bem! Fique aqui, tá?"
       ],
       "end": true
      },
@@ -7122,7 +7132,7 @@
     },
     "n3": {
      "say": [
-      "Às vezes eu falo rápido. Se você não entende, o que diz?",
+      "Às vezes eu falo rápido. Se você não entender, o que diz?",
       "Às vezes eu falo depressa. E se você não entende?"
      ],
      "fr": "Parfois je parle vite. Si tu ne comprends pas, que dis-tu ?",
@@ -7148,7 +7158,7 @@
         "o que"
        ],
        "reply": [
-        "Isso! Falo mais devagar. Muito bem!"
+        "Isso! Eu repito mais devagar. Muito bem!"
        ],
        "end": true
       }
@@ -7262,7 +7272,7 @@
      "fr": "Quel est le mot magique ?",
      "choices": [
       "Por favor",
-      "Valeu!"
+      "Obrigado!"
      ],
      "intents": [
       {
@@ -7337,7 +7347,8 @@
         "não estou bem",
         "nao estou bem",
         "não tô bem",
-        "nao to bem"
+        "nao to bem",
+        "infeliz"
        ],
        "reply": [
         "Ah, triste. Eu entendo."
@@ -7371,7 +7382,7 @@
         "nervosa"
        ],
        "reply": [
-        "Ah, com medo. Eu estou aqui."
+        "Ah, com medo. Conte para um adulto, tá?"
        ],
        "next": "n2"
       },

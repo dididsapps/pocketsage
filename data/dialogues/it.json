@@ -4871,10 +4871,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "Ehi! Che cosa c'è? Cosa vuoi dire?",
-      "Ehi, che succede. Cosa c'è?"
+      "Ehi! Che cosa c'è? Di cosa hai bisogno?",
+      "Ehi, che succede? Cosa c'è?"
      ],
-     "fr": "Hé ! Qu'est-ce qu'il y a ? Qu'est-ce que tu veux dire ?",
+     "fr": "Hé ! Qu'est-ce qu'il y a ? De quoi as-tu besoin ?",
      "choices": [
       "Dove sono i bagni?",
       "Devo andare in bagno",
@@ -4917,7 +4917,7 @@
     "n2": {
      "say": [
       "Vai dritto. La porta è a destra. Ci vai tu?",
-      "Dritto, poi a destra. Vai da te?"
+      "Dritto, poi a destra. Ci vai tu?"
      ],
      "fr": "Va tout droit. La porte est à droite. Tu y vas tout seul ?",
      "choices": [
@@ -4933,11 +4933,14 @@
         "accompagnami",
         "accompagna",
         "con me",
-        "non ci vado"
+        "non ci vado",
+        "non da solo",
+        "non da sola",
+        "ho paura"
        ],
        "reply": [
-        "Va bene! Vengo con te.",
-        "Certo! Andiamo insieme."
+        "Va bene! Ti accompagna un adulto.",
+        "Certo! Chiediamo a un adulto di venire con te."
        ],
        "next": "n3"
       },
@@ -5047,7 +5050,7 @@
         "assetata"
        ],
        "reply": [
-        "Hai sete? Ecco qualcosa di fresco!"
+        "Hai sete? Beviamo qualcosa!"
        ],
        "next": "n2"
       }
@@ -5062,8 +5065,8 @@
     },
     "n2": {
      "say": [
-      "Vuoi acqua o succo? Dì: Vorrei dell'acqua, per favore.",
-      "C'è acqua e succo. Dì: Vorrei dell'acqua, per favore."
+      "Vuoi acqua o succo? Di': Vorrei dell'acqua, per favore.",
+      "C'è acqua e succo. Di': Vorrei dell'acqua, per favore."
      ],
      "fr": "Tu veux de l'eau ou du jus ? Dis : Je voudrais de l'eau, s'il vous plaît.",
      "choices": [
@@ -5118,7 +5121,7 @@
      "choices": [
       "Vorrei del pane, per favore",
       "Vorrei della frutta, per favore",
-      "Vorrei una torta, per favore"
+      "Vorrei della torta, per favore"
      ],
      "intents": [
       {
@@ -5249,7 +5252,7 @@
         "mal di testa"
        ],
        "reply": [
-        "Mal di testa? Che peccato! Riposiamo un po'."
+        "Mal di testa? Mi dispiace! Riposiamo un po'."
        ],
        "next": "n2"
       },
@@ -5307,8 +5310,8 @@
     },
     "n2": {
      "say": [
-      "Vuoi aiuto? Dì: Ho bisogno di aiuto.",
-      "Ti serve aiuto? Dì: Ho bisogno di aiuto."
+      "Vuoi aiuto? Di': Ho bisogno di aiuto.",
+      "Ti serve aiuto? Di': Ho bisogno di aiuto."
      ],
      "fr": "Tu veux de l'aide ? Dis : J'ai besoin d'aide.",
      "choices": [
@@ -5323,7 +5326,8 @@
         "no grazie",
         "non ho bisogno",
         "non serve",
-        "passa"
+        "è passato",
+        "mi è passato"
        ],
        "reply": [
         "Va bene. Ma io resto qui con te."
@@ -5379,11 +5383,12 @@
         "non mi sento bene",
         "mi fa ancora male",
         "ancora male",
-        "male",
         "ancora",
         "peggio",
         "non tanto",
-        "non molto"
+        "non molto",
+        "fa male",
+        "mi fa male"
        ],
        "reply": [
         "Resta qui. L'adulto arriva presto!",
@@ -5433,10 +5438,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "Oh no! Non trovi più i tuoi genitori? Cosa dici a un adulto?",
-      "Oh no! Non trovi la mamma e il papà? Cosa dici a un adulto?"
+      "Oh no! Non trovi più i tuoi genitori? Resta dove sei. Cosa dici a un poliziotto?",
+      "Oh no! Non trovi la mamma e il papà? Non muoverti. Cosa dici a un commesso?"
      ],
-     "fr": "Oh non ! Tu ne trouves plus tes parents ? Que dis-tu à un adulte ?",
+     "fr": "Oh non ! Tu ne trouves plus tes parents ? Reste où tu es. Que dis-tu à un policier ?",
      "choices": [
       "Non trovo i miei genitori",
       "Cerco la mia mamma",
@@ -5513,7 +5518,7 @@
     "n4": {
      "say": [
       "Che coraggio! Resta qui. I tuoi genitori arrivano.",
-      "Benissimo! Resta qui con me. Arrivano presto!"
+      "Benissimo! Resta qui. Non andare mai via con uno sconosciuto."
      ],
      "fr": "Quel courage ! Reste ici, tes parents arrivent.",
      "choices": [
@@ -5533,8 +5538,8 @@
         "si"
        ],
        "reply": [
-        "Prego! Eccoli che arrivano! Che bello!",
-        "Prego! Hai fatto benissimo!"
+        "Eccoli che arrivano! Che bello!",
+        "Hai fatto benissimo!"
        ],
        "end": true
       }
@@ -5688,7 +5693,7 @@
        ],
        "reply": [
         "Grazie! Tocca a me!",
-        "Bene! Aspettiamo il nostro turno."
+        "Grazie! Allora gioco io!"
        ],
        "end": true
       },
@@ -5832,7 +5837,7 @@
      ],
      "any": {
       "reply": [
-       "Se non capisci, dì: Non capisco. Benissimo comunque!"
+       "Se non capisci, di': Non ho capito!"
       ],
       "end": true
      },
@@ -5854,7 +5859,7 @@
     "n1": {
      "say": [
       "Non riesci ad aprire la bottiglia. Cosa chiedi?",
-      "La bottiglia è chiusa forte! Cosa chiedi?"
+      "La bottiglia non si apre! Cosa chiedi?"
      ],
      "fr": "Tu n'arrives pas à ouvrir ta bouteille. Que demandes-tu ?",
      "choices": [
@@ -5996,10 +6001,14 @@
         "male",
         "non sto bene",
         "sto male",
-        "non bene"
+        "non bene",
+        "non sto molto bene",
+        "non tanto bene",
+        "così così",
+        "piango"
        ],
        "reply": [
-        "Oh, mi dispiace. Sono qui con te."
+        "Oh, mi dispiace. Sono qui con te. Dillo anche alla mamma o al papà."
        ],
        "next": "n2"
       },
@@ -6030,7 +6039,7 @@
         "fifa"
        ],
        "reply": [
-        "Hai paura? Non preoccuparti, sono qui."
+        "Hai paura? Sono qui. Dillo a un adulto di fiducia."
        ],
        "next": "n2"
       },
@@ -6085,7 +6094,7 @@
      "fr": "Pourquoi ?",
      "choices": [
       "Perché ho giocato",
-      "Perché ho perso il gioco",
+      "Perché ho perso la partita",
       "Perché vedo i miei amici"
      ],
      "any": {
@@ -6138,7 +6147,7 @@
      ],
      "any": {
       "reply": [
-       "Va bene! Ci penso io. A presto!"
+       "Va bene! Un abbraccio e poi giochiamo!"
       ],
       "end": true
      },

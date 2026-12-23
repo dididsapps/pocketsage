@@ -3754,10 +3754,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "You look restless. What do you need?",
+      "You can't sit still! What do you need?",
       "Are you okay? What do you need?"
      ],
-     "fr": "Tu as l'air agité. De quoi as-tu besoin ?",
+     "fr": "Tu ne tiens pas en place ! De quoi as-tu besoin ?",
      "choices": [
       "Where is the toilet, please?",
       "I need the toilet",
@@ -3811,11 +3811,14 @@
         "not alone",
         "together",
         "help me",
-        "no"
+        "no",
+        "don't want to go alone",
+        "dont want to go alone",
+        "scared"
        ],
        "reply": [
-        "Of course, I'll come with you!",
-        "Okay, I'll walk with you."
+        "Of course! A grown-up will come with you.",
+        "Okay! Let's ask a grown-up to go with you."
        ],
        "next": "n3"
       },
@@ -3837,7 +3840,7 @@
      ],
      "any": {
       "reply": [
-       "Off we go. I'll wait here for you."
+       "Off you go. I'll wait here for you."
       ],
       "next": "n3"
      },
@@ -3904,7 +3907,9 @@
        "keys": [
         "thirsty",
         "thirst",
-        "drink"
+        "drink",
+        "water",
+        "juice"
        ],
        "reply": [
         "Oh, you're thirsty. Let's get a drink."
@@ -3916,7 +3921,9 @@
         "hungry",
         "hunger",
         "eat",
-        "food"
+        "food",
+        "snack",
+        "starving"
        ],
        "reply": [
         "Oh, you're hungry. Let's get something to eat."
@@ -4138,7 +4145,7 @@
         "back"
        ],
        "reply": [
-        "Oh dear. Let me have a look."
+        "Oh dear. Let's tell a grown-up."
        ],
        "next": "n2"
       }
@@ -4166,8 +4173,12 @@
        "keys": [
         "no",
         "nope",
-        "not",
-        "don't"
+        "no thanks",
+        "no thank you",
+        "don't need",
+        "dont need",
+        "i'm fine",
+        "im fine"
        ],
        "reply": [
         "Okay. I'll stay with you anyway."
@@ -4239,7 +4250,7 @@
      ],
      "any": {
       "reply": [
-       "Take care of yourself. The grown-up is here soon."
+       "Take care. The grown-up will be here soon."
       ],
       "end": true
      },
@@ -4260,10 +4271,10 @@
    "nodes": {
     "n1": {
      "say": [
-      "Don't worry! Can't you find your parents? Stay here and tell a grown-up.",
-      "It's okay! Can't you find your mum or dad? Stay here and ask a grown-up for help."
+      "Don't worry! Can't you find your parents? Stay here and tell a police officer or a shop assistant.",
+      "It's okay! Can't you find your mum or dad? Stay here and ask a shop assistant for help."
      ],
-     "fr": "Pas de panique ! Tu ne trouves plus tes parents ? Reste ici et dis-le à un adulte.",
+     "fr": "Pas de panique ! Tu ne trouves plus tes parents ? Reste ici et dis-le à un policier ou à un vendeur.",
      "choices": [
       "I'm lost",
       "I'm looking for my mum",
@@ -4313,7 +4324,7 @@
       ],
       "next": "n3"
      },
-     "help": "You can say: My mum's name is ... or: My dad's name is ...",
+     "help": "You can say: My mum is called ... or: My dad is called ...",
      "open": true
     },
     "n3": {
@@ -4338,7 +4349,7 @@
     "n4": {
      "say": [
       "You're so brave! Stay here. A grown-up is coming to help you.",
-      "Well done, you're brave! Stay here. Someone is coming to help you."
+      "Well done, you're brave! Stay here. Never go off with a stranger."
      ],
      "fr": "Bravo, tu as beaucoup de courage ! Reste ici, un adulte vient t'aider.",
      "choices": [
@@ -4412,10 +4423,10 @@
     },
     "n2": {
      "say": [
-      "Yes! What shall we play?",
+      "So, what shall we play?",
       "Great! What shall we play?"
      ],
-     "fr": "Oui ! On joue à quoi ?",
+     "fr": "Alors, on joue à quoi ?",
      "choices": [
       "Football",
       "Hide and seek",
@@ -4491,8 +4502,6 @@
       {
        "keys": [
         "your turn",
-        "your",
-        "you",
         "yours",
         "after you"
        ],
@@ -4540,7 +4549,7 @@
       "You bump into a friend by accident. What do you say?",
       "Oops! You bump into a friend. What do you say?"
      ],
-     "fr": "Tu pousses un copain sans faire exprès. Que dis-tu ?",
+     "fr": "Tu bouscules un copain sans le faire exprès. Que dis-tu ?",
      "choices": [
       "Sorry!",
       "I'm sorry"
@@ -4570,7 +4579,7 @@
     "n2": {
      "say": [
       "Your friend says: it's okay! They lend you a toy. What do you say?",
-      "Your friend says: it's okay! They lend you a toy. What do you say?"
+      "It's okay! Here's a toy for you. What do you say?"
      ],
      "fr": "Ton copain dit : ce n'est pas grave ! Il te prête un jouet. Que dis-tu ?",
      "choices": [
@@ -4659,7 +4668,7 @@
     "n1": {
      "say": [
       "You can't open your bottle. What do you ask?",
-      "Your bottle is stuck. What do you ask?"
+      "The lid is stuck. What do you ask?"
      ],
      "fr": "Tu n'arrives pas à ouvrir ta bouteille. Que demandes-tu ?",
      "choices": [
@@ -4793,7 +4802,6 @@
         "sad",
         "upset",
         "unhappy",
-        "unwell",
         "cry",
         "not happy",
         "not good",
@@ -4801,10 +4809,11 @@
         "not fine",
         "not great",
         "not ok",
-        "bad"
+        "bad",
+        "crying"
        ],
        "reply": [
-        "Oh, you're sad. I'm here for you."
+        "Oh, you're sad. I'm here. You can tell a grown-up too."
        ],
        "next": "n2"
       },
@@ -4817,7 +4826,7 @@
         "worried"
        ],
        "reply": [
-        "Oh, you're scared. It's okay. I'm here."
+        "Oh, you're scared. It's okay. Tell a grown-up you trust."
        ],
        "next": "n2"
       },
@@ -4888,10 +4897,10 @@
     },
     "n3": {
      "say": [
-      "Thanks for telling me! Would you like a cuddle or a game?",
+      "Would you like a cuddle or a game?",
       "Thank you! Would you like a cuddle or a game?"
      ],
-     "fr": "Merci de me le dire ! Veux-tu un câlin ou un jeu ?",
+     "fr": "Tu veux un câlin ou un jeu ?",
      "choices": [
       "A cuddle, please",
       "A game, please"
