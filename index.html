@@ -1813,6 +1813,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 </div>
 
 <script src="js/jeux.js?v=192"></script>
+<script src="js/parents-bilan.js?v=193"></script>
 <script src="js/jeux-cerveau.js?v=192"></script>
 <script src="js/coach-voix.js?v=192"></script>
 <script src="js/monde-interieur.js?v=192"></script>
@@ -14704,6 +14705,7 @@ function qAvisRow(item,c){
     c.appendChild(r);}catch(e){}}
 function markDone(item,ok,c){
   const p=P();
+  try{if(window.psaJournal)psaJournal(item,ok);}catch(e){}
   if(ok&&p&&!p.done[item.id]){p.score++;p.done[item.id]=true;saveApp();celebrate();sndStar();senseiOK(true);setTimeout(function(){showReactOverlay(true);},300);}
   else if(p&&!p.done[item.id]){p.done[item.id]=false;setTimeout(function(){showReactOverlay(false);},300);}
   if(p)document.getElementById('ex-hsc').textContent='⭐ '+p.score;
@@ -16445,6 +16447,7 @@ function _showParentPanel(){
     html+=streak.count===1?'Série actuelle : 1 jour 🔥<br>':`Série actuelle : ${streak.count} jours 🔥<br>`;
     html+=`Activités réussies : ${Object.keys(p.done||{}).filter(k=>p.done[k]).length}</div>`;
   }
+  html+='<!--S:reglages-->';
   html+=`<div style="margin-bottom:12px"><b>⏱️ Temps d'écran dans l'appli (tout compris) :</b> ${limit} min/jour<br>`;
   html+=`<button onclick="setParentLimit(30)" style="margin:4px;min-height:44px;padding:10px 14px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">30 min</button>`;
   html+=`<button onclick="setParentLimit(60)" style="margin:4px;min-height:44px;padding:10px 14px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">1h</button>`;
@@ -16487,7 +16490,7 @@ function _showParentPanel(){
   // ── Soirée, sommeil et yeux ──
   if(p){const so=soirCfg(p);const sel=(k,v,l)=>`<button onclick="setSoir('${k}',${typeof v==='string'?`'${v}'`:v})" style="padding:7px 10px;border-radius:10px;border:2px solid ${so[k]===v?'#5A52D5':'#DDD'};background:${so[k]===v?'#EAE9FF':'#fff'};color:#333;font-weight:700;font-size:12.5px;cursor:pointer">${l}</button>`;
     html+=`<div style="background:#FFF6EC;border-radius:12px;padding:12px 14px;margin-bottom:14px">`;
-    html+=`<b style="display:block;margin-bottom:4px">🌅 Soirée, sommeil et yeux</b>`;
+    html+=`<b style="display:block;margin-bottom:4px">🌅 Soirée, lectures et histoires</b>`;
     html+=`<label style="display:flex;gap:8px;align-items:center;font-size:13px;cursor:pointer;margin:6px 0"><input type="checkbox" ${so.on?'checked':''} onchange="setSoir('on',this.checked)" style="width:18px;height:18px"><span><b>Soirée ambre</b> : l’appli retire le bleu et baisse sa lumière progressivement jusqu’au coucher</span></label>`;
     html+=`<div style="font-size:12px;color:#666;margin:6px 0 4px">Début de la soirée</div><div style="display:flex;flex-wrap:wrap;gap:6px">${['18:30','19:00','19:30','20:00','20:30'].map(v=>sel('debut',v,v.replace(':','h'))).join('')}</div>`;
     html+=`<div style="font-size:12px;color:#666;margin:10px 0 4px">Heure du coucher de ${p.name||'l’enfant'}</div><div style="display:flex;flex-wrap:wrap;gap:6px">${['19:30','20:00','20:30','21:00','21:30','22:00','22:30'].map(v=>sel('coucher',v,v.replace(':','h'))).join('')}</div>`;
@@ -16509,6 +16512,7 @@ function _showParentPanel(){
     const used=Math.round(totalDailyMs()/60000);
     html+=`<div style="font-size:11px;color:#999;margin-top:4px">Aujourd’hui : ${used} min jouées</div></div>`;
   }
+  html+='<!--S:donnees-->';
   // Boutons stats, sauvegarde, PIN, légal
   html+=`<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px">`;
   html+=`<button onclick="showParentStats()" style="flex:1;min-width:120px;padding:10px;border-radius:10px;border:none;background:#EAE9FF;color:#5A52D5;cursor:pointer;font-weight:700">📊 Statistiques</button>`;
@@ -16537,8 +16541,15 @@ function _showParentPanel(){
   html+=`<button onclick="(function(){var em=(function(){try{return localStorage.getItem('ps_parent_email')||'';}catch(e){return '';}}());var txt=document.getElementById('ps-feedback-txt').value.trim();if(!txt){toast('✍️ Écrivez votre message d abord');return;}var subject=encodeURIComponent('[PocketSage Feedback]');var body=encodeURIComponent((em?'De: '+em+'\n\n':'')+txt);window.open('mailto:contact@pocketsage.org?subject='+subject+'&body='+body,'_blank');toast('📨 Merci pour votre retour !');document.getElementById('ps-feedback-txt').value='';})()" style="margin-top:8px;width:100%;padding:10px;border-radius:10px;border:none;background:rgba(108,99,255,.15);color:#6C63FF;font-size:13px;font-weight:700;cursor:pointer">📨 Envoyer le feedback</button>`;
   html+=`</div>`;
   // ── Fin bloc présentation + feedback ──────────────────
+  html+='<!--S:fin-->';
   html+=`<button onclick="document.getElementById('parent-overlay').style.display='none'" style="width:100%;padding:10px;border-radius:10px;border:none;background:#eee;cursor:pointer;font-weight:700">Fermer</button>`;
   html+='</div>';
+  // ── Trois onglets : Bilan · Réglages · Données ──
+  {const A=html.split('<!--S:reglages-->'),B=(A[1]||'').split('<!--S:donnees-->'),C=(B[1]||'').split('<!--S:fin-->');
+   const tab=window._parentTab||'bilan';
+   const tabs=[['bilan','📊 Bilan'],['reglages','⚙️ Réglages'],['donnees','🔒 Données']].map(([k,l])=>`<button onclick="window._parentTab='${k}';_showParentPanel()" aria-pressed="${tab===k}" style="flex:1;min-height:44px;padding:8px 4px;border:none;border-radius:10px;font-weight:800;font-size:13px;cursor:pointer;background:${tab===k?'#6C63FF':'#EAE9FF'};color:${tab===k?'#fff':'#5A52D5'}">${l}</button>`).join('');
+   const corps=tab==='bilan'?(window.psaBilanHTML?psaBilanHTML():''):tab==='reglages'?(B[0]||''):(C[0]||'');
+   html=A[0]+`<div style="display:flex;gap:6px;margin:0 0 14px">${tabs}</div>`+corps+(C[1]||'');}
   let overlay=document.getElementById('parent-overlay');
   if(!overlay){
     overlay=document.createElement('div');
