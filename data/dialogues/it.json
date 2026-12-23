@@ -2724,7 +2724,7 @@
    "titre": "Au marché",
    "desc": "Demander des fruits et légumes au marché, dire combien, payer en euros.",
    "niveau": "intermediaire",
-   "age_min": 4,
+   "age_min": 6,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3033,7 +3033,7 @@
    "titre": "Demander son chemin",
    "desc": "Demander où se trouve un lieu et comprendre la réponse.",
    "niveau": "intermediaire",
-   "age_min": 4,
+   "age_min": 6,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3266,7 +3266,7 @@
    "titre": "Chez le médecin",
    "desc": "Expliquer qu'on est un peu enrhumé et comprendre les conseils simples du médecin.",
    "niveau": "avance",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3538,7 +3538,7 @@
    "titre": "Organiser un anniversaire",
    "desc": "Proposer des idées, choisir la nourriture et les jeux (la pentolaccia, la piñata italienne, comprise !).",
    "niveau": "avance",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3852,7 +3852,7 @@
    "titre": "Réserver un hôtel à Florence",
    "desc": "Réserver une chambre au téléphone en vouvoyant : nuits, personnes, options.",
    "niveau": "avance",
-   "age_min": 4,
+   "age_min": 11,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -4134,7 +4134,7 @@
    "titre": "L'entretien",
    "desc": "Se présenter et parler de ses qualités pour un petit boulot d'été dans une gelateria (en vouvoyant).",
    "niveau": "courant",
-   "age_min": 4,
+   "age_min": 11,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -4377,7 +4377,7 @@
    "titre": "Donner son avis",
    "desc": "Dire si on est d'accord, donner des raisons, voir les deux côtés.",
    "niveau": "courant",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -4566,7 +4566,7 @@
    "titre": "Raconter un voyage",
    "desc": "Raconter un voyage au passé ou décrire un voyage de rêve.",
    "niveau": "courant",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -4855,6 +4855,1294 @@
       "end": true
      },
      "help": "Puoi dire: Certo che sì!"
+    }
+   }
+  },
+  {
+   "id": "IT-D17",
+   "emoji": "🚽",
+   "titre": "Où sont les toilettes ?",
+   "desc": "Demander où sont les toilettes, comprendre le chemin, se laver les mains, dire merci.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Ehi! Che cosa c'è? Cosa vuoi dire?",
+      "Ehi, che succede. Cosa c'è?"
+     ],
+     "fr": "Hé ! Qu'est-ce qu'il y a ? Qu'est-ce que tu veux dire ?",
+     "choices": [
+      "Dove sono i bagni?",
+      "Devo andare in bagno",
+      "Pipì!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "bagno",
+        "bagni",
+        "toilette",
+        "toilet",
+        "gabinetto",
+        "wc",
+        "servizi",
+        "pipì",
+        "pipi",
+        "pisciare",
+        "dove sono",
+        "dov'è",
+        "dov'e",
+        "devo andare",
+        "scappa"
+       ],
+       "reply": [
+        "Ho capito! Ti aiuto subito.",
+        "Certo! Nessun problema."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ho capito! Ti aiuto subito."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Dove sono i bagni?"
+    },
+    "n2": {
+     "say": [
+      "Vai dritto. La porta è a destra. Ci vai tu?",
+      "Dritto, poi a destra. Vai da te?"
+     ],
+     "fr": "Va tout droit. La porte est à droite. Tu y vas tout seul ?",
+     "choices": [
+      "Sì, ci vado io",
+      "Vieni con me, per favore"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "vieni con me",
+        "vieni",
+        "accompagnami",
+        "accompagna",
+        "con me",
+        "non ci vado"
+       ],
+       "reply": [
+        "Va bene! Vengo con te.",
+        "Certo! Andiamo insieme."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "ci vado",
+        "vado io",
+        "da solo",
+        "da sola",
+        "da me",
+        "certo",
+        "ok",
+        "okay"
+       ],
+       "reply": [
+        "Benissimo! Ce la fai!",
+        "Bene! Ce la fai!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene! Andiamo."
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Sì, ci vado io. Oppure: Vieni con me."
+    },
+    "n3": {
+     "say": [
+      "Benissimo! Lavati bene le mani! Cosa si dice per ringraziare?",
+      "Ora lavati le mani! Poi, cosa si dice per ringraziare?"
+     ],
+     "fr": "Bravo ! Lave-toi bien les mains ! Que dit-on pour remercier ?",
+     "choices": [
+      "Grazie!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "grazie mille",
+        "molte grazie",
+        "grazie tante"
+       ],
+       "reply": [
+        "Prego! A presto!",
+        "Prego! Benissimo!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Prego! A presto!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Grazie!"
+    }
+   }
+  },
+  {
+   "id": "IT-D18",
+   "emoji": "🥤",
+   "titre": "J'ai soif, j'ai faim",
+   "desc": "Dire qu'on a soif ou faim et demander à boire ou à manger poliment.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Hai sete o hai fame?",
+      "Dimmi: hai sete? Hai fame?"
+     ],
+     "fr": "Tu as soif ou faim ?",
+     "choices": [
+      "Ho sete",
+      "Ho fame"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "fame",
+        "mangiare",
+        "mangio",
+        "affamato",
+        "affamata"
+       ],
+       "reply": [
+        "Hai fame? Vediamo cosa c'è!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "sete",
+        "bere",
+        "bevo",
+        "assetato",
+        "assetata"
+       ],
+       "reply": [
+        "Hai sete? Ecco qualcosa di fresco!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene! Ti porto qualcosa."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Ho sete. Oppure: Ho fame."
+    },
+    "n2": {
+     "say": [
+      "Vuoi acqua o succo? Dì: Vorrei dell'acqua, per favore.",
+      "C'è acqua e succo. Dì: Vorrei dell'acqua, per favore."
+     ],
+     "fr": "Tu veux de l'eau ou du jus ? Dis : Je voudrais de l'eau, s'il vous plaît.",
+     "choices": [
+      "Vorrei dell'acqua, per favore",
+      "Vorrei del succo, per favore"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "acqua",
+        "dell'acqua",
+        "l'acqua",
+        "un'acqua",
+        "acquetta"
+       ],
+       "reply": [
+        "Acqua! Fresca fresca!",
+        "Ottima idea! L'acqua fa bene."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "succo",
+        "del succo",
+        "succhi",
+        "aranciata",
+        "spremuta",
+        "limonata"
+       ],
+       "reply": [
+        "Succo! Che buono!",
+        "Un bel succo! Mmm!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ecco qualcosa da bere!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Vorrei dell'acqua, per favore."
+    },
+    "n3": {
+     "say": [
+      "Ho pane, frutta e torta. Cosa vuoi?",
+      "C'è pane, frutta e torta. Cosa preferisci?"
+     ],
+     "fr": "J'ai du pain, des fruits et du gâteau. Qu'est-ce que tu veux ?",
+     "choices": [
+      "Vorrei del pane, per favore",
+      "Vorrei della frutta, per favore",
+      "Vorrei una torta, per favore"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pane",
+        "del pane",
+        "panino",
+        "pancarrè"
+       ],
+       "reply": [
+        "Il pane! Buono e morbido!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "frutta",
+        "della frutta",
+        "mela",
+        "pera",
+        "banana",
+        "arancia",
+        "fragole",
+        "uva"
+       ],
+       "reply": [
+        "La frutta! Sana e dolce!",
+        "Ottima scelta! Frutta!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "torta",
+        "una torta",
+        "dolce",
+        "biscotto",
+        "biscotti",
+        "merenda",
+        "gateau"
+       ],
+       "reply": [
+        "La torta! Che bella merenda!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ecco qualcosa da mangiare!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Vorrei del pane, per favore."
+    },
+    "n4": {
+     "say": [
+      "Ecco qui! Cosa si dice?",
+      "Tieni! E cosa si dice?"
+     ],
+     "fr": "Voilà ! Qu'est-ce qu'on dit ?",
+     "choices": [
+      "Grazie!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "grazie mille",
+        "molte grazie",
+        "grazie tante"
+       ],
+       "reply": [
+        "Prego! Buon appetito!",
+        "Prego! Che bello!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "per favore",
+        "per piacere"
+       ],
+       "reply": [
+        "Ah ah! Adesso si dice grazie. Ma va benissimo! Buon appetito!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Prego! Buon appetito!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Grazie!"
+    }
+   }
+  },
+  {
+   "id": "IT-D19",
+   "emoji": "🤕",
+   "titre": "J'ai mal",
+   "desc": "Dire où on a mal, demander de l'aide à un adulte.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oh, hai una faccia triste. Cosa c'è? Dove hai male?",
+      "Cosa c'è? Non stai bene? Dove ti fa male?"
+     ],
+     "fr": "Oh, tu as l'air triste. Qu'est-ce qu'il y a ? Où as-tu mal ?",
+     "choices": [
+      "Ho mal di testa",
+      "Ho mal di pancia",
+      "Ho mal di gola",
+      "Mi fa male la mano"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "testa",
+        "capo",
+        "mal di testa"
+       ],
+       "reply": [
+        "Mal di testa? Che peccato! Riposiamo un po'."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "pancia",
+        "stomaco",
+        "ventre",
+        "mal di pancia"
+       ],
+       "reply": [
+        "Mal di pancia? Che brutto! Ti aiuto."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "gola",
+        "dente",
+        "denti",
+        "mal di gola",
+        "mal di denti",
+        "orecchio"
+       ],
+       "reply": [
+        "Ti fa male qui? Ti aiuto subito."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "mano",
+        "piede",
+        "gamba",
+        "braccio",
+        "ginocchio",
+        "dito",
+        "schiena",
+        "caduto",
+        "caduta"
+       ],
+       "reply": [
+        "Ahi! Fa male! Vieni, ti aiuto."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Oh, mi dispiace. Ti aiuto."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Ho mal di testa."
+    },
+    "n2": {
+     "say": [
+      "Vuoi aiuto? Dì: Ho bisogno di aiuto.",
+      "Ti serve aiuto? Dì: Ho bisogno di aiuto."
+     ],
+     "fr": "Tu veux de l'aide ? Dis : J'ai besoin d'aide.",
+     "choices": [
+      "Sì, ho bisogno di aiuto",
+      "No, grazie"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non voglio",
+        "no grazie",
+        "non ho bisogno",
+        "non serve",
+        "passa"
+       ],
+       "reply": [
+        "Va bene. Ma io resto qui con te."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "aiuto",
+        "aiutami",
+        "ho bisogno",
+        "bisogno",
+        "per favore",
+        "certo",
+        "ok",
+        "okay"
+       ],
+       "reply": [
+        "Benissimo! Hai detto bene. Ti aiuto!",
+        "Benissimo! Chiedere aiuto è giusto."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ti aiuto io!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Ho bisogno di aiuto."
+    },
+    "n3": {
+     "say": [
+      "Chiamo un adulto. Va meglio?",
+      "Avviso un adulto subito. Ora va meglio?"
+     ],
+     "fr": "Je préviens un adulte. Ça va mieux ?",
+     "choices": [
+      "Sì, va meglio",
+      "No, mi fa ancora male"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "non va meglio",
+        "non sto meglio",
+        "non sto bene",
+        "non mi sento meglio",
+        "non mi sento bene",
+        "mi fa ancora male",
+        "ancora male",
+        "male",
+        "ancora",
+        "peggio",
+        "non tanto",
+        "non molto"
+       ],
+       "reply": [
+        "Resta qui. L'adulto arriva presto!",
+        "Calma, l'adulto sta arrivando. Respira piano."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sì",
+        "si",
+        "meglio",
+        "va meglio",
+        "va bene",
+        "bene",
+        "ok",
+        "okay",
+        "grazie"
+       ],
+       "reply": [
+        "Che bello! Ne sono felice!",
+        "Evviva! Mi fa piacere!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene. Siamo qui con te."
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Sì, va meglio."
+    }
+   }
+  },
+  {
+   "id": "IT-D20",
+   "emoji": "😟",
+   "titre": "Je suis perdu",
+   "desc": "Dire qu'on est perdu, donner le nom de ses parents et son prénom à un adulte.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oh no! Non trovi più i tuoi genitori? Cosa dici a un adulto?",
+      "Oh no! Non trovi la mamma e il papà? Cosa dici a un adulto?"
+     ],
+     "fr": "Oh non ! Tu ne trouves plus tes parents ? Que dis-tu à un adulte ?",
+     "choices": [
+      "Non trovo i miei genitori",
+      "Cerco la mia mamma",
+      "Cerco il mio papà"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "perso",
+        "persa",
+        "persi",
+        "cerco",
+        "non trovo",
+        "mamma",
+        "papà",
+        "papa",
+        "genitori",
+        "aiuto"
+       ],
+       "reply": [
+        "Hai fatto bene a dirlo. Ti aiuto io.",
+        "Benissimo! Ora ti aiuto a trovarli."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Non ti preoccupare. Ti aiuto io."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Cerco la mia mamma."
+    },
+    "n2": {
+     "say": [
+      "Come si chiama la tua mamma o il tuo papà?",
+      "Dimmi: come si chiama la tua mamma? O il tuo papà?"
+     ],
+     "fr": "Comment s'appelle ta maman ou ton papa ?",
+     "choices": [
+      "La mia mamma si chiama Anna",
+      "Il mio papà si chiama Marco"
+     ],
+     "any": {
+      "reply": [
+       "Benissimo! Grazie!",
+       "Ho capito. Benissimo!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: La mia mamma si chiama Anna.",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "E tu, come ti chiami?",
+      "Bene! E tu come ti chiami?"
+     ],
+     "fr": "Et toi, comment tu t'appelles ?",
+     "choices": [
+      "Mi chiamo {name}"
+     ],
+     "any": {
+      "reply": [
+       "Piacere! Che bel nome!",
+       "Piacere di conoscerti!"
+      ],
+      "next": "n4"
+     },
+     "help": "Puoi dire: Mi chiamo... e il tuo nome.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "Che coraggio! Resta qui. I tuoi genitori arrivano.",
+      "Benissimo! Resta qui con me. Arrivano presto!"
+     ],
+     "fr": "Quel courage ! Reste ici, tes parents arrivent.",
+     "choices": [
+      "Grazie!",
+      "Ciao!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "grazie mille",
+        "ok",
+        "okay",
+        "va bene",
+        "ciao",
+        "sì",
+        "si"
+       ],
+       "reply": [
+        "Prego! Eccoli che arrivano! Che bello!",
+        "Prego! Hai fatto benissimo!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Prego! Hai fatto benissimo!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Grazie!"
+    }
+   }
+  },
+  {
+   "id": "IT-D21",
+   "emoji": "⚽",
+   "titre": "Jouer avec un copain",
+   "desc": "Demander à jouer, choisir un jeu, parler chacun son tour.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Ciao! Guarda, un bambino gioca là. Come gli chiedi di giocare?",
+      "Guarda, un bambino gioca! Cosa gli dici?"
+     ],
+     "fr": "Salut ! Un enfant joue là. Comment lui demander de jouer ?",
+     "choices": [
+      "Vuoi giocare con me?",
+      "Posso giocare?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "giocare",
+        "gioco",
+        "giochiamo",
+        "posso",
+        "vuoi",
+        "con me"
+       ],
+       "reply": [
+        "Sì, certo! Giochiamo insieme!",
+        "Che bello! Sì, vieni!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Sì, certo! Giochiamo insieme!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Vuoi giocare con me?"
+    },
+    "n2": {
+     "say": [
+      "Sì! A cosa giochiamo?",
+      "Evviva! A che cosa giochiamo?"
+     ],
+     "fr": "Oui ! À quoi on joue ?",
+     "choices": [
+      "Giochiamo a palla",
+      "Giochiamo a nascondino",
+      "Giochiamo a carte",
+      "Disegniamo!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "palla",
+        "pallone",
+        "calcio",
+        "ball"
+       ],
+       "reply": [
+        "Palla! Che bello! Calcia forte!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "nascondino",
+        "nascondiamo",
+        "nascondere"
+       ],
+       "reply": [
+        "Nascondino! Io conto fino a dieci!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "carte",
+        "carta",
+        "uno",
+        "memory"
+       ],
+       "reply": [
+        "Carte! Mescoliamo!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "disegniamo",
+        "disegnare",
+        "disegno",
+        "colori",
+        "pastelli"
+       ],
+       "reply": [
+        "Disegniamo! Che colori usiamo?"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene! Cominciamo!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Giochiamo a palla."
+    },
+    "n3": {
+     "say": [
+      "A chi tocca ora?",
+      "Di chi è il turno?"
+     ],
+     "fr": "À qui le tour ?",
+     "choices": [
+      "Tocca a me",
+      "Tocca a te"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "tocca a te",
+        "a te",
+        "tuo turno",
+        "tocca a lui",
+        "tocca a lei",
+        "tocca a voi",
+        "tocca a loro"
+       ],
+       "reply": [
+        "Grazie! Tocca a me!",
+        "Bene! Aspettiamo il nostro turno."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "tocca a me",
+        "a me",
+        "mio turno",
+        "tocca",
+        "tocca io",
+        "io"
+       ],
+       "reply": [
+        "Sì, tocca a te! Benissimo!",
+        "Va bene! Tocca a te!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Facciamo a turno! Che bello giocare insieme!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Tocca a me. Oppure: Tocca a te."
+    }
+   }
+  },
+  {
+   "id": "IT-D22",
+   "emoji": "🙏",
+   "titre": "Pardon, merci, je ne comprends pas",
+   "desc": "Dire pardon, merci, et demander de répéter quand on ne comprend pas.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oh! Spingi un amico, ma senza volere. Cosa dici?",
+      "Ops! Hai urtato un amico. Cosa dici?"
+     ],
+     "fr": "Tu pousses un copain sans faire exprès. Que dis-tu ?",
+     "choices": [
+      "Scusa!",
+      "Mi dispiace"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "scusa",
+        "scusami",
+        "scusate",
+        "mi dispiace",
+        "dispiace",
+        "perdono",
+        "pardon"
+       ],
+       "reply": [
+        "Benissimo! Chiedere scusa è importante.",
+        "Che gentile! Hai detto bene."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Si dice: Scusa!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Scusa!"
+    },
+    "n2": {
+     "say": [
+      "L'amico dice: Non fa niente! Ti presta un giocattolo. Cosa dici?",
+      "Dice: Non fa niente! Poi ti presta un giocattolo. Cosa dici?"
+     ],
+     "fr": "Il dit : ce n'est pas grave ! Il te prête un jouet. Que dis-tu ?",
+     "choices": [
+      "Grazie!",
+      "Grazie mille!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "grazie",
+        "grazie mille",
+        "molte grazie",
+        "grazie tante"
+       ],
+       "reply": [
+        "Prego! Che gentile!",
+        "Prego! Siete proprio amici!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Si dice: Grazie!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Grazie!"
+    },
+    "n3": {
+     "say": [
+      "A volte parlo veloce. Se non capisci, cosa dici?",
+      "Parlo troppo in fretta? Se non capisci, cosa dici?"
+     ],
+     "fr": "Parfois je parle vite. Si tu ne comprends pas, que dis-tu ?",
+     "choices": [
+      "Non ho capito",
+      "Puoi ripetere, per favore?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non capisco",
+        "non ho capito",
+        "capisco",
+        "ripetere",
+        "ripeti",
+        "ripetilo",
+        "ancora",
+        "piano",
+        "più piano",
+        "di nuovo",
+        "come"
+       ],
+       "reply": [
+        "Benissimo! Lo dico più piano.",
+        "Ottimo! Ripeto più lentamente."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Se non capisci, dì: Non capisco. Benissimo comunque!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Non ho capito. Oppure: Puoi ripetere?"
+    }
+   }
+  },
+  {
+   "id": "IT-D23",
+   "emoji": "🆘",
+   "titre": "Demander de l'aide",
+   "desc": "Demander de l'aide, emprunter un crayon, dire le mot magique.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Non riesci ad aprire la bottiglia. Cosa chiedi?",
+      "La bottiglia è chiusa forte! Cosa chiedi?"
+     ],
+     "fr": "Tu n'arrives pas à ouvrir ta bouteille. Que demandes-tu ?",
+     "choices": [
+      "Mi puoi aiutare?",
+      "Aiutami, per favore"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "aiutare",
+        "aiutami",
+        "aiuto",
+        "aiuta",
+        "aiutarmi",
+        "aprire",
+        "apri",
+        "puoi",
+        "per favore"
+       ],
+       "reply": [
+        "Certo! Ecco, l'ho aperta!",
+        "Volentieri! Ecco fatto!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Certo! Ecco fatto!"
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Mi puoi aiutare?"
+    },
+    "n2": {
+     "say": [
+      "Ecco! Ora vuoi una matita. Come si chiede?",
+      "Bene! Ti serve una matita. Come la chiedi?"
+     ],
+     "fr": "Voilà ! Tu veux un crayon. Comment demander ?",
+     "choices": [
+      "Mi presti una matita?",
+      "Ho bisogno di una matita"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "matita",
+        "matite",
+        "pastello",
+        "penna",
+        "prestare",
+        "presti",
+        "prestami",
+        "bisogno"
+       ],
+       "reply": [
+        "Ecco la matita! Tieni.",
+        "Certo! Tieni la matita."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ecco la matita! Tieni."
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Mi presti una matita?"
+    },
+    "n3": {
+     "say": [
+      "Qual è la parola magica?",
+      "Dimmi la parola magica!"
+     ],
+     "fr": "Quel est le mot magique ?",
+     "choices": [
+      "Per favore",
+      "Grazie"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "per favore",
+        "per piacere",
+        "grazie",
+        "grazie mille",
+        "molte grazie",
+        "favore"
+       ],
+       "reply": [
+        "Esatto! È la parola magica!",
+        "Benissimo! Parola magica!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "La parola magica è: Per favore! Benissimo!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Per favore. Oppure: Grazie."
+    }
+   }
+  },
+  {
+   "id": "IT-D24",
+   "emoji": "😊",
+   "titre": "Comment tu te sens ?",
+   "desc": "Dire comment on se sent (content, triste, fatigué, peur, en colère) et pourquoi.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Come ti senti oggi?",
+      "Ciao! Come stai oggi? Come ti senti?"
+     ],
+     "fr": "Comment tu te sens aujourd'hui ?",
+     "choices": [
+      "Sono felice",
+      "Sono triste",
+      "Ho sonno",
+      "Ho paura",
+      "Che rabbia!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "triste",
+        "tristezza",
+        "giù",
+        "male",
+        "non sto bene",
+        "sto male",
+        "non bene"
+       ],
+       "reply": [
+        "Oh, mi dispiace. Sono qui con te."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "ho sonno",
+        "che sonno",
+        "tanto sonno",
+        "molto sonno",
+        "sonnolento",
+        "stanco",
+        "stanca",
+        "stanchi",
+        "stanchezza",
+        "assonnato",
+        "assonnata"
+       ],
+       "reply": [
+        "Hai sonno? Un bel riposo ti fa bene."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "paura",
+        "spaventato",
+        "spaventata",
+        "fifa"
+       ],
+       "reply": [
+        "Hai paura? Non preoccuparti, sono qui."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "rabbia",
+        "arrabbiato",
+        "arrabbiata",
+        "arrabbiati",
+        "collera",
+        "furioso",
+        "furiosa",
+        "nervoso",
+        "nervosa"
+       ],
+       "reply": [
+        "Capisco. A volte capita. Respiriamo insieme."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "felice",
+        "contento",
+        "contenta",
+        "bene",
+        "benissimo",
+        "allegro",
+        "allegra",
+        "sto bene",
+        "super"
+       ],
+       "reply": [
+        "Che bello! Sono felice anch'io!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Grazie di avermelo detto."
+      ],
+      "next": "n2"
+     },
+     "help": "Puoi dire: Sono felice. Oppure: Sono triste."
+    },
+    "n2": {
+     "say": [
+      "Perché? Dimmi.",
+      "Perché ti senti così? Dimmi."
+     ],
+     "fr": "Pourquoi ?",
+     "choices": [
+      "Perché ho giocato",
+      "Perché ho perso il gioco",
+      "Perché vedo i miei amici"
+     ],
+     "any": {
+      "reply": [
+       "Capisco. Grazie!",
+       "Ah, ho capito. Grazie!"
+      ],
+      "next": "n3"
+     },
+     "help": "Puoi dire: Perché... e la tua ragione.",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "Grazie di avermelo detto! Vuoi un abbraccio o un gioco?",
+      "Grazie, hai fatto bene! Un abbraccio o un gioco?"
+     ],
+     "fr": "Merci de me le dire ! Veux-tu un câlin ou un jeu ?",
+     "choices": [
+      "Un abbraccio",
+      "Un gioco"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "abbraccio",
+        "abbracci",
+        "coccola",
+        "coccole",
+        "abbracciami"
+       ],
+       "reply": [
+        "Ecco un grande abbraccio! Che bello!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "gioco",
+        "giochi",
+        "giocare",
+        "giochiamo",
+        "gioca"
+       ],
+       "reply": [
+        "Evviva! Giochiamo insieme!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Va bene! Ci penso io. A presto!"
+      ],
+      "end": true
+     },
+     "help": "Puoi dire: Un abbraccio. Oppure: Un gioco."
     }
    }
   }

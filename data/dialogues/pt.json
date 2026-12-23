@@ -1,0 +1,7493 @@
+{
+ "version": 1,
+ "lang": "PT",
+ "stt": "pt-BR",
+ "fillers": [
+  "Ah!",
+  "Oh!",
+  "Legal!",
+  "Ah, tá!"
+ ],
+ "global": {
+  "retry": [
+   "Como? Pode repetir?",
+   "Hmm, não entendi. Mais uma vez?",
+   "Desculpe? Fala de novo, por favor!"
+  ],
+  "silence": [
+   "Não estou te ouvindo. Fale um pouquinho mais alto!",
+   "Você está aí? Fale comigo!"
+  ],
+  "move_on": [
+   "Boa tentativa! Vamos continuar.",
+   "Muito bem por tentar! Vamos em frente."
+  ],
+  "dontknow": [
+   "Tudo bem! Eu te ajudo.",
+   "Sem problema! Eu te ajudo."
+  ],
+  "repeat_keys": [
+   "repete",
+   "repita",
+   "repetir",
+   "pode repetir",
+   "pode repetir por favor",
+   "repete por favor",
+   "de novo",
+   "outra vez",
+   "mais uma vez",
+   "fala de novo",
+   "fala outra vez",
+   "como",
+   "como assim",
+   "o que você disse",
+   "o que voce disse",
+   "o que disse",
+   "desculpa",
+   "desculpe",
+   "perdão",
+   "perdao",
+   "mais devagar",
+   "devagar",
+   "fala mais devagar",
+   "pode falar mais devagar",
+   "não ouvi",
+   "nao ouvi",
+   "não escutei",
+   "nao escutei",
+   "encore",
+   "répète",
+   "repete",
+   "pardon"
+  ],
+  "dontknow_keys": [
+   "não sei",
+   "nao sei",
+   "eu não sei",
+   "eu nao sei",
+   "sei lá",
+   "sei la",
+   "não faço ideia",
+   "nao faco ideia",
+   "não tenho ideia",
+   "nao tenho ideia",
+   "sei não",
+   "sei nao",
+   "não sei não",
+   "nao sei nao",
+   "je sais pas",
+   "je ne sais pas",
+   "sais pas"
+  ],
+  "french_keys": [
+   "em francês",
+   "em frances",
+   "fala em francês",
+   "fala em frances",
+   "não entendo",
+   "nao entendo",
+   "não entendi",
+   "nao entendi",
+   "eu não entendo",
+   "eu nao entendo",
+   "não compreendo",
+   "nao compreendo",
+   "não entendi nada",
+   "nao entendi nada",
+   "francês",
+   "frances",
+   "français",
+   "francais",
+   "comprends pas",
+   "je comprends pas",
+   "pas compris"
+  ]
+ },
+ "scenarios": [
+  {
+   "id": "PT-D01",
+   "emoji": "👋",
+   "titre": "Bonjour Sensei !",
+   "desc": "Se présenter, dire comment on va, sa couleur et son animal préférés.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 8,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oi! Eu sou o Sensei. Como você se chama?",
+      "Oi, oi! Eu sou o Sensei. E você, como se chama?"
+     ],
+     "fr": "Bonjour ! Je suis Sensei. Comment tu t'appelles ?",
+     "choices": [
+      "Eu me chamo {name}"
+     ],
+     "any": {
+      "reply": [
+       "Prazer em te conhecer!",
+       "Que nome bonito! Prazer!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Eu me chamo... e o seu nome.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Como você está hoje?",
+      "E aí, tudo bem com você hoje?"
+     ],
+     "fr": "Comment vas-tu aujourd'hui ?",
+     "choices": [
+      "Muito bem!",
+      "Bem, obrigado",
+      "Estou com sono"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "nada mal",
+        "até que está bem",
+        "ate que esta bem",
+        "não está mal",
+        "nao esta mal",
+        "não tô mal",
+        "nao to mal"
+       ],
+       "reply": [
+        "Que bom! Então vamos brincar!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "com sono",
+        "sono",
+        "cansado",
+        "cansada",
+        "morrendo de sono",
+        "sonolento",
+        "sonolenta",
+        "preguiça",
+        "preguica"
+       ],
+       "reply": [
+        "Com sono? Vamos brincar para acordar!",
+        "Um pouquinho de sono... Brincar acorda a gente!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "triste",
+        "mal",
+        "não estou bem",
+        "nao estou bem",
+        "não tô bem",
+        "nao to bem",
+        "mais ou menos",
+        "assim assim",
+        "meio chateado",
+        "meio chateada",
+        "chateado",
+        "chateada",
+        "bravo",
+        "brava",
+        "com raiva",
+        "irritado",
+        "irritada"
+       ],
+       "reply": [
+        "Ah! Não se preocupe, eu estou aqui. Vamos brincar juntos!",
+        "Força! Vamos brincar juntos que melhora."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "fome",
+        "com fome",
+        "faminto",
+        "faminta"
+       ],
+       "reply": [
+        "Com fome? Eu também! A gente come depois."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "bem",
+        "muito bem",
+        "ótimo",
+        "otimo",
+        "legal",
+        "feliz",
+        "alegre",
+        "tudo bem",
+        "tudo ótimo",
+        "tudo otimo",
+        "tudo certo",
+        "tô bem",
+        "to bem",
+        "estou bem",
+        "maravilhoso",
+        "excelente",
+        "beleza",
+        "show",
+        "tranquilo",
+        "tranquila",
+        "de boa",
+        "ok",
+        "okay"
+       ],
+       "reply": [
+        "Que legal! Eu também estou feliz!",
+        "Que bom! Eu também estou ótimo."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ah, entendi! Vamos brincar!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Muito bem, obrigado!"
+    },
+    "n3": {
+     "say": [
+      "Qual é a sua cor favorita?",
+      "Me diz, de qual cor você mais gosta?"
+     ],
+     "fr": "Quelle est ta couleur préférée ?",
+     "choices": [
+      "Azul",
+      "Vermelho",
+      "Verde",
+      "Amarelo",
+      "Rosa",
+      "Roxo"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não sei",
+        "nao sei",
+        "sei lá",
+        "sei la",
+        "nenhuma",
+        "não tenho",
+        "nao tenho"
+       ],
+       "reply": [
+        "Sem problema! Minha cor favorita é verde, como as árvores."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "rosa",
+        "rosinha",
+        "cor de rosa",
+        "pink"
+       ],
+       "reply": [
+        "Rosa! Como um flamingo. Lindo!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "azul claro",
+        "celeste",
+        "azul-claro",
+        "turquesa"
+       ],
+       "reply": [
+        "Azul claro! Como o céu. Que lindo!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "azul",
+        "azul escuro",
+        "azul-escuro"
+       ],
+       "reply": [
+        "Azul! Como o mar. Eu adoro!",
+        "Azul! Como o mar bem fundo. Que lindo!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "vermelho",
+        "vermelha"
+       ],
+       "reply": [
+        "Vermelho! Como um morango. Hummm!",
+        "Vermelho! Como um tomate. Hahaha!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "verde",
+        "verde claro",
+        "verde escuro"
+       ],
+       "reply": [
+        "Verde! Como as árvores da floresta."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "amarelo",
+        "amarela"
+       ],
+       "reply": [
+        "Amarelo! Como o sol. Que alegre!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "roxo",
+        "roxa",
+        "lilás",
+        "lilas",
+        "violeta"
+       ],
+       "reply": [
+        "Roxo! Como um mágico!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "laranja"
+       ],
+       "reply": [
+        "Laranja! Como uma laranja. Hahaha!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "preto",
+        "preta"
+       ],
+       "reply": [
+        "Preto! Como a noite cheia de estrelas."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "branco",
+        "branca"
+       ],
+       "reply": [
+        "Branco! Como as nuvens."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "marrom",
+        "café",
+        "cafe"
+       ],
+       "reply": [
+        "Marrom! Como chocolate. Hummm!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "cinza",
+        "cinzento"
+       ],
+       "reply": [
+        "Cinza! Como um elefante."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ah, que cor bonita!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Minha cor favorita é azul."
+    },
+    "n4": {
+     "say": [
+      "Você tem um bichinho de estimação?",
+      "Você tem algum animalzinho em casa?"
+     ],
+     "fr": "As-tu un animal à la maison ?",
+     "choices": [
+      "Sim, um cachorro",
+      "Sim, um gato",
+      "Não"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cachorro",
+        "cachorros",
+        "cachorrinho",
+        "cão",
+        "cao",
+        "cadela",
+        "filhote",
+        "dog"
+       ],
+       "reply": [
+        "Um cachorro! Au au! Cachorro é um ótimo amigo."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "gato",
+        "gatos",
+        "gatinho",
+        "gata",
+        "gatinha"
+       ],
+       "reply": [
+        "Um gato! Miau! Gatinhos são tão macios."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "peixe",
+        "peixes",
+        "peixinho",
+        "peixinhos"
+       ],
+       "reply": [
+        "Um peixinho! Blub, blub, blub!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "coelho",
+        "coelhos",
+        "coelhinho"
+       ],
+       "reply": [
+        "Um coelhinho! Pula, pula!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "pássaro",
+        "passaro",
+        "pássaros",
+        "passaros",
+        "periquito",
+        "papagaio",
+        "passarinho",
+        "calopsita",
+        "canário",
+        "canario"
+       ],
+       "reply": [
+        "Um passarinho! Piu, piu!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "hamster",
+        "porquinho da índia",
+        "porquinho da india",
+        "cobaia",
+        "rato",
+        "camundongo"
+       ],
+       "reply": [
+        "Tão pequenininho e fofo!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "cavalo",
+        "cavalos",
+        "pônei",
+        "ponei",
+        "égua",
+        "egua"
+       ],
+       "reply": [
+        "Um cavalo! Que sorte!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "tartaruga",
+        "tartarugas",
+        "jabuti",
+        "cágado",
+        "cagado"
+       ],
+       "reply": [
+        "Uma tartaruga! Eu também tenho uma!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "não",
+        "nao",
+        "nenhum",
+        "nenhuma",
+        "não tenho",
+        "nao tenho",
+        "não tenho nenhum",
+        "nao tenho nenhum",
+        "infelizmente não",
+        "infelizmente nao",
+        "nunca tive",
+        "ainda não",
+        "ainda nao"
+       ],
+       "reply": [
+        "Não? Tudo bem. Eu tenho uma tartaruguinha!",
+        "Tá bom. Eu tenho uma tartaruguinha!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sim",
+        "tenho",
+        "eu tenho",
+        "claro",
+        "com certeza",
+        "uhum",
+        "aham",
+        "tá",
+        "ta",
+        "isso",
+        "isso mesmo",
+        "é",
+        "tenho sim"
+       ],
+       "reply": [
+        "Que legal! Eu tenho uma tartaruguinha."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que legal! Eu tenho uma tartaruguinha."
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Sim, eu tenho um cachorro. Ou: Não."
+    },
+    "n5": {
+     "say": [
+      "Foi tão divertido falar com você! Você diz tchau para mim?",
+      "Foi muito legal! Você diz tchau?"
+     ],
+     "fr": "Je me suis bien amusé avec toi ! Tu me dis au revoir ?",
+     "choices": [
+      "Tchau!",
+      "Até logo!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "tchau",
+        "tchau tchau",
+        "xau",
+        "até logo",
+        "ate logo",
+        "até mais",
+        "ate mais",
+        "até a próxima",
+        "ate a proxima",
+        "até amanhã",
+        "ate amanha",
+        "adeus",
+        "bye",
+        "falou",
+        "flw",
+        "valeu",
+        "obrigado",
+        "obrigada",
+        "brigado",
+        "brigada",
+        "até breve",
+        "ate breve",
+        "tchau sensei",
+        "bom dia",
+        "boa tarde",
+        "boa noite",
+        "tchauzinho",
+        "beijo",
+        "beijos",
+        "ciao"
+       ],
+       "reply": [
+        "Tchau! Até bem logo!",
+        "Até logo! Até breve!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Tchau! Até bem logo!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Tchau, Sensei!"
+    }
+   }
+  },
+  {
+   "id": "PT-D02",
+   "emoji": "🍦",
+   "titre": "Une glace à la sorveteria",
+   "desc": "Dire si on veut une glace, choisir le parfum et le cornet, dire merci.",
+   "niveau": "debutant",
+   "age_min": 5,
+   "age_max": 10,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oi! Hoje está um calor! Você quer um sorvete?",
+      "Olá! Que calorão hoje! Quer tomar um sorvete?"
+     ],
+     "fr": "Bonjour ! Il fait si chaud aujourd'hui ! Tu veux une glace ?",
+     "choices": [
+      "Sim!",
+      "Não"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "não quero",
+        "nao quero",
+        "agora não",
+        "agora nao",
+        "não obrigado",
+        "nao obrigado",
+        "não, obrigado",
+        "sem sorvete",
+        "depois"
+       ],
+       "reply": [
+        "Tudo bem! Então vamos só conversar um pouquinho."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sim",
+        "quero",
+        "claro",
+        "com certeza",
+        "uhum",
+        "aham",
+        "pode ser",
+        "por favor",
+        "quero sim",
+        "eu quero",
+        "adoro",
+        "amo",
+        "bora",
+        "vamos",
+        "é",
+        "tá bom",
+        "ta bom"
+       ],
+       "reply": [
+        "Oba! Vamos lá!",
+        "Que ótimo! Sorvete é uma delícia!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "help": "Você pode dizer: Sim, quero! Ou: Não, obrigado."
+    },
+    "n2": {
+     "say": [
+      "Qual sabor você quer? Tem chocolate, morango, limão e baunilha.",
+      "De qual sabor você quer? Temos chocolate, morango, limão e baunilha."
+     ],
+     "fr": "Quel parfum veux-tu ? Il y a chocolat, fraise, citron et vanille.",
+     "choices": [
+      "Chocolate, por favor",
+      "Morango, por favor",
+      "Limão, por favor",
+      "Baunilha, por favor"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "chocolate",
+        "choco",
+        "brigadeiro",
+        "chocolatinho"
+       ],
+       "reply": [
+        "Chocolate, uma delícia!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "morango",
+        "morangos"
+       ],
+       "reply": [
+        "Morango! Docinho e geladinho!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "limão",
+        "limao",
+        "limão siciliano",
+        "limao siciliano"
+       ],
+       "reply": [
+        "Limão! Bem fresquinho!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "baunilha",
+        "creme",
+        "flocos"
+       ],
+       "reply": [
+        "Baunilha, um clássico!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "coco",
+        "côco"
+       ],
+       "reply": [
+        "Coco! Que combinação com o calor!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "açaí",
+        "acai",
+        "açai"
+       ],
+       "reply": [
+        "Açaí! Bem brasileiro e geladinho!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "doce de leite",
+        "doce leite"
+       ],
+       "reply": [
+        "Doce de leite! Que gostoso!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "manga",
+        "maracujá",
+        "maracuja",
+        "abacaxi",
+        "uva",
+        "milho",
+        "milho verde",
+        "pistache",
+        "menta",
+        "napolitano"
+       ],
+       "reply": [
+        "Hummm, que sabor delicioso!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Hummm, que delícia!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Chocolate, por favor."
+    },
+    "n3": {
+     "say": [
+      "Na casquinha ou no copinho?",
+      "Você prefere casquinha ou copinho?"
+     ],
+     "fr": "Dans un cornet ou dans un pot ?",
+     "choices": [
+      "Na casquinha!",
+      "No copinho!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "casquinha",
+        "casquinhas",
+        "cone",
+        "na casquinha",
+        "no cone",
+        "casca",
+        "biscoito"
+       ],
+       "reply": [
+        "Casquinha crocante! Boa escolha!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "copinho",
+        "copo",
+        "no copinho",
+        "no copo",
+        "pote",
+        "potinho",
+        "tigela",
+        "taça",
+        "taca"
+       ],
+       "reply": [
+        "Copinho, para não derreter na mão!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Aqui está!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Na casquinha, por favor. Ou: No copinho."
+    },
+    "n4": {
+     "say": [
+      "Aqui está o seu sorvete! O que a gente diz?",
+      "Pronto, o sorvete está aqui! O que se diz?"
+     ],
+     "fr": "Voilà ! Qu'est-ce qu'on dit ?",
+     "choices": [
+      "Obrigado!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "obrigado",
+        "obrigada",
+        "brigado",
+        "brigada",
+        "muito obrigado",
+        "muito obrigada",
+        "valeu",
+        "obrigadão",
+        "obrigadinho",
+        "obrigadinha",
+        "thank you"
+       ],
+       "reply": [
+        "De nada!",
+        "De nada! Aproveite!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "por favor",
+        "de nada",
+        "tá bom",
+        "ta bom",
+        "legal"
+       ],
+       "reply": [
+        "Aqui está! Aproveite!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "help": "Você pode dizer: Obrigado! (ou Obrigada!)"
+    },
+    "n5": {
+     "say": [
+      "Hummm! Está gostoso?",
+      "Hummm! E aí, está gostoso?"
+     ],
+     "fr": "Mmm ! Il est bon ?",
+     "choices": [
+      "Sim, uma delícia!",
+      "Não"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não gostei",
+        "nao gostei",
+        "não está bom",
+        "nao esta bom",
+        "não gosto",
+        "nao gosto",
+        "não",
+        "nao",
+        "ruim",
+        "horrível",
+        "horrivel",
+        "não está gostoso",
+        "nao esta gostoso"
+       ],
+       "reply": [
+        "Ah, que pena! Da próxima vez a gente escolhe outro sabor. Tchau!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sim",
+        "uma delícia",
+        "uma delicia",
+        "delícia",
+        "delicia",
+        "gostoso",
+        "muito gostoso",
+        "maravilhoso",
+        "ótimo",
+        "otimo",
+        "bom",
+        "muito bom",
+        "adorei",
+        "amei",
+        "gostei",
+        "super gostoso",
+        "show",
+        "legal"
+       ],
+       "reply": [
+        "Que bom! Tchau, até a próxima!",
+        "Que legal! Tchau, até logo!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que bom! Tchau!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Sim, uma delícia! Ou: Não."
+    }
+   }
+  },
+  {
+   "id": "PT-D03",
+   "emoji": "⚽",
+   "titre": "Mon week-end",
+   "desc": "Raconter son week-end, parler de ses loisirs et de l'école.",
+   "niveau": "intermediaire",
+   "age_min": 9,
+   "age_max": 15,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oi! Como foi o seu fim de semana?",
+      "Olá! E aí, como foi o seu fim de semana?"
+     ],
+     "fr": "Salut ! Comment s'est passé ton week-end ?",
+     "choices": [
+      "Foi ótimo!",
+      "Foi normal, foi bom.",
+      "Foi meio chato."
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não foi mal",
+        "nao foi mal",
+        "até que foi bom",
+        "ate que foi bom",
+        "nada mal",
+        "não foi ruim",
+        "nao foi ruim"
+       ],
+       "reply": [
+        "Que bom!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "chato",
+        "muito chato",
+        "meio chato",
+        "entediante",
+        "sem graça",
+        "sem graca",
+        "tedioso",
+        "parado",
+        "monótono",
+        "monotono",
+        "fiquei entediado",
+        "fiquei entediada"
+       ],
+       "reply": [
+        "Que pena. O próximo vai ser melhor!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "bom",
+        "muito bom",
+        "ótimo",
+        "otimo",
+        "legal",
+        "divertido",
+        "maravilhoso",
+        "excelente",
+        "show",
+        "incrível",
+        "incrivel",
+        "foi bom",
+        "foi ótimo",
+        "foi otimo",
+        "foi legal",
+        "tranquilo",
+        "normal",
+        "de boa",
+        "bem"
+       ],
+       "reply": [
+        "Que bom!",
+        "Que legal, fico feliz!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Entendi!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Foi ótimo, obrigado.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "O que você fez?",
+      "Me conta, o que você fez?"
+     ],
+     "fr": "Qu'est-ce que tu as fait ?",
+     "choices": [
+      "Eu joguei futebol",
+      "Eu visitei meus avós",
+      "Eu assisti a um filme",
+      "Eu descansei em casa"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "futebol",
+        "bola",
+        "joguei bola",
+        "basquete",
+        "vôlei",
+        "volei",
+        "handebol",
+        "esporte",
+        "natação",
+        "natacao",
+        "skate",
+        "corrida",
+        "bicicleta",
+        "bike",
+        "treino",
+        "treinei",
+        "joguei"
+       ],
+       "reply": [
+        "Esporte! Que legal!"
+       ],
+       "next": "n3s"
+      },
+      {
+       "keys": [
+        "vovó",
+        "vovo",
+        "vovô",
+        "avó",
+        "avo",
+        "avô",
+        "avós",
+        "avos",
+        "visitei",
+        "família",
+        "familia",
+        "tios",
+        "primos",
+        "tia",
+        "tio",
+        "prima",
+        "primo"
+       ],
+       "reply": [
+        "Tempo com a família é o melhor!"
+       ],
+       "next": "n3f"
+      },
+      {
+       "keys": [
+        "filme",
+        "filmes",
+        "cinema",
+        "série",
+        "serie",
+        "séries",
+        "series",
+        "netflix",
+        "assisti",
+        "televisão",
+        "televisao",
+        "tv",
+        "desenho"
+       ],
+       "reply": [
+        "Ah, legal! Que bom!"
+       ],
+       "next": "n3m"
+      },
+      {
+       "keys": [
+        "descansei",
+        "nada",
+        "não fiz nada",
+        "nao fiz nada",
+        "fiquei em casa",
+        "em casa",
+        "dormi",
+        "descanso",
+        "preguiça",
+        "preguica"
+       ],
+       "reply": [
+        "Um fim de semana tranquilo também é ótimo."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Parece interessante!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Eu joguei futebol com meus amigos.",
+     "open": true
+    },
+    "n3s": {
+     "say": [
+      "Você joga em um time?",
+      "Você faz parte de algum time ou escolinha?"
+     ],
+     "fr": "Tu joues dans une équipe ?",
+     "choices": [
+      "Sim, eu jogo em um time",
+      "Não, só por diversão"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "só por diversão",
+        "so por diversao",
+        "por diversão",
+        "por diversao",
+        "só brincando",
+        "só com amigos",
+        "so com amigos",
+        "na rua",
+        "no recreio",
+        "no recreio"
+       ],
+       "reply": [
+        "Jogar só por diversão também é muito legal."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sim",
+        "jogo",
+        "eu jogo",
+        "claro",
+        "com certeza",
+        "uhum",
+        "aham",
+        "tenho time",
+        "no time",
+        "na escolinha",
+        "escolinha",
+        "clube"
+       ],
+       "reply": [
+        "Um time! Juntos somos mais fortes."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ah, entendi!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Sim, eu jogo em um time. Ou: Não."
+    },
+    "n3f": {
+     "say": [
+      "E o que vocês fizeram juntos?",
+      "O que vocês fizeram com eles?"
+     ],
+     "fr": "Qu'avez-vous fait ensemble ?",
+     "choices": [
+      "Nós almoçamos juntos",
+      "Nós demos um passeio",
+      "Nós jogamos cartas"
+     ],
+     "any": {
+      "reply": [
+       "Que programa legal!",
+       "Que bom!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Nós almoçamos juntos.",
+     "open": true
+    },
+    "n3m": {
+     "say": [
+      "Você gostou?",
+      "E aí, foi legal?"
+     ],
+     "fr": "Ça t'a plu ?",
+     "choices": [
+      "Sim, adorei!",
+      "Não, foi chato."
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não gostei",
+        "nao gostei",
+        "não",
+        "nao",
+        "chato",
+        "foi chato",
+        "ruim",
+        "horrível",
+        "horrivel",
+        "fraco",
+        "sem graça",
+        "sem graca",
+        "nem tanto"
+       ],
+       "reply": [
+        "Que pena! Da próxima vez vai ser melhor!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sim",
+        "gostei",
+        "adorei",
+        "amei",
+        "legal",
+        "foi legal",
+        "bom",
+        "ótimo",
+        "otimo",
+        "muito bom",
+        "divertido",
+        "claro",
+        "com certeza",
+        "maravilhoso",
+        "incrível",
+        "incrivel"
+       ],
+       "reply": [
+        "Fico muito feliz!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Interessante!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Sim, eu adorei!"
+    },
+    "n4": {
+     "say": [
+      "E a escola? Qual é a sua matéria favorita?",
+      "Falando em escola: de qual matéria você mais gosta?"
+     ],
+     "fr": "Et l'école ? Quelle est ta matière préférée ?",
+     "choices": [
+      "Matemática",
+      "Inglês",
+      "Educação física",
+      "Artes",
+      "Ciências",
+      "História"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "nenhuma",
+        "nenhum",
+        "não tenho",
+        "nao tenho",
+        "nada",
+        "não gosto de nenhuma",
+        "nao gosto de nenhuma",
+        "nenhuma delas"
+       ],
+       "reply": [
+        "Nenhuma? Hahaha! Então talvez o recreio!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "educação física",
+        "educacao fisica",
+        "ed física",
+        "ed fisica",
+        "esporte",
+        "esportes",
+        "ed. física"
+       ],
+       "reply": [
+        "Educação física! Você gosta de se mexer."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "matemática",
+        "matematica",
+        "mat",
+        "contas",
+        "cálculo",
+        "calculo",
+        "números",
+        "numeros"
+       ],
+       "reply": [
+        "Matemática! Números são como quebra-cabeças."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "inglês",
+        "ingles",
+        "english"
+       ],
+       "reply": [
+        "Inglês! Mais uma língua!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "português",
+        "portugues",
+        "língua portuguesa",
+        "lingua portuguesa",
+        "redação",
+        "redacao",
+        "leitura"
+       ],
+       "reply": [
+        "Português! Por isso a gente conversa tão bem!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "artes",
+        "arte",
+        "desenho",
+        "desenhar",
+        "pintura",
+        "pintar"
+       ],
+       "reply": [
+        "Artes! Que criativo!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "ciências",
+        "ciencias",
+        "biologia",
+        "física",
+        "fisica",
+        "química",
+        "quimica",
+        "ciência",
+        "ciencia"
+       ],
+       "reply": [
+        "Ciências! Você faz grandes perguntas."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "história",
+        "historia"
+       ],
+       "reply": [
+        "História! Muitas aventuras do passado."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "música",
+        "musica"
+       ],
+       "reply": [
+        "Música! Vamos cantar!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "geografia"
+       ],
+       "reply": [
+        "Geografia! O mundo é enorme."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "francês",
+        "frances",
+        "espanhol",
+        "italiano",
+        "alemão",
+        "alemao"
+       ],
+       "reply": [
+        "Mais uma língua! Que bom!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "informática",
+        "informatica",
+        "computação",
+        "computacao",
+        "tecnologia",
+        "robótica",
+        "robotica",
+        "programação",
+        "programacao"
+       ],
+       "reply": [
+        "Tecnologia! Que moderno!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "recreio",
+        "intervalo",
+        "hora do lanche",
+        "lanche"
+       ],
+       "reply": [
+        "O recreio! Claro, é o melhor momento do dia."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Boa escolha!"
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Minha matéria favorita é matemática."
+    },
+    "n5": {
+     "say": [
+      "Foi muito legal conversar com você. Uma ótima semana!",
+      "Foi um prazer conversar! Tenha uma ótima semana!"
+     ],
+     "fr": "J'ai adoré parler avec toi. Bonne semaine !",
+     "choices": [
+      "Obrigado, para você também!",
+      "Tchau!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "obrigado",
+        "obrigada",
+        "para você também",
+        "para voce tambem",
+        "pra você também",
+        "pra voce tambem",
+        "igualmente",
+        "você também",
+        "voce tambem",
+        "valeu",
+        "tchau",
+        "até logo",
+        "ate logo",
+        "até mais",
+        "ate mais",
+        "até a próxima",
+        "ate a proxima"
+       ],
+       "reply": [
+        "Obrigado! Até logo!",
+        "De nada! Até logo!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Até logo!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Obrigado, para você também!"
+    }
+   }
+  },
+  {
+   "id": "PT-D04",
+   "emoji": "☕",
+   "titre": "Au café à São Paulo",
+   "desc": "Commander une boisson et une spécialité brésilienne dans un café, sur place ou à emporter, payer en reais.",
+   "niveau": "avance",
+   "age_min": 11,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bom dia! Bem-vindo ao Café Sensei. O que você vai querer?",
+      "Oi, bom dia! O que posso trazer para você beber?"
+     ],
+     "fr": "Bonjour ! Bienvenue au Café Sensei. Qu'est-ce que je t'apporte ?",
+     "choices": [
+      "Um chocolate quente, por favor",
+      "Um suco de laranja, por favor",
+      "Uma vitamina, por favor"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "chocolate gelado",
+        "chocolate frio",
+        "achocolatado gelado",
+        "nesquik"
+       ],
+       "reply": [
+        "Um chocolate gelado, saindo já!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "chocolate quente",
+        "chocolate",
+        "achocolatado"
+       ],
+       "reply": [
+        "Um chocolate quente, perfeito!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "suco de laranja",
+        "laranja",
+        "suco natural",
+        "suco de laranja natural"
+       ],
+       "reply": [
+        "Um suco de laranja natural, saindo já!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "suco",
+        "suco de maracujá",
+        "suco de maracuja",
+        "suco de abacaxi",
+        "suco de uva",
+        "suco de caju",
+        "suco de manga"
+       ],
+       "reply": [
+        "Pois não, saindo já!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "vitamina",
+        "batida",
+        "milkshake",
+        "milk shake",
+        "shake",
+        "vitamina de banana",
+        "vitamina de morango"
+       ],
+       "reply": [
+        "Uma vitamina, saindo já!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "água",
+        "agua",
+        "água mineral",
+        "agua mineral",
+        "água com gás",
+        "agua com gas",
+        "um copo de água",
+        "um copo de agua"
+       ],
+       "reply": [
+        "Um copo de água, claro."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "café",
+        "cafe",
+        "cafezinho",
+        "café com leite",
+        "cafe com leite",
+        "cappuccino",
+        "capuccino",
+        "expresso"
+       ],
+       "reply": [
+        "Um cafezinho, claro! Aqui no Brasil todo mundo adora."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "guaraná",
+        "guarana",
+        "refrigerante",
+        "refri",
+        "coca",
+        "coca-cola",
+        "soda"
+       ],
+       "reply": [
+        "Um guaraná geladinho, saindo já!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Isso hoje não temos. Que tal um suco de laranja?"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Um suco de laranja, por favor."
+    },
+    "n2": {
+     "say": [
+      "Para tomar aqui ou para levar?",
+      "Você vai tomar aqui ou quer levar?"
+     ],
+     "fr": "Sur place ou à emporter ?",
+     "choices": [
+      "Para tomar aqui, por favor",
+      "Para levar, por favor"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "levar",
+        "para levar",
+        "pra levar",
+        "viagem",
+        "para viagem",
+        "pra viagem",
+        "take away",
+        "to go",
+        "vou levar"
+       ],
+       "reply": [
+        "Para levar, sem problema. Vou preparar um copo."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "aqui",
+        "para aqui",
+        "pra aqui",
+        "comer aqui",
+        "tomar aqui",
+        "no local",
+        "vou ficar",
+        "vou ficar aqui",
+        "mesa",
+        "na mesa",
+        "sentar"
+       ],
+       "reply": [
+        "Aqui mesmo! Em São Paulo a gente adora ficar na padaria batendo papo. Perfeito!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Tudo bem."
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Para levar, por favor."
+    },
+    "n3": {
+     "say": [
+      "Você quer comer alguma coisa? Temos pão de queijo, bolo de cenoura e brigadeiro.",
+      "E para comer? Temos pão de queijo, bolo de cenoura e brigadeiro."
+     ],
+     "fr": "Tu veux manger quelque chose ? On a du pão de queijo (petit pain au fromage), du gâteau à la carotte et du brigadeiro (bonbon au chocolat).",
+     "choices": [
+      "Sim, um pão de queijo, por favor",
+      "Um brigadeiro, por favor",
+      "Não, obrigado"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pão de queijo",
+        "pao de queijo",
+        "pães de queijo",
+        "paes de queijo",
+        "pão de queijos",
+        "queijo"
+       ],
+       "reply": [
+        "Pão de queijo quentinho, boa escolha!"
+       ],
+       "next": "n3c"
+      },
+      {
+       "keys": [
+        "bolo de cenoura",
+        "bolo",
+        "cenoura",
+        "bolo de chocolate"
+       ],
+       "reply": [
+        "Bolo de cenoura com cobertura de chocolate! Uma delícia brasileira."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "brigadeiro",
+        "brigadeiros",
+        "docinho",
+        "doce",
+        "beijinho"
+       ],
+       "reply": [
+        "Um brigadeiro! O doce mais famoso das festas brasileiras."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "coxinha",
+        "pastel",
+        "salgado",
+        "empada",
+        "esfiha"
+       ],
+       "reply": [
+        "Os salgados já acabaram hoje, desculpe!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "não",
+        "nao",
+        "não obrigado",
+        "nao obrigado",
+        "não, obrigado",
+        "nada",
+        "só isso",
+        "so isso",
+        "só a bebida",
+        "so a bebida",
+        "por enquanto não",
+        "por enquanto nao"
+       ],
+       "reply": [
+        "Sem problema."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sim",
+        "quero",
+        "claro",
+        "com certeza",
+        "pode ser",
+        "por favor",
+        "quero sim",
+        "uhum",
+        "aham"
+       ],
+       "reply": [
+        "Perfeito, vou trazer um pão de queijo."
+       ],
+       "next": "n3c"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Isso não temos hoje, infelizmente. Então nada para comer."
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Um pão de queijo, por favor. Ou: Não, obrigado."
+    },
+    "n3c": {
+     "say": [
+      "Você quer o pão de queijo simples, com requeijão ou com goiabada?",
+      "Como você quer o pão de queijo: simples, com requeijão ou com goiabada?"
+     ],
+     "fr": "Tu le veux nature, avec du requeijão (fromage à tartiner) ou avec de la goiabada (pâte de goyave) ?",
+     "choices": [
+      "Simples, por favor",
+      "Com requeijão",
+      "Com goiabada"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "simples",
+        "puro",
+        "sem nada",
+        "normal",
+        "só o pão de queijo",
+        "so o pao de queijo",
+        "nada",
+        "sem",
+        "natural",
+        "assim mesmo"
+       ],
+       "reply": [
+        "Simples, do jeito clássico."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "requeijão",
+        "requeijao",
+        "catupiry",
+        "cream cheese",
+        "cremoso"
+       ],
+       "reply": [
+        "Com requeijão cremoso, uma delícia!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "goiabada",
+        "goiaba",
+        "doce",
+        "romeu e julieta",
+        "com doce"
+       ],
+       "reply": [
+        "Com goiabada! É a combinação do Romeu e Julieta, gostoso demais!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "manteiga",
+        "com manteiga",
+        "queijo",
+        "mais queijo"
+       ],
+       "reply": [
+        "Hummm, que cheirinho bom!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Aqui está!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Com requeijão, por favor."
+    },
+    "n4": {
+     "say": [
+      "Fica dezoito reais e cinquenta. Você paga no cartão, no Pix ou em dinheiro?",
+      "Dá dezoito e cinquenta. Vai ser cartão, Pix ou dinheiro?"
+     ],
+     "fr": "Ça fait dix-huit reais cinquante. Tu paies par carte, par Pix (virement instantané) ou en espèces ?",
+     "choices": [
+      "No cartão, por favor",
+      "No Pix",
+      "Em dinheiro"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cartão",
+        "cartao",
+        "no cartão",
+        "no cartao",
+        "débito",
+        "debito",
+        "crédito",
+        "credito",
+        "cartão de crédito",
+        "cartão de débito",
+        "aproximação",
+        "aproximacao",
+        "passar o cartão"
+       ],
+       "reply": [
+        "Pode aproximar o cartão ou o celular aqui. Obrigado!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "pix",
+        "no pix",
+        "qr code",
+        "código",
+        "codigo",
+        "pelo celular",
+        "pelo pix"
+       ],
+       "reply": [
+        "Pix, rapidinho! É só escanear o código. Obrigado!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "dinheiro",
+        "em dinheiro",
+        "em espécie",
+        "em especie",
+        "nota",
+        "notas",
+        "cash",
+        "trocado",
+        "em notas"
+       ],
+       "reply": [
+        "Obrigado! Aqui está o seu troco."
+       ],
+       "next": "n5"
+      }
+     ],
+     "help": "Você pode dizer: No cartão, por favor."
+    },
+    "n5": {
+     "say": [
+      "Aqui está. Tenha um ótimo dia!",
+      "Aqui está. Bom apetite e um ótimo dia!"
+     ],
+     "fr": "Voilà. Bonne journée !",
+     "choices": [
+      "Obrigado, para você também!",
+      "Obrigado, tchau!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "obrigado",
+        "obrigada",
+        "brigado",
+        "brigada",
+        "igualmente",
+        "para você também",
+        "pra você também",
+        "para voce tambem",
+        "pra voce tambem",
+        "você também",
+        "voce tambem",
+        "tchau",
+        "até logo",
+        "ate logo",
+        "valeu",
+        "até mais",
+        "ate mais"
+       ],
+       "reply": [
+        "Obrigado! Volte sempre ao Café Sensei!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Volte sempre ao Café Sensei!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Obrigado, para você também!"
+    }
+   }
+  },
+  {
+   "id": "PT-D05",
+   "emoji": "🙋",
+   "titre": "Je me présente",
+   "desc": "Dire son prénom, son âge, où on habite et ce qu'on aime.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oi! Eu sou o Sensei. Como você se chama?",
+      "Oi! Eu sou o Sensei. E você?"
+     ],
+     "fr": "Bonjour ! Je suis Sensei. Comment tu t'appelles ?",
+     "choices": [
+      "Eu me chamo Léa",
+      "Eu sou o Tom"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "me chamo",
+        "meu nome",
+        "meu nome é",
+        "meu nome e",
+        "eu sou",
+        "sou o",
+        "sou a",
+        "eu me chamo",
+        "chamo",
+        "pode me chamar de",
+        "sou"
+       ],
+       "reply": [
+        "Prazer em te conhecer!",
+        "Prazer! Que nome legal!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Prazer em te conhecer!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Eu me chamo... e o seu nome.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Quantos anos você tem?",
+      "E me diz, quantos anos você tem?"
+     ],
+     "fr": "Quel âge as-tu ?",
+     "choices": [
+      "Eu tenho seis anos",
+      "Eu tenho oito anos",
+      "Eu tenho dez anos"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "anos",
+        "ano",
+        "tenho",
+        "idade",
+        "aninhos",
+        "completei",
+        "faço",
+        "faco",
+        "vou fazer"
+       ],
+       "reply": [
+        "Que idade legal!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que idade legal!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Eu tenho oito anos."
+    },
+    "n3": {
+     "say": [
+      "Onde você mora?",
+      "E onde você mora?"
+     ],
+     "fr": "Où habites-tu ?",
+     "choices": [
+      "Eu moro no Brasil",
+      "Eu moro em Mônaco"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "moro",
+        "mora",
+        "vivo",
+        "eu moro",
+        "eu vivo",
+        "brasil",
+        "são paulo",
+        "sao paulo",
+        "rio de janeiro",
+        "rio",
+        "salvador",
+        "brasília",
+        "brasilia",
+        "recife",
+        "curitiba",
+        "belo horizonte",
+        "minas",
+        "bahia",
+        "mônaco",
+        "monaco",
+        "frança",
+        "franca",
+        "portugal"
+       ],
+       "reply": [
+        "Que lugar bonito!",
+        "Que legal! Deve ser um lugar bonito!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que lugar bonito!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Eu moro no Brasil.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "Do que você gosta?",
+      "E o que você gosta de fazer?"
+     ],
+     "fr": "Qu'est-ce que tu aimes ?",
+     "choices": [
+      "Eu gosto de futebol",
+      "Eu gosto de desenhar",
+      "Eu gosto de música"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "gosto",
+        "adoro",
+        "amo",
+        "curto",
+        "gosto de",
+        "eu gosto",
+        "eu adoro",
+        "eu amo",
+        "brincar",
+        "jogar",
+        "desenhar",
+        "pintar",
+        "cantar",
+        "dançar",
+        "dancar"
+       ],
+       "reply": [
+        "Eu também! Que legal!",
+        "Que divertido! Eu também gosto!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que legal!"
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Eu gosto de desenhar.",
+     "open": true
+    },
+    "n5": {
+     "say": [
+      "Foi muito legal conversar com você. Tchau!",
+      "Que bom conversar com você! Tchau!"
+     ],
+     "fr": "J'ai beaucoup aimé parler avec toi. Au revoir !",
+     "choices": [
+      "Tchau, Sensei!",
+      "Até logo!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "tchau",
+        "tchau tchau",
+        "xau",
+        "até logo",
+        "ate logo",
+        "até mais",
+        "ate mais",
+        "até a próxima",
+        "ate a proxima",
+        "até amanhã",
+        "ate amanha",
+        "adeus",
+        "bye",
+        "falou",
+        "flw",
+        "valeu",
+        "obrigado",
+        "obrigada",
+        "brigado",
+        "brigada",
+        "tchau sensei",
+        "até breve",
+        "ate breve"
+       ],
+       "reply": [
+        "Tchau! Até logo!",
+        "Tchau! Até breve!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Tchau! Até logo!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Tchau, Sensei!"
+    }
+   }
+  },
+  {
+   "id": "PT-D06",
+   "emoji": "🎨",
+   "titre": "Les couleurs",
+   "desc": "Reconnaître et dire les couleurs.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Vamos brincar com as cores! De que cor é o céu?",
+      "Hora das cores! De que cor é o céu?"
+     ],
+     "fr": "On joue avec les couleurs ! De quelle couleur est le ciel ?",
+     "choices": [
+      "Azul!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "azul",
+        "azul claro",
+        "azulzinho",
+        "celeste"
+       ],
+       "reply": [
+        "Isso! O céu é azul. Azul!",
+        "Muito bem! Azul!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "O céu é azul. Azul!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: O céu é azul."
+    },
+    "n2": {
+     "say": [
+      "De que cor é a banana?",
+      "E a banana, de que cor ela é?"
+     ],
+     "fr": "De quelle couleur est la banane ?",
+     "choices": [
+      "Amarela!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "amarelo",
+        "amarela",
+        "amarelinha",
+        "amarelinho"
+       ],
+       "reply": [
+        "Isso! A banana é amarela!",
+        "Muito bem! Amarela!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "A banana é amarela!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: A banana é amarela."
+    },
+    "n3": {
+     "say": [
+      "E a grama?",
+      "E de que cor é a grama?"
+     ],
+     "fr": "Et l'herbe ?",
+     "choices": [
+      "Verde!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "verde",
+        "verdinha",
+        "verdinho"
+       ],
+       "reply": [
+        "Isso! A grama é verde!",
+        "Muito bem! Verde!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "A grama é verde!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: A grama é verde."
+    },
+    "n4": {
+     "say": [
+      "Qual é a sua cor favorita?",
+      "De qual cor você mais gosta?"
+     ],
+     "fr": "Quelle est ta couleur préférée ?",
+     "choices": [
+      "Vermelho",
+      "Rosa",
+      "Roxo",
+      "Laranja"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não sei",
+        "nao sei",
+        "sei lá",
+        "sei la",
+        "nenhuma"
+       ],
+       "reply": [
+        "Sem problema! Eu gosto de todas as cores."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "vermelho",
+        "vermelha"
+       ],
+       "reply": [
+        "Vermelho! Como um morango. Hummm!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "rosa",
+        "rosinha",
+        "cor de rosa"
+       ],
+       "reply": [
+        "Rosa! Como um flamingo. Lindo!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "roxo",
+        "roxa",
+        "lilás",
+        "lilas",
+        "violeta"
+       ],
+       "reply": [
+        "Roxo! Como um mágico!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "laranja"
+       ],
+       "reply": [
+        "Laranja! Como uma laranja. Hahaha!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "azul",
+        "azul claro"
+       ],
+       "reply": [
+        "Azul! Como o mar. Lindo!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "verde"
+       ],
+       "reply": [
+        "Verde! Como a floresta."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "amarelo",
+        "amarela"
+       ],
+       "reply": [
+        "Amarelo! Como o sol!"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "preto",
+        "preta"
+       ],
+       "reply": [
+        "Preto! Como a noite cheia de estrelas."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "branco",
+        "branca"
+       ],
+       "reply": [
+        "Branco! Como as nuvens."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "marrom"
+       ],
+       "reply": [
+        "Marrom! Como chocolate. Hummm!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que cor bonita!"
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Minha cor favorita é rosa."
+    },
+    "n5": {
+     "say": [
+      "Muito bem! Você conhece as cores. Tchau!",
+      "Parabéns! Você sabe as cores. Tchau!"
+     ],
+     "fr": "Super ! Tu connais les couleurs. Au revoir !",
+     "choices": [
+      "Tchau!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "tchau",
+        "tchau tchau",
+        "xau",
+        "até logo",
+        "ate logo",
+        "até mais",
+        "ate mais",
+        "até a próxima",
+        "ate a proxima",
+        "até amanhã",
+        "ate amanha",
+        "adeus",
+        "bye",
+        "falou",
+        "flw",
+        "valeu",
+        "obrigado",
+        "obrigada",
+        "brigado",
+        "brigada",
+        "até breve",
+        "ate breve"
+       ],
+       "reply": [
+        "Até logo!",
+        "Tchau! Até breve!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Até logo!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Tchau, Sensei!"
+    }
+   }
+  },
+  {
+   "id": "PT-D07",
+   "emoji": "🐶",
+   "titre": "Les animaux",
+   "desc": "Dire le nom des animaux et parler de son animal.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Vamos falar de animais! Quem faz au au?",
+      "Hora dos bichos! Quem faz au au?"
+     ],
+     "fr": "On parle des animaux ! Qui fait ouaf ouaf ?",
+     "choices": [
+      "O cachorro!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cachorro",
+        "cachorros",
+        "cachorrinho",
+        "cão",
+        "cao",
+        "cadela",
+        "dog"
+       ],
+       "reply": [
+        "Isso! É o cachorro! Au au!",
+        "Muito bem! O cachorro! Au au!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "É o cachorro! Au au!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: O cachorro!"
+    },
+    "n2": {
+     "say": [
+      "Quem faz miau?",
+      "E quem faz miau?"
+     ],
+     "fr": "Qui fait miaou ?",
+     "choices": [
+      "O gato!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "gato",
+        "gatos",
+        "gatinho",
+        "gata",
+        "gatinha"
+       ],
+       "reply": [
+        "Isso! É o gato! Miau!",
+        "Muito bem! O gato! Miau!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "É o gato! Miau!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: O gato!"
+    },
+    "n3": {
+     "say": [
+      "Qual animal é enorme, cinza e tem uma tromba bem comprida?",
+      "Qual bicho é gigante, cinza e tem uma tromba comprida?"
+     ],
+     "fr": "Quel animal est énorme, gris et a une très longue trompe ?",
+     "choices": [
+      "O elefante!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "elefante",
+        "elefantes",
+        "elefantinho"
+       ],
+       "reply": [
+        "Isso! É o elefante!",
+        "Muito bem! O elefante!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "É o elefante!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: O elefante!"
+    },
+    "n4": {
+     "say": [
+      "Você tem um bichinho de estimação?",
+      "Você tem um animalzinho em casa?"
+     ],
+     "fr": "As-tu un animal de compagnie ?",
+     "choices": [
+      "Sim, eu tenho um cachorro",
+      "Sim, eu tenho um gato",
+      "Não"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "nenhum",
+        "nenhuma",
+        "não tenho",
+        "nao tenho",
+        "infelizmente não",
+        "infelizmente nao",
+        "ainda não",
+        "ainda nao"
+       ],
+       "reply": [
+        "Tudo bem! Um dia você vai ter um."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sim",
+        "tenho",
+        "eu tenho",
+        "cachorro",
+        "gato",
+        "claro",
+        "com certeza",
+        "uhum",
+        "aham",
+        "peixe",
+        "pássaro",
+        "passaro",
+        "coelho",
+        "hamster",
+        "tartaruga",
+        "cavalo",
+        "papagaio"
+       ],
+       "reply": [
+        "Que legal! Que sorte!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que legal!"
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Sim, eu tenho um gato. Ou: Não."
+    },
+    "n5": {
+     "say": [
+      "Qual é o seu animal favorito?",
+      "E qual é o seu bicho preferido?"
+     ],
+     "fr": "Quel est ton animal préféré ?",
+     "choices": [
+      "Eu amo leões",
+      "Eu amo cavalos",
+      "Eu amo coelhos"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "leão",
+        "leao",
+        "leões",
+        "leoes",
+        "leãozinho"
+       ],
+       "reply": [
+        "O leão! Grrr! O rei da selva. Tchau e até logo!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "cavalo",
+        "cavalos",
+        "pônei",
+        "ponei"
+       ],
+       "reply": [
+        "O cavalo! Que lindo! Tchau e até logo!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "coelho",
+        "coelhos",
+        "coelhinho"
+       ],
+       "reply": [
+        "O coelhinho! Pula, pula! Tchau e até logo!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "cachorro",
+        "cachorros",
+        "cachorrinho",
+        "cão",
+        "cao"
+       ],
+       "reply": [
+        "O cachorro! Au au! Tchau e até logo!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "gato",
+        "gatos",
+        "gatinho"
+       ],
+       "reply": [
+        "O gato! Miau! Tchau e até logo!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "onça",
+        "onca",
+        "onça pintada",
+        "onca pintada",
+        "tucano",
+        "arara",
+        "preguiça",
+        "preguica",
+        "capivara",
+        "boto",
+        "tamanduá",
+        "tamandua",
+        "macaco",
+        "mico"
+       ],
+       "reply": [
+        "Um bicho bem brasileiro! Que legal! Tchau e até logo!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "elefante",
+        "girafa",
+        "golfinho",
+        "tigre",
+        "urso",
+        "panda",
+        "tartaruga",
+        "pinguim",
+        "cobra",
+        "jacaré",
+        "jacare"
+       ],
+       "reply": [
+        "Que animal incrível! Tchau e até logo!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Boa escolha! Tchau e até logo!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Eu amo leões.",
+     "open": true
+    }
+   }
+  },
+  {
+   "id": "PT-D08",
+   "emoji": "🏫",
+   "titre": "À l'école",
+   "desc": "Parler de l'école, de sa matière préférée et de la récré.",
+   "niveau": "intermediaire",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oi! Você gosta de ir para a escola?",
+      "Oi! Me diz, você gosta da escola?"
+     ],
+     "fr": "Salut ! Tu aimes l'école ?",
+     "choices": [
+      "Sim, gosto muito!",
+      "Não muito"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "não muito",
+        "nao muito",
+        "não gosto",
+        "nao gosto",
+        "mais ou menos",
+        "nem tanto",
+        "odeio",
+        "detesto",
+        "chato",
+        "não gosto muito",
+        "nao gosto muito"
+       ],
+       "reply": [
+        "Às vezes a escola é difícil. Vamos conversar um pouquinho sobre ela."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "sim",
+        "gosto",
+        "gosto muito",
+        "claro",
+        "com certeza",
+        "adoro",
+        "amo",
+        "uhum",
+        "aham",
+        "muito",
+        "demais",
+        "eu gosto",
+        "amo a escola"
+       ],
+       "reply": [
+        "Que legal!",
+        "Que bom, fico feliz!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Entendi."
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Sim, eu gosto muito!"
+    },
+    "n2": {
+     "say": [
+      "Qual é a sua matéria favorita?",
+      "De qual matéria você mais gosta?"
+     ],
+     "fr": "Quelle est ta matière préférée ?",
+     "choices": [
+      "Eu gosto de matemática",
+      "Eu gosto de artes",
+      "Eu gosto de educação física"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "nenhuma",
+        "nenhum",
+        "não tenho",
+        "nao tenho",
+        "nada",
+        "não gosto de nenhuma",
+        "nao gosto de nenhuma"
+       ],
+       "reply": [
+        "Nenhuma? Entendi. Então vamos falar do recreio!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "matemática",
+        "matematica",
+        "mat",
+        "contas",
+        "cálculo",
+        "calculo"
+       ],
+       "reply": [
+        "Matemática! Que interessante!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "artes",
+        "arte",
+        "desenho",
+        "pintura",
+        "desenhar"
+       ],
+       "reply": [
+        "Artes! Que criativo!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "educação física",
+        "educacao fisica",
+        "ed física",
+        "ed fisica",
+        "esporte",
+        "esportes",
+        "futebol"
+       ],
+       "reply": [
+        "Educação física! Você gosta de se mexer!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "português",
+        "portugues",
+        "leitura",
+        "redação",
+        "redacao"
+       ],
+       "reply": [
+        "Português! Que legal!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "ciências",
+        "ciencias",
+        "biologia",
+        "história",
+        "historia",
+        "geografia",
+        "inglês",
+        "ingles",
+        "música",
+        "musica"
+       ],
+       "reply": [
+        "Que matéria interessante!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que interessante!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Eu gosto de matemática."
+    },
+    "n3": {
+     "say": [
+      "Por que você gosta dela?",
+      "E por que você gosta dessa matéria?"
+     ],
+     "fr": "Pourquoi tu aimes ça ?",
+     "choices": [
+      "Porque é divertido",
+      "Porque a professora é legal",
+      "Porque eu sou bom nisso"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "porque",
+        "por que",
+        "pois",
+        "divertido",
+        "legal",
+        "diversão",
+        "diversao",
+        "engraçado",
+        "engracado",
+        "fácil",
+        "facil",
+        "professora",
+        "professor",
+        "bom nisso",
+        "boa nisso",
+        "sou bom",
+        "sou boa"
+       ],
+       "reply": [
+        "Que ótimo motivo!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Entendi!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Porque é divertido.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "O que você faz no recreio?",
+      "E no recreio, o que você faz?"
+     ],
+     "fr": "Qu'est-ce que tu fais à la récré ?",
+     "choices": [
+      "Eu brinco com meus amigos",
+      "Eu converso com minhas amigas",
+      "Eu como meu lanche"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "brinco",
+        "brincar",
+        "jogo",
+        "jogar",
+        "converso",
+        "conversar",
+        "falo",
+        "lanche",
+        "como",
+        "comer",
+        "corro",
+        "correr",
+        "amigos",
+        "amigas",
+        "bola",
+        "futebol",
+        "pique",
+        "pega-pega"
+       ],
+       "reply": [
+        "Que divertido!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que divertido!"
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Eu brinco com meus amigos.",
+     "open": true
+    },
+    "n5": {
+     "say": [
+      "Você tem muita lição de casa?",
+      "Me diz, você tem muita lição de casa?"
+     ],
+     "fr": "Tu as beaucoup de devoirs ?",
+     "choices": [
+      "Sim, muita",
+      "Não, pouca"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "pouca",
+        "pouco",
+        "quase nada",
+        "não tenho",
+        "nao tenho",
+        "nenhuma",
+        "só um pouco",
+        "so um pouco",
+        "poucas",
+        "bem pouca"
+       ],
+       "reply": [
+        "Que sorte! Aproveite o tempo livre. Tchau!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sim",
+        "muita",
+        "muito",
+        "bastante",
+        "demais",
+        "tenho muita",
+        "um monte",
+        "montes",
+        "muitas",
+        "sempre",
+        "claro"
+       ],
+       "reply": [
+        "Força! Um pouquinho por dia ajuda. Tchau!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Tchau, até logo!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Sim, muita. Ou: Não, pouca."
+    }
+   }
+  },
+  {
+   "id": "PT-D09",
+   "emoji": "🛒",
+   "titre": "À la feira (le marché)",
+   "desc": "Demander des fruits et légumes à la feira, dire combien, payer en reais (cartão, dinheiro ou Pix).",
+   "niveau": "intermediaire",
+   "age_min": 6,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bom dia! Bem-vindo à feira. O que você vai querer hoje?",
+      "Oi, bom dia! As frutas estão fresquinhas hoje. O que vai ser?"
+     ],
+     "fr": "Bonjour ! Bienvenue à la feira (marché). Qu'est-ce que tu vas prendre aujourd'hui ?",
+     "choices": [
+      "Eu queria maçãs, por favor",
+      "Quero tomates, por favor"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "banana",
+        "bananas",
+        "banana prata",
+        "maçã",
+        "maca",
+        "maçãs",
+        "macas",
+        "laranja",
+        "laranjas",
+        "mamão",
+        "mamao",
+        "manga",
+        "mangas",
+        "abacaxi",
+        "uva",
+        "uvas",
+        "morango",
+        "morangos",
+        "melancia",
+        "pera",
+        "peras",
+        "limão",
+        "limao",
+        "limões",
+        "limoes",
+        "abacate",
+        "goiaba",
+        "caqui",
+        "melão",
+        "melao",
+        "fruta",
+        "frutas"
+       ],
+       "reply": [
+        "Hum, bem docinha e fresquinha!",
+        "Ótima escolha, essa fruta está uma delícia hoje!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "tomate",
+        "tomates",
+        "alface",
+        "pepino",
+        "pepinos",
+        "cenoura",
+        "cenouras",
+        "batata",
+        "batatas",
+        "cebola",
+        "cebolas",
+        "mandioca",
+        "abóbora",
+        "abobora",
+        "brócolis",
+        "brocolis",
+        "couve",
+        "milho",
+        "verdura",
+        "verduras",
+        "legume",
+        "legumes",
+        "salada"
+       ],
+       "reply": [
+        "Muito bem, saudável e fresquinho!",
+        "Ótima escolha, acabou de chegar da roça!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "eu queria",
+        "queria",
+        "quero",
+        "eu quero",
+        "eu gostaria",
+        "gostaria",
+        "me vê",
+        "me ve",
+        "me dá",
+        "me da",
+        "eu vou querer",
+        "vou querer",
+        "preciso",
+        "eu preciso",
+        "ovos",
+        "ovo",
+        "queijo",
+        "pão",
+        "pao",
+        "mel",
+        "flores",
+        "ervas",
+        "temperos"
+       ],
+       "reply": [
+        "Claro, pode deixar!",
+        "Sim, já vou separar!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Claro! Já vou separar.",
+       "Pode deixar!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Eu queria maçãs, por favor."
+    },
+    "n2": {
+     "say": [
+      "Quanto você quer?",
+      "E quanto você vai querer?"
+     ],
+     "fr": "Combien en veux-tu ?",
+     "choices": [
+      "Seis, por favor",
+      "Um quilo, por favor",
+      "Meio quilo"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "um",
+        "uma",
+        "uns",
+        "umas",
+        "dois",
+        "duas",
+        "três",
+        "tres",
+        "quatro",
+        "cinco",
+        "seis",
+        "sete",
+        "oito",
+        "nove",
+        "dez",
+        "onze",
+        "doze",
+        "treze",
+        "quatorze",
+        "catorze",
+        "quinze",
+        "dezesseis",
+        "dezessete",
+        "dezoito",
+        "dezenove",
+        "vinte",
+        "trinta",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "30",
+        "quilo",
+        "quilos",
+        "kilo",
+        "kg",
+        "meio quilo",
+        "meio kilo",
+        "meia",
+        "meia dúzia",
+        "meia duzia",
+        "dúzia",
+        "duzia",
+        "grama",
+        "gramas",
+        "unidade",
+        "unidades",
+        "uns poucos",
+        "um pouco",
+        "um pouquinho",
+        "alguns",
+        "algumas",
+        "por favor"
+       ],
+       "reply": [
+        "Certo, anotado!",
+        "Perfeito, já está na sacolinha!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Certo, anotado!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Um quilo, por favor."
+    },
+    "n3": {
+     "say": [
+      "Mais alguma coisa?",
+      "Vai querer mais alguma coisa?"
+     ],
+     "fr": "Autre chose ?",
+     "choices": [
+      "Sim, um abacaxi também",
+      "Não, obrigado, é só isso"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "nada",
+        "nada mais",
+        "só isso",
+        "so isso",
+        "é só isso",
+        "e so isso",
+        "é só",
+        "e so",
+        "só",
+        "so",
+        "isso mesmo",
+        "já está",
+        "ja esta",
+        "chega",
+        "basta",
+        "não obrigado",
+        "nao obrigado",
+        "mais nada",
+        "por hoje é só",
+        "por hoje e so"
+       ],
+       "reply": [
+        "Perfeito! Então vamos pagar."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sim",
+        "claro",
+        "quero",
+        "quero sim",
+        "também",
+        "tambem",
+        "mais",
+        "mais um",
+        "mais uma",
+        "pode ser",
+        "pode",
+        "ah sim",
+        "ainda",
+        "abacaxi",
+        "mamão",
+        "mamao",
+        "banana",
+        "bananas",
+        "laranja",
+        "laranjas",
+        "tomate",
+        "tomates",
+        "alface",
+        "ovos",
+        "queijo",
+        "pão",
+        "pao",
+        "mel",
+        "flores",
+        "couve",
+        "melancia",
+        "manga"
+       ],
+       "reply": [
+        "Boa ideia! Já separo. Agora vamos pagar."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Certo. Vamos pagar então."
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Não, obrigado, é só isso."
+    },
+    "n4": {
+     "say": [
+      "Fica doze reais. Como você quer pagar?",
+      "Pronto, são doze reais. Cartão, dinheiro ou Pix?"
+     ],
+     "fr": "Ça fait douze reais. Comment veux-tu payer ?",
+     "choices": [
+      "No cartão, por favor",
+      "Em dinheiro",
+      "Pelo Pix"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pix",
+        "pelo pix",
+        "no pix",
+        "qr code",
+        "qr",
+        "código",
+        "codigo",
+        "chave pix"
+       ],
+       "reply": [
+        "Pix, bem rápido! Aqui está o seu comprovante."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "cartão",
+        "cartao",
+        "no cartão",
+        "no cartao",
+        "débito",
+        "debito",
+        "crédito",
+        "credito",
+        "cartão de crédito",
+        "cartao de credito",
+        "cartão de débito",
+        "cartao de debito",
+        "aproximação",
+        "aproximacao",
+        "celular",
+        "telefone"
+       ],
+       "reply": [
+        "Obrigado! Aqui está a sua maquininha."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "dinheiro",
+        "em dinheiro",
+        "espécie",
+        "especie",
+        "notas",
+        "nota",
+        "moedas",
+        "moeda",
+        "cédula",
+        "cedula",
+        "trocado",
+        "real",
+        "reais"
+       ],
+       "reply": [
+        "Obrigado! Aqui está o seu troco."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Obrigado! Aqui está o seu recibo."
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Em dinheiro."
+    },
+    "n5": {
+     "say": [
+      "Você quer uma sacola?",
+      "Quer uma sacolinha para levar?"
+     ],
+     "fr": "Tu veux un sac ?",
+     "choices": [
+      "Sim, por favor",
+      "Não, obrigado. Eu trouxe a minha sacola"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "não precisa",
+        "nao precisa",
+        "não preciso",
+        "nao preciso",
+        "não quero",
+        "nao quero",
+        "trouxe",
+        "eu trouxe",
+        "trouxe a minha",
+        "minha sacola",
+        "minha ecobag",
+        "ecobag",
+        "sacola própria",
+        "sacola propria",
+        "carrinho",
+        "já tenho",
+        "ja tenho",
+        "não obrigado",
+        "nao obrigado",
+        "tenho a minha"
+       ],
+       "reply": [
+        "Que legal, isso ajuda o meio ambiente! Tenha um ótimo dia!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sim",
+        "quero",
+        "quero sim",
+        "por favor",
+        "pode ser",
+        "pode",
+        "claro",
+        "aceito",
+        "preciso",
+        "sim por favor",
+        "uma sacola",
+        "obrigado"
+       ],
+       "reply": [
+        "Aqui está. Tenha um ótimo dia!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Tenha um ótimo dia!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Não, obrigado. Eu trouxe a minha sacola."
+    }
+   }
+  },
+  {
+   "id": "PT-D10",
+   "emoji": "🗺️",
+   "titre": "Demander son chemin",
+   "desc": "Demander où se trouve un lieu à São Paulo (métro, musée, Avenida Paulista…) et comprendre la réponse.",
+   "niveau": "intermediaire",
+   "age_min": 6,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oi! Você precisa de ajuda? Aonde você quer ir?",
+      "Olá! Está perdido? Para onde você vai?"
+     ],
+     "fr": "Salut ! Tu as besoin d'aide ? Où veux-tu aller ?",
+     "choices": [
+      "Sim, por favor. Onde fica o metrô?",
+      "Onde fica o museu?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "metrô",
+        "metro",
+        "estação",
+        "estacao",
+        "estação de metrô",
+        "estacao de metro",
+        "rodoviária",
+        "rodoviaria",
+        "terminal",
+        "trem",
+        "estação de trem",
+        "estacao de trem"
+       ],
+       "reply": [
+        "O metrô? Siga sempre em frente e depois vire à esquerda."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "museu",
+        "museus",
+        "masp",
+        "pinacoteca",
+        "museu do ipiranga",
+        "ipiranga"
+       ],
+       "reply": [
+        "O museu? Siga sempre em frente e depois vire à esquerda."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "avenida paulista",
+        "paulista",
+        "avenida",
+        "a paulista"
+       ],
+       "reply": [
+        "A Avenida Paulista? Siga sempre em frente e depois vire à esquerda."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "praça",
+        "praca",
+        "mercado",
+        "mercadão",
+        "mercadao",
+        "centro",
+        "feira",
+        "catedral",
+        "praça da sé",
+        "praca da se"
+       ],
+       "reply": [
+        "A praça? Siga sempre em frente e depois vire à esquerda."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "parque",
+        "ibirapuera",
+        "parque ibirapuera",
+        "jardim",
+        "zoológico",
+        "zoologico"
+       ],
+       "reply": [
+        "O parque? Siga sempre em frente e depois vire à esquerda."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Então: siga sempre em frente e depois vire à esquerda."
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Onde fica o metrô, por favor?",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Você entendeu?",
+      "Ficou claro?"
+     ],
+     "fr": "Tu as compris ?",
+     "choices": [
+      "Sim: sempre em frente e depois à esquerda",
+      "Você pode repetir, por favor?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não entendi",
+        "nao entendi",
+        "não entendo",
+        "nao entendo",
+        "não ficou claro",
+        "nao ficou claro",
+        "repetir",
+        "pode repetir",
+        "repete",
+        "de novo",
+        "mais devagar",
+        "devagar",
+        "como",
+        "não sei",
+        "nao sei",
+        "não",
+        "nao"
+       ],
+       "reply": [
+        "Sem problema! Sempre em frente e depois à esquerda. É fácil!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "sim",
+        "entendi",
+        "claro",
+        "ficou claro",
+        "ok",
+        "certo",
+        "tá",
+        "ta",
+        "tá bom",
+        "ta bom",
+        "beleza",
+        "em frente",
+        "esquerda",
+        "à esquerda",
+        "a esquerda",
+        "sempre em frente",
+        "obrigado"
+       ],
+       "reply": [
+        "Ótimo! Você é rápido."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Tudo bem."
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Sim, sempre em frente e depois à esquerda."
+    },
+    "n3": {
+     "say": [
+      "São uns cinco minutos a pé. Você vai a pé ou de ônibus?",
+      "É pertinho, uns cinco minutos a pé. Você vai a pé ou pega o ônibus?"
+     ],
+     "fr": "C'est à environ cinq minutes à pied. Tu y vas à pied ou en bus ?",
+     "choices": [
+      "Eu vou a pé",
+      "Eu vou de ônibus"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "ônibus",
+        "onibus",
+        "de ônibus",
+        "de onibus",
+        "pego o ônibus",
+        "pego o onibus",
+        "busão",
+        "busao"
+       ],
+       "reply": [
+        "De ônibus? O ponto fica logo ali na esquina."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "metrô",
+        "metro",
+        "de metrô",
+        "de metro",
+        "trem"
+       ],
+       "reply": [
+        "De metrô? Também é uma boa ideia!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "a pé",
+        "a pe",
+        "andando",
+        "caminhando",
+        "caminhar",
+        "ando",
+        "vou a pé",
+        "vou a pe",
+        "pé",
+        "pe"
+       ],
+       "reply": [
+        "A pé? Ótimo, é bom para a saúde!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "bicicleta",
+        "bike",
+        "de bicicleta",
+        "patinete",
+        "skate",
+        "moto",
+        "carro",
+        "de carro",
+        "uber"
+       ],
+       "reply": [
+        "Boa ideia! Vá com cuidado!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Certo."
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Eu vou a pé."
+    },
+    "n4": {
+     "say": [
+      "O que a gente diz quando alguém ajuda a gente?",
+      "E o que a gente fala quando alguém nos ajuda?"
+     ],
+     "fr": "Qu'est-ce qu'on dit quand quelqu'un nous aide ?",
+     "choices": [
+      "Muito obrigado!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "obrigado",
+        "obrigada",
+        "muito obrigado",
+        "muito obrigada",
+        "valeu",
+        "brigado",
+        "brigada",
+        "agradeço",
+        "agradeco",
+        "gratidão",
+        "gratidao"
+       ],
+       "reply": [
+        "De nada! Tenha um ótimo dia!",
+        "Imagina! Boa viagem!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "De nada! Tenha um ótimo dia!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Muito obrigado!"
+    }
+   }
+  },
+  {
+   "id": "PT-D11",
+   "emoji": "🩺",
+   "titre": "Chez le médecin",
+   "desc": "Expliquer qu'on est un peu enrhumé et comprendre les conseils simples de la doutora.",
+   "niveau": "avance",
+   "age_min": 9,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bom dia. Entre e sente-se. O que você está sentindo?",
+      "Olá, pode entrar. Sente-se aí. O que está acontecendo?"
+     ],
+     "fr": "Bonjour. Entre et assieds-toi. Qu'est-ce que tu ressens ?",
+     "choices": [
+      "Estou com um resfriadinho",
+      "Meu nariz está entupido",
+      "Minha garganta está doendo um pouco"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "resfriado",
+        "resfriadinho",
+        "gripado",
+        "gripe",
+        "gripezinha",
+        "estou doente",
+        "doente",
+        "mal",
+        "mal estar"
+       ],
+       "reply": [
+        "Um resfriado, entendi. Vamos ver."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "nariz",
+        "nariz entupido",
+        "entupido",
+        "nariz tapado",
+        "coriza",
+        "escorrendo",
+        "nariz escorrendo",
+        "espirro",
+        "espirrando"
+       ],
+       "reply": [
+        "Nariz entupido é chato mesmo. Vamos ver."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "garganta",
+        "dor de garganta",
+        "doendo",
+        "dói",
+        "doi",
+        "dor",
+        "engolir",
+        "rouco"
+       ],
+       "reply": [
+        "Garganta doendo, entendi. Deixa eu olhar."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "tosse",
+        "tossindo",
+        "tossir",
+        "febre",
+        "cabeça",
+        "cabeca",
+        "dor de cabeça",
+        "dor de cabeca"
+       ],
+       "reply": [
+        "Hum, entendi. Vamos examinar."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Entendi. Vamos ver."
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Estou com um resfriadinho.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Desde quando você está assim?",
+      "Há quanto tempo você se sente assim?"
+     ],
+     "fr": "Depuis quand te sens-tu comme ça ?",
+     "choices": [
+      "Desde ontem",
+      "Há dois dias",
+      "Desde hoje de manhã"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "desde",
+        "ontem",
+        "anteontem",
+        "hoje",
+        "hoje de manhã",
+        "hoje de manha",
+        "de manhã",
+        "de manha",
+        "há",
+        "ha",
+        "dois dias",
+        "três dias",
+        "tres dias",
+        "uma semana",
+        "semana",
+        "dia",
+        "dias",
+        "noite",
+        "ontem à noite",
+        "ontem a noite",
+        "agora"
+       ],
+       "reply": [
+        "Certo, obrigada por me contar.",
+        "Entendi, então começou há pouco tempo."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Certo, obrigada."
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Desde ontem."
+    },
+    "n3": {
+     "say": [
+      "Você dorme bem à noite?",
+      "E à noite, você consegue dormir bem?"
+     ],
+     "fr": "Tu dors bien la nuit ?",
+     "choices": [
+      "Sim, eu durmo bem",
+      "Não muito bem"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "mal",
+        "não muito",
+        "nao muito",
+        "não muito bem",
+        "nao muito bem",
+        "pouco",
+        "durmo mal",
+        "acordo",
+        "acordo muito",
+        "tosse à noite",
+        "tosse a noite",
+        "não consigo",
+        "nao consigo",
+        "difícil",
+        "dificil"
+       ],
+       "reply": [
+        "Hum, dormir mal atrapalha. Vamos cuidar disso."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "sim",
+        "durmo",
+        "durmo bem",
+        "bem",
+        "muito bem",
+        "tranquilo",
+        "normal",
+        "consigo",
+        "como um bebê",
+        "como um bebe",
+        "sim durmo"
+       ],
+       "reply": [
+        "Que bom, dormir bem ajuda a melhorar."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Certo."
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Sim, eu durmo bem."
+    },
+    "n4": {
+     "say": [
+      "Meu conselho: descanse, beba bastante água e agasalhe-se bem. Ficou claro?",
+      "Então, o que eu recomendo é descansar, beber água e se agasalhar. Entendeu?"
+     ],
+     "fr": "Mon conseil : repose-toi, bois beaucoup d'eau et couvre-toi bien. C'est clair ?",
+     "choices": [
+      "Sim, obrigado, doutora",
+      "Posso ir à escola?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não entendi",
+        "nao entendi",
+        "não ficou claro",
+        "nao ficou claro",
+        "não entendo",
+        "nao entendo",
+        "repetir",
+        "pode repetir",
+        "de novo"
+       ],
+       "reply": [
+        "Claro, vou repetir: descanse, beba água e agasalhe-se."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "escola",
+        "aula",
+        "colégio",
+        "colegio",
+        "faculdade",
+        "ir à escola",
+        "ir a escola",
+        "ir para a escola",
+        "posso ir",
+        "posso"
+       ],
+       "reply": [
+        "Hoje é melhor ficar em casa. Se melhorar, amanhã você volta."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sim",
+        "entendi",
+        "claro",
+        "ficou claro",
+        "ok",
+        "certo",
+        "tá",
+        "ta",
+        "tá bom",
+        "ta bom",
+        "obrigado",
+        "obrigada",
+        "doutora",
+        "doutor",
+        "beleza",
+        "vou descansar",
+        "vou fazer"
+       ],
+       "reply": [
+        "Muito bem, é só seguir os conselhos."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Certo."
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Sim, obrigado, doutora."
+    },
+    "n5": {
+     "say": [
+      "Pronto, terminamos. Melhoras!",
+      "Acabamos por hoje. Melhoras, viu?"
+     ],
+     "fr": "C'est fini. Remets-toi vite !",
+     "choices": [
+      "Obrigado. Tchau!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "obrigado",
+        "obrigada",
+        "valeu",
+        "tchau",
+        "até logo",
+        "ate logo",
+        "até mais",
+        "ate mais",
+        "até a próxima",
+        "ate a proxima",
+        "adeus",
+        "brigado",
+        "tchau tchau",
+        "doutora",
+        "doutor"
+       ],
+       "reply": [
+        "De nada! Melhoras e até a próxima!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Melhoras!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Obrigado. Tchau!"
+    }
+   }
+  },
+  {
+   "id": "PT-D12",
+   "emoji": "🎂",
+   "titre": "Organiser un anniversaire",
+   "desc": "Proposer des idées, choisir la nourriture (brigadeiro, coxinha…) et les jeux (caça ao tesouro, dança das cadeiras…).",
+   "niveau": "avance",
+   "age_min": 9,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "No sábado que vem é o meu aniversário! Você me ajuda a organizar a festa?",
+      "Sábado que vem eu faço aniversário! Pode me ajudar com a festa?"
+     ],
+     "fr": "Samedi prochain, c'est mon anniversaire ! Tu m'aides à organiser la fête ?",
+     "choices": [
+      "Claro!",
+      "Tá bom, do que você precisa?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "não posso",
+        "nao posso",
+        "agora não",
+        "agora nao",
+        "sem tempo",
+        "não quero",
+        "nao quero"
+       ],
+       "reply": [
+        "Poxa… mas tudo bem, me dê só umas ideias!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "sim",
+        "claro",
+        "com certeza",
+        "claro que sim",
+        "ajudo",
+        "eu ajudo",
+        "te ajudo",
+        "posso",
+        "pode ser",
+        "tá bom",
+        "ta bom",
+        "tá",
+        "ta",
+        "vamos",
+        "bora",
+        "ok",
+        "beleza",
+        "do que você precisa",
+        "do que voce precisa",
+        "do que precisa"
+       ],
+       "reply": [
+        "Oba, muito obrigado!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Obrigado!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Claro, eu ajudo você!"
+    },
+    "n2": {
+     "say": [
+      "Quantas pessoas eu convido?",
+      "Quantos amigos eu chamo para a festa?"
+     ],
+     "fr": "Combien de personnes j'invite ?",
+     "choices": [
+      "Convide dez amigos",
+      "Mais ou menos quinze"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "um",
+        "uma",
+        "uns",
+        "umas",
+        "dois",
+        "duas",
+        "três",
+        "tres",
+        "quatro",
+        "cinco",
+        "seis",
+        "sete",
+        "oito",
+        "nove",
+        "dez",
+        "onze",
+        "doze",
+        "treze",
+        "quatorze",
+        "catorze",
+        "quinze",
+        "dezesseis",
+        "dezessete",
+        "dezoito",
+        "dezenove",
+        "vinte",
+        "trinta",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "30",
+        "amigos",
+        "pessoas",
+        "convidados",
+        "convide",
+        "chame",
+        "mais ou menos",
+        "turma",
+        "classe",
+        "sala toda",
+        "todos",
+        "a turma toda",
+        "muitos",
+        "poucos"
+       ],
+       "reply": [
+        "Boa ideia, assim a festa fica animada!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Boa ideia!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Convide dez amigos."
+    },
+    "n3": {
+     "say": [
+      "O que a gente vai comer?",
+      "E para comer, o que a gente vai servir?"
+     ],
+     "fr": "Qu'est-ce qu'on mange ?",
+     "choices": [
+      "Pizza e bolo de chocolate",
+      "Coxinha e brigadeiro"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "brigadeiro",
+        "brigadeiros",
+        "beijinho",
+        "docinhos",
+        "docinho",
+        "coxinha",
+        "coxinhas",
+        "salgadinho",
+        "salgadinhos",
+        "pão de queijo",
+        "pao de queijo",
+        "pastel",
+        "brigadeirão",
+        "brigadeirao"
+       ],
+       "reply": [
+        "Hum, brigadeiro é a minha paixão!",
+        "Coxinha e docinhos, que delícia!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "pizza",
+        "pizzas",
+        "bolo",
+        "bolo de chocolate",
+        "chocolate",
+        "cachorro quente",
+        "cachorro-quente",
+        "hambúrguer",
+        "hamburguer",
+        "sorvete",
+        "doces",
+        "doce",
+        "refrigerante",
+        "suco",
+        "salada de frutas",
+        "salgados",
+        "lanche",
+        "sanduíche",
+        "sanduiche"
+       ],
+       "reply": [
+        "Que delícia! Pizza e bolo, ninguém resiste.",
+        "Hum, que delícia! Já estou com água na boca."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que delícia!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Pizza e bolo de chocolate."
+    },
+    "n4": {
+     "say": [
+      "Quais brincadeiras a gente pode fazer?",
+      "E que jogos a gente vai brincar na festa?"
+     ],
+     "fr": "À quels jeux pouvons-nous jouer ?",
+     "choices": [
+      "Caça ao tesouro",
+      "Dança das cadeiras",
+      "Batata quente"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "caça ao tesouro",
+        "caca ao tesouro",
+        "tesouro",
+        "dança das cadeiras",
+        "danca das cadeiras",
+        "cadeiras",
+        "batata quente",
+        "batata",
+        "pique esconde",
+        "pique-esconde",
+        "esconde-esconde",
+        "esconde",
+        "pique",
+        "estátua",
+        "estatua",
+        "cabo de guerra",
+        "pula pula",
+        "pula-pula",
+        "futebol",
+        "bola",
+        "jogo",
+        "jogos",
+        "brincadeira",
+        "brincadeiras",
+        "videogame",
+        "karaokê",
+        "karaoke",
+        "música",
+        "musica",
+        "dançar",
+        "dancar",
+        "pescaria",
+        "bingo",
+        "jogo da memória",
+        "jogo da memoria"
+       ],
+       "reply": [
+        "Fantástico! Vai ser muito divertido!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Fantástico!"
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Caça ao tesouro."
+    },
+    "n5": {
+     "say": [
+      "Você vem à minha festa?",
+      "Então, você vem à minha festa?"
+     ],
+     "fr": "Tu viendras à ma fête ?",
+     "choices": [
+      "Sim, com certeza!",
+      "Sinto muito, não posso"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "com certeza",
+        "certeza",
+        "claro que sim",
+        "sem dúvida",
+        "sem duvida",
+        "vou adorar",
+        "eu vou adorar",
+        "não perco",
+        "nao perco",
+        "pode contar comigo",
+        "conte comigo",
+        "estarei lá",
+        "estarei la"
+       ],
+       "reply": [
+        "Que ótimo! Até sábado!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "talvez",
+        "quem sabe",
+        "vou ver",
+        "vou tentar",
+        "preciso perguntar",
+        "tenho que perguntar",
+        "perguntar aos meus pais",
+        "perguntar para minha mãe",
+        "perguntar para minha mae",
+        "depende",
+        "espero",
+        "tomara",
+        "não sei",
+        "nao sei"
+       ],
+       "reply": [
+        "Tomara que sim! Pergunte aos seus pais."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "não",
+        "nao",
+        "não posso",
+        "nao posso",
+        "sinto muito",
+        "infelizmente",
+        "desculpa",
+        "desculpe",
+        "não vou",
+        "nao vou",
+        "não consigo",
+        "nao consigo",
+        "não dá",
+        "nao da",
+        "lamento"
+       ],
+       "reply": [
+        "Ah, que pena! Fica para o próximo aniversário."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sim",
+        "claro",
+        "vou",
+        "eu vou",
+        "eu venho",
+        "venho",
+        "com prazer",
+        "pode ser",
+        "ok",
+        "beleza",
+        "tá",
+        "ta",
+        "tá bom",
+        "ta bom",
+        "quero",
+        "quero ir",
+        "bora",
+        "vamos"
+       ],
+       "reply": [
+        "Oba! Até sábado!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Até sábado!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Sim, com certeza!"
+    }
+   }
+  },
+  {
+   "id": "PT-D13",
+   "emoji": "🏨",
+   "titre": "Réserver un hôtel à Rio",
+   "desc": "Réserver une chambre par téléphone, avec politesse : nuits, personnes, vue sur la mer.",
+   "niveau": "avance",
+   "age_min": 11,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Boa noite, Hotel Sensei, Rio de Janeiro. Em que posso ajudar?",
+      "Hotel Sensei, boa noite. Como posso ajudar?"
+     ],
+     "fr": "Bonsoir, Hôtel Sensei, Rio de Janeiro. Comment puis-je vous aider ?",
+     "choices": [
+      "Eu gostaria de reservar um quarto, por favor"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "reservar",
+        "reserva",
+        "reservas",
+        "quarto",
+        "quartos",
+        "hospedagem",
+        "hospedar",
+        "vaga",
+        "diária",
+        "diaria",
+        "estadia",
+        "gostaria",
+        "queria",
+        "preciso de um quarto",
+        "tem quarto"
+       ],
+       "reply": [
+        "Com muito prazer."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Com muito prazer."
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Eu gostaria de reservar um quarto, por favor."
+    },
+    "n2": {
+     "say": [
+      "Para quantas noites?",
+      "Quantas noites o senhor ou a senhora vai ficar?"
+     ],
+     "fr": "Pour combien de nuits ?",
+     "choices": [
+      "Para três noites",
+      "Só uma noite"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "um",
+        "uma",
+        "uns",
+        "umas",
+        "dois",
+        "duas",
+        "três",
+        "tres",
+        "quatro",
+        "cinco",
+        "seis",
+        "sete",
+        "oito",
+        "nove",
+        "dez",
+        "onze",
+        "doze",
+        "treze",
+        "quatorze",
+        "catorze",
+        "quinze",
+        "dezesseis",
+        "dezessete",
+        "dezoito",
+        "dezenove",
+        "vinte",
+        "trinta",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "30",
+        "noite",
+        "noites",
+        "diária",
+        "diaria",
+        "diarias",
+        "diárias",
+        "só uma",
+        "so uma",
+        "fim de semana",
+        "final de semana",
+        "semana",
+        "uma semana",
+        "dias",
+        "dia"
+       ],
+       "reply": [
+        "Muito bem, anotado."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem."
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Para três noites."
+    },
+    "n3": {
+     "say": [
+      "Para quantas pessoas?",
+      "E quantas pessoas vão ficar no quarto?"
+     ],
+     "fr": "Pour combien de personnes ?",
+     "choices": [
+      "Dois adultos e duas crianças",
+      "Só para mim"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "um",
+        "uma",
+        "uns",
+        "umas",
+        "dois",
+        "duas",
+        "três",
+        "tres",
+        "quatro",
+        "cinco",
+        "seis",
+        "sete",
+        "oito",
+        "nove",
+        "dez",
+        "onze",
+        "doze",
+        "treze",
+        "quatorze",
+        "catorze",
+        "quinze",
+        "dezesseis",
+        "dezessete",
+        "dezoito",
+        "dezenove",
+        "vinte",
+        "trinta",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "30",
+        "pessoa",
+        "pessoas",
+        "adulto",
+        "adultos",
+        "criança",
+        "crianca",
+        "crianças",
+        "criancas",
+        "filhos",
+        "filho",
+        "filha",
+        "família",
+        "familia",
+        "só eu",
+        "so eu",
+        "só para mim",
+        "so para mim",
+        "sozinho",
+        "sozinha",
+        "casal",
+        "eu e minha família",
+        "eu e minha familia",
+        "nós",
+        "nos"
+       ],
+       "reply": [
+        "Perfeito, anotado."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Perfeito."
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Dois adultos e duas crianças."
+    },
+    "n4": {
+     "say": [
+      "O senhor ou a senhora gostaria de um quarto com vista para o mar? Custa vinte reais a mais por noite.",
+      "Temos quartos com vista para a praia. São vinte reais a mais por noite. Gostaria?"
+     ],
+     "fr": "Souhaitez-vous une chambre avec vue sur la mer ? C'est vingt reais de plus par nuit.",
+     "choices": [
+      "Sim, por favor",
+      "Não, obrigado"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "não obrigado",
+        "nao obrigado",
+        "não precisa",
+        "nao precisa",
+        "sem vista",
+        "prefiro sem",
+        "muito caro",
+        "caro",
+        "normal",
+        "comum",
+        "o mais barato",
+        "mais barato"
+       ],
+       "reply": [
+        "Sem problema, então ficará num quarto comum."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sim",
+        "claro",
+        "quero",
+        "sim por favor",
+        "pode ser",
+        "gostaria",
+        "com vista",
+        "vista para o mar",
+        "vista",
+        "mar",
+        "praia",
+        "ótimo",
+        "otimo",
+        "certo",
+        "ok",
+        "beleza"
+       ],
+       "reply": [
+        "Excelente escolha, a vista é linda!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem."
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Sim, por favor. Ou: Não, obrigado."
+    },
+    "n5": {
+     "say": [
+      "Pode me dizer o seu nome, por favor?",
+      "Em nome de quem fica a reserva?"
+     ],
+     "fr": "Pouvez-vous me dire votre nom, s'il vous plaît ?",
+     "choices": [
+      "Meu nome é {name}",
+      "Em nome de {name}"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "meu nome",
+        "nome",
+        "me chamo",
+        "chamo",
+        "em nome de",
+        "em nome",
+        "sou",
+        "sou o",
+        "sou a",
+        "eu sou"
+       ],
+       "reply": [
+        "Obrigado. O seu quarto está reservado. Boa estadia no Rio!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Obrigado. O seu quarto está reservado. Boa estadia no Rio!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Meu nome é … .",
+     "open": true
+    }
+   }
+  },
+  {
+   "id": "PT-D14",
+   "emoji": "💼",
+   "titre": "L'entretien",
+   "desc": "Se présenter et parler de ses qualités pour un petit boulot d'été dans une sorveteria (glacier), avec politesse.",
+   "niveau": "courant",
+   "age_min": 11,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Boa tarde, obrigado por ter vindo. Apresente-se, por favor.",
+      "Boa tarde, muito prazer. Fale um pouco sobre você, por favor."
+     ],
+     "fr": "Bonjour, merci d'être venu. Présente-toi, s'il te plaît.",
+     "choices": [
+      "Meu nome é {name} e tenho dezesseis anos",
+      "Estudo no ensino médio e gosto de trabalhar com pessoas"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "meu nome",
+        "me chamo",
+        "chamo",
+        "tenho",
+        "anos",
+        "sou",
+        "eu sou",
+        "estudo",
+        "ensino médio",
+        "ensino medio",
+        "colégio",
+        "colegio",
+        "escola",
+        "gosto",
+        "gosto de trabalhar",
+        "trabalhar com pessoas",
+        "pessoas",
+        "dezesseis",
+        "dezessete",
+        "quinze",
+        "dezoito"
+       ],
+       "reply": [
+        "Prazer em conhecer você."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Prazer em conhecer você."
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Meu nome é … e tenho dezesseis anos.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Por que você quer este trabalho de férias?",
+      "Por que você se interessou por este trabalho de verão?"
+     ],
+     "fr": "Pourquoi veux-tu ce travail d'été ?",
+     "choices": [
+      "Porque quero ganhar experiência",
+      "Porque gosto de ajudar os clientes"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "porque",
+        "por que",
+        "pois",
+        "experiência",
+        "experiencia",
+        "aprender",
+        "aprendizado",
+        "ganhar experiência",
+        "ganhar experiencia",
+        "ajudar",
+        "ajudar os clientes",
+        "clientes",
+        "cliente",
+        "dinheiro",
+        "ganhar dinheiro",
+        "independência",
+        "independencia",
+        "gosto",
+        "quero",
+        "sorvete",
+        "gosto de sorvete",
+        "crescer"
+       ],
+       "reply": [
+        "Entendi, é um ótimo motivo."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Entendi."
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Porque quero ganhar experiência."
+    },
+    "n3": {
+     "say": [
+      "Quais são os seus pontos fortes?",
+      "Quais são as suas maiores qualidades?"
+     ],
+     "fr": "Quels sont tes points forts ?",
+     "choices": [
+      "Sou responsável e pontual",
+      "Trabalho bem em equipe"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "responsável",
+        "responsavel",
+        "pontual",
+        "pontualidade",
+        "dedicado",
+        "dedicada",
+        "organizado",
+        "organizada",
+        "educado",
+        "educada",
+        "simpático",
+        "simpatico",
+        "simpática",
+        "simpatica",
+        "paciente",
+        "criativo",
+        "criativa",
+        "comunicativo",
+        "comunicativa",
+        "equipe",
+        "em equipe",
+        "time",
+        "trabalho em equipe",
+        "aprendo rápido",
+        "aprendo rapido",
+        "esforçado",
+        "esforcado",
+        "esforcada",
+        "honesto",
+        "honesta",
+        "sorridente",
+        "atencioso",
+        "atenciosa",
+        "qualidades",
+        "forte"
+       ],
+       "reply": [
+        "Muito bem, isso é importante."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem."
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Sou responsável e pontual."
+    },
+    "n4": {
+     "say": [
+      "Conte uma situação difícil e como você resolveu.",
+      "Fale sobre um momento difícil e o que você fez para resolver."
+     ],
+     "fr": "Raconte une situation difficile et comment tu l'as résolue.",
+     "choices": [
+      "Eu tinha muitas provas, então fiz um plano",
+      "Fiquei calmo e pedi ajuda"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "plano",
+        "fiz um plano",
+        "planejei",
+        "planejar",
+        "planejamento",
+        "organizei",
+        "organização",
+        "organizacao",
+        "calmo",
+        "calma",
+        "fiquei calmo",
+        "fiquei calma",
+        "pedi ajuda",
+        "ajuda",
+        "pedi",
+        "conversei",
+        "provas",
+        "prova",
+        "trabalho de escola",
+        "estudei",
+        "resolvi",
+        "respirei"
+       ],
+       "reply": [
+        "Obrigado por compartilhar isso comigo."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Obrigado por contar."
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: Fiquei calmo e pedi ajuda."
+    },
+    "n5": {
+     "say": [
+      "Você tem alguma pergunta para mim?",
+      "Quer me fazer alguma pergunta?"
+     ],
+     "fr": "As-tu une question pour moi ?",
+     "choices": [
+      "Quando o trabalho começa?",
+      "Qual é o horário de trabalho?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "quando",
+        "começa",
+        "comeca",
+        "começo",
+        "comeco",
+        "início",
+        "inicio",
+        "horário",
+        "horario",
+        "horários",
+        "horarios",
+        "a que horas",
+        "que horas",
+        "quantas horas",
+        "qual",
+        "quanto",
+        "salário",
+        "salario",
+        "pagamento",
+        "uniforme",
+        "como",
+        "onde",
+        "dias",
+        "folga"
+       ],
+       "reply": [
+        "Boa pergunta! Posso responder: o trabalho começa na segunda-feira, das nove às três."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "não",
+        "nao",
+        "nenhuma",
+        "nenhuma pergunta",
+        "não tenho",
+        "nao tenho",
+        "tudo claro",
+        "tudo certo",
+        "está tudo claro",
+        "esta tudo claro",
+        "obrigado",
+        "obrigada",
+        "não obrigado",
+        "nao obrigado",
+        "por enquanto não",
+        "por enquanto nao"
+       ],
+       "reply": [
+        "Tudo bem. Obrigado pelo seu tempo!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Obrigado pelo seu tempo!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Quando o trabalho começa?"
+    }
+   }
+  },
+  {
+   "id": "PT-D15",
+   "emoji": "💬",
+   "titre": "Donner son avis",
+   "desc": "Dire si on est d'accord, donner des raisons, voir les deux côtés.",
+   "niveau": "courant",
+   "age_min": 9,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Algumas pessoas acham que não deveria ter lição de casa no fim de semana. O que você acha?",
+      "Tem gente que pensa que fim de semana não é dia de lição de casa. E você, o que acha?"
+     ],
+     "fr": "Certaines personnes pensent qu'il ne devrait pas y avoir de devoirs le week-end. Qu'en penses-tu ?",
+     "choices": [
+      "Eu concordo, porque a gente precisa descansar",
+      "Eu não concordo, porque a lição ajuda a aprender"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não concordo",
+        "nao concordo",
+        "discordo",
+        "sou contra",
+        "não acho",
+        "nao acho",
+        "não penso",
+        "nao penso",
+        "não sou a favor",
+        "nao sou a favor",
+        "acho que deve ter",
+        "deve ter lição",
+        "deve ter licao",
+        "ajuda a aprender",
+        "lição ajuda",
+        "licao ajuda"
+       ],
+       "reply": [
+        "Entendi, para você a prática ajuda a aprender."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "concordo",
+        "eu concordo",
+        "de acordo",
+        "estou de acordo",
+        "sou a favor",
+        "acho que sim",
+        "com certeza",
+        "também acho",
+        "tambem acho",
+        "descansar",
+        "descanso",
+        "precisa descansar",
+        "não deveria ter",
+        "nao deveria ter",
+        "sem lição",
+        "sem licao"
+       ],
+       "reply": [
+        "Entendi, o descanso também é importante.",
+        "Faz sentido, fim de semana é para recarregar as energias."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Entendi."
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Eu concordo, porque a gente precisa descansar."
+    },
+    "n2": {
+     "say": [
+      "Você pode me dar um motivo?",
+      "Por que você pensa assim? Pode dar um motivo?"
+     ],
+     "fr": "Tu peux me donner une raison ?",
+     "choices": [
+      "Na minha opinião, o fim de semana é para a família",
+      "Acho que treinar um pouco ajuda a memorizar"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "na minha opinião",
+        "na minha opiniao",
+        "acho",
+        "acho que",
+        "penso",
+        "penso que",
+        "creio",
+        "porque",
+        "pois",
+        "por causa",
+        "motivo",
+        "razão",
+        "razao",
+        "família",
+        "familia",
+        "amigos",
+        "brincar",
+        "descansar",
+        "treinar",
+        "memorizar",
+        "praticar",
+        "estudar",
+        "aprender",
+        "esporte",
+        "lazer",
+        "saúde",
+        "saude",
+        "cansado",
+        "cansaço",
+        "cansaco"
+       ],
+       "reply": [
+        "Esse é um bom argumento."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bom argumento."
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Na minha opinião, o fim de semana é para a família."
+    },
+    "n3": {
+     "say": [
+      "E o que diria alguém que não concorda com você?",
+      "E uma pessoa com outra opinião, o que ela diria?"
+     ],
+     "fr": "Et que dirait quelqu'un qui n'est pas d'accord avec toi ?",
+     "choices": [
+      "Alguém poderia dizer que…",
+      "Por outro lado…"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "poderia dizer",
+        "alguém poderia",
+        "alguem poderia",
+        "poderiam dizer",
+        "por outro lado",
+        "em contrapartida",
+        "outra pessoa",
+        "outra pessoa diria",
+        "talvez",
+        "diria que",
+        "diriam",
+        "alguém diria",
+        "alguem diria",
+        "pode ser que",
+        "a pessoa"
+       ],
+       "reply": [
+        "Muito bem pensado."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bem pensado."
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Alguém poderia dizer que…"
+    },
+    "n4": {
+     "say": [
+      "Então, qual é a sua opinião final?",
+      "No fim das contas, o que você pensa?"
+     ],
+     "fr": "Alors, quel est ton avis final ?",
+     "choices": [
+      "No geral, eu acho que…",
+      "Resumindo…"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no geral",
+        "em geral",
+        "resumindo",
+        "em resumo",
+        "enfim",
+        "concluindo",
+        "em conclusão",
+        "em conclusao",
+        "no fim das contas",
+        "portanto",
+        "por isso",
+        "então",
+        "entao",
+        "acho",
+        "penso",
+        "minha opinião",
+        "minha opiniao",
+        "no final"
+       ],
+       "reply": [
+        "Muito bem argumentado!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem argumentado!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: No geral, eu acho que…"
+    }
+   }
+  },
+  {
+   "id": "PT-D16",
+   "emoji": "✈️",
+   "titre": "Raconter un voyage",
+   "desc": "Raconter un voyage au passé ou décrire un voyage de rêve.",
+   "niveau": "courant",
+   "age_min": 9,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Você já viajou para outro país?",
+      "Já foi para o exterior alguma vez?"
+     ],
+     "fr": "As-tu déjà voyagé à l'étranger ?",
+     "choices": [
+      "Sim, no ano passado eu fui para a Argentina",
+      "Não, nunca"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "nunca",
+        "ainda não",
+        "ainda nao",
+        "nenhuma vez",
+        "nunca fui",
+        "nunca viajei",
+        "não viajei",
+        "nao viajei"
+       ],
+       "reply": [
+        "Tudo bem! Então podemos sonhar com uma viagem."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "sim",
+        "já",
+        "ja",
+        "claro",
+        "fui",
+        "viajei",
+        "ano passado",
+        "no ano passado",
+        "uma vez",
+        "algumas vezes",
+        "várias vezes",
+        "varias vezes",
+        "já fui",
+        "ja fui",
+        "férias",
+        "ferias"
+       ],
+       "reply": [
+        "Que legal! Deve ter sido incrível."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que interessante!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Sim, no ano passado eu fui para a Argentina."
+    },
+    "n2": {
+     "say": [
+      "Qual lugar você visitou, ou para onde você gostaria de viajar?",
+      "Que lugar você conheceu? Ou para onde você sonha em ir?"
+     ],
+     "fr": "Quel endroit as-tu visité, ou bien où aimerais-tu aller ?",
+     "choices": [
+      "Eu fui para Buenos Aires",
+      "Eu gostaria de viajar para o Japão"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "visitei",
+        "fui",
+        "fui para",
+        "fui a",
+        "conheci",
+        "gostaria",
+        "queria",
+        "quero",
+        "quero ir",
+        "sonho",
+        "viajar",
+        "viajar para",
+        "ir para",
+        "conhecer",
+        "cidade",
+        "país",
+        "pais",
+        "praia",
+        "buenos aires",
+        "argentina",
+        "chile",
+        "uruguai",
+        "paraguai",
+        "portugal",
+        "lisboa",
+        "espanha",
+        "frança",
+        "franca",
+        "paris",
+        "itália",
+        "italia",
+        "roma",
+        "londres",
+        "inglaterra",
+        "alemanha",
+        "japão",
+        "japao",
+        "tóquio",
+        "toquio",
+        "estados unidos",
+        "eua",
+        "nova york",
+        "orlando",
+        "disney",
+        "miami",
+        "canadá",
+        "canada",
+        "méxico",
+        "mexico",
+        "cancún",
+        "cancun",
+        "colômbia",
+        "colombia",
+        "peru",
+        "machu picchu",
+        "gramado",
+        "bonito",
+        "fernando de noronha",
+        "salvador",
+        "rio de janeiro",
+        "amazônia",
+        "amazonia",
+        "nordeste",
+        "austrália",
+        "australia",
+        "egito",
+        "grécia",
+        "grecia"
+       ],
+       "reply": [
+        "Que lugar incrível!",
+        "Nossa, que lugar legal!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Que lugar legal!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Eu gostaria de viajar para o Japão."
+    },
+    "n3": {
+     "say": [
+      "Como você viajou até lá, ou como você iria?",
+      "Você foi de que jeito até lá? Ou como você iria?"
+     ],
+     "fr": "Comment as-tu voyagé jusque-là, ou comment irais-tu ?",
+     "choices": [
+      "De avião",
+      "De ônibus",
+      "De carro"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "avião",
+        "aviao",
+        "de avião",
+        "de aviao",
+        "voei",
+        "voar",
+        "voando",
+        "de carro",
+        "carro",
+        "dirigindo",
+        "ônibus",
+        "onibus",
+        "de ônibus",
+        "de onibus",
+        "trem",
+        "de trem",
+        "barco",
+        "navio",
+        "cruzeiro",
+        "de navio",
+        "de barco",
+        "bicicleta",
+        "a pé",
+        "a pe",
+        "moto",
+        "van"
+       ],
+       "reply": [
+        "Muito bem!",
+        "Boa! Deve ser uma ótima viagem."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem."
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: De avião."
+    },
+    "n4": {
+     "say": [
+      "O que você fez lá, ou o que gostaria de fazer? Conte para mim.",
+      "E o que você fez por lá? Ou o que gostaria de fazer? Conte tudo!"
+     ],
+     "fr": "Qu'as-tu fait là-bas, ou qu'aimerais-tu y faire ? Raconte-moi.",
+     "choices": [
+      "A gente visitou museus e experimentou comidas típicas",
+      "Eu nadei no mar todos os dias"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "visitamos",
+        "visitei",
+        "visitar",
+        "fiz",
+        "fomos",
+        "fui",
+        "nadei",
+        "nadar",
+        "mergulhei",
+        "mergulhar",
+        "praia",
+        "mar",
+        "piscina",
+        "comi",
+        "comemos",
+        "experimentei",
+        "experimentamos",
+        "provei",
+        "provamos",
+        "comida",
+        "comidas típicas",
+        "comidas tipicas",
+        "museus",
+        "museu",
+        "passeei",
+        "passeamos",
+        "passear",
+        "conheci",
+        "conhecemos",
+        "tirei fotos",
+        "fotos",
+        "compras",
+        "comprei",
+        "esquiar",
+        "esquiei",
+        "neve",
+        "parque",
+        "parques",
+        "montanha",
+        "trilha",
+        "andei",
+        "caminhei",
+        "gostaria",
+        "quero",
+        "queria",
+        "brinquei",
+        "descansei",
+        "dançei",
+        "dancei"
+       ],
+       "reply": [
+        "Que experiência bacana!",
+        "Nossa, parece uma aventura e tanto!"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Parece ótimo!"
+      ],
+      "next": "n5"
+     },
+     "help": "Você pode dizer: A gente visitou museus e experimentou comidas típicas."
+    },
+    "n5": {
+     "say": [
+      "Você gostaria de ir um dia para lá, ou de voltar?",
+      "Um dia você gostaria de ir para lá, ou de voltar lá?"
+     ],
+     "fr": "Aimerais-tu y aller un jour, ou y retourner ?",
+     "choices": [
+      "Com certeza!",
+      "Talvez, mas eu quero conhecer lugares novos"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "talvez",
+        "quem sabe",
+        "lugares novos",
+        "novos lugares",
+        "outros lugares",
+        "conhecer outros",
+        "conhecer novos",
+        "conhecer lugares",
+        "algo novo",
+        "coisas novas",
+        "prefiro novos",
+        "depende"
+       ],
+       "reply": [
+        "Boa ideia, o mundo é enorme e cheio de novidades!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "não",
+        "nao",
+        "não quero",
+        "nao quero",
+        "nunca mais",
+        "não voltaria",
+        "nao voltaria",
+        "não gostaria",
+        "nao gostaria",
+        "não precisa",
+        "nao precisa",
+        "prefiro não",
+        "prefiro nao"
+       ],
+       "reply": [
+        "Tudo bem! Cada um tem os seus gostos."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sim",
+        "claro",
+        "com certeza",
+        "certeza",
+        "quero",
+        "eu quero",
+        "gostaria",
+        "adoraria",
+        "vou",
+        "vou sim",
+        "um dia",
+        "sem dúvida",
+        "sem duvida",
+        "pode ser",
+        "bora",
+        "com certeza que sim",
+        "voltar"
+       ],
+       "reply": [
+        "Tomara que você consiga ir! Obrigado por me contar a sua história!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Obrigado por me contar a sua história!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Com certeza!"
+    }
+   }
+  },
+  {
+   "id": "PT-D17",
+   "emoji": "🚽",
+   "titre": "Où sont les toilettes ?",
+   "desc": "Demander où sont les toilettes et remercier.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oi! Você precisa de alguma coisa? O que você quer dizer?",
+      "Oi! O que está acontecendo? Me diz!"
+     ],
+     "fr": "Salut ! Tu as besoin de quelque chose ? Qu'est-ce que tu veux dire ?",
+     "choices": [
+      "Onde fica o banheiro?",
+      "Preciso ir ao banheiro",
+      "Xixi!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "onde fica o banheiro",
+        "onde é o banheiro",
+        "onde e o banheiro",
+        "onde está o banheiro",
+        "onde esta o banheiro",
+        "preciso ir ao banheiro",
+        "quero ir ao banheiro",
+        "banheiro",
+        "toalete",
+        "xixi",
+        "pipi",
+        "mijar",
+        "fazer xixi",
+        "vou fazer xixi",
+        "privada",
+        "sanitário",
+        "sanitario"
+       ],
+       "reply": [
+        "Ah, entendi! O banheiro!",
+        "Tudo bem, eu te ajudo!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ah, entendi! O banheiro!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Onde fica o banheiro?"
+    },
+    "n2": {
+     "say": [
+      "O banheiro é aqui. Vai reto e a porta é à direita. Você vai, ou quer que eu vá junto?",
+      "Vai reto, a porta é à direita. Você vai, ou quer que eu vá junto?"
+     ],
+     "fr": "Les toilettes sont ici. Tout droit, la porte est à droite. Tu y vas, ou tu veux que je vienne avec toi ?",
+     "choices": [
+      "Eu vou, sim",
+      "Vem comigo, por favor"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "vem comigo",
+        "venha comigo",
+        "me acompanha",
+        "me acompanhe",
+        "vai comigo",
+        "vamos juntos",
+        "comigo",
+        "não consigo",
+        "nao consigo",
+        "com você",
+        "com voce",
+        "ajuda",
+        "me ajuda"
+       ],
+       "reply": [
+        "Claro! Eu vou com você!",
+        "Tudo bem, eu te acompanho!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "sozinho",
+        "sozinha",
+        "vou sozinho",
+        "vou sozinha",
+        "eu vou",
+        "eu sei",
+        "sim",
+        "consigo",
+        "tudo bem"
+       ],
+       "reply": [
+        "Muito bem! Que grande!",
+        "Isso! Você já é grande!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Tudo bem!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Eu vou, sim. Ou: Vem comigo, por favor."
+    },
+    "n3": {
+     "say": [
+      "Depois, lave as mãos com sabão! O que a gente diz para agradecer?",
+      "Não esqueça de lavar as mãos! E para agradecer, o que se diz?"
+     ],
+     "fr": "Après, lave-toi les mains avec du savon ! Que dit-on pour remercier ?",
+     "choices": [
+      "Valeu!",
+      "Muito obrigado"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "obrigado",
+        "obrigada",
+        "obrigadão",
+        "obrigadinho",
+        "brigado",
+        "brigada",
+        "muito obrigado",
+        "muito obrigada",
+        "valeu",
+        "valeu mesmo",
+        "agradeço",
+        "agradeco",
+        "gratidão",
+        "de nada",
+        "tchau"
+       ],
+       "reply": [
+        "De nada! Que educação!",
+        "De nada! Até já!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "De nada! Que educação!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Obrigado! Ou: Obrigada!"
+    }
+   }
+  },
+  {
+   "id": "PT-D18",
+   "emoji": "🥤",
+   "titre": "J'ai soif, j'ai faim",
+   "desc": "Dire qu'on a soif ou faim et demander à boire ou à manger poliment.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Você está com sede ou com fome?",
+      "E aí, sede ou fome?"
+     ],
+     "fr": "Tu as soif ou faim ?",
+     "choices": [
+      "Estou com sede",
+      "Estou com fome"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "fome",
+        "comer",
+        "quero comer",
+        "comida",
+        "lanche",
+        "estou com fome",
+        "tô com fome",
+        "to com fome"
+       ],
+       "reply": [
+        "Ah, fome! Vamos comer!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "sede",
+        "beber",
+        "quero beber",
+        "estou com sede",
+        "tô com sede",
+        "to com sede"
+       ],
+       "reply": [
+        "Ah, sede! Vamos beber!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Vamos ver!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Estou com sede. Ou: Estou com fome."
+    },
+    "n2": {
+     "say": [
+      "Você quer água ou suco? Diga: Eu queria água, por favor.",
+      "Água ou suco? Diga: Eu queria suco, por favor."
+     ],
+     "fr": "Tu veux de l'eau ou du jus ? Dis : Je voudrais de l'eau, s'il vous plaît.",
+     "choices": [
+      "Eu queria água, por favor",
+      "Eu queria suco, por favor"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "água",
+        "agua",
+        "aguinha",
+        "água por favor"
+       ],
+       "reply": [
+        "Água! Boa escolha!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "suco",
+        "sucos",
+        "laranja",
+        "maçã",
+        "maca",
+        "uva",
+        "limão",
+        "limao"
+       ],
+       "reply": [
+        "Suco! Que delícia!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Eu queria água, por favor."
+    },
+    "n3": {
+     "say": [
+      "Você quer pão, fruta ou bolo? Diga: Eu queria pão, por favor.",
+      "Pão, fruta ou bolo? O que você quer?"
+     ],
+     "fr": "Tu veux du pain, un fruit ou un gâteau ?",
+     "choices": [
+      "Eu queria pão, por favor",
+      "Eu queria uma fruta",
+      "Eu queria bolo, por favor"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pão",
+        "pao",
+        "pãozinho",
+        "paozinho"
+       ],
+       "reply": [
+        "Pão! Bem gostoso!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "fruta",
+        "frutas",
+        "maçã",
+        "maca",
+        "banana",
+        "laranja",
+        "uva",
+        "morango",
+        "pera"
+       ],
+       "reply": [
+        "Fruta! Muito saudável!"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "bolo",
+        "bolinho",
+        "biscoito",
+        "doce",
+        "chocolate"
+       ],
+       "reply": [
+        "Bolo! Que delícia!"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Eu queria pão, por favor."
+    },
+    "n4": {
+     "say": [
+      "Aqui está! O que a gente diz?",
+      "Pronto, aqui está! E o que se diz?"
+     ],
+     "fr": "Voilà ! Qu'est-ce qu'on dit ?",
+     "choices": [
+      "Valeu!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "obrigado",
+        "obrigada",
+        "obrigadão",
+        "obrigadinho",
+        "brigado",
+        "brigada",
+        "muito obrigado",
+        "muito obrigada",
+        "valeu",
+        "valeu mesmo",
+        "agradeço",
+        "agradeco",
+        "gratidão"
+       ],
+       "reply": [
+        "De nada! Bom apetite!",
+        "De nada! Que educação!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "De nada! Bom apetite!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Obrigado! Ou: Obrigada!"
+    }
+   }
+  },
+  {
+   "id": "PT-D19",
+   "emoji": "🤕",
+   "titre": "J'ai mal",
+   "desc": "Dire où on a mal et demander de l'aide.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Você parece triste. O que foi? Onde dói?",
+      "Oh, o que foi? Você está com dor?"
+     ],
+     "fr": "Tu as l'air triste. Qu'est-ce qui ne va pas ? Où as-tu mal ?",
+     "choices": [
+      "Minha cabeça dói",
+      "Minha barriga dói",
+      "Minha garganta dói",
+      "Minha mão dói"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cabeça",
+        "cabeca",
+        "dor de cabeça"
+       ],
+       "reply": [
+        "Ah, dor de cabeça. Que pena!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "barriga",
+        "estômago",
+        "estomago",
+        "dor de barriga",
+        "barrigas"
+       ],
+       "reply": [
+        "Ah, dor de barriga. Que chato!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "garganta",
+        "dente",
+        "dentes",
+        "dor de dente",
+        "boca",
+        "ouvido"
+       ],
+       "reply": [
+        "Ah, dor na garganta ou no dente. Que pena!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "mão",
+        "mao",
+        "pé",
+        "pe",
+        "perna",
+        "braço",
+        "braco",
+        "joelho",
+        "dedo",
+        "machuquei",
+        "caí",
+        "cai"
+       ],
+       "reply": [
+        "Ah, você se machucou. Que pena!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ah, entendi. Que pena!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Minha cabeça dói."
+    },
+    "n2": {
+     "say": [
+      "Você quer ajuda? Diga: Preciso de ajuda.",
+      "Quer ajuda? Diga: Preciso de ajuda, por favor."
+     ],
+     "fr": "Tu veux de l'aide ? Dis : J'ai besoin d'aide.",
+     "choices": [
+      "Preciso de ajuda",
+      "Não, obrigado"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não",
+        "nao",
+        "não quero",
+        "nao quero",
+        "não preciso",
+        "nao preciso",
+        "tô bem",
+        "to bem",
+        "estou bem",
+        "não precisa",
+        "nao precisa"
+       ],
+       "reply": [
+        "Tudo bem. Mas estou aqui se precisar."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "ajuda",
+        "preciso de ajuda",
+        "me ajuda",
+        "me ajude",
+        "socorro",
+        "sim",
+        "quero",
+        "por favor",
+        "quero ajuda"
+       ],
+       "reply": [
+        "Claro! Você pediu muito bem!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Tudo bem, estou aqui."
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Preciso de ajuda."
+    },
+    "n3": {
+     "say": [
+      "Vou chamar um adulto. Você está melhor?",
+      "Já chamo um adulto. Está melhor?"
+     ],
+     "fr": "Je préviens un adulte. Ça va mieux ?",
+     "choices": [
+      "Sim, melhor",
+      "Não, ainda dói"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "ainda dói",
+        "ainda doi",
+        "ainda",
+        "pior",
+        "não melhorou",
+        "nao melhorou",
+        "não passou",
+        "nao passou",
+        "não estou bem",
+        "nao estou bem",
+        "não tô bem",
+        "nao to bem",
+        "mal",
+        "dói muito",
+        "doi muito"
+       ],
+       "reply": [
+        "Calma, o adulto já vem. Respire fundo."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sim",
+        "melhor",
+        "estou melhor",
+        "mais ou menos",
+        "um pouco",
+        "já passou",
+        "ja passou",
+        "passou",
+        "bem",
+        "não dói mais",
+        "nao doi mais",
+        "não dói",
+        "nao doi",
+        "já não dói",
+        "ja nao doi"
+       ],
+       "reply": [
+        "Que bom! Fico feliz!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "O adulto já vem. Está tudo bem!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Sim, estou melhor. Ou: Não, ainda dói."
+    }
+   }
+  },
+  {
+   "id": "PT-D20",
+   "emoji": "😟",
+   "titre": "Je suis perdu",
+   "desc": "Dire qu'on est perdu et donner le nom de ses parents et le sien.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Calma, tudo bem! Fique aqui. Você não acha seus pais? O que você diz a um adulto?",
+      "Calma, tudo bem! Você se perdeu? Fique aqui. O que se diz a um adulto?"
+     ],
+     "fr": "Du calme, ça va aller ! Reste ici. Tu ne trouves plus tes parents ? Que dis-tu à un adulte ?",
+     "choices": [
+      "Eu me perdi",
+      "Estou procurando minha mãe",
+      "Estou procurando meu pai"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "perdi",
+        "me perdi",
+        "perdido",
+        "perdida",
+        "estou perdido",
+        "estou perdida",
+        "procurando",
+        "procuro",
+        "minha mãe",
+        "minha mae",
+        "meu pai",
+        "mamãe",
+        "mamae",
+        "papai",
+        "não acho",
+        "nao acho",
+        "não encontro",
+        "nao encontro"
+       ],
+       "reply": [
+        "Calma! Eu vou te ajudar!",
+        "Tudo bem! Você falou muito bem!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Calma! Eu vou te ajudar!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Eu me perdi."
+    },
+    "n2": {
+     "say": [
+      "Como sua mãe ou seu pai se chama?",
+      "Qual é o nome da sua mãe ou do seu pai?"
+     ],
+     "fr": "Comment s'appelle ta maman ou ton papa ?",
+     "choices": [
+      "Minha mãe se chama Ana",
+      "Meu pai se chama Paulo"
+     ],
+     "any": {
+      "reply": [
+       "Obrigado! Isso me ajuda muito!",
+       "Muito bem! Isso ajuda!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Minha mãe se chama Ana.",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "E você, como se chama?",
+      "E você, qual é o seu nome?"
+     ],
+     "fr": "Et toi, comment tu t'appelles ?",
+     "choices": [
+      "Eu me chamo {name}"
+     ],
+     "any": {
+      "reply": [
+       "Prazer! Que nome bonito!",
+       "Prazer, vou chamar seus pais!"
+      ],
+      "next": "n4"
+     },
+     "help": "Você pode dizer: Eu me chamo ... e o seu nome.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "Você foi muito bem! Fique aqui, seus pais já vêm.",
+      "Que coragem! Fique aqui, já vão te buscar."
+     ],
+     "fr": "Tu as très bien fait ! Reste ici, tes parents arrivent.",
+     "choices": [
+      "Obrigado, Sensei",
+      "Valeu!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "obrigado",
+        "obrigada",
+        "obrigadão",
+        "obrigadinho",
+        "brigado",
+        "brigada",
+        "muito obrigado",
+        "muito obrigada",
+        "valeu",
+        "valeu mesmo",
+        "agradeço",
+        "agradeco",
+        "gratidão",
+        "tchau",
+        "tá bom",
+        "ta bom",
+        "tudo bem",
+        "ok",
+        "certo",
+        "sim"
+       ],
+       "reply": [
+        "De nada! Que coragem!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem! Tchau, até logo!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Obrigado, Sensei."
+    }
+   }
+  },
+  {
+   "id": "PT-D21",
+   "emoji": "⚽",
+   "titre": "Jouer avec un copain",
+   "desc": "Proposer de jouer, choisir un jeu et gérer son tour.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Olha, uma criança está brincando! Como você pede para brincar junto?",
+      "Que legal, alguém está brincando! Como você pergunta se pode brincar?"
+     ],
+     "fr": "Regarde, un enfant joue ! Comment lui demander de jouer ?",
+     "choices": [
+      "Quer brincar comigo?",
+      "Posso brincar?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "quer brincar",
+        "queres brincar",
+        "vamos brincar",
+        "brincar comigo",
+        "posso brincar",
+        "posso jogar",
+        "quer jogar",
+        "vamos jogar",
+        "jogar comigo",
+        "posso participar",
+        "brincar"
+       ],
+       "reply": [
+        "Sim! Vamos brincar juntos!",
+        "Claro! Que legal!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Sim! Vamos brincar juntos!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Quer brincar comigo? Ou: Posso brincar?"
+    },
+    "n2": {
+     "say": [
+      "Sim! Do que a gente brinca?",
+      "Claro! Vamos brincar de quê?"
+     ],
+     "fr": "Oui ! On joue à quoi ?",
+     "choices": [
+      "De bola",
+      "De esconde-esconde",
+      "De cartas",
+      "De desenhar"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "bola",
+        "futebol",
+        "jogar bola",
+        "bolinha"
+       ],
+       "reply": [
+        "Bola! Eu adoro!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "esconde",
+        "esconde-esconde",
+        "esconde esconde",
+        "pique esconde",
+        "pique-esconde"
+       ],
+       "reply": [
+        "Esconde-esconde! Eu conto até dez!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "carta",
+        "cartas",
+        "baralho",
+        "uno",
+        "jogo de cartas"
+       ],
+       "reply": [
+        "Cartas! Boa ideia!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "desenhar",
+        "desenho",
+        "desenhos",
+        "pintar",
+        "colorir"
+       ],
+       "reply": [
+        "Desenhar! Que lindo!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Boa ideia! Vamos lá!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: De bola."
+    },
+    "n3": {
+     "say": [
+      "De quem é a vez?",
+      "Agora, de quem é a vez?"
+     ],
+     "fr": "À qui le tour ?",
+     "choices": [
+      "É a minha vez",
+      "É a sua vez"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "minha vez",
+        "é minha vez",
+        "e minha vez",
+        "é a minha vez",
+        "eu primeiro",
+        "eu vou",
+        "sou eu"
+       ],
+       "reply": [
+        "Tá bom! Sua vez, vai!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "sua vez",
+        "é sua vez",
+        "e sua vez",
+        "é a sua vez",
+        "a sua vez",
+        "vai você",
+        "vai voce",
+        "pode ir",
+        "sua",
+        "pode começar",
+        "pode comecar"
+       ],
+       "reply": [
+        "Obrigado! Que gentil!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem! Vamos nos divertir!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: É a minha vez. Ou: É a sua vez."
+    }
+   }
+  },
+  {
+   "id": "PT-D22",
+   "emoji": "🙏",
+   "titre": "Pardon, merci, je ne comprends pas",
+   "desc": "Dire pardon, merci et demander de répéter quand on ne comprend pas.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Você empurrou um colega sem querer. O que você diz?",
+      "Opa! Você esbarrou num colega sem querer. O que se diz?"
+     ],
+     "fr": "Tu pousses un copain sans faire exprès. Que dis-tu ?",
+     "choices": [
+      "Desculpa!",
+      "Foi sem querer"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "desculpa",
+        "desculpe",
+        "perdão",
+        "perdao",
+        "me desculpa",
+        "me desculpe",
+        "foi sem querer",
+        "sem querer",
+        "sinto muito",
+        "lamento"
+       ],
+       "reply": [
+        "Muito bem! Pedir desculpas é importante!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Pedir desculpas é importante!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Desculpa!"
+    },
+    "n2": {
+     "say": [
+      "Ele diz: tudo bem! E te empresta um brinquedo. O que você diz?",
+      "Ele diz: não tem problema! E te empresta um brinquedo. O que você diz?"
+     ],
+     "fr": "Il dit : ce n'est pas grave ! Il te prête un jouet. Que dis-tu ?",
+     "choices": [
+      "Valeu!",
+      "Muito obrigado"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "obrigado",
+        "obrigada",
+        "obrigadão",
+        "obrigadinho",
+        "brigado",
+        "brigada",
+        "muito obrigado",
+        "muito obrigada",
+        "valeu",
+        "valeu mesmo",
+        "agradeço",
+        "agradeco",
+        "gratidão"
+       ],
+       "reply": [
+        "De nada! Que gentil!",
+        "Muito bem! Que educação!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem! Que educação!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Obrigado! Ou: Obrigada!"
+    },
+    "n3": {
+     "say": [
+      "Às vezes eu falo rápido. Se você não entende, o que diz?",
+      "Às vezes eu falo depressa. E se você não entende?"
+     ],
+     "fr": "Parfois je parle vite. Si tu ne comprends pas, que dis-tu ?",
+     "choices": [
+      "Fala mais devagar, por favor",
+      "Pode repetir, por favor?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "não entendi",
+        "nao entendi",
+        "não entendo",
+        "nao entendo",
+        "pode repetir",
+        "repete",
+        "repita",
+        "repete por favor",
+        "de novo",
+        "mais devagar",
+        "fala devagar",
+        "como",
+        "o que"
+       ],
+       "reply": [
+        "Isso! Falo mais devagar. Muito bem!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem! Vamos devagar."
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Pode repetir, por favor? Ou: Fala mais devagar, por favor."
+    }
+   }
+  },
+  {
+   "id": "PT-D23",
+   "emoji": "🆘",
+   "titre": "Demander de l'aide",
+   "desc": "Demander de l'aide, emprunter un objet poliment et dire le mot magique.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Você não consegue abrir sua garrafa. O que você pede?",
+      "Sua garrafa está difícil de abrir. O que você pede?"
+     ],
+     "fr": "Tu n'arrives pas à ouvrir ta bouteille. Que demandes-tu ?",
+     "choices": [
+      "Pode me ajudar?",
+      "Me ajuda, por favor"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pode me ajudar",
+        "você pode me ajudar",
+        "voce pode me ajudar",
+        "me ajuda",
+        "me ajude",
+        "me ajuda por favor",
+        "ajuda",
+        "ajudar",
+        "socorro",
+        "não consigo abrir",
+        "nao consigo abrir",
+        "abrir"
+       ],
+       "reply": [
+        "Claro! Aqui está, está aberta!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Claro! Aqui está, está aberta!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Pode me ajudar?"
+    },
+    "n2": {
+     "say": [
+      "Pronto! Agora você quer um lápis. Como você pede?",
+      "Agora você precisa de um lápis. Como você pede?"
+     ],
+     "fr": "Voilà ! Tu veux un crayon. Comment demander ?",
+     "choices": [
+      "Pode me emprestar um lápis?",
+      "Preciso de um lápis"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "emprestar",
+        "empresta",
+        "me empresta",
+        "pode me emprestar",
+        "preciso de um lápis",
+        "preciso de um lapis",
+        "preciso",
+        "quero um lápis",
+        "quero um lapis",
+        "lápis",
+        "lapis",
+        "caneta"
+       ],
+       "reply": [
+        "Claro! Pode pegar este lápis!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Claro! Pode pegar este lápis!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Pode me emprestar um lápis?"
+    },
+    "n3": {
+     "say": [
+      "Qual é a palavra mágica?",
+      "E qual é a palavra mágica?"
+     ],
+     "fr": "Quel est le mot magique ?",
+     "choices": [
+      "Por favor",
+      "Valeu!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "por favor",
+        "porfavor",
+        "pfv",
+        "por gentileza",
+        "obrigado",
+        "obrigada",
+        "obrigadão",
+        "obrigadinho",
+        "brigado",
+        "brigada",
+        "muito obrigado",
+        "muito obrigada",
+        "valeu",
+        "valeu mesmo",
+        "agradeço",
+        "agradeco",
+        "gratidão"
+       ],
+       "reply": [
+        "Isso mesmo! A palavra mágica! Muito bem!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "A palavra mágica é: por favor!"
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Por favor. Ou: Obrigado! Ou: Obrigada!"
+    }
+   }
+  },
+  {
+   "id": "PT-D24",
+   "emoji": "😊",
+   "titre": "Comment tu te sens ?",
+   "desc": "Dire comment on se sent aujourd'hui et pourquoi.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Como você está se sentindo hoje?",
+      "E hoje, como você está se sentindo?"
+     ],
+     "fr": "Comment tu te sens aujourd'hui ?",
+     "choices": [
+      "Estou feliz",
+      "Estou triste",
+      "Estou com sono",
+      "Estou com medo",
+      "Estou com raiva"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "triste",
+        "tristeza",
+        "chateado",
+        "chateada",
+        "mal",
+        "estou mal",
+        "não estou bem",
+        "nao estou bem",
+        "não tô bem",
+        "nao to bem"
+       ],
+       "reply": [
+        "Ah, triste. Eu entendo."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "sono",
+        "cansado",
+        "cansada",
+        "com sono",
+        "sem energia",
+        "exausto",
+        "exausta"
+       ],
+       "reply": [
+        "Ah, com sono. Você precisa descansar."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "medo",
+        "com medo",
+        "assustado",
+        "assustada",
+        "preocupado",
+        "preocupada",
+        "nervoso",
+        "nervosa"
+       ],
+       "reply": [
+        "Ah, com medo. Eu estou aqui."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "raiva",
+        "com raiva",
+        "bravo",
+        "brava",
+        "irritado",
+        "irritada",
+        "zangado",
+        "zangada",
+        "furioso",
+        "furiosa"
+       ],
+       "reply": [
+        "Ah, com raiva. Respire fundo."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "feliz",
+        "contente",
+        "alegre",
+        "bem",
+        "estou bem",
+        "ótimo",
+        "otimo",
+        "animado",
+        "animada",
+        "legal",
+        "muito bem"
+       ],
+       "reply": [
+        "Que bom! Fico muito feliz!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Obrigado por me contar!"
+      ],
+      "next": "n2"
+     },
+     "help": "Você pode dizer: Estou feliz."
+    },
+    "n2": {
+     "say": [
+      "Por quê?",
+      "Por que você está assim?"
+     ],
+     "fr": "Pourquoi ?",
+     "choices": [
+      "Porque brinquei com meu amigo",
+      "Porque estou com saudade da mamãe"
+     ],
+     "any": {
+      "reply": [
+       "Eu entendo.",
+       "Ah, entendi. Obrigado por me contar!"
+      ],
+      "next": "n3"
+     },
+     "help": "Você pode dizer: Porque... e o motivo.",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "Obrigado por me contar! Quer um abraço ou um jogo?",
+      "Que bom que me contou! Um abraço ou um jogo?"
+     ],
+     "fr": "Merci de me le dire ! Veux-tu un câlin ou un jeu ?",
+     "choices": [
+      "Um abraço",
+      "Um jogo"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "abraço",
+        "abraco",
+        "abracinho",
+        "colo",
+        "carinho"
+       ],
+       "reply": [
+        "Aqui está um abraço bem grande!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "jogo",
+        "jogar",
+        "brincar",
+        "brincadeira",
+        "jogos"
+       ],
+       "reply": [
+        "Vamos jogar! Que divertido!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Muito bem! Estou aqui para você."
+      ],
+      "end": true
+     },
+     "help": "Você pode dizer: Um abraço. Ou: Um jogo."
+    }
+   }
+  }
+ ]
+}

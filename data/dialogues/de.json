@@ -3187,7 +3187,7 @@
    "titre": "Au marché",
    "desc": "Demander des fruits et légumes au marché, dire combien, payer en euros.",
    "niveau": "intermediaire",
-   "age_min": 4,
+   "age_min": 6,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3547,7 +3547,7 @@
    "titre": "Demander son chemin",
    "desc": "Demander où se trouve un lieu et comprendre la réponse.",
    "niveau": "intermediaire",
-   "age_min": 4,
+   "age_min": 6,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3810,7 +3810,7 @@
    "titre": "Chez le médecin",
    "desc": "Expliquer qu'on est un peu enrhumé et comprendre les conseils simples du médecin.",
    "niveau": "avance",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -4125,7 +4125,7 @@
    "titre": "Organiser un anniversaire",
    "desc": "Proposer des idées, choisir la nourriture et les jeux (le Topfschlagen, jeu d'anniversaire allemand, compris !).",
    "niveau": "avance",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -4483,7 +4483,7 @@
    "titre": "Réserver un hôtel à Cologne",
    "desc": "Réserver une chambre au téléphone en vouvoyant : nuits, personnes, options.",
    "niveau": "avance",
-   "age_min": 4,
+   "age_min": 11,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -4802,7 +4802,7 @@
    "titre": "L'entretien",
    "desc": "Se présenter et parler de ses qualités pour un petit boulot d'été dans une Eisdiele (en vouvoyant).",
    "niveau": "courant",
-   "age_min": 4,
+   "age_min": 11,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -5068,7 +5068,7 @@
    "titre": "Donner son avis",
    "desc": "Dire si on est d'accord, donner des raisons, voir les deux côtés.",
    "niveau": "courant",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -5277,7 +5277,7 @@
    "titre": "Raconter un voyage",
    "desc": "Raconter un voyage au passé ou décrire un voyage de rêve.",
    "niveau": "courant",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -5622,6 +5622,1450 @@
       "end": true
      },
      "help": "Du kannst sagen: Na klar!"
+    }
+   }
+  },
+  {
+   "id": "DE-D17",
+   "emoji": "🚽",
+   "titre": "Où sont les toilettes ?",
+   "desc": "Demander où sont les toilettes, comprendre le chemin, remercier.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Hallo! Du zappelst. Was möchtest du sagen?",
+      "Oh, du bist unruhig. Was brauchst du?"
+     ],
+     "fr": "Tu bouges beaucoup. Qu'est-ce que tu veux dire ?",
+     "choices": [
+      "Wo ist die Toilette?",
+      "Ich muss auf die Toilette",
+      "Ich muss Pipi"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "wo ist die toilette",
+        "wo ist das klo",
+        "wo sind die toiletten",
+        "wo ist das wc",
+        "toilette",
+        "toiletten",
+        "klo",
+        "wc"
+       ],
+       "reply": [
+        "Die Toilette? Ich zeige es dir!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "ich muss auf die toilette",
+        "ich muss aufs klo",
+        "muss auf die toilette",
+        "muss aufs klo",
+        "ich muss mal",
+        "muss mal"
+       ],
+       "reply": [
+        "Kein Problem! Gleich geht's los."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "pipi",
+        "ich muss pipi",
+        "muss pipi",
+        "pippi",
+        "pinkeln",
+        "kacka"
+       ],
+       "reply": [
+        "Ach so! Ich zeige dir den Weg."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ich glaube, du musst auf die Toilette. Komm!"
+      ],
+      "next": "n2"
+     },
+     "help": "Du kannst sagen: Wo ist die Toilette?"
+    },
+    "n2": {
+     "say": [
+      "Geh geradeaus. Die Tür ist rechts. Gehst du allein?",
+      "Immer geradeaus, dann rechts die Tür. Gehst du allein?"
+     ],
+     "fr": "Va tout droit, la porte est à droite. Tu y vas par toi-même ?",
+     "choices": [
+      "Ja, allein",
+      "Kommst du mit?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "kommst du mit",
+        "komm mit",
+        "begleite mich",
+        "gehst du mit",
+        "gehen wir zusammen",
+        "zusammen",
+        "mitkommen",
+        "mit mir",
+        "kannst du mitkommen",
+        "bitte komm mit"
+       ],
+       "reply": [
+        "Natürlich! Ich komme mit dir."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "ja allein",
+        "allein",
+        "alleine",
+        "ich gehe allein",
+        "ich gehe alleine",
+        "ich schaffe das",
+        "ich kann das",
+        "ja",
+        "klar",
+        "okay",
+        "ok",
+        "gerne"
+       ],
+       "reply": [
+        "Prima! Du bist schon groß!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Gut! Dann los."
+      ],
+      "next": "n3"
+     },
+     "help": "Du kannst sagen: Ja, ich gehe allein. Oder: Kommst du mit?"
+    },
+    "n3": {
+     "say": [
+      "Vergiss nicht, dir die Hände zu waschen! Ich habe dir den Weg gezeigt. Was sagst du?",
+      "Wasch dir danach die Hände! Ich habe dir geholfen. Was sagst du?"
+     ],
+     "fr": "N'oublie pas de te laver les mains ! Je t'ai montré le chemin. Que dis-tu ?",
+     "choices": [
+      "Danke!",
+      "Danke schön!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "danke",
+        "danke schön",
+        "danke schon",
+        "dankeschön",
+        "dankeschon",
+        "vielen dank",
+        "danke sehr",
+        "dankeschoen",
+        "merci",
+        "danke dir"
+       ],
+       "reply": [
+        "Gern geschehen! Bis gleich!",
+        "Bitte sehr! Gut gemacht!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Gern geschehen! Bis gleich!"
+      ],
+      "end": true
+     },
+     "help": "Du kannst sagen: Danke!"
+    }
+   }
+  },
+  {
+   "id": "DE-D18",
+   "emoji": "🥤",
+   "titre": "J'ai soif, j'ai faim",
+   "desc": "Dire qu'on a soif ou faim, demander à boire ou à manger poliment.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Na? Hast du Durst oder Hunger?",
+      "Hallo! Hast du Durst? Oder Hunger?"
+     ],
+     "fr": "Alors ? Tu as soif ou faim ?",
+     "choices": [
+      "Ich habe Durst",
+      "Ich habe Hunger"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "hunger",
+        "ich habe hunger",
+        "ich hab hunger",
+        "essen",
+        "etwas essen",
+        "was essen",
+        "ich möchte essen",
+        "ich mochte essen",
+        "hungrig"
+       ],
+       "reply": [
+        "Ach, du hast Hunger! Schauen wir mal."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "durst",
+        "ich habe durst",
+        "ich hab durst",
+        "trinken",
+        "etwas trinken",
+        "was trinken",
+        "ich möchte trinken",
+        "ich mochte trinken",
+        "durstig"
+       ],
+       "reply": [
+        "Ach, du hast Durst! Das ist einfach."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ich glaube, du hast Durst."
+      ],
+      "next": "n2"
+     },
+     "help": "Du kannst sagen: Ich habe Durst. Oder: Ich habe Hunger."
+    },
+    "n2": {
+     "say": [
+      "Möchtest du Wasser oder Saft? Sag: Ich möchte Wasser, bitte.",
+      "Wasser oder Saft? Sag: Ich möchte Wasser, bitte."
+     ],
+     "fr": "Tu veux de l'eau ou du jus ? Dis : je voudrais de l'eau, s'il vous plaît.",
+     "choices": [
+      "Ich möchte Wasser, bitte",
+      "Ich möchte Saft, bitte"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "wasser",
+        "ein glas wasser",
+        "mineralwasser",
+        "leitungswasser"
+       ],
+       "reply": [
+        "Wasser! Gute Wahl."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "saft",
+        "apfelsaft",
+        "orangensaft",
+        "juice",
+        "apfelschorle",
+        "limo",
+        "limonade"
+       ],
+       "reply": [
+        "Saft! Lecker."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Gut! Ich hole dir etwas."
+      ],
+      "next": "n4"
+     },
+     "help": "Du kannst sagen: Ich möchte Wasser, bitte."
+    },
+    "n3": {
+     "say": [
+      "Möchtest du Brot, Obst oder Kuchen?",
+      "Was magst du? Brot, Obst oder Kuchen?"
+     ],
+     "fr": "Tu veux du pain, un fruit ou un gâteau ?",
+     "choices": [
+      "Brot, bitte",
+      "Obst, bitte",
+      "Kuchen, bitte"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "brot",
+        "brötchen",
+        "brotchen",
+        "butterbrot",
+        "semmel"
+       ],
+       "reply": [
+        "Brot! Gute Wahl."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "obst",
+        "apfel",
+        "banane",
+        "birne",
+        "erdbeere",
+        "orange",
+        "traube",
+        "trauben",
+        "frucht"
+       ],
+       "reply": [
+        "Obst ist gesund! Gute Wahl."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "kuchen",
+        "keks",
+        "kekse",
+        "torte",
+        "schokolade",
+        "gebäck",
+        "geback"
+       ],
+       "reply": [
+        "Kuchen! Mmm, lecker."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Gut! Ich hole dir etwas."
+      ],
+      "next": "n4"
+     },
+     "help": "Du kannst sagen: Ich möchte Brot, bitte."
+    },
+    "n4": {
+     "say": [
+      "Bitte schön! Was sagt man da?",
+      "Hier, für dich! Und was sagt man?"
+     ],
+     "fr": "Voilà ! Qu'est-ce qu'on dit ?",
+     "choices": [
+      "Danke!",
+      "Danke schön!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "danke",
+        "danke schön",
+        "danke schon",
+        "dankeschön",
+        "dankeschon",
+        "vielen dank",
+        "danke sehr",
+        "dankeschoen",
+        "merci"
+       ],
+       "reply": [
+        "Gern geschehen! Guten Appetit!",
+        "Bitte sehr! Du bist höflich."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Gern geschehen! Guten Appetit!"
+      ],
+      "end": true
+     },
+     "help": "Du kannst sagen: Danke!"
+    }
+   }
+  },
+  {
+   "id": "DE-D19",
+   "emoji": "🤕",
+   "titre": "J'ai mal",
+   "desc": "Dire où on a mal, demander de l'aide, rassurer.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oh, du siehst traurig aus. Was ist los?",
+      "Oje, du bist traurig. Was tut dir weh?"
+     ],
+     "fr": "Oh, tu as l'air triste. Qu'est-ce qui ne va pas ?",
+     "choices": [
+      "Mein Kopf tut weh",
+      "Mein Bauch tut weh",
+      "Mein Hals tut weh",
+      "Mein Fuß tut weh"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "kopf",
+        "kopfschmerzen",
+        "kopfweh",
+        "mein kopf"
+       ],
+       "reply": [
+        "Oje, der Kopf! Das ist unangenehm."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "bauch",
+        "bauchschmerzen",
+        "bauchweh",
+        "magen",
+        "mein bauch"
+       ],
+       "reply": [
+        "Oje, der Bauch! Das tut mir leid."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "hals",
+        "halsschmerzen",
+        "zahn",
+        "zähne",
+        "zahnschmerzen",
+        "zahnweh",
+        "mein hals",
+        "mein zahn",
+        "ohr",
+        "ohren"
+       ],
+       "reply": [
+        "Oje, das tut sicher weh! Armer Schatz."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "hand",
+        "finger",
+        "fuß",
+        "fuss",
+        "bein",
+        "knie",
+        "arm",
+        "mein fuß",
+        "mein fuss",
+        "mein bein",
+        "meine hand",
+        "mein arm",
+        "mein knie",
+        "verletzt",
+        "gefallen",
+        "hingefallen"
+       ],
+       "reply": [
+        "Oje, hingefallen? Das tut mir leid."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Oje, das tut mir leid."
+      ],
+      "next": "n2"
+     },
+     "help": "Du kannst sagen: Mein Kopf tut weh."
+    },
+    "n2": {
+     "say": [
+      "Möchtest du Hilfe? Sag: Ich brauche Hilfe.",
+      "Brauchst du Hilfe? Sag: Ich brauche Hilfe."
+     ],
+     "fr": "Tu veux de l'aide ? Dis : j'ai besoin d'aide.",
+     "choices": [
+      "Ich brauche Hilfe",
+      "Nein, danke"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "nein",
+        "nee",
+        "nö",
+        "nein danke",
+        "nicht nötig",
+        "nicht notig",
+        "es geht",
+        "geht schon",
+        "schon gut",
+        "brauche keine hilfe",
+        "keine hilfe"
+       ],
+       "reply": [
+        "Gut, wie du willst. Ich bleibe bei dir."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "ja",
+        "ja bitte",
+        "hilfe",
+        "ich brauche hilfe",
+        "brauche hilfe",
+        "bitte hilf mir",
+        "hilf mir",
+        "hilf",
+        "helfen",
+        "bitte helfen",
+        "bitte"
+       ],
+       "reply": [
+        "Natürlich helfe ich dir!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ich bleibe bei dir."
+      ],
+      "next": "n3"
+     },
+     "help": "Du kannst sagen: Ich brauche Hilfe."
+    },
+    "n3": {
+     "say": [
+      "Ich rufe einen Erwachsenen. Geht es dir besser?",
+      "Ich hole einen Erwachsenen. Ist es besser?"
+     ],
+     "fr": "Je préviens un adulte. Ça va mieux ?",
+     "choices": [
+      "Ja, besser",
+      "Nein, noch nicht"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "nein",
+        "nee",
+        "nö",
+        "noch nicht",
+        "nicht besser",
+        "immer noch",
+        "weiter",
+        "tut noch weh",
+        "tut immer noch weh",
+        "nicht gut",
+        "schlecht"
+       ],
+       "reply": [
+        "Oje. Der Erwachsene kommt gleich und hilft dir."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "ja",
+        "besser",
+        "geht besser",
+        "es geht besser",
+        "viel besser",
+        "gut",
+        "schon besser",
+        "ein bisschen",
+        "danke",
+        "okay",
+        "ok"
+       ],
+       "reply": [
+        "Das freut mich! Du bist tapfer."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bald geht es dir besser. Du bist tapfer!"
+      ],
+      "end": true
+     },
+     "help": "Du kannst sagen: Ja, es geht besser. Oder: Nein."
+    }
+   }
+  },
+  {
+   "id": "DE-D20",
+   "emoji": "😟",
+   "titre": "Je suis perdu",
+   "desc": "Dire qu'on est perdu, donner le nom de ses parents et son prénom.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oh nein! Du findest deine Eltern nicht? Was sagst du zu einem Erwachsenen?",
+      "Oje! Wo sind deine Eltern? Was sagst du zu einem Erwachsenen?"
+     ],
+     "fr": "Oh non ! Tu ne trouves plus tes parents ? Que dis-tu à un adulte ?",
+     "choices": [
+      "Ich habe mich verlaufen",
+      "Ich suche meine Mama",
+      "Ich suche meinen Papa"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "verlaufen",
+        "ich habe mich verlaufen",
+        "hab mich verlaufen",
+        "ich bin verloren",
+        "verloren",
+        "ich finde",
+        "finde nicht",
+        "weg"
+       ],
+       "reply": [
+        "Keine Angst! Ich helfe dir."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "suche",
+        "ich suche",
+        "meine mama",
+        "meinen papa",
+        "meine mutter",
+        "meinen vater",
+        "mama",
+        "papa",
+        "mami",
+        "mutti",
+        "papi",
+        "eltern"
+       ],
+       "reply": [
+        "Wir finden sie, keine Angst!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Keine Angst! Ich helfe dir."
+      ],
+      "next": "n2"
+     },
+     "help": "Du kannst sagen: Ich habe mich verlaufen."
+    },
+    "n2": {
+     "say": [
+      "Wie heißt deine Mama oder dein Papa?",
+      "Wie heißt deine Mama? Oder dein Papa?"
+     ],
+     "fr": "Comment s'appelle ta maman ou ton papa ?",
+     "choices": [
+      "Meine Mama heißt Anna",
+      "Mein Papa heißt Paul"
+     ],
+     "any": {
+      "reply": [
+       "Danke! Das hilft uns."
+      ],
+      "next": "n3"
+     },
+     "help": "Du kannst sagen: Meine Mama heißt Anna.",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "Und du? Wie heißt du?",
+      "Und wie heißt du?"
+     ],
+     "fr": "Et toi, comment tu t'appelles ?",
+     "choices": [
+      "Ich heiße {name}"
+     ],
+     "any": {
+      "reply": [
+       "Freut mich! Ich heiße Sensei."
+      ],
+      "next": "n4"
+     },
+     "help": "Du kannst sagen: Ich heiße ... und dein Name.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "Du bist sehr mutig! Bleib hier. Deine Eltern kommen gleich.",
+      "Das machst du super! Bleib hier, deine Eltern kommen gleich."
+     ],
+     "fr": "Bravo, tu as beaucoup de courage ! Reste ici, tes parents arrivent.",
+     "choices": [
+      "Danke!",
+      "Okay!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "danke",
+        "danke schön",
+        "danke schon",
+        "dankeschön",
+        "dankeschon",
+        "vielen dank",
+        "danke sehr",
+        "dankeschoen",
+        "okay",
+        "ok",
+        "ja",
+        "gut",
+        "in ordnung",
+        "bitte",
+        "alles klar"
+       ],
+       "reply": [
+        "Alles wird gut! Da kommen sie schon."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Alles wird gut! Da kommen sie schon."
+      ],
+      "end": true
+     },
+     "help": "Du kannst sagen: Danke!"
+    }
+   }
+  },
+  {
+   "id": "DE-D21",
+   "emoji": "⚽",
+   "titre": "Jouer avec un copain",
+   "desc": "Proposer de jouer, choisir un jeu, dire à qui est le tour.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Schau, da spielt ein Kind! Wie fragst du, ob du mitspielen darfst?",
+      "Ein Kind spielt dort. Wie fragst du: Darf ich mitspielen?"
+     ],
+     "fr": "Un enfant joue, comment lui demander de jouer ?",
+     "choices": [
+      "Willst du mit mir spielen?",
+      "Darf ich mitspielen?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "willst du mit mir spielen",
+        "möchtest du mit mir spielen",
+        "mochtest du mit mir spielen",
+        "spielst du mit mir",
+        "mit mir spielen",
+        "spielen wir",
+        "wollen wir spielen",
+        "spiel mit mir"
+       ],
+       "reply": [
+        "Ja, gerne! Spielen wir zusammen!"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "darf ich mitspielen",
+        "darf ich mit spielen",
+        "kann ich mitspielen",
+        "darf ich spielen",
+        "kann ich spielen",
+        "mitspielen",
+        "ich will mitspielen",
+        "ich möchte mitspielen",
+        "ich mochte mitspielen"
+       ],
+       "reply": [
+        "Klar, komm! Du darfst mitspielen!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ja, komm! Wir spielen zusammen!"
+      ],
+      "next": "n2"
+     },
+     "help": "Du kannst sagen: Willst du mit mir spielen?"
+    },
+    "n2": {
+     "say": [
+      "Ja! Was spielen wir?",
+      "Super! Was wollen wir spielen?"
+     ],
+     "fr": "Oui ! On joue à quoi ?",
+     "choices": [
+      "Ball",
+      "Verstecken",
+      "Karten",
+      "Malen"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "ball",
+        "fußball",
+        "fussball",
+        "ballspiel",
+        "mit dem ball",
+        "basketball"
+       ],
+       "reply": [
+        "Ball! Los geht's!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "verstecken",
+        "versteckspiel",
+        "versteck"
+       ],
+       "reply": [
+        "Verstecken! Ich zähle bis zehn!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "karten",
+        "kartenspiel",
+        "memory",
+        "uno",
+        "spielkarten"
+       ],
+       "reply": [
+        "Karten! Tolle Idee!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "malen",
+        "zeichnen",
+        "zeichnung",
+        "bild",
+        "stifte"
+       ],
+       "reply": [
+        "Malen! Das macht Spaß."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Gut, spielen wir!"
+      ],
+      "next": "n3"
+     },
+     "help": "Du kannst sagen: Wir spielen Ball."
+    },
+    "n3": {
+     "say": [
+      "Wer ist dran?",
+      "Wer ist jetzt dran?"
+     ],
+     "fr": "À qui le tour ?",
+     "choices": [
+      "Ich bin dran",
+      "Du bist dran"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "du bist dran",
+        "du",
+        "du bist",
+        "dein zug",
+        "du darfst"
+       ],
+       "reply": [
+        "Danke! Jetzt bin ich dran."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "ich bin dran",
+        "ich",
+        "ich bin",
+        "mein zug",
+        "ich darf",
+        "dran",
+        "ich zuerst"
+       ],
+       "reply": [
+        "Ja, du bist dran! Viel Spaß!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Super! Das macht Spaß!"
+      ],
+      "end": true
+     },
+     "help": "Du kannst sagen: Ich bin dran. Oder: Du bist dran."
+    }
+   }
+  },
+  {
+   "id": "DE-D22",
+   "emoji": "🙏",
+   "titre": "Pardon, merci, je ne comprends pas",
+   "desc": "Dire pardon, remercier, et dire qu'on ne comprend pas.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Du stößt ein Kind aus Versehen. Was sagst du?",
+      "Oje, du hast ein Kind angerempelt. Was sagst du?"
+     ],
+     "fr": "Tu pousses un copain sans faire exprès. Que dis-tu ?",
+     "choices": [
+      "Entschuldigung!",
+      "Tut mir leid!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "entschuldigung",
+        "entschuldige",
+        "entschuldige bitte",
+        "tut mir leid",
+        "tut mir so leid",
+        "verzeihung",
+        "sorry",
+        "pardon",
+        "tut mir echt leid"
+       ],
+       "reply": [
+        "Gut gesagt! Das ist sehr höflich."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Man sagt: Entschuldigung! Das ist höflich."
+      ],
+      "next": "n2"
+     },
+     "help": "Du kannst sagen: Entschuldigung! Oder: Tut mir leid!"
+    },
+    "n2": {
+     "say": [
+      "Das Kind sagt: Nicht schlimm! Es leiht dir ein Spielzeug. Was sagst du?",
+      "Es sagt: Ist nicht schlimm! Es gibt dir sein Spielzeug. Was sagst du?"
+     ],
+     "fr": "Il dit : ce n'est pas grave ! Il te prête un jouet. Que dis-tu ?",
+     "choices": [
+      "Danke!",
+      "Danke schön!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "danke",
+        "danke schön",
+        "danke schon",
+        "dankeschön",
+        "dankeschon",
+        "vielen dank",
+        "danke sehr",
+        "dankeschoen",
+        "merci"
+       ],
+       "reply": [
+        "Bitte! Ihr spielt jetzt zusammen."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bitte! Ihr spielt jetzt zusammen."
+      ],
+      "next": "n3"
+     },
+     "help": "Du kannst sagen: Danke!"
+    },
+    "n3": {
+     "say": [
+      "Manchmal spreche ich schnell. Was sagst du, wenn du etwas nicht verstehst?",
+      "Ich rede manchmal zu schnell. Was sagst du, wenn du nichts verstehst?"
+     ],
+     "fr": "Parfois je parle vite. Si tu ne comprends pas, que dis-tu ?",
+     "choices": [
+      "Ich habe nicht verstanden",
+      "Noch einmal, bitte"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "ich verstehe nicht",
+        "verstehe nicht",
+        "versteh nicht",
+        "ich verstehe das nicht",
+        "nicht verstanden",
+        "ich habe nicht verstanden"
+       ],
+       "reply": [
+        "Kein Problem! Ich spreche langsamer."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "noch einmal",
+        "noch einmal bitte",
+        "noch mal",
+        "nochmal",
+        "noch mal bitte",
+        "wiederholen",
+        "wiederholen bitte",
+        "kannst du das wiederholen",
+        "wie bitte",
+        "langsamer"
+       ],
+       "reply": [
+        "Gern! Ich sage es noch einmal, langsam."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Gut! Frag einfach noch einmal."
+      ],
+      "end": true
+     },
+     "help": "Du kannst sagen: Ich habe nicht verstanden. Oder: Noch einmal, bitte."
+    }
+   }
+  },
+  {
+   "id": "DE-D23",
+   "emoji": "🆘",
+   "titre": "Demander de l'aide",
+   "desc": "Demander de l'aide, emprunter un crayon, dire le mot magique.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Du kannst deine Flasche nicht öffnen. Was fragst du?",
+      "Die Flasche geht nicht auf. Was sagst du?"
+     ],
+     "fr": "Tu n'arrives pas à ouvrir ta bouteille. Que demandes-tu ?",
+     "choices": [
+      "Kannst du mir helfen?",
+      "Hilf mir, bitte"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "kannst du mir helfen",
+        "können sie mir helfen",
+        "konnen sie mir helfen",
+        "hilfst du mir",
+        "kannst du helfen",
+        "könntest du mir helfen",
+        "konntest du mir helfen"
+       ],
+       "reply": [
+        "Aber gern! Ich helfe dir."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "hilf mir",
+        "hilf mir bitte",
+        "hilfe",
+        "bitte hilf mir",
+        "hilf mir mal",
+        "helfen",
+        "hilf"
+       ],
+       "reply": [
+        "Natürlich! Gib mir die Flasche."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Klar, ich helfe dir!"
+      ],
+      "next": "n2"
+     },
+     "help": "Du kannst sagen: Kannst du mir helfen?"
+    },
+    "n2": {
+     "say": [
+      "Bitte schön! Jetzt brauchst du einen Stift. Wie fragst du?",
+      "Geschafft! Jetzt möchtest du einen Stift. Wie fragst du?"
+     ],
+     "fr": "Voilà ! Tu veux un crayon. Comment demander ?",
+     "choices": [
+      "Kannst du mir einen Stift leihen?",
+      "Ich brauche einen Stift"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "kannst du mir einen stift leihen",
+        "kannst du mir einen stift geben",
+        "leihst du mir einen stift",
+        "stift leihen",
+        "einen stift leihen",
+        "kannst du mir einen bleistift leihen",
+        "bleistift leihen",
+        "kann ich einen stift haben",
+        "kann ich einen stift"
+       ],
+       "reply": [
+        "Klar, hier ist ein Stift!"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "ich brauche einen stift",
+        "brauche einen stift",
+        "ich brauche einen bleistift",
+        "brauche einen bleistift",
+        "ich brauche",
+        "stift",
+        "bleistift",
+        "einen stift",
+        "buntstift",
+        "ich möchte einen stift",
+        "ich mochte einen stift"
+       ],
+       "reply": [
+        "Ja, hier! Nimm den Stift."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Hier, nimm den Stift."
+      ],
+      "next": "n3"
+     },
+     "help": "Du kannst sagen: Kannst du mir einen Stift leihen?"
+    },
+    "n3": {
+     "say": [
+      "Und was ist das Zauberwort?",
+      "Wie heißt das Zauberwort?"
+     ],
+     "fr": "Quel est le mot magique ?",
+     "choices": [
+      "Bitte!",
+      "Danke!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "bitte",
+        "bitte schön",
+        "bitte sehr",
+        "bitte bitte"
+       ],
+       "reply": [
+        "Genau! Bitte ist das Zauberwort."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "danke",
+        "danke schön",
+        "danke schon",
+        "dankeschön",
+        "dankeschon",
+        "vielen dank",
+        "danke sehr",
+        "dankeschoen",
+        "merci"
+       ],
+       "reply": [
+        "Sehr gut! Danke ist auch ein Zauberwort."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Das Zauberwort ist: Bitte!"
+      ],
+      "end": true
+     },
+     "help": "Du kannst sagen: Bitte! Oder: Danke!"
+    }
+   }
+  },
+  {
+   "id": "DE-D24",
+   "emoji": "😊",
+   "titre": "Comment tu te sens ?",
+   "desc": "Dire comment on se sent et pourquoi, choisir un câlin ou un jeu.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Wie fühlst du dich heute?",
+      "Hallo! Wie geht es dir heute?"
+     ],
+     "fr": "Comment tu te sens aujourd'hui ?",
+     "choices": [
+      "Ich bin froh",
+      "Ich bin traurig",
+      "Ich bin müde",
+      "Ich habe Angst",
+      "Ich bin wütend"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "traurig",
+        "ich bin traurig",
+        "bin traurig",
+        "nicht gut",
+        "schlecht",
+        "weinen"
+       ],
+       "reply": [
+        "Oh, du bist traurig. Das tut mir leid."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "müde",
+        "mude",
+        "ich bin müde",
+        "ich bin mude",
+        "bin müde",
+        "schläfrig",
+        "schlafrig"
+       ],
+       "reply": [
+        "Du bist müde. Du darfst dich ausruhen."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "angst",
+        "ich habe angst",
+        "habe angst",
+        "ich hab angst",
+        "ängstlich",
+        "angstlich",
+        "fürchte",
+        "furchte"
+       ],
+       "reply": [
+        "Du hast Angst. Ich bin bei dir."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "wütend",
+        "wutend",
+        "böse",
+        "bose",
+        "sauer",
+        "zornig",
+        "ärgerlich",
+        "argerlich",
+        "ich bin wütend",
+        "ich bin sauer"
+       ],
+       "reply": [
+        "Du bist wütend. Das ist okay."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "froh",
+        "glücklich",
+        "glucklich",
+        "gut",
+        "sehr gut",
+        "super",
+        "toll",
+        "fröhlich",
+        "frohlich",
+        "prima",
+        "ich bin froh",
+        "mir geht es gut",
+        "mir geht's gut"
+       ],
+       "reply": [
+        "Wie schön! Ich freue mich!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Danke, dass du es mir sagst!"
+      ],
+      "next": "n2"
+     },
+     "help": "Du kannst sagen: Ich bin froh."
+    },
+    "n2": {
+     "say": [
+      "Warum?",
+      "Und warum ist das so?"
+     ],
+     "fr": "Pourquoi ?",
+     "choices": [
+      "Weil ich spielen will",
+      "Weil ich müde bin",
+      "Ich weiß es nicht"
+     ],
+     "any": {
+      "reply": [
+       "Ah, ich verstehe."
+      ],
+      "next": "n3"
+     },
+     "help": "Du kannst sagen: Weil ...",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "Danke, dass du es mir sagst! Möchtest du eine Umarmung oder ein Spiel?",
+      "Das ist lieb von dir! Eine Umarmung oder ein Spiel?"
+     ],
+     "fr": "Merci de me le dire ! Veux-tu un câlin ou un jeu ?",
+     "choices": [
+      "Eine Umarmung",
+      "Ein Spiel"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "umarmung",
+        "eine umarmung",
+        "umarmen",
+        "kuscheln",
+        "kuschel",
+        "knuddeln",
+        "drücken",
+        "drucken"
+       ],
+       "reply": [
+        "Komm her! Eine große Umarmung!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "spiel",
+        "ein spiel",
+        "spielen",
+        "spielen wir",
+        "spiel bitte"
+       ],
+       "reply": [
+        "Ja! Wir spielen zusammen!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Beides ist schön! Komm her."
+      ],
+      "end": true
+     },
+     "help": "Du kannst sagen: Eine Umarmung. Oder: Ein Spiel."
     }
    }
   }

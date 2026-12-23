@@ -2114,7 +2114,7 @@
    "titre": "Faire les courses",
    "desc": "Demander des produits, dire combien, payer.",
    "niveau": "intermediaire",
-   "age_min": 4,
+   "age_min": 6,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -2344,7 +2344,7 @@
    "titre": "Demander son chemin",
    "desc": "Demander où se trouve un lieu et comprendre la réponse.",
    "niveau": "intermediaire",
-   "age_min": 4,
+   "age_min": 6,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -2505,7 +2505,7 @@
    "titre": "Chez le médecin",
    "desc": "Expliquer ce qui ne va pas et comprendre les conseils du médecin.",
    "niveau": "avance",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -2713,7 +2713,7 @@
    "titre": "Organiser un anniversaire",
    "desc": "Proposer des idées, choisir la nourriture et les jeux.",
    "niveau": "avance",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -2939,7 +2939,7 @@
    "titre": "Réserver un hôtel",
    "desc": "Réserver une chambre au téléphone : nuits, personnes, options.",
    "niveau": "avance",
-   "age_min": 4,
+   "age_min": 11,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3183,7 +3183,7 @@
    "titre": "L'entretien",
    "desc": "Se présenter et parler de ses qualités pour un petit boulot d'été.",
    "niveau": "courant",
-   "age_min": 4,
+   "age_min": 11,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3381,7 +3381,7 @@
    "titre": "Donner son avis",
    "desc": "Dire si on est d'accord, donner des raisons, voir les deux côtés.",
    "niveau": "courant",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3542,7 +3542,7 @@
    "titre": "Raconter un voyage",
    "desc": "Raconter un voyage au passé ou décrire un voyage de rêve.",
    "niveau": "courant",
-   "age_min": 4,
+   "age_min": 9,
    "age_max": 99,
    "petits": false,
    "start": "n1",
@@ -3738,6 +3738,1193 @@
       ],
       "end": true
      }
+    }
+   }
+  },
+  {
+   "id": "EN-D18",
+   "emoji": "🚽",
+   "titre": "Où sont les toilettes ?",
+   "desc": "Demander où sont les toilettes, dire si on y va seul, remercier.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "You look restless. What do you need?",
+      "Are you okay? What do you need?"
+     ],
+     "fr": "Tu as l'air agité. De quoi as-tu besoin ?",
+     "choices": [
+      "Where is the toilet, please?",
+      "I need the toilet",
+      "I need a wee"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "toilet",
+        "toilets",
+        "loo",
+        "bathroom",
+        "restroom",
+        "wee",
+        "pee",
+        "wc",
+        "potty",
+        "lavatory"
+       ],
+       "reply": [
+        "Of course! I'll show you.",
+        "Okay, no problem. Let's go!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Oh, I think I understand. Let me show you the toilet!"
+      ],
+      "next": "n2"
+     },
+     "help": "You can say: Where is the toilet, please?"
+    },
+    "n2": {
+     "say": [
+      "Go straight on. The door is on the right. Will you go alone?",
+      "Straight on, then the door on the right. Alone?"
+     ],
+     "fr": "Tout droit, puis la porte à droite. Tu y vas par toi-même ?",
+     "choices": [
+      "Yes, I'll go alone",
+      "Come with me, please"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "come with me",
+        "with me",
+        "come",
+        "not alone",
+        "together",
+        "help me",
+        "no"
+       ],
+       "reply": [
+        "Of course, I'll come with you!",
+        "Okay, I'll walk with you."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "yes",
+        "alone",
+        "myself",
+        "on my own",
+        "okay",
+        "ok"
+       ],
+       "reply": [
+        "Well done, off you go!",
+        "Great, you're so grown up!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Off we go. I'll wait here for you."
+      ],
+      "next": "n3"
+     },
+     "help": "You can say: Yes, I'll go alone. Or: Come with me, please."
+    },
+    "n3": {
+     "say": [
+      "Remember to wash your hands! What do you say to thank me?",
+      "Wash your hands with soap! And what do you say to thank me?"
+     ],
+     "fr": "N'oublie pas de te laver les mains ! Que dis-tu pour me remercier ?",
+     "choices": [
+      "Thank you!",
+      "Thanks, Sensei!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "thank",
+        "thanks",
+        "cheers",
+        "ta"
+       ],
+       "reply": [
+        "You're welcome! Well done!",
+        "You're welcome! See you soon."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Well done! See you soon."
+      ],
+      "end": true
+     },
+     "help": "You can say: Thank you!"
+    }
+   }
+  },
+  {
+   "id": "EN-D19",
+   "emoji": "🥤",
+   "titre": "J'ai soif, j'ai faim",
+   "desc": "Dire qu'on a soif ou faim et demander à boire ou à manger poliment.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Are you thirsty or hungry?",
+      "Tell me: are you thirsty or hungry?"
+     ],
+     "fr": "Tu as soif ou faim ?",
+     "choices": [
+      "I'm thirsty",
+      "I'm hungry"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "thirsty",
+        "thirst",
+        "drink"
+       ],
+       "reply": [
+        "Oh, you're thirsty. Let's get a drink."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "hungry",
+        "hunger",
+        "eat",
+        "food"
+       ],
+       "reply": [
+        "Oh, you're hungry. Let's get something to eat."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Let's start with a drink."
+      ],
+      "next": "n2"
+     },
+     "help": "You can say: I'm thirsty. Or: I'm hungry."
+    },
+    "n2": {
+     "say": [
+      "Would you like water or juice? Say: I'd like some water, please.",
+      "Water or juice? Say: I'd like some juice, please."
+     ],
+     "fr": "Tu veux de l'eau ou du jus ? Dis : je voudrais de l'eau, s'il vous plaît.",
+     "choices": [
+      "I'd like some water, please",
+      "I'd like some juice, please"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "water"
+       ],
+       "reply": [
+        "Water! Good choice."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "juice",
+        "squash",
+        "orange",
+        "apple"
+       ],
+       "reply": [
+        "Juice! Yummy."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Let's have some water."
+      ],
+      "next": "n4"
+     },
+     "help": "You can say: I'd like some water, please."
+    },
+    "n3": {
+     "say": [
+      "We have bread, fruit or cake. What would you like?",
+      "Bread, fruit or cake? What would you like?"
+     ],
+     "fr": "Il y a du pain, des fruits ou du gâteau. Qu'est-ce que tu voudrais ?",
+     "choices": [
+      "I'd like some bread, please",
+      "I'd like some fruit, please",
+      "I'd like some cake, please"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "bread",
+        "toast",
+        "sandwich"
+       ],
+       "reply": [
+        "Bread! Nice and fresh."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "fruit",
+        "apple",
+        "banana",
+        "orange",
+        "grapes"
+       ],
+       "reply": [
+        "Fruit! Very healthy."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "cake",
+        "biscuit",
+        "biscuits",
+        "cookie"
+       ],
+       "reply": [
+        "Cake! A little treat."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Let's have some fruit."
+      ],
+      "next": "n4"
+     },
+     "help": "You can say: I'd like some bread, please."
+    },
+    "n4": {
+     "say": [
+      "Here you are! What do we say?",
+      "Here you go! What do we say?"
+     ],
+     "fr": "Voilà ! Qu'est-ce qu'on dit ?",
+     "choices": [
+      "Thank you!"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "thank",
+        "thanks",
+        "cheers",
+        "ta"
+       ],
+       "reply": [
+        "You're welcome! Enjoy!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Enjoy!"
+      ],
+      "end": true
+     },
+     "help": "You can say: Thank you!"
+    }
+   }
+  },
+  {
+   "id": "EN-D20",
+   "emoji": "🤕",
+   "titre": "J'ai mal",
+   "desc": "Dire où on a mal et demander de l'aide à un adulte.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "You look sad. What's wrong?",
+      "Oh dear. What's wrong?"
+     ],
+     "fr": "Tu as l'air triste. Qu'est-ce qui ne va pas ?",
+     "choices": [
+      "My head hurts",
+      "My tummy hurts",
+      "My throat hurts",
+      "My hand hurts"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "head",
+        "headache"
+       ],
+       "reply": [
+        "Oh, your head hurts. Let's sit down."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "tummy",
+        "stomach",
+        "belly",
+        "tum",
+        "sick"
+       ],
+       "reply": [
+        "Oh, your tummy hurts. That's not nice."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "throat",
+        "tooth",
+        "teeth",
+        "toothache",
+        "mouth",
+        "ear"
+       ],
+       "reply": [
+        "Oh, that hurts. Poor you."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "hand",
+        "hands",
+        "foot",
+        "feet",
+        "leg",
+        "legs",
+        "arm",
+        "knee",
+        "finger",
+        "back"
+       ],
+       "reply": [
+        "Oh dear. Let me have a look."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Oh dear. Let's see how I can help."
+      ],
+      "next": "n2"
+     },
+     "help": "You can say: My head hurts."
+    },
+    "n2": {
+     "say": [
+      "Do you want help? Say: I need help.",
+      "Shall I help you? Say: I need help."
+     ],
+     "fr": "Tu veux de l'aide ? Dis : j'ai besoin d'aide.",
+     "choices": [
+      "Yes, I need help",
+      "No, thank you"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "nope",
+        "not",
+        "don't"
+       ],
+       "reply": [
+        "Okay. I'll stay with you anyway."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "yes",
+        "help",
+        "please",
+        "need"
+       ],
+       "reply": [
+        "Good. You were right to ask for help."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Don't worry. I'm here."
+      ],
+      "next": "n3"
+     },
+     "help": "You can say: I need help."
+    },
+    "n3": {
+     "say": [
+      "I'll tell a grown-up. Do you feel better?",
+      "A grown-up is coming. Do you feel better?"
+     ],
+     "fr": "Je préviens un adulte. Ça va mieux ?",
+     "choices": [
+      "Yes, I feel better",
+      "No, it still hurts"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "no",
+        "not",
+        "don't",
+        "doesn't",
+        "still",
+        "hurts",
+        "worse",
+        "nope"
+       ],
+       "reply": [
+        "Okay. The grown-up will help you soon."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "yes",
+        "better",
+        "fine",
+        "okay",
+        "ok",
+        "good"
+       ],
+       "reply": [
+        "I'm glad! Rest a little."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Take care of yourself. The grown-up is here soon."
+      ],
+      "end": true
+     },
+     "help": "You can say: Yes, I feel better. Or: No, it still hurts."
+    }
+   }
+  },
+  {
+   "id": "EN-D21",
+   "emoji": "😟",
+   "titre": "Je suis perdu",
+   "desc": "Dire qu'on est perdu, donner le nom de ses parents et son prénom.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Don't worry! Can't you find your parents? Stay here and tell a grown-up.",
+      "It's okay! Can't you find your mum or dad? Stay here and ask a grown-up for help."
+     ],
+     "fr": "Pas de panique ! Tu ne trouves plus tes parents ? Reste ici et dis-le à un adulte.",
+     "choices": [
+      "I'm lost",
+      "I'm looking for my mum",
+      "I'm looking for my dad"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "lost",
+        "looking for",
+        "mum",
+        "mummy",
+        "mom",
+        "dad",
+        "daddy",
+        "parents",
+        "mother",
+        "father"
+       ],
+       "reply": [
+        "Don't worry. I'll help you."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Don't worry. I'll help you."
+      ],
+      "next": "n2"
+     },
+     "help": "You can say: I'm lost."
+    },
+    "n2": {
+     "say": [
+      "What's your mum's or dad's name?",
+      "Tell me your mum's or dad's name."
+     ],
+     "fr": "Comment s'appelle ta maman ou ton papa ?",
+     "choices": [
+      "My mum is called Sarah",
+      "My dad is called Tom"
+     ],
+     "any": {
+      "reply": [
+       "Thank you. Now we can call them."
+      ],
+      "next": "n3"
+     },
+     "help": "You can say: My mum's name is ... or: My dad's name is ...",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "And what's your name?",
+      "And you? What's your name?"
+     ],
+     "fr": "Et toi, comment tu t'appelles ?",
+     "choices": [
+      "My name is {name}"
+     ],
+     "any": {
+      "reply": [
+       "Nice to meet you!",
+       "What a lovely name!"
+      ],
+      "next": "n4"
+     },
+     "help": "You can say: My name is ... and your name.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "You're so brave! Stay here. A grown-up is coming to help you.",
+      "Well done, you're brave! Stay here. Someone is coming to help you."
+     ],
+     "fr": "Bravo, tu as beaucoup de courage ! Reste ici, un adulte vient t'aider.",
+     "choices": [
+      "Thank you, Sensei"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "thank",
+        "thanks",
+        "cheers",
+        "ta"
+       ],
+       "reply": [
+        "You're welcome. You did very well!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "You did very well!"
+      ],
+      "end": true
+     },
+     "help": "You can say: Thank you, Sensei."
+    }
+   }
+  },
+  {
+   "id": "EN-D22",
+   "emoji": "⚽",
+   "titre": "Jouer avec un copain",
+   "desc": "Proposer à un copain de jouer, choisir un jeu, dire à qui est le tour.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Look, a child is playing. How do you ask to join?",
+      "Someone is playing over there. How do you ask to play?"
+     ],
+     "fr": "Regarde, un enfant joue. Comment lui demander de jouer ?",
+     "choices": [
+      "Do you want to play with me?",
+      "Can I play?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "play",
+        "join",
+        "with me"
+       ],
+       "reply": [
+        "Yes! Come and play!"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Yes! Come and play!"
+      ],
+      "next": "n2"
+     },
+     "help": "You can say: Can I play?"
+    },
+    "n2": {
+     "say": [
+      "Yes! What shall we play?",
+      "Great! What shall we play?"
+     ],
+     "fr": "Oui ! On joue à quoi ?",
+     "choices": [
+      "Football",
+      "Hide and seek",
+      "Cards",
+      "Drawing"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "hide",
+        "seek",
+        "hide and seek"
+       ],
+       "reply": [
+        "Hide and seek! I'll count to ten."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "ball",
+        "football",
+        "soccer"
+       ],
+       "reply": [
+        "Football! Let's kick the ball."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "cards",
+        "card"
+       ],
+       "reply": [
+        "Cards! Let's shuffle them."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "draw",
+        "drawing",
+        "colour",
+        "colouring",
+        "paint"
+       ],
+       "reply": [
+        "Drawing! I'll get the pencils."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Let's play with the ball!"
+      ],
+      "next": "n3"
+     },
+     "help": "You can say: Let's play football."
+    },
+    "n3": {
+     "say": [
+      "Whose turn is it?",
+      "Now, whose turn is it?"
+     ],
+     "fr": "À qui le tour ?",
+     "choices": [
+      "It's my turn",
+      "Your turn"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "your turn",
+        "your",
+        "you",
+        "yours",
+        "after you"
+       ],
+       "reply": [
+        "Thank you! That's kind."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "my turn",
+        "my",
+        "mine",
+        "me"
+       ],
+       "reply": [
+        "Yes, it's your turn. Go on!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Let's take turns!"
+      ],
+      "end": true
+     },
+     "help": "You can say: It's my turn. Or: Your turn."
+    }
+   }
+  },
+  {
+   "id": "EN-D23",
+   "emoji": "🙏",
+   "titre": "Pardon, merci, je ne comprends pas",
+   "desc": "Dire pardon, remercier et dire qu'on ne comprend pas.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "You bump into a friend by accident. What do you say?",
+      "Oops! You bump into a friend. What do you say?"
+     ],
+     "fr": "Tu pousses un copain sans faire exprès. Que dis-tu ?",
+     "choices": [
+      "Sorry!",
+      "I'm sorry"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "sorry",
+        "pardon",
+        "apologies",
+        "excuse me"
+       ],
+       "reply": [
+        "Good! Saying sorry is kind."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "We say: sorry!"
+      ],
+      "next": "n2"
+     },
+     "help": "You can say: Sorry!"
+    },
+    "n2": {
+     "say": [
+      "Your friend says: it's okay! They lend you a toy. What do you say?",
+      "Your friend says: it's okay! They lend you a toy. What do you say?"
+     ],
+     "fr": "Ton copain dit : ce n'est pas grave ! Il te prête un jouet. Que dis-tu ?",
+     "choices": [
+      "Thank you!",
+      "Thanks a lot"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "thank",
+        "thanks",
+        "cheers",
+        "ta"
+       ],
+       "reply": [
+        "You're welcome! Have fun!"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "We say: thank you!"
+      ],
+      "next": "n3"
+     },
+     "help": "You can say: Thank you!"
+    },
+    "n3": {
+     "say": [
+      "Sometimes I talk fast. If you don't understand, what do you say?",
+      "I talk fast sometimes. What do you say if you don't understand?"
+     ],
+     "fr": "Parfois je parle vite. Si tu ne comprends pas, que dis-tu ?",
+     "choices": [
+      "I don't understand",
+      "Can you say it again, please?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "understand",
+        "dont understand"
+       ],
+       "reply": [
+        "Okay, I'll say it slowly."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "again",
+        "repeat",
+        "slowly",
+        "what",
+        "pardon",
+        "sorry"
+       ],
+       "reply": [
+        "Of course! I'll say it again."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Okay, I'll say it slowly."
+      ],
+      "end": true
+     },
+     "help": "You can say: I don't understand."
+    }
+   }
+  },
+  {
+   "id": "EN-D24",
+   "emoji": "🆘",
+   "titre": "Demander de l'aide",
+   "desc": "Demander de l'aide, emprunter un crayon, dire le mot magique.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "You can't open your bottle. What do you ask?",
+      "Your bottle is stuck. What do you ask?"
+     ],
+     "fr": "Tu n'arrives pas à ouvrir ta bouteille. Que demandes-tu ?",
+     "choices": [
+      "Can you help me?",
+      "Help me, please"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "help",
+        "give me a hand",
+        "hand"
+       ],
+       "reply": [
+        "Of course! There you go."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Just say: Can you help me?"
+      ],
+      "next": "n2"
+     },
+     "help": "You can say: Can you help me?"
+    },
+    "n2": {
+     "say": [
+      "Here! Now you want a pencil. How do you ask?",
+      "Now you want a pencil. How do you ask?"
+     ],
+     "fr": "Voilà ! Tu veux un crayon. Comment demander ?",
+     "choices": [
+      "Can I borrow a pencil?",
+      "I need a pencil"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "borrow",
+        "lend",
+        "pencil",
+        "need",
+        "want"
+       ],
+       "reply": [
+        "Of course! Here's a pencil."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Here's a pencil."
+      ],
+      "next": "n3"
+     },
+     "help": "You can say: Can I borrow a pencil?"
+    },
+    "n3": {
+     "say": [
+      "What's the magic word?",
+      "Tell me: what's the magic word?"
+     ],
+     "fr": "Quel est le mot magique ?",
+     "choices": [
+      "Please",
+      "Thank you"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "please",
+        "pls"
+       ],
+       "reply": [
+        "Yes! Please is a magic word."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "thank",
+        "thanks",
+        "cheers",
+        "ta"
+       ],
+       "reply": [
+        "Yes! Thank you is magic too."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "It's please! And thank you."
+      ],
+      "end": true
+     },
+     "help": "You can say: Please. Or: Thank you."
+    }
+   }
+  },
+  {
+   "id": "EN-D25",
+   "emoji": "😊",
+   "titre": "Comment tu te sens ?",
+   "desc": "Dire comment on se sent et expliquer pourquoi.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "How do you feel today?",
+      "Tell me, how do you feel today?"
+     ],
+     "fr": "Comment tu te sens aujourd'hui ?",
+     "choices": [
+      "I'm happy",
+      "I'm sad",
+      "I'm scared",
+      "I'm angry"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "sad",
+        "upset",
+        "unhappy",
+        "unwell",
+        "cry",
+        "not happy",
+        "not good",
+        "not well",
+        "not fine",
+        "not great",
+        "not ok",
+        "bad"
+       ],
+       "reply": [
+        "Oh, you're sad. I'm here for you."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "scared",
+        "afraid",
+        "frightened",
+        "fear",
+        "worried"
+       ],
+       "reply": [
+        "Oh, you're scared. It's okay. I'm here."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "angry",
+        "cross",
+        "mad",
+        "furious"
+       ],
+       "reply": [
+        "You're angry. That's okay. Let's breathe."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "tired",
+        "sleepy",
+        "exhausted"
+       ],
+       "reply": [
+        "You're tired. Let's go slowly today."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "happy",
+        "good",
+        "great",
+        "fine",
+        "glad",
+        "excited"
+       ],
+       "reply": [
+        "Lovely! I'm happy too."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Thank you for telling me."
+      ],
+      "next": "n2"
+     },
+     "help": "You can say: I'm happy."
+    },
+    "n2": {
+     "say": [
+      "Why?",
+      "And why?"
+     ],
+     "fr": "Pourquoi ?",
+     "choices": [
+      "Because I'm with my friends",
+      "Because I had a bad day"
+     ],
+     "any": {
+      "reply": [
+       "I see. Thank you for telling me."
+      ],
+      "next": "n3"
+     },
+     "help": "You can say: Because ...",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "Thanks for telling me! Would you like a cuddle or a game?",
+      "Thank you! Would you like a cuddle or a game?"
+     ],
+     "fr": "Merci de me le dire ! Veux-tu un câlin ou un jeu ?",
+     "choices": [
+      "A cuddle, please",
+      "A game, please"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "cuddle",
+        "hug"
+       ],
+       "reply": [
+        "Here's a big cuddle!"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "game",
+        "play"
+       ],
+       "reply": [
+        "Let's play a game!"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Let's have a cuddle and a game!"
+      ],
+      "end": true
+     },
+     "help": "You can say: A cuddle, please. Or: A game, please."
     }
    }
   }

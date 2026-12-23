@@ -1106,7 +1106,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=205">
+<link rel="stylesheet" href="css/jeux.css?v=206">
 </head>
 <body>
 
@@ -1810,11 +1810,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=205"></script>
-<script src="js/jeux-cerveau.js?v=205"></script>
-<script src="js/coach-voix.js?v=205"></script>
-<script src="js/monde-interieur.js?v=205"></script>
-<script src="js/monde-plus.js?v=205"></script>
+<script src="js/jeux.js?v=206"></script>
+<script src="js/jeux-cerveau.js?v=206"></script>
+<script src="js/coach-voix.js?v=206"></script>
+<script src="js/monde-interieur.js?v=206"></script>
+<script src="js/monde-plus.js?v=206"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -12567,7 +12567,7 @@ function getActivePronoLangs(){
 // avec une réaction enregistrée pour chacune. Relance → aide → on continue : jamais bloqué.
 // Voir docs/langues/dialogue_sensei.md
 // ════════════════════════════════════════════════════════════════════════════
-const _DLG_LG={EN:{f:'🇬🇧',n:'anglais',b:'Anglais'},ES:{f:'🇪🇸',n:'espagnol',b:'Espagnol'},IT:{f:'🇮🇹',n:'italien',b:'Italien'},DE:{f:'🇩🇪',n:'allemand',b:'Allemand'}};
+const _DLG_LG={EN:{f:'🇬🇧',n:'anglais',b:'Anglais'},ES:{f:'🇪🇸',n:'espagnol',b:'Espagnol'},IT:{f:'🇮🇹',n:'italien',b:'Italien'},DE:{f:'🇩🇪',n:'allemand',b:'Allemand'},PT:{f:'🇧🇷',n:'portugais',b:'Portugais'},ZH:{f:'🇨🇳',n:'chinois',b:'Chinois'},RU:{f:'🇷🇺',n:'russe',b:'Russe'},UK:{f:'🇺🇦',n:'ukrainien',b:'Ukrainien'},AR:{f:'🇸🇦',n:'arabe',b:'Arabe'}};
 const _DLG={data:null,audio:{},lang:'EN',sc:null,node:null,miss:0,stars:0,turns:0,last:{},busy:false,src:null,listening:null};
 const _DLG_GIF={talk:'avatars/Sensei_heureux.gif',listen:'avatars/Sensei_reflexion-main-au-menton.gif',bravo:'avatars/Sensei_bravo.gif',oops:'avatars/Sensei_desole-main-au-front.gif',idle:'avatars/Sensei_neutre.gif'};
 
@@ -12640,6 +12640,7 @@ function _dlgHas(normAlts,keys){
     const kk=_sttFold(_sttCanon(_sttNorm(k),_DLG.lang));if(!kk)return false;
     return normAlts.some(a=>{
       if(a.includes(' '+kk+' '))return true;                       // mot ou expression exacts
+      if(_DLG.lang==='ZH'&&a.replace(/ /g,'').includes(kk.replace(/ /g,'')))return true; // chinois : pas d'espaces entre les mots
       if(kk.length>=5&&!kk.includes(' '))return a.trim().split(' ').some(w=>_sttSim(w,kk)>=0.8); // tolérance prononciation
       return false;
     });
@@ -12682,7 +12683,7 @@ async function openDialogueHome(){
   const el=document.getElementById('elist');if(!el)return;
   const st=document.getElementById('stabs');if(st)st.innerHTML='';
   // Langue de la conversation : anglais ou espagnol, d'après les langues du profil (boutons si les deux)
-  const _pp=P();const _dispo=['EN','ES','IT','DE'].filter(l=>!(APP.dlgSans||[]).includes(l));
+  const _pp=P();const _dispo=['EN','ES','IT','DE','PT','ZH','RU','UK','AR'].filter(l=>!(APP.dlgSans||[]).includes(l));
   const _mes=((_pp&&_pp.langs)||_dispo).filter(l=>_dispo.includes(l));const _choix=_mes.length?_mes:_dispo;
   if(!APP.dlgLang||!_choix.includes(APP.dlgLang))APP.dlgLang=_choix[0];
   const lang=APP.dlgLang;
@@ -12810,7 +12811,7 @@ async function _dlgHandle(alts,tapped){
   // « je ne sais pas » : seulement pour une réponse courte qui ne correspond à rien de prévu
   // (en espagnol « no sé » sans accent = « no se » : « creo que no se deberían… » n'est pas un « je ne sais pas »)
   if(_dlgHas(A,g.dontknow_keys)&&said.split(/\s+/).length<=4&&!(n.intents||[]).some(i=>_dlgHas(A,i.keys))){await _dlgSay(_dlgPick(g.dontknow,'dk'));return _dlgHelp();}
-  if(_dlgHas(A,g.french_keys)){_DLG.showFr=true;document.querySelectorAll('.dlg-fr').forEach(x=>x.style.display='block');_dlgStatus('🇫🇷 '+(n.fr||''));return _dlgHelp();}
+  if(_dlgHas(A,g.french_keys)&&!(n.intents||[]).some(i=>_dlgHas(A,i.keys))){_DLG.showFr=true;document.querySelectorAll('.dlg-fr').forEach(x=>x.style.display='block');_dlgStatus('🇫🇷 '+(n.fr||''));return _dlgHelp();}
   // Réponses anticipées
   const hit=(n.intents||[]).find(i=>_dlgHas(A,i.keys));
   // Question ouverte : toute réponse est acceptée. Question fermée : réponse inattendue acceptée seulement au 2e essai.
@@ -19359,16 +19360,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=205"></script>
-<script src="js/questions-plus.js?v=205"></script>
-<script src="js/parcours-data.js?v=205"></script>
-<script src="js/parcours.js?v=205"></script>
-<script src="js/fiches.js?v=205"></script>
-<script src="js/relax.js?v=205"></script>
-<script src="js/ccm.js?v=205"></script>
-<script src="js/sport-illus.js?v=205"></script>
-<script src="js/savoirs-langue.js?v=205"></script>
-<script src="js/i18n-ui.js?v=205"></script>
+<script src="js/questions-plus-data.js?v=206"></script>
+<script src="js/questions-plus.js?v=206"></script>
+<script src="js/parcours-data.js?v=206"></script>
+<script src="js/parcours.js?v=206"></script>
+<script src="js/fiches.js?v=206"></script>
+<script src="js/relax.js?v=206"></script>
+<script src="js/ccm.js?v=206"></script>
+<script src="js/sport-illus.js?v=206"></script>
+<script src="js/savoirs-langue.js?v=206"></script>
+<script src="js/i18n-ui.js?v=206"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
