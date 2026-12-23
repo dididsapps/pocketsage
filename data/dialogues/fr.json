@@ -1,0 +1,6720 @@
+{
+ "version": 1,
+ "lang": "FR",
+ "stt": "fr-FR",
+ "fillers": [
+  "Ah !",
+  "Oh !",
+  "D'accord !",
+  "Très bien !"
+ ],
+ "global": {
+  "retry": [
+   "Pardon ? Tu peux répéter ?",
+   "Hum, je n'ai pas compris. Encore une fois ?",
+   "Comment ? Dis-le encore, s'il te plaît !"
+  ],
+  "silence": [
+   "Je ne t'entends pas. Parle un peu plus fort !",
+   "Tu es là ? Parle-moi !"
+  ],
+  "move_on": [
+   "Bien essayé ! On continue.",
+   "Bravo d'avoir essayé ! On continue."
+  ],
+  "dontknow": [
+   "Ce n'est pas grave ! Je t'aide.",
+   "Pas de problème ! Je t'aide."
+  ],
+  "repeat_keys": [
+   "encore",
+   "répète",
+   "repete",
+   "répéter",
+   "repeter",
+   "répétez",
+   "pardon",
+   "comment",
+   "quoi",
+   "tu peux répéter",
+   "peux-tu répéter",
+   "répète s'il te plaît",
+   "what",
+   "again",
+   "otra vez"
+  ],
+  "dontknow_keys": [
+   "je ne sais pas",
+   "je sais pas",
+   "sais pas",
+   "j'sais pas",
+   "je ne sais",
+   "aucune idée",
+   "aucune idee",
+   "no sé",
+   "non lo so",
+   "ich weiß nicht",
+   "i don't know"
+  ],
+  "french_keys": []
+ },
+ "scenarios": [
+  {
+   "id": "FR-D01",
+   "emoji": "👋",
+   "titre": "Bonjour Sensei !",
+   "desc": "Se présenter, dire comment on va, sa couleur et son animal préférés.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 8,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bonjour ! Je suis Sensei. Comment tu t'appelles ?",
+      "Coucou ! Moi, c'est Sensei. Et toi, comment tu t'appelles ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je m'appelle {name}"
+     ],
+     "any": {
+      "reply": [
+       "Enchanté !",
+       "Quel joli prénom ! Enchanté."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Je m'appelle... et ton prénom.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Comment ça va aujourd'hui ?",
+      "Et dis-moi, comment tu vas aujourd'hui ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Très bien !",
+      "Ça va bien, merci",
+      "J'ai sommeil"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pas mal",
+        "pas trop mal"
+       ],
+       "reply": [
+        "Super ! Moi aussi, ça va bien.",
+        "Génial !"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "pas bien",
+        "pas très bien",
+        "pas trop bien",
+        "triste",
+        "mal",
+        "ça va mal",
+        "ca va mal",
+        "bof",
+        "comme ci comme ça",
+        "comme ci comme ca",
+        "nul",
+        "fâché",
+        "fache",
+        "fâchée",
+        "en colère",
+        "en colere",
+        "pas content",
+        "pas contente",
+        "mécontent",
+        "mecontent",
+        "mécontente",
+        "mecontente",
+        "ça va pas",
+        "ca va pas",
+        "pas super",
+        "pas heureux"
+       ],
+       "reply": [
+        "Oh ! Courage ! Si tu es triste, dis-le à un adulte. On joue un peu ?",
+        "Oh là là ! Parle à un adulte de confiance. On joue ensemble un peu ?"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "sommeil",
+        "j'ai sommeil",
+        "j ai sommeil",
+        "fatigué",
+        "fatigue",
+        "fatiguée",
+        "fatigues",
+        "fatigué",
+        "dormir"
+       ],
+       "reply": [
+        "Tu as sommeil ? On va jouer, ça va te réveiller !",
+        "Un peu de sommeil... Jouer, ça réveille !"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "faim",
+        "j'ai faim",
+        "j ai faim",
+        "j'ai fin",
+        "j ai fin",
+        "fin",
+        "affamé",
+        "affame"
+       ],
+       "reply": [
+        "Tu as faim ? Moi aussi ! On mange après."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "bien",
+        "très bien",
+        "tres bien",
+        "super",
+        "content",
+        "contente",
+        "heureux",
+        "heureuse",
+        "génial",
+        "genial",
+        "ça va",
+        "ca va",
+        "cava",
+        "sa va",
+        "d'accord",
+        "formidable",
+        "parfait"
+       ],
+       "reply": [
+        "Super ! Moi aussi, ça va très bien !",
+        "Génial ! Moi aussi, je vais bien."
+       ],
+       "next": "n3"
+      }
+     ],
+     "help": "Tu peux dire : Très bien, merci !"
+    },
+    "n3": {
+     "say": [
+      "Quelle est ta couleur préférée ?",
+      "Dis-moi, quelle couleur tu aimes le plus ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Bleu",
+      "Rouge",
+      "Vert",
+      "Jaune",
+      "Rose",
+      "Violet"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "bleu",
+        "bleue",
+        "bleus",
+        "bleues",
+        "bleux"
+       ],
+       "reply": [
+        "Bleu ! Comme le ciel et la mer. J'adore !",
+        "Bleu ! Comme la mer. Quelle belle couleur !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "rouge",
+        "rouges",
+        "rouje"
+       ],
+       "reply": [
+        "Rouge ! Comme une fraise. Miam !",
+        "Rouge ! Comme une tomate. Ha ha !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "vert",
+        "verte",
+        "verts",
+        "vertes",
+        "verre",
+        "vers",
+        "ver",
+        "vair"
+       ],
+       "reply": [
+        "Vert ! Comme les arbres de mon jardin."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "jaune",
+        "jaunes",
+        "jone"
+       ],
+       "reply": [
+        "Jaune ! Comme le soleil. Si joyeux !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "rose",
+        "roses",
+        "rosse"
+       ],
+       "reply": [
+        "Rose ! Comme un flamant rose. Magnifique !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "violet",
+        "violette",
+        "violets",
+        "mauve",
+        "mauves",
+        "pourpre"
+       ],
+       "reply": [
+        "Violet ! Comme un magicien !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "orange",
+        "oranges",
+        "orangé",
+        "orange"
+       ],
+       "reply": [
+        "Orange ! Comme une orange. Ha ha !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "noir",
+        "noire",
+        "noirs",
+        "noires",
+        "noi"
+       ],
+       "reply": [
+        "Noir ! Comme la nuit avec des étoiles."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "blanc",
+        "blanche",
+        "blancs",
+        "blanches",
+        "blan"
+       ],
+       "reply": [
+        "Blanc ! Comme la neige en hiver."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "marron",
+        "marrons",
+        "brun",
+        "brune",
+        "maron"
+       ],
+       "reply": [
+        "Marron ! Comme le chocolat. Miam !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "gris",
+        "grise",
+        "gri",
+        "grises"
+       ],
+       "reply": [
+        "Gris ! Comme un éléphant."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Oh, quelle jolie couleur !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Ma couleur préférée est le bleu."
+    },
+    "n4": {
+     "say": [
+      "Tu as un animal à la maison ?",
+      "Est-ce que tu as un animal chez toi ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, un chien",
+      "Oui, un chat",
+      "Non, je n'ai pas d'animal"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "pas de",
+        "je n'ai pas",
+        "je n ai pas",
+        "j'ai pas",
+        "j ai pas",
+        "aucun",
+        "aucune",
+        "rien",
+        "pas d'animal",
+        "pas d animal"
+       ],
+       "reply": [
+        "Tu n'as pas d'animal ? Ce n'est pas grave. Moi, j'ai une petite tortue !",
+        "D'accord. Moi, j'ai une toute petite tortue !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "chien",
+        "chiens",
+        "chienne",
+        "chiot",
+        "toutou"
+       ],
+       "reply": [
+        "Un chien ! Ouaf, ouaf ! Les chiens sont de bons amis."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "chat",
+        "chats",
+        "chatte",
+        "chaton",
+        "minou"
+       ],
+       "reply": [
+        "Un chat ! Miaou ! Les chats sont très doux."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "poisson",
+        "poissons",
+        "poisson rouge"
+       ],
+       "reply": [
+        "Un poisson ! Glou, glou, glou !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "lapin",
+        "lapins",
+        "lapine"
+       ],
+       "reply": [
+        "Un lapin ! Hop, hop, hop !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "oiseau",
+        "oiseaux",
+        "perroquet",
+        "canari",
+        "perruche"
+       ],
+       "reply": [
+        "Un oiseau ! Cui, cui !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "hamster",
+        "cochon d'inde",
+        "cochon d inde",
+        "souris",
+        "gerbille"
+       ],
+       "reply": [
+        "Comme c'est petit et mignon !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "cheval",
+        "chevaux",
+        "poney",
+        "poneys",
+        "poney"
+       ],
+       "reply": [
+        "Un cheval ! Quelle chance !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "tortue",
+        "tortues"
+       ],
+       "reply": [
+        "Une tortue ! Moi aussi, j'en ai une !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "bien sûr",
+        "bien sur",
+        "j'ai",
+        "j ai"
+       ],
+       "reply": [
+        "Super ! Moi, j'ai une petite tortue."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Super ! Moi, j'ai une petite tortue."
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Oui, j'ai un chien. Ou : Non."
+    },
+    "n5": {
+     "say": [
+      "J'ai adoré parler avec toi ! Tu me dis au revoir ?",
+      "Quel moment amusant ! Tu me dis au revoir ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Au revoir !",
+      "À bientôt !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "au revoir",
+        "aurevoir",
+        "revoir",
+        "salut",
+        "à bientôt",
+        "a bientot",
+        "bientôt",
+        "bientot",
+        "à demain",
+        "a demain",
+        "à plus",
+        "a plus",
+        "ciao",
+        "tchao",
+        "bye",
+        "bye bye",
+        "au revoir sensei"
+       ],
+       "reply": [
+        "Au revoir ! À très bientôt !",
+        "À bientôt ! Salut !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Au revoir ! À très bientôt !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Au revoir, Sensei !"
+    }
+   }
+  },
+  {
+   "id": "FR-D02",
+   "emoji": "🍪",
+   "titre": "L'heure du goûter",
+   "desc": "Dire si on a faim, choisir à manger et à boire, dire merci.",
+   "niveau": "debutant",
+   "age_min": 5,
+   "age_max": 10,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Re-bonjour ! C'est l'heure du goûter. Tu as faim ?",
+      "C'est l'heure du goûter ! Tu as faim ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui !",
+      "Non"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "pas faim",
+        "j'ai pas faim",
+        "j ai pas faim",
+        "pas vraiment",
+        "pas du tout",
+        "je n'ai pas",
+        "je n ai pas",
+        "j'ai pas",
+        "j ai pas",
+        "pas très",
+        "pas tres",
+        "pas trop",
+        "pas beaucoup",
+        "pas tellement"
+       ],
+       "reply": [
+        "Pas faim ? Alors juste une boisson !",
+        "D'accord, juste une boisson !"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "ouai",
+        "faim",
+        "j'ai faim",
+        "j ai faim",
+        "j'ai fin",
+        "j ai fin",
+        "fin",
+        "beaucoup",
+        "un peu",
+        "très",
+        "tres",
+        "bien sûr",
+        "bien sur",
+        "d'accord"
+       ],
+       "reply": [
+        "Moi aussi ! Allons à la cuisine.",
+        "Moi aussi ! À la cuisine !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "help": "Tu peux dire : Oui, j'ai faim."
+    },
+    "n2": {
+     "say": [
+      "J'ai des pommes, des bananes, des biscuits et des pains au chocolat. Que veux-tu ?",
+      "Regarde : pommes, bananes, biscuits et pains au chocolat. Qu'est-ce qui te fait envie ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Une pomme, s'il te plaît",
+      "Une banane, s'il te plaît",
+      "Un biscuit, s'il te plaît",
+      "Un pain au chocolat, s'il te plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pomme",
+        "pommes",
+        "pom",
+        "paume"
+       ],
+       "reply": [
+        "Une pomme ! Rouge et croquante. Tiens !"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "banane",
+        "bananes",
+        "bannane"
+       ],
+       "reply": [
+        "Une banane ! Les singes adorent ça. Tiens !"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "biscuit",
+        "biscuits",
+        "gâteau",
+        "gateau",
+        "gâteaux",
+        "cookie",
+        "cookies",
+        "biscuis"
+       ],
+       "reply": [
+        "Un biscuit ! Miam, au chocolat. Tiens !"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "pain au chocolat",
+        "pains au chocolat",
+        "pain au chocolats",
+        "pain",
+        "pains",
+        "pin",
+        "chocolatine",
+        "chocolat"
+       ],
+       "reply": [
+        "Un pain au chocolat ! Il est tout chaud. Tiens !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Hmm, je n'ai pas ça. Une pomme ? Tiens !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Une pomme, s'il te plaît."
+    },
+    "n3": {
+     "say": [
+      "Et à boire : de l'eau, du lait ou du jus d'orange ?",
+      "Et pour boire ? De l'eau, du lait ou du jus ?"
+     ],
+     "fr": "",
+     "choices": [
+      "De l'eau, s'il te plaît",
+      "Du lait, s'il te plaît",
+      "Du jus d'orange, s'il te plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "eau",
+        "l'eau",
+        "l eau",
+        "de l'eau",
+        "de l eau",
+        "eaux"
+       ],
+       "reply": [
+        "De l'eau ! Bien fraîche. Très bien !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "lait",
+        "laid",
+        "du lait",
+        "lait chaud",
+        "lait froid",
+        "chocolat chaud"
+       ],
+       "reply": [
+        "Du lait ! Un grand verre."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "jus",
+        "jus d'orange",
+        "jus d orange",
+        "orange",
+        "jus de fruit",
+        "jus de pomme"
+       ],
+       "reply": [
+        "Du jus d'orange ! Quel délice !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Alors un verre d'eau !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : De l'eau, s'il te plaît."
+    },
+    "n4": {
+     "say": [
+      "Voilà ! Qu'est-ce qu'on dit ?",
+      "Tiens ! Et qu'est-ce qu'on dit ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Merci !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "merci",
+        "merci beaucoup",
+        "merci sensei",
+        "mercie",
+        "mercy",
+        "mersi",
+        "merci bien"
+       ],
+       "reply": [
+        "De rien ! Tu es très poli.",
+        "De rien ! Bien dit !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "s'il te plaît",
+        "s'il te plait",
+        "s il te plait",
+        "s'il vous plaît",
+        "s il vous plait",
+        "svp",
+        "plaît",
+        "plait"
+       ],
+       "reply": [
+        "Ha ha ! Maintenant, on dit merci. Mais bravo !"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "De rien !"
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Merci, Sensei !"
+    },
+    "n5": {
+     "say": [
+      "Miam ! C'est bon ?",
+      "Alors, c'est bon ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, c'est délicieux !",
+      "Non"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "pas bon",
+        "pas très bon",
+        "pas bien",
+        "beurk",
+        "berk",
+        "mauvais",
+        "pas aimé",
+        "pas aime",
+        "j'aime pas",
+        "j aime pas",
+        "n'aime pas",
+        "n aime pas",
+        "pas délicieux",
+        "pas delicieux",
+        "pas super",
+        "pas terrible",
+        "pas top"
+       ],
+       "reply": [
+        "Oh non ! La prochaine fois, je prépare autre chose."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "ouai",
+        "bon",
+        "très bon",
+        "tres bon",
+        "bien",
+        "délicieux",
+        "delicieux",
+        "délicieuse",
+        "excellent",
+        "miam",
+        "miam miam",
+        "j'aime",
+        "j aime",
+        "j'adore",
+        "j adore",
+        "super",
+        "bonne",
+        "très bonne",
+        "c'est bon",
+        "c est bon"
+       ],
+       "reply": [
+        "Super ! Bon appétit !",
+        "Ça me fait plaisir ! Bon appétit !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bon appétit !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Oui, c'est délicieux !"
+    }
+   }
+  },
+  {
+   "id": "FR-D03",
+   "emoji": "⚽",
+   "titre": "Mon week-end",
+   "desc": "Raconter son week-end, parler de ses loisirs et de l'école.",
+   "niveau": "intermediaire",
+   "age_min": 9,
+   "age_max": 15,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Salut ! Comment s'est passé ton week-end ?",
+      "Salut ! Alors, c'était comment, ton week-end ?"
+     ],
+     "fr": "",
+     "choices": [
+      "C'était génial !",
+      "C'était normal, ça va.",
+      "C'était un peu ennuyeux."
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pas mal",
+        "pas trop mal",
+        "pas si mal"
+       ],
+       "reply": [
+        "Super !",
+        "Ça me fait plaisir !"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "ennuyeux",
+        "ennuyant",
+        "ennuyé",
+        "ennuyée",
+        "nul",
+        "mal",
+        "pas bien",
+        "pas super",
+        "pas terrible",
+        "pas top",
+        "pas génial",
+        "pas genial",
+        "pas cool",
+        "bof",
+        "horrible",
+        "triste",
+        "barbant",
+        "long",
+        "pas très bien",
+        "pas tres bien",
+        "pas trop bien",
+        "pas bon",
+        "pas amusant",
+        "pas drôle",
+        "pas drole",
+        "pas intéressant",
+        "pas interessant"
+       ],
+       "reply": [
+        "Oh, dommage. Le prochain sera mieux !",
+        "Courage ! Si tu es triste, parle à un adulte de confiance."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "bien",
+        "génial",
+        "genial",
+        "super",
+        "cool",
+        "sympa",
+        "chouette",
+        "excellent",
+        "fantastique",
+        "formidable",
+        "normal",
+        "normale",
+        "ça va",
+        "ca va",
+        "correct",
+        "bon",
+        "top",
+        "amusant",
+        "rigolo",
+        "drôle",
+        "parfait"
+       ],
+       "reply": [
+        "Ça me fait plaisir !",
+        "Super !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Je vois !"
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : C'était génial, merci !",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Qu'est-ce que tu as fait ?",
+      "Raconte-moi, qu'est-ce que tu as fait ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'ai joué au foot",
+      "J'ai rendu visite à mes grands-parents",
+      "J'ai regardé un film",
+      "Je suis resté à la maison"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "foot",
+        "football",
+        "basket",
+        "basketball",
+        "tennis",
+        "natation",
+        "nager",
+        "nagé",
+        "nage",
+        "sport",
+        "vélo",
+        "velo",
+        "danse",
+        "dansé",
+        "danser",
+        "couru",
+        "course",
+        "match",
+        "patin",
+        "patiné",
+        "judo",
+        "rugby",
+        "équitation",
+        "equitation",
+        "ski",
+        "piscine",
+        "gym",
+        "handball",
+        "hand"
+       ],
+       "reply": [
+        "Du sport ! Super !",
+        "Tu es très actif ! J'aime ça."
+       ],
+       "next": "n3s"
+      },
+      {
+       "keys": [
+        "grands parents",
+        "grands-parents",
+        "grand-mère",
+        "grand mère",
+        "grand-père",
+        "grand père",
+        "mamie",
+        "papi",
+        "mamy",
+        "papy",
+        "famille",
+        "cousin",
+        "cousins",
+        "cousine",
+        "cousines",
+        "tante",
+        "oncle",
+        "visite",
+        "rendu visite",
+        "rendre visite"
+       ],
+       "reply": [
+        "Le temps en famille, c'est précieux !",
+        "Comme c'est gentil, en famille !"
+       ],
+       "next": "n3f"
+      },
+      {
+       "keys": [
+        "film",
+        "films",
+        "cinéma",
+        "cinema",
+        "télé",
+        "tele",
+        "télévision",
+        "television",
+        "série",
+        "serie",
+        "séries",
+        "series",
+        "jeux vidéo",
+        "jeux video",
+        "jeu vidéo",
+        "jeu video",
+        "console",
+        "dessin animé",
+        "dessins animés",
+        "regardé",
+        "regarde",
+        "regarder"
+       ],
+       "reply": [
+        "Super ! Se reposer, c'est important aussi."
+       ],
+       "next": "n3m"
+      },
+      {
+       "keys": [
+        "rien",
+        "resté",
+        "reste",
+        "restée",
+        "maison",
+        "dormi",
+        "dormir",
+        "repos",
+        "reposé",
+        "repose",
+        "chez moi",
+        "à la maison"
+       ],
+       "reply": [
+        "Un week-end tranquille, c'est bien aussi."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ça a l'air intéressant !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : J'ai joué au foot avec mes amis.",
+     "open": true
+    },
+    "n3s": {
+     "say": [
+      "Tu joues dans une équipe ?",
+      "Tu fais partie d'une équipe ou d'un club ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, je joue dans une équipe",
+      "Non, je joue pour m'amuser"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "amuser",
+        "m'amuser",
+        "m amuser",
+        "plaisir",
+        "pas d'équipe",
+        "pas d equipe",
+        "pas de club",
+        "pas dans une équipe",
+        "pas en équipe",
+        "pas en equipe",
+        "joue pas",
+        "ne joue pas",
+        "seul",
+        "seule"
+       ],
+       "reply": [
+        "Jouer juste pour s'amuser, c'est super aussi."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "ouai",
+        "bien sûr",
+        "bien sur",
+        "équipe",
+        "equipe",
+        "club",
+        "joue",
+        "jouer"
+       ],
+       "reply": [
+        "Une équipe ! Ensemble, on va plus loin.",
+        "Une équipe, génial ! Allez, courage !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Oui, je joue dans une équipe. Ou : Non."
+    },
+    "n3f": {
+     "say": [
+      "Et qu'est-ce que vous avez fait ensemble ?",
+      "Qu'est-ce que vous avez fait avec eux ?"
+     ],
+     "fr": "",
+     "choices": [
+      "On a mangé ensemble",
+      "On s'est promenés",
+      "On a joué à des jeux de société"
+     ],
+     "any": {
+      "reply": [
+       "Quel beau programme !",
+       "Comme c'est bien !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : On a mangé ensemble.",
+     "open": true
+    },
+    "n3m": {
+     "say": [
+      "Ça t'a plu ?",
+      "C'était bien ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, j'ai adoré !",
+      "Non, c'était ennuyeux."
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "ennuyeux",
+        "ennuyant",
+        "nul",
+        "mauvais",
+        "mauvaise",
+        "pas aimé",
+        "pas aime",
+        "pas plu",
+        "pas bien",
+        "bof",
+        "barbant",
+        "pas génial",
+        "pas genial",
+        "pas drôle",
+        "pas drole",
+        "pas super",
+        "pas top",
+        "pas bon",
+        "pas amusant",
+        "pas intéressant",
+        "pas interessant",
+        "pas cool"
+       ],
+       "reply": [
+        "Oh, dommage. La prochaine fois sera mieux !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "ouai",
+        "adoré",
+        "adore",
+        "adorer",
+        "aimé",
+        "aime",
+        "plu",
+        "génial",
+        "genial",
+        "super",
+        "bien",
+        "drôle",
+        "amusant",
+        "amusante",
+        "cool",
+        "top",
+        "bon"
+       ],
+       "reply": [
+        "Ça me fait très plaisir !",
+        "Super !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Intéressant !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Oui, j'ai adoré !"
+    },
+    "n4": {
+     "say": [
+      "Et l'école ? Quelle est ta matière préférée ?",
+      "À propos de l'école, quelle matière tu préfères ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Les maths",
+      "L'anglais",
+      "L'éducation physique",
+      "Les arts plastiques",
+      "Les sciences",
+      "L'histoire"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "maths",
+        "math",
+        "mathématiques",
+        "mathematiques",
+        "mathématique",
+        "calcul"
+       ],
+       "reply": [
+        "Les maths ! Les nombres, c'est comme des énigmes."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "français",
+        "francais",
+        "le français",
+        "le francais"
+       ],
+       "reply": [
+        "Le français ! Tu l'apprends, bravo !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "anglais",
+        "l'anglais",
+        "l anglais"
+       ],
+       "reply": [
+        "L'anglais ! Encore une autre langue !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "éducation physique",
+        "education physique",
+        "éducation",
+        "education",
+        "eps",
+        "sport",
+        "gym",
+        "gymnastique"
+       ],
+       "reply": [
+        "L'éducation physique ! Tu aimes bouger."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "arts plastiques",
+        "art plastique",
+        "arts",
+        "art",
+        "dessin",
+        "peinture",
+        "plastiques"
+       ],
+       "reply": [
+        "Les arts plastiques ! Quelle créativité !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sciences",
+        "science",
+        "svt",
+        "biologie",
+        "physique",
+        "chimie",
+        "physique chimie",
+        "nature"
+       ],
+       "reply": [
+        "Les sciences ! Tu te poses de grandes questions."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "histoire",
+        "histoire géo",
+        "histoire geo",
+        "l'histoire",
+        "l histoire"
+       ],
+       "reply": [
+        "L'histoire ! Des histoires incroyables du passé."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "musique",
+        "la musique",
+        "flûte",
+        "flute",
+        "chant"
+       ],
+       "reply": [
+        "La musique ! Tu joues d'un instrument ? Super !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "géographie",
+        "geographie",
+        "géo",
+        "geo"
+       ],
+       "reply": [
+        "La géographie ! Tu aimes découvrir le monde."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "technologie",
+        "techno",
+        "informatique",
+        "ordinateur",
+        "ordinateurs"
+       ],
+       "reply": [
+        "La technologie ! Tu aimes les ordinateurs."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "espagnol",
+        "italien",
+        "allemand",
+        "portugais",
+        "langue",
+        "langues"
+       ],
+       "reply": [
+        "Une langue ! C'est super d'en parler plusieurs."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "récré",
+        "recré",
+        "récréation",
+        "recreation",
+        "cantine",
+        "pause"
+       ],
+       "reply": [
+        "Ha ha ! La récré, c'est la matière préférée de tout le monde !"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bon choix !"
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Ma matière préférée, c'est les maths."
+    },
+    "n5": {
+     "say": [
+      "J'ai adoré parler avec toi. Passe une bonne semaine !",
+      "Quel plaisir de discuter avec toi ! Bonne semaine !"
+     ],
+     "fr": "",
+     "choices": [
+      "Merci, toi aussi !",
+      "Au revoir !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "merci",
+        "toi aussi",
+        "vous aussi",
+        "pareil",
+        "au revoir",
+        "aurevoir",
+        "salut",
+        "à bientôt",
+        "a bientot",
+        "bientôt",
+        "bientot",
+        "bonne semaine",
+        "bonne",
+        "ciao",
+        "tchao",
+        "bye"
+       ],
+       "reply": [
+        "Merci ! À bientôt !",
+        "Pareil pour toi ! À bientôt !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "À bientôt !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Merci, toi aussi !"
+    }
+   }
+  },
+  {
+   "id": "FR-D04",
+   "emoji": "☕",
+   "titre": "Au café à Paris",
+   "desc": "Commander une boisson et une pâtisserie, choisir la taille, payer en euros.",
+   "niveau": "avance",
+   "age_min": 11,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bonjour ! Bienvenue au café Sensei. Qu'est-ce que je te sers ?",
+      "Bonjour, bienvenue ! Qu'est-ce que je te sers ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Un chocolat chaud, s'il te plaît",
+      "Un milk-shake, s'il te plaît",
+      "Un jus d'orange, s'il te plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "chocolat",
+        "chocolats",
+        "chocolat chaud",
+        "cacao"
+       ],
+       "reply": [
+        "Un chocolat chaud, parfait !",
+        "Un chocolat chaud, excellent choix !"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "milkshake",
+        "milk shake",
+        "milk-shake",
+        "milkchèque",
+        "smoothie",
+        "frappé",
+        "frappe"
+       ],
+       "reply": [
+        "Un milk-shake à la fraise, c'est parti !"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "jus",
+        "jus d'orange",
+        "jus d orange",
+        "orange",
+        "pressé",
+        "presse"
+       ],
+       "reply": [
+        "Un jus d'orange pressé, parfait !"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "eau",
+        "l'eau",
+        "l eau",
+        "de l'eau",
+        "de l eau",
+        "eaux"
+       ],
+       "reply": [
+        "Une bouteille d'eau, bien sûr."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "café",
+        "cafe",
+        "thé",
+        "crème",
+        "creme",
+        "noisette",
+        "expresso",
+        "espresso",
+        "tisane",
+        "allongé",
+        "allonge"
+       ],
+       "reply": [
+        "D'accord, c'est parti !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Désolé, on n'a pas ça aujourd'hui. Un chocolat chaud ?"
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Un chocolat chaud, s'il te plaît."
+    },
+    "n2": {
+     "say": [
+      "Tu le veux petit, moyen ou grand ?",
+      "Quelle taille : petit, moyen ou grand ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Petit, s'il te plaît",
+      "Moyen, s'il te plaît",
+      "Grand, s'il te plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "petit",
+        "petite",
+        "petits",
+        "petites",
+        "pti",
+        "peti"
+       ],
+       "reply": [
+        "Petit, d'accord."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "moyen",
+        "moyenne",
+        "moyens",
+        "normal",
+        "medium",
+        "taille moyenne"
+       ],
+       "reply": [
+        "Moyen, très bien."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "grand",
+        "grande",
+        "grands",
+        "grandes",
+        "large",
+        "gran"
+       ],
+       "reply": [
+        "Grand ! Tu as soif, on dirait !",
+        "Grand, très bien !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Je te mets un moyen."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Moyen, s'il te plaît."
+    },
+    "n3": {
+     "say": [
+      "Tu veux manger quelque chose ? On a des croissants, des crêpes et des madeleines.",
+      "Et pour manger ? Il y a des croissants, des crêpes et des madeleines."
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, un croissant, s'il te plaît",
+      "Oui, une madeleine",
+      "Non, merci"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "rien",
+        "c'est tout",
+        "c est tout",
+        "ce sera tout",
+        "ça sera tout",
+        "ca sera tout",
+        "sans",
+        "pas de",
+        "pas faim"
+       ],
+       "reply": [
+        "Sans problème."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "croissant",
+        "croissants",
+        "croissan",
+        "croisant"
+       ],
+       "reply": [
+        "Un croissant bien chaud ! Avec le chocolat, c'est parfait."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "crêpe",
+        "crepe",
+        "crêpes",
+        "crepes",
+        "crèpe"
+       ],
+       "reply": [
+        "Une crêpe au sucre, très bien !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "madeleine",
+        "madeleines",
+        "madelaine",
+        "madelène"
+       ],
+       "reply": [
+        "Une madeleine maison, très bien."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "tartine",
+        "baguette",
+        "sandwich",
+        "pain au chocolat",
+        "pain",
+        "chocolatine",
+        "jambon beurre",
+        "gâteau",
+        "gateau",
+        "tarte"
+       ],
+       "reply": [
+        "Désolé, on n'en a pas aujourd'hui. Je te mets un croissant."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "ouai",
+        "d'accord",
+        "bien sûr",
+        "bien sur",
+        "volontiers",
+        "avec plaisir"
+       ],
+       "reply": [
+        "Génial, je te mets un croissant."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bien, je te mets un croissant."
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Oui, un croissant, s'il te plaît. Ou : Non, merci."
+    },
+    "n4": {
+     "say": [
+      "C'est pour consommer sur place ou à emporter ?",
+      "Sur place ou à emporter ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Sur place, s'il te plaît",
+      "À emporter, s'il te plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "emporter",
+        "emporte",
+        "emportez",
+        "emporté",
+        "emporter",
+        "j'emporte",
+        "j emporte"
+       ],
+       "reply": [
+        "Je te le mets dans un sac."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "sur place",
+        "place",
+        "ici",
+        "manger ici",
+        "terrasse",
+        "table",
+        "dedans",
+        "salle",
+        "consommer"
+       ],
+       "reply": [
+        "Installe-toi où tu veux, je te l'apporte.",
+        "Choisis une table, je t'apporte ça."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord, c'est noté."
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Sur place, s'il te plaît."
+    },
+    "n5": {
+     "say": [
+      "Ça fait quatre euros cinquante. Tu paies par carte ou en espèces ?",
+      "Quatre euros cinquante. Par carte ou en espèces ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Par carte, s'il te plaît",
+      "En espèces"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "carte",
+        "cartes",
+        "carte bancaire",
+        "cb",
+        "sans contact",
+        "téléphone",
+        "telephone",
+        "portable",
+        "mobile",
+        "paiement"
+       ],
+       "reply": [
+        "Approche ta carte ou ton téléphone ici. Merci !"
+       ],
+       "next": "n6"
+      },
+      {
+       "keys": [
+        "espèces",
+        "especes",
+        "espèce",
+        "espece",
+        "cash",
+        "liquide",
+        "monnaie",
+        "pièces",
+        "pieces",
+        "billet",
+        "billets",
+        "euros",
+        "euro"
+       ],
+       "reply": [
+        "Merci ! Voici ta monnaie."
+       ],
+       "next": "n6"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bien, merci."
+      ],
+      "next": "n6"
+     },
+     "help": "Tu peux dire : Par carte, s'il te plaît."
+    },
+    "n6": {
+     "say": [
+      "Voilà. Bonne journée !",
+      "Tiens. Bon appétit et bonne journée !"
+     ],
+     "fr": "",
+     "choices": [
+      "Merci, toi aussi !",
+      "Merci, au revoir !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "merci",
+        "vous aussi",
+        "toi aussi",
+        "pareil",
+        "au revoir",
+        "aurevoir",
+        "salut",
+        "à bientôt",
+        "a bientot",
+        "bientôt",
+        "bientot",
+        "bonne journée",
+        "bonne journee",
+        "bonne",
+        "ciao",
+        "tchao"
+       ],
+       "reply": [
+        "Merci à toi ! Reviens vite au café Sensei !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Reviens vite au café Sensei !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Merci, toi aussi !"
+    }
+   }
+  },
+  {
+   "id": "FR-D05",
+   "emoji": "🙋",
+   "titre": "Je me présente",
+   "desc": "Dire son prénom, son âge, où on habite et ce qu'on aime.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Salut ! Je suis Sensei. Comment tu t'appelles ?",
+      "Bonjour ! Moi, c'est Sensei. Et toi ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je m'appelle {name}",
+      "Moi, c'est {name}",
+      "Je suis {name}"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "appelle",
+        "m'appelle",
+        "mappelle",
+        "appel",
+        "je suis",
+        "suis",
+        "moi c'est",
+        "prénom",
+        "prenom",
+        "c'est",
+        "nom"
+       ],
+       "reply": [
+        "Enchanté !",
+        "Très bien !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Enchanté !"
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Je m'appelle…",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Quel âge as-tu ?",
+      "Et toi, tu as quel âge ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'ai six ans",
+      "J'ai huit ans",
+      "J'ai dix ans"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "un",
+        "une",
+        "deux",
+        "trois",
+        "quatre",
+        "cinq",
+        "six",
+        "sept",
+        "huit",
+        "neuf",
+        "dix",
+        "onze",
+        "douze",
+        "treize",
+        "quatorze",
+        "quinze",
+        "seize",
+        "dix-sept",
+        "dix sept",
+        "dix-huit",
+        "dix huit",
+        "dix-neuf",
+        "dix neuf",
+        "vingt",
+        "ans",
+        "an",
+        "j'ai",
+        "sinq",
+        "sink",
+        "sis",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+       ],
+       "reply": [
+        "Quel bel âge !",
+        "Super !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Quel bel âge !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : J'ai huit ans."
+    },
+    "n3": {
+     "say": [
+      "Où habites-tu ?",
+      "Et tu habites où ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'habite en France",
+      "J'habite à Monaco",
+      "J'habite à Paris"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "habite",
+        "habit",
+        "j'habite",
+        "jhabite",
+        "vis",
+        "france",
+        "monaco",
+        "paris",
+        "belgique",
+        "suisse",
+        "canada",
+        "italie",
+        "espagne",
+        "allemagne",
+        "portugal",
+        "ville",
+        "village",
+        "maison",
+        "pays"
+       ],
+       "reply": [
+        "Quel bel endroit !",
+        "C'est super !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Quel bel endroit !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : J'habite en France.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "Qu'est-ce que tu aimes ?",
+      "Et qu'est-ce que tu aimes faire ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'aime le foot",
+      "J'aime dessiner",
+      "J'aime la musique"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "aime pas",
+        "n'aime pas",
+        "n aime pas",
+        "déteste",
+        "deteste"
+       ],
+       "reply": [
+        "D'accord ! On n'aime pas tous la même chose.",
+        "Pas de souci ! Chacun ses goûts."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "aime",
+        "j'aime",
+        "jaime",
+        "adore",
+        "j'adore",
+        "foot",
+        "football",
+        "dessiner",
+        "dessin",
+        "musique",
+        "jouer",
+        "jeux",
+        "danser",
+        "danse",
+        "lire",
+        "nager",
+        "chanter",
+        "sport",
+        "piscine",
+        "vélo",
+        "velo"
+       ],
+       "reply": [
+        "Moi aussi ! C'est super.",
+        "Génial !"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Génial !"
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : J'aime le foot.",
+     "open": true
+    },
+    "n5": {
+     "say": [
+      "J'ai beaucoup aimé parler avec toi. Au revoir !",
+      "C'était super de parler avec toi. Au revoir !"
+     ],
+     "fr": "",
+     "choices": [
+      "Au revoir, Sensei !",
+      "À bientôt !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "au revoir",
+        "revoir",
+        "salut",
+        "a bientot",
+        "à bientôt",
+        "bientôt",
+        "bientot",
+        "ciao",
+        "bye",
+        "a plus",
+        "à plus",
+        "merci"
+       ],
+       "reply": [
+        "Au revoir ! À bientôt !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Au revoir ! À bientôt !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Au revoir !"
+    }
+   }
+  },
+  {
+   "id": "FR-D06",
+   "emoji": "🎨",
+   "titre": "Les couleurs",
+   "desc": "Reconnaître et dire les couleurs.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "On joue avec les couleurs ! Le ciel, il est de quelle couleur ?",
+      "Jeu des couleurs ! Le ciel est de quelle couleur ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Bleu !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "bleu",
+        "bleue",
+        "bleus",
+        "bleues",
+        "blue"
+       ],
+       "reply": [
+        "Oui ! Le ciel est bleu.",
+        "Bravo ! Bleu !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Le ciel est bleu. Bleu !"
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Bleu !"
+    },
+    "n2": {
+     "say": [
+      "Une banane, elle est de quelle couleur ?",
+      "Et une banane, elle est de quelle couleur ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Jaune !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "jaune",
+        "jaunes",
+        "jone",
+        "jaun"
+       ],
+       "reply": [
+        "Oui ! Jaune, comme le soleil.",
+        "Bravo ! Jaune !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Une banane est jaune !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Jaune !"
+    },
+    "n3": {
+     "say": [
+      "Et l'herbe ?",
+      "Et l'herbe, elle est de quelle couleur ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Vert !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "vert",
+        "verte",
+        "verts",
+        "vertes",
+        "vers",
+        "verre",
+        "ver"
+       ],
+       "reply": [
+        "Super ! L'herbe est verte.",
+        "C'est ça ! Vert !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "L'herbe est verte !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Vert !"
+    },
+    "n4": {
+     "say": [
+      "Quelle est ta couleur préférée ?",
+      "Quelle couleur tu aimes le plus ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Rouge",
+      "Rose",
+      "Violet",
+      "Orange"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "rouge",
+        "rose",
+        "violet",
+        "violette",
+        "mauve",
+        "orange",
+        "bleu",
+        "bleue",
+        "vert",
+        "verte",
+        "jaune",
+        "noir",
+        "noire",
+        "blanc",
+        "blanche",
+        "marron",
+        "gris",
+        "grise",
+        "doré",
+        "dore",
+        "argent",
+        "beige",
+        "turquoise",
+        "couleur",
+        "aime",
+        "préféré",
+        "prefere",
+        "préférée"
+       ],
+       "reply": [
+        "Quelle belle couleur !",
+        "J'adore cette couleur !"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Quelle belle couleur !"
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Rouge !"
+    },
+    "n5": {
+     "say": [
+      "Bravo ! Tu connais les couleurs. Au revoir !",
+      "Super ! Tu connais bien les couleurs. Au revoir !"
+     ],
+     "fr": "",
+     "choices": [
+      "Au revoir !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "au revoir",
+        "revoir",
+        "salut",
+        "a bientot",
+        "à bientôt",
+        "bientôt",
+        "bientot",
+        "ciao",
+        "bye",
+        "a plus",
+        "à plus",
+        "merci"
+       ],
+       "reply": [
+        "À bientôt ! Tu connais bien les couleurs !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "À bientôt !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Au revoir !"
+    }
+   }
+  },
+  {
+   "id": "FR-D07",
+   "emoji": "🐶",
+   "titre": "Les animaux",
+   "desc": "Dire le nom des animaux et parler de son animal.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Parlons des animaux ! Qui fait ouaf ouaf ?",
+      "Devine ! Qui fait ouaf ouaf ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Un chien !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "chien",
+        "chiens",
+        "chienne",
+        "chiot",
+        "chiots"
+       ],
+       "reply": [
+        "Oui, un chien !",
+        "Bravo ! Le chien !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "C'est un chien ! Ouaf, ouaf !"
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Un chien !"
+    },
+    "n2": {
+     "say": [
+      "Qui fait miaou ?",
+      "Et qui fait miaou ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Un chat !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "chat",
+        "chats",
+        "chatte",
+        "chaton",
+        "chatons"
+       ],
+       "reply": [
+        "Oui, un chat !",
+        "C'est ça ! Le chat !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "C'est un chat ! Miaou !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Un chat !"
+    },
+    "n3": {
+     "say": [
+      "Quel animal est très grand et gris, avec un long nez ?",
+      "Il est très grand, il est gris, il a une trompe. Qui est-ce ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Un éléphant !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "éléphant",
+        "elephant",
+        "éléphants",
+        "elephants",
+        "elefant",
+        "elephan"
+       ],
+       "reply": [
+        "Bravo ! Un éléphant !",
+        "Oui ! L'éléphant !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "C'est un éléphant !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Un éléphant !"
+    },
+    "n4": {
+     "say": [
+      "Tu as un animal à la maison ?",
+      "Est-ce que tu as un animal ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, j'ai un chien",
+      "Oui, j'ai un chat",
+      "Non"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "pas",
+        "aucun",
+        "aucune",
+        "jamais",
+        "non merci",
+        "rien"
+       ],
+       "reply": [
+        "Peut-être un jour !",
+        "D'accord. Peut-être un jour !"
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "bien sûr",
+        "bien sur",
+        "d'accord",
+        "daccord",
+        "j'ai",
+        "jai",
+        "chien",
+        "chat",
+        "poisson",
+        "poissons",
+        "lapin",
+        "hamster",
+        "oiseau",
+        "tortue",
+        "cheval",
+        "cochon",
+        "perroquet"
+       ],
+       "reply": [
+        "Quelle chance ! Les animaux sont de bons amis."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "C'est bien !"
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Oui, j'ai un chat."
+    },
+    "n5": {
+     "say": [
+      "Quel est ton animal préféré ?",
+      "Quel animal tu aimes le plus ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'adore les lions",
+      "J'adore les chevaux",
+      "J'adore les lapins"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "lion",
+        "lions",
+        "cheval",
+        "chevaux",
+        "lapin",
+        "lapins",
+        "chien",
+        "chiens",
+        "chat",
+        "chats",
+        "tigre",
+        "tigres",
+        "singe",
+        "singes",
+        "panda",
+        "pandas",
+        "dauphin",
+        "dauphins",
+        "girafe",
+        "girafes",
+        "éléphant",
+        "elephant",
+        "éléphants",
+        "elephants",
+        "loup",
+        "loups",
+        "ours",
+        "oiseau",
+        "oiseaux",
+        "tortue",
+        "adore",
+        "j'adore",
+        "aime",
+        "j'aime",
+        "préféré",
+        "prefere"
+       ],
+       "reply": [
+        "Très bon choix ! Au revoir et à bientôt !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bon choix ! Au revoir !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : J'adore les lions.",
+     "open": true
+    }
+   }
+  },
+  {
+   "id": "FR-D08",
+   "emoji": "🏫",
+   "titre": "À l'école",
+   "desc": "Parler de l'école, de sa matière préférée et de la récré.",
+   "niveau": "intermediaire",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Salut ! Tu aimes l'école ?",
+      "Salut ! Dis-moi, tu aimes aller à l'école ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, j'adore !",
+      "Pas trop"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pas mal",
+        "pas trop mal"
+       ],
+       "reply": [
+        "Génial !",
+        "Très bien !"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "non",
+        "pas",
+        "bof",
+        "moyen",
+        "peu"
+       ],
+       "reply": [
+        "L'école, c'est parfois difficile. Si c'est dur, parle à un adulte de confiance.",
+        "D'accord, je comprends. Parlons un peu."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "bien sûr",
+        "bien sur",
+        "j'aime",
+        "jaime",
+        "aime",
+        "adore",
+        "j'adore",
+        "beaucoup",
+        "super"
+       ],
+       "reply": [
+        "Génial !",
+        "Très bien !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord !"
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Oui, j'aime beaucoup."
+    },
+    "n2": {
+     "say": [
+      "Quelle est ta matière préférée ?",
+      "Quelle matière tu aimes le plus ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'aime les maths",
+      "J'aime le dessin",
+      "J'aime le sport"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "maths",
+        "math",
+        "mathématiques",
+        "mathematiques",
+        "français",
+        "francais",
+        "sport",
+        "eps",
+        "éducation physique",
+        "education physique",
+        "dessin",
+        "arts plastiques",
+        "art",
+        "arts",
+        "anglais",
+        "sciences",
+        "histoire",
+        "géographie",
+        "geographie",
+        "musique",
+        "lecture",
+        "informatique",
+        "aime",
+        "j'aime",
+        "jaime",
+        "adore",
+        "matière",
+        "matiere"
+       ],
+       "reply": [
+        "Intéressant !",
+        "Bon choix !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Intéressant !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : J'aime les maths."
+    },
+    "n3": {
+     "say": [
+      "Pourquoi tu l'aimes ?",
+      "Et pourquoi tu aimes ça ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Parce que c'est amusant",
+      "Parce que ma maîtresse est gentille",
+      "Parce que c'est facile"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "parce",
+        "parce que",
+        "car",
+        "amusant",
+        "amusante",
+        "drôle",
+        "drole",
+        "maître",
+        "maitre",
+        "maîtresse",
+        "maitresse",
+        "prof",
+        "professeur",
+        "gentil",
+        "gentille",
+        "sympa",
+        "facile",
+        "intéressant",
+        "interessant",
+        "intéressante",
+        "bon",
+        "bonne",
+        "bien"
+       ],
+       "reply": [
+        "C'est une très bonne raison !",
+        "Je comprends !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "C'est une très bonne raison !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Parce que c'est amusant.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "Que fais-tu à la récréation ?",
+      "Et à la récré, tu fais quoi ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je joue avec mes amis",
+      "Je parle avec mes amis",
+      "Je mange mon goûter"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "seul",
+        "seule",
+        "personne",
+        "pas d'amis",
+        "pas d amis",
+        "pas de copains"
+       ],
+       "reply": [
+        "Ce n'est pas toujours facile. Tu peux en parler à un adulte de confiance."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "joue",
+        "jouer",
+        "jouons",
+        "parle",
+        "parler",
+        "parlons",
+        "amis",
+        "amies",
+        "copains",
+        "copines",
+        "mange",
+        "manger",
+        "goûter",
+        "gouter",
+        "cours",
+        "cour",
+        "foot",
+        "football",
+        "billes",
+        "corde",
+        "récré",
+        "recre",
+        "récréation"
+       ],
+       "reply": [
+        "Quel plaisir !",
+        "Ça a l'air super !"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ça a l'air super !"
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Je joue avec mes amis.",
+     "open": true
+    },
+    "n5": {
+     "say": [
+      "Tu as beaucoup de devoirs ?",
+      "Dis-moi, tu as beaucoup de devoirs ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, beaucoup",
+      "Non, pas beaucoup"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "pas",
+        "peu",
+        "presque rien",
+        "rien"
+       ],
+       "reply": [
+        "Quelle chance ! Profite bien de ton temps libre. Au revoir !"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "si",
+        "beaucoup",
+        "énormément",
+        "enormement",
+        "trop",
+        "plein",
+        "bien sûr",
+        "bien sur"
+       ],
+       "reply": [
+        "Courage ! Un peu chaque jour. Au revoir !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "À bientôt !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Oui, beaucoup."
+    }
+   }
+  },
+  {
+   "id": "FR-D09",
+   "emoji": "🛒",
+   "titre": "Au marché",
+   "desc": "Demander des produits au marché, dire combien, payer en euros.",
+   "niveau": "intermediaire",
+   "age_min": 6,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bonjour ! Bienvenue au marché. Qu'est-ce qu'il te faut ?",
+      "Bonjour ! Qu'est-ce que je te mets aujourd'hui ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je voudrais des oranges, s'il vous plaît",
+      "Il me faut du pain et du lait"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "je voudrais",
+        "voudrais",
+        "je veux",
+        "veux",
+        "il me faut",
+        "faut",
+        "besoin",
+        "oranges",
+        "orange",
+        "pommes",
+        "pomme",
+        "pain",
+        "lait",
+        "oeufs",
+        "oeuf",
+        "fromage",
+        "tomates",
+        "tomate",
+        "fraises",
+        "fraise",
+        "bananes",
+        "banane",
+        "poires",
+        "poire",
+        "raisin",
+        "carottes"
+       ],
+       "reply": [
+        "Très bien.",
+        "Bien sûr !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bien."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Je voudrais des oranges, s'il vous plaît."
+    },
+    "n2": {
+     "say": [
+      "Je t'en mets combien ?",
+      "Et tu en veux combien ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Six, s'il vous plaît",
+      "Deux, s'il vous plaît",
+      "Un kilo, s'il vous plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "un",
+        "une",
+        "deux",
+        "trois",
+        "quatre",
+        "cinq",
+        "six",
+        "sept",
+        "huit",
+        "neuf",
+        "dix",
+        "onze",
+        "douze",
+        "treize",
+        "quatorze",
+        "quinze",
+        "seize",
+        "vingt",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "kilo",
+        "kilos",
+        "demi",
+        "douzaine",
+        "quelques",
+        "plait",
+        "s il vous plait",
+        "s il te plait",
+        "plait"
+       ],
+       "reply": [
+        "D'accord !",
+        "Voilà !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Six, s'il vous plaît."
+    },
+    "n3": {
+     "say": [
+      "Et avec ça ?",
+      "Autre chose ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, un peu de fromage",
+      "Non, merci, c'est tout"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "c est tout",
+        "ce sera tout",
+        "ca sera tout",
+        "ca suffit",
+        "rien",
+        "non merci",
+        "pas besoin"
+       ],
+       "reply": [
+        "Parfait. On va payer.",
+        "Très bien, alors c'est tout."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "bien sur",
+        "d accord",
+        "un peu",
+        "fromage",
+        "chocolat",
+        "eau",
+        "jus",
+        "fraises",
+        "jambon",
+        "pain",
+        "aussi"
+       ],
+       "reply": [
+        "Bonne idée ! Maintenant, on va payer."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "On va payer."
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Non, merci, c'est tout."
+    },
+    "n4": {
+     "say": [
+      "Ça fait huit euros. Tu paies comment ?",
+      "Voilà, huit euros. Par carte ou en espèces ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Par carte, s'il vous plaît",
+      "En espèces"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "carte",
+        "cb",
+        "especes",
+        "espece",
+        "liquide",
+        "argent",
+        "pieces",
+        "piece",
+        "billet",
+        "billets",
+        "euros",
+        "telephone",
+        "portable"
+       ],
+       "reply": [
+        "Merci ! Voici ton ticket."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Merci ! Voici ton ticket."
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Par carte, s'il vous plaît."
+    },
+    "n5": {
+     "say": [
+      "Tu as besoin d'un sac ?",
+      "Tu veux un sac ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, s'il vous plaît",
+      "Non, merci. J'ai un sac"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "j en ai",
+        "tout seul",
+        "j ai un sac",
+        "pas de sac",
+        "pas besoin",
+        "jai un sac"
+       ],
+       "reply": [
+        "Super, c'est mieux pour la planète ! Bonne journée !"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "volontiers",
+        "d accord",
+        "bien sur",
+        "sac",
+        "plait",
+        "s il vous plait",
+        "s il te plait"
+       ],
+       "reply": [
+        "Voilà. Bonne journée !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bonne journée !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Non, merci. J'ai un sac."
+    }
+   }
+  },
+  {
+   "id": "FR-D10",
+   "emoji": "🗺️",
+   "titre": "Demander son chemin",
+   "desc": "Demander où se trouve un lieu et comprendre la réponse.",
+   "niveau": "intermediaire",
+   "age_min": 6,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bonjour ! Tu as besoin d'aide ? Tu cherches quoi ?",
+      "Bonjour ! Je peux t'aider ? Où veux-tu aller ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, où est la gare, s'il vous plaît ?",
+      "Où est le musée ?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "gare",
+        "train",
+        "trains"
+       ],
+       "reply": [
+        "La gare ? Va tout droit, puis tourne à gauche."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "musee",
+        "musees"
+       ],
+       "reply": [
+        "Le musée ? Va tout droit, puis tourne à gauche."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "la place",
+        "sur la place",
+        "centre ville",
+        "mairie",
+        "la mairie"
+       ],
+       "reply": [
+        "La place ? Va tout droit, puis tourne à gauche."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "plage",
+        "la plage",
+        "mer",
+        "la mer"
+       ],
+       "reply": [
+        "La plage ? Va tout droit, puis tourne à gauche."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bien sûr ! Va tout droit, puis tourne à gauche."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Où est la gare ?",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Tu as compris ?",
+      "Tu m'as compris ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui : tout droit, puis à gauche",
+      "Tu peux répéter, s'il te plaît ?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "repeter",
+        "repete",
+        "repetez",
+        "encore",
+        "une autre fois",
+        "pardon",
+        "comment",
+        "pas compris",
+        "pas compri",
+        "non",
+        "excusez moi",
+        "excuse moi"
+       ],
+       "reply": [
+        "Bien sûr : tout droit, puis à gauche."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "compris",
+        "d accord",
+        "ok",
+        "okay",
+        "droit",
+        "gauche",
+        "bien compris",
+        "tout droit"
+       ],
+       "reply": [
+        "Parfait !",
+        "Très bien !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Oui, tout droit, puis à gauche."
+    },
+    "n3": {
+     "say": [
+      "C'est à vingt minutes à pied. Tu y vas à pied ou en bus ?",
+      "Il faut vingt minutes à pied. Tu marches ou tu prends le bus ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'y vais à pied",
+      "J'y vais en bus"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pied",
+        "pieds",
+        "a pied",
+        "marche",
+        "marcher",
+        "marchant",
+        "en marchant"
+       ],
+       "reply": [
+        "Une bonne promenade !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "bus",
+        "autobus",
+        "car"
+       ],
+       "reply": [
+        "L'arrêt de bus est juste là."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "metro",
+        "tram",
+        "tramway"
+       ],
+       "reply": [
+        "L'entrée du métro est au coin de la rue."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : J'y vais à pied."
+    },
+    "n4": {
+     "say": [
+      "Que dit-on quand quelqu'un nous aide ?",
+      "Et quand quelqu'un nous aide, qu'est-ce qu'on dit ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Merci beaucoup !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "merci",
+        "merci beaucoup",
+        "mercie",
+        "mersi",
+        "merci bien"
+       ],
+       "reply": [
+        "De rien ! Bonne journée !",
+        "De rien ! Bon voyage !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "De rien ! Bonne chance !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Merci beaucoup !"
+    }
+   }
+  },
+  {
+   "id": "FR-D11",
+   "emoji": "🩺",
+   "titre": "Chez le médecin",
+   "desc": "Expliquer qu'on est un peu enrhumé et comprendre les conseils simples du médecin.",
+   "niveau": "avance",
+   "age_min": 9,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bonjour. Entre et assieds-toi. Qu'est-ce qui ne va pas ?",
+      "Bonjour. Assieds-toi. Dis-moi, qu'est-ce qui ne va pas ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je suis un peu enrhumé",
+      "J'ai le nez qui coule",
+      "J'ai un peu mal à la gorge"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "enrhume",
+        "enrhumee",
+        "enrhumes",
+        "rhume",
+        "un rhume",
+        "j ai un rhume"
+       ],
+       "reply": [
+        "Oh, c'est ennuyeux. Voyons ça.",
+        "Ah, d'accord. Dis-moi tout."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "nez",
+        "coule",
+        "morve",
+        "moucher",
+        "mouche",
+        "eternue",
+        "eternuer",
+        "atchoum"
+       ],
+       "reply": [
+        "Le nez qui coule, d'accord. Voyons ça."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "gorge",
+        "gorges"
+       ],
+       "reply": [
+        "Un peu mal à la gorge, d'accord. Voyons ça."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "toux",
+        "tousse",
+        "tousser",
+        "toussé"
+       ],
+       "reply": [
+        "Un peu de toux. Voyons ça."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Je comprends. Voyons ça."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Je suis un peu enrhumé.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Depuis quand tu es comme ça ?",
+      "Et depuis quand ça dure ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Depuis hier",
+      "Depuis deux jours",
+      "Depuis ce matin"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "depuis",
+        "hier",
+        "jours",
+        "jour",
+        "matin",
+        "ce matin",
+        "semaine",
+        "avant hier",
+        "deux jours",
+        "hier soir"
+       ],
+       "reply": [
+        "D'accord, merci.",
+        "Très bien, merci."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord, merci."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Depuis hier."
+    },
+    "n3": {
+     "say": [
+      "Tu dors bien la nuit ?",
+      "Et la nuit, tu dors bien ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, je dors bien",
+      "Pas beaucoup"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "pas",
+        "peu",
+        "mal",
+        "pas beaucoup",
+        "pas bien",
+        "un peu"
+       ],
+       "reply": [
+        "D'accord, merci de me le dire."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "bien",
+        "dors",
+        "je dors",
+        "tres bien"
+       ],
+       "reply": [
+        "Très bien !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord."
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Oui, je dors bien."
+    },
+    "n4": {
+     "say": [
+      "Mon conseil : parles-en à un adulte. C'est clair ?",
+      "Écoute : dis-le à un adulte. Il saura quoi faire. Tu as compris ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, merci, docteur",
+      "Je peux aller à l'école ?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "ecole",
+        "ecoles",
+        "classe",
+        "college",
+        "lycee",
+        "cole"
+       ],
+       "reply": [
+        "Demande à un adulte."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "d accord",
+        "ok",
+        "clair",
+        "compris",
+        "merci",
+        "docteur",
+        "docteure",
+        "medecin"
+       ],
+       "reply": [
+        "Très bien !"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bien."
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Oui, merci, docteur."
+    },
+    "n5": {
+     "say": [
+      "Voilà, c'est fini. Remets-toi vite !",
+      "C'est terminé. Prends soin de toi !"
+     ],
+     "fr": "",
+     "choices": [
+      "Merci. Au revoir !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "merci",
+        "au revoir",
+        "aurevoir",
+        "salut",
+        "bye",
+        "adieu",
+        "bonne journee",
+        "a bientot"
+       ],
+       "reply": [
+        "Au revoir ! Prends soin de toi !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Prends soin de toi !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Merci. Au revoir !"
+    }
+   }
+  },
+  {
+   "id": "FR-D12",
+   "emoji": "🎂",
+   "titre": "Organiser un anniversaire",
+   "desc": "Proposer des idées, choisir la nourriture et les jeux (chasse au trésor comprise !).",
+   "niveau": "avance",
+   "age_min": 9,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Mon anniversaire, c'est samedi prochain ! Tu m'aides à organiser la fête ?",
+      "Samedi, c'est mon anniversaire ! Tu m'aides pour la fête ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, bien sûr !",
+      "D'accord, qu'est-ce qu'il te faut ?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "bien sur",
+        "sur",
+        "d accord",
+        "ok",
+        "okay",
+        "volontiers",
+        "avec plaisir",
+        "faut",
+        "aide",
+        "aider",
+        "vas y",
+        "allons y",
+        "pourquoi pas"
+       ],
+       "reply": [
+        "Merci beaucoup !",
+        "Super, merci !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Merci !"
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Oui, bien sûr !"
+    },
+    "n2": {
+     "say": [
+      "J'invite combien de personnes ?",
+      "Combien d'amis je dois inviter ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Invite dix amis",
+      "Environ quinze"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "un",
+        "une",
+        "deux",
+        "trois",
+        "quatre",
+        "cinq",
+        "six",
+        "sept",
+        "huit",
+        "neuf",
+        "dix",
+        "onze",
+        "douze",
+        "treize",
+        "quatorze",
+        "quinze",
+        "seize",
+        "vingt",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "invite",
+        "invites",
+        "amis",
+        "ami",
+        "personnes",
+        "copains",
+        "environ",
+        "classe",
+        "toute la classe",
+        "tous"
+       ],
+       "reply": [
+        "Bonne idée.",
+        "Parfait !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bonne idée."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Invite dix amis."
+    },
+    "n3": {
+     "say": [
+      "Qu'est-ce qu'on mange ?",
+      "Et qu'est-ce qu'on prépare à manger ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Une pizza et un gâteau au chocolat",
+      "Des crêpes et des sandwichs"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pizza",
+        "pizzas",
+        "gateau",
+        "gateaux",
+        "chocolat",
+        "crepes",
+        "crepe",
+        "sandwich",
+        "sandwichs",
+        "sandwiches",
+        "fruits",
+        "fruit",
+        "chips",
+        "glace",
+        "glaces",
+        "bonbons",
+        "quiche",
+        "cake",
+        "tarte"
+       ],
+       "reply": [
+        "Miam, c'est délicieux !",
+        "Mmm, j'adore !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Miam !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Une pizza et un gâteau au chocolat."
+    },
+    "n4": {
+     "say": [
+      "À quels jeux on peut jouer ?",
+      "Et quels jeux on fait ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Une chasse au trésor",
+      "Un karaoké",
+      "Les chaises musicales"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "chasse",
+        "tresor",
+        "karaoke",
+        "chaises",
+        "chaise",
+        "musicales",
+        "musicale",
+        "danser",
+        "danse",
+        "cache cache",
+        "jeux",
+        "jeu",
+        "quiz",
+        "concours",
+        "pinata",
+        "petits chevaux"
+       ],
+       "reply": [
+        "Génial ! Ce sera la meilleure fête du monde.",
+        "Quelle bonne idée !"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Génial !"
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Une chasse au trésor."
+    },
+    "n5": {
+     "say": [
+      "Tu viendras à ma fête ?",
+      "Alors, tu viens à ma fête ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, avec plaisir !",
+      "Désolé, je ne peux pas"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "je n y manquerai pas",
+        "manquerai",
+        "pas manquer",
+        "pas rater"
+       ],
+       "reply": [
+        "Fantastique ! On se voit samedi !"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "non",
+        "ne peux pas",
+        "peux pas",
+        "peut pas",
+        "desole",
+        "desolee",
+        "dommage",
+        "impossible",
+        "ne viens pas",
+        "viens pas",
+        "ne viendrai pas",
+        "viendrai pas",
+        "pas venir",
+        "ne pourrai pas",
+        "pourrai pas",
+        "malheureusement",
+        "pas libre",
+        "pas disponible"
+       ],
+       "reply": [
+        "Oh, quel dommage ! Peut-être l'année prochaine."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "bien sur",
+        "d accord",
+        "ok",
+        "plaisir",
+        "avec plaisir",
+        "viendrai",
+        "je viendrai",
+        "viens",
+        "j adorerais",
+        "adorerais",
+        "volontiers"
+       ],
+       "reply": [
+        "Fantastique ! On se voit samedi !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "On se voit samedi !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Oui, avec plaisir !"
+    }
+   }
+  },
+  {
+   "id": "FR-D13",
+   "emoji": "🏨",
+   "titre": "Réserver un hôtel",
+   "desc": "Réserver une chambre au téléphone en vouvoyant : nuits, personnes, options.",
+   "niveau": "avance",
+   "age_min": 11,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bonjour, hôtel Sensei Plage, à Nice. Comment puis-je vous aider ?",
+      "Hôtel Sensei Plage, bonjour. Je vous écoute."
+     ],
+     "fr": "",
+     "choices": [
+      "Je voudrais réserver une chambre, s'il vous plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "réserver",
+        "reserver",
+        "réservé",
+        "reserve",
+        "réservation",
+        "reservation",
+        "chambre",
+        "chambres",
+        "je voudrais",
+        "voudrais",
+        "j'aimerais",
+        "j aimerais",
+        "aimerais"
+       ],
+       "reply": [
+        "Bien sûr.",
+        "Avec plaisir."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bien sûr."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Je voudrais réserver une chambre, s'il vous plaît."
+    },
+    "n2": {
+     "say": [
+      "Pour combien de nuits ?",
+      "Combien de nuits souhaitez-vous ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Pour trois nuits",
+      "Une seule nuit"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "un",
+        "une",
+        "deux",
+        "trois",
+        "quatre",
+        "cinq",
+        "six",
+        "sept",
+        "huit",
+        "neuf",
+        "dix",
+        "onze",
+        "douze",
+        "treize",
+        "quatorze",
+        "quinze",
+        "seize",
+        "dix-sept",
+        "dix sept",
+        "dix-huit",
+        "dix huit",
+        "dix-neuf",
+        "dix neuf",
+        "vingt",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "nuit",
+        "nuits",
+        "semaine",
+        "soir",
+        "soirs"
+       ],
+       "reply": [
+        "Très bien."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bien."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Pour trois nuits."
+    },
+    "n3": {
+     "say": [
+      "Pour combien de personnes ?",
+      "Et pour combien de personnes, s'il vous plaît ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Deux adultes et deux enfants",
+      "Juste pour moi"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "un",
+        "une",
+        "deux",
+        "trois",
+        "quatre",
+        "cinq",
+        "six",
+        "sept",
+        "huit",
+        "neuf",
+        "dix",
+        "onze",
+        "douze",
+        "treize",
+        "quatorze",
+        "quinze",
+        "seize",
+        "dix-sept",
+        "dix sept",
+        "dix-huit",
+        "dix huit",
+        "dix-neuf",
+        "dix neuf",
+        "vingt",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "adulte",
+        "adultes",
+        "enfant",
+        "enfants",
+        "personne",
+        "personnes",
+        "moi",
+        "seul",
+        "seule",
+        "famille"
+       ],
+       "reply": [
+        "Parfait.",
+        "Très bien."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Parfait."
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Deux adultes et deux enfants."
+    },
+    "n4": {
+     "say": [
+      "Voulez-vous une chambre avec vue sur la mer ? C'est vingt euros de plus par nuit.",
+      "Souhaitez-vous une vue sur la mer ? Cela coûte vingt euros de plus par nuit."
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, s'il vous plaît",
+      "Non, merci"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "non merci",
+        "pas de vue",
+        "sans vue",
+        "pas la vue",
+        "pas la mer",
+        "pas de mer",
+        "je ne veux pas",
+        "ne veux pas",
+        "veux pas",
+        "pas necessaire",
+        "pas besoin",
+        "trop cher"
+       ],
+       "reply": [
+        "Pas de problème, alors une chambre normale."
+       ],
+       "next": "n5"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "d'accord",
+        "d accord",
+        "daccord",
+        "bien sûr",
+        "bien sur",
+        "volontiers",
+        "avec plaisir",
+        "s'il vous plaît",
+        "s il vous plait",
+        "svp",
+        "vue",
+        "mer"
+       ],
+       "reply": [
+        "Très bon choix, la vue est magnifique !"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bien."
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Oui, s'il vous plaît."
+    },
+    "n5": {
+     "say": [
+      "À quel nom, s'il vous plaît ?",
+      "Pouvez-vous me donner votre nom, s'il vous plaît ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je m'appelle…",
+      "Au nom de…"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "appelle",
+        "m'appelle",
+        "m appelle",
+        "mappelle",
+        "nom",
+        "suis",
+        "je suis",
+        "c'est",
+        "c est",
+        "cest"
+       ],
+       "reply": [
+        "Merci. Votre chambre est réservée. Bon séjour !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Merci. Votre chambre est réservée. Bon séjour !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Je m'appelle…",
+     "open": true
+    }
+   }
+  },
+  {
+   "id": "FR-D14",
+   "emoji": "💼",
+   "titre": "L'entretien",
+   "desc": "Se présenter et parler de ses qualités pour un petit boulot d'été (en vouvoyant).",
+   "niveau": "courant",
+   "age_min": 11,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Bonjour et bienvenue. Présentez-vous, s'il vous plaît.",
+      "Bonjour. Parlez-moi un peu de vous."
+     ],
+     "fr": "",
+     "choices": [
+      "Je m'appelle… et j'ai seize ans",
+      "Je suis élève et j'aime travailler avec les gens"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "appelle",
+        "m'appelle",
+        "m appelle",
+        "mappelle",
+        "suis",
+        "je suis",
+        "élève",
+        "eleve",
+        "élèves",
+        "étudiant",
+        "etudiant",
+        "étudiante",
+        "etudiante",
+        "ans",
+        "j'ai",
+        "j ai",
+        "lycée",
+        "lycee",
+        "collège",
+        "college"
+       ],
+       "reply": [
+        "Merci pour cette présentation.",
+        "Merci, c'est très clair."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Merci pour cette présentation."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Je m'appelle… et j'ai seize ans.",
+     "open": true
+    },
+    "n2": {
+     "say": [
+      "Pourquoi voulez-vous ce travail d'été ?",
+      "Pourquoi ce travail d'été vous intéresse-t-il ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Parce que je veux gagner de l'expérience",
+      "Parce que j'aime aider les clients"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "parce",
+        "parce que",
+        "pour",
+        "expérience",
+        "experience",
+        "apprendre",
+        "aime",
+        "adore",
+        "argent",
+        "aider",
+        "aide",
+        "clients",
+        "client",
+        "enfants",
+        "veux",
+        "voudrais"
+       ],
+       "reply": [
+        "C'est une bonne raison.",
+        "Je comprends, merci."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Je comprends."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Parce que je veux gagner de l'expérience."
+    },
+    "n3": {
+     "say": [
+      "Quels sont vos points forts ?",
+      "Quelles sont vos qualités ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je suis sérieux et travailleur",
+      "Je travaille bien en équipe"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "sérieux",
+        "serieux",
+        "sérieuse",
+        "serieuse",
+        "travailleur",
+        "travailleuse",
+        "travaille",
+        "équipe",
+        "equipe",
+        "organisé",
+        "organisée",
+        "organise",
+        "organisee",
+        "sympa",
+        "sympathique",
+        "ponctuel",
+        "ponctuelle",
+        "motivé",
+        "motivée",
+        "motive",
+        "motivee",
+        "patient",
+        "patiente",
+        "responsable",
+        "fiable"
+       ],
+       "reply": [
+        "Ce sont d'excellentes qualités.",
+        "Très bien, c'est important."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bien."
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Je suis sérieux et travailleur."
+    },
+    "n4": {
+     "say": [
+      "Parlez-moi d'une situation difficile et de la façon dont vous l'avez résolue.",
+      "Racontez-moi un moment compliqué et ce que vous avez fait."
+     ],
+     "fr": "",
+     "choices": [
+      "J'avais beaucoup d'examens, alors j'ai fait un planning",
+      "J'ai gardé mon calme et j'ai demandé de l'aide"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "planning",
+        "plan",
+        "calme",
+        "aide",
+        "examen",
+        "examens",
+        "organisé",
+        "organisée",
+        "organise",
+        "résolu",
+        "resolu",
+        "équipe",
+        "equipe",
+        "travaillé",
+        "travaille",
+        "demandé",
+        "demande",
+        "gardé",
+        "garde",
+        "j'ai",
+        "j ai"
+       ],
+       "reply": [
+        "J'aime votre façon de faire.",
+        "Très bonne manière d'agir."
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Merci de me le raconter."
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : J'ai gardé mon calme et j'ai demandé de l'aide."
+    },
+    "n5": {
+     "say": [
+      "Avez-vous des questions pour moi ?",
+      "Pour finir, souhaitez-vous me demander quelque chose ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Quand est-ce que le travail commence ?",
+      "Quels sont les horaires ?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "aucune",
+        "rien",
+        "pas de question",
+        "pas de questions"
+       ],
+       "reply": [
+        "D'accord. Merci pour votre temps, nous vous recontacterons !"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "quand",
+        "commence",
+        "commencer",
+        "horaire",
+        "horaires",
+        "heures",
+        "salaire",
+        "paye",
+        "payé",
+        "formation",
+        "combien",
+        "uniforme",
+        "question",
+        "questions"
+       ],
+       "reply": [
+        "Bonne question ! Nous vous enverrons les détails par e-mail. Merci pour votre temps !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Merci pour votre temps !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Quand est-ce que le travail commence ?"
+    }
+   }
+  },
+  {
+   "id": "FR-D15",
+   "emoji": "💬",
+   "titre": "Donner son avis",
+   "desc": "Dire si on est d'accord, donner des raisons, voir les deux côtés.",
+   "niveau": "courant",
+   "age_min": 9,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Certaines personnes pensent qu'il ne devrait pas y avoir de devoirs le week-end. Et toi, qu'en penses-tu ?",
+      "Certains disent : pas de devoirs le week-end. Qu'en dis-tu ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je suis d'accord, parce qu'on a besoin de se reposer",
+      "Je ne suis pas d'accord, les devoirs aident à apprendre"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pas d'accord",
+        "pas d accord",
+        "pas daccord",
+        "désaccord",
+        "desaccord",
+        "non"
+       ],
+       "reply": [
+        "Je comprends ton point de vue.",
+        "D'accord, c'est une opinion intéressante."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "d'accord",
+        "d accord",
+        "daccord",
+        "oui",
+        "ouais",
+        "reposer",
+        "repos",
+        "famille",
+        "temps libre",
+        "besoin"
+       ],
+       "reply": [
+        "Je comprends ton point de vue.",
+        "D'accord, je comprends."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Je vois."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Je suis d'accord, parce qu'on a besoin de se reposer."
+    },
+    "n2": {
+     "say": [
+      "Peux-tu me donner une raison ?",
+      "Pourquoi penses-tu cela ? Donne-moi une raison."
+     ],
+     "fr": "",
+     "choices": [
+      "À mon avis, le week-end est pour la famille",
+      "Je pense que s'entraîner un peu aide à retenir"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "avis",
+        "à mon avis",
+        "pense",
+        "crois",
+        "parce",
+        "parce que",
+        "raison",
+        "aide",
+        "aident",
+        "famille",
+        "apprendre",
+        "entraîner",
+        "entrainer",
+        "reposer",
+        "repos",
+        "retenir",
+        "selon moi",
+        "pour moi",
+        "fatigué",
+        "fatigue",
+        "jouer"
+       ],
+       "reply": [
+        "C'est un argument solide.",
+        "Très bon argument."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bien."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : À mon avis, …"
+    },
+    "n3": {
+     "say": [
+      "Et que dirait une personne qui n'est pas d'accord avec toi ?",
+      "Mets-toi de l'autre côté : que dirait quelqu'un qui pense le contraire ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Elle pourrait dire que…",
+      "D'un autre côté, …"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pourrait",
+        "pourrais",
+        "pourraient",
+        "dirait",
+        "dire",
+        "autre côté",
+        "autre cote",
+        "autre coté",
+        "cependant",
+        "pourtant",
+        "mais",
+        "en revanche",
+        "revanche",
+        "par contre",
+        "même si",
+        "meme si",
+        "bien que"
+       ],
+       "reply": [
+        "Très bien, tu sais voir les deux côtés.",
+        "Excellent ! Tu vois les deux faces du sujet."
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bonne réflexion."
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : D'un autre côté, …"
+    },
+    "n4": {
+     "say": [
+      "Alors, quelle est ton opinion finale ?",
+      "Pour finir, que penses-tu de tout ça ?"
+     ],
+     "fr": "",
+     "choices": [
+      "En général, je pense que…",
+      "En résumé, …"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "général",
+        "general",
+        "résumé",
+        "resume",
+        "résume",
+        "conclusion",
+        "au final",
+        "final",
+        "finale",
+        "finalement",
+        "pour finir",
+        "finir",
+        "pense",
+        "crois",
+        "avis",
+        "opinion"
+       ],
+       "reply": [
+        "Très bien argumenté ! Tu sais bien débattre.",
+        "Bravo ! Tu as bien défendu ton idée."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bien argumenté !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : En général, je pense que…"
+    }
+   }
+  },
+  {
+   "id": "FR-D16",
+   "emoji": "✈️",
+   "titre": "Raconter un voyage",
+   "desc": "Raconter un voyage au passé ou décrire un voyage de rêve.",
+   "niveau": "courant",
+   "age_min": 9,
+   "age_max": 99,
+   "petits": false,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Tu as déjà voyagé dans un autre pays ?",
+      "Dis-moi, tu as déjà visité un autre pays ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, j'ai visité l'Italie l'année dernière",
+      "Non, jamais"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "jamais",
+        "pas encore",
+        "pas voyage",
+        "pas visite",
+        "n ai pas",
+        "jamais voyage",
+        "pas encore voyage"
+       ],
+       "reply": [
+        "Alors raconte-moi un voyage que tu aimerais faire !"
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "bien sûr",
+        "bien sur",
+        "j'ai visité",
+        "visité",
+        "visite",
+        "voyagé",
+        "voyage",
+        "allé",
+        "allée",
+        "suis allé",
+        "suis allée",
+        "été",
+        "j'ai été"
+       ],
+       "reply": [
+        "Quelle chance !",
+        "Super !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Intéressant !"
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Oui, j'ai visité l'Italie l'année dernière."
+    },
+    "n2": {
+     "say": [
+      "Où as-tu voyagé, ou où voudrais-tu aller ?",
+      "Quel pays as-tu visité, ou quel pays aimerais-tu visiter ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'ai visité Londres",
+      "J'aimerais visiter le Japon"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "visité",
+        "visite",
+        "visiter",
+        "aller",
+        "aimerais",
+        "voudrais",
+        "rêve",
+        "reve",
+        "londres",
+        "japon",
+        "italie",
+        "espagne",
+        "france",
+        "allemagne",
+        "portugal",
+        "angleterre",
+        "états-unis",
+        "états unis",
+        "etats unis",
+        "amérique",
+        "amerique",
+        "pays",
+        "paris",
+        "rome",
+        "j'ai",
+        "j ai"
+       ],
+       "reply": [
+        "Quel endroit incroyable !",
+        "Quelle belle destination !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Quel endroit incroyable !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : J'aimerais visiter le Japon."
+    },
+    "n3": {
+     "say": [
+      "Comment as-tu voyagé là-bas, ou comment irais-tu ?",
+      "Quel transport as-tu pris, ou lequel prendrais-tu ?"
+     ],
+     "fr": "",
+     "choices": [
+      "En avion",
+      "En train",
+      "En voiture"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "avion",
+        "avions",
+        "train",
+        "voiture",
+        "bateau",
+        "ferry",
+        "bus",
+        "car",
+        "autobus",
+        "vélo",
+        "velo",
+        "moto",
+        "pied",
+        "a pied",
+        "autocar",
+        "camping car",
+        "taxi",
+        "metro",
+        "tram"
+       ],
+       "reply": [
+        "Très bien.",
+        "Super !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bien."
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : En avion."
+    },
+    "n4": {
+     "say": [
+      "Qu'as-tu fait là-bas, ou que voudrais-tu faire ? Raconte-moi.",
+      "Et qu'est-ce que tu as fait, ou que ferais-tu ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Nous avons visité des musées et goûté la cuisine locale",
+      "J'ai nagé dans la mer tous les jours"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "visité",
+        "visite",
+        "visitons",
+        "musées",
+        "musee",
+        "musees",
+        "goûté",
+        "goute",
+        "gouté",
+        "mangé",
+        "mange",
+        "nagé",
+        "nage",
+        "nager",
+        "baigné",
+        "baigne",
+        "baigner",
+        "voir",
+        "plage",
+        "mer",
+        "cuisine",
+        "ville",
+        "promené",
+        "promene",
+        "promenade",
+        "shopping",
+        "avons",
+        "j'ai",
+        "j ai"
+       ],
+       "reply": [
+        "Ça a l'air génial !",
+        "Quelle merveille !"
+       ],
+       "next": "n5"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Ça a l'air génial !"
+      ],
+      "next": "n5"
+     },
+     "help": "Tu peux dire : Nous avons visité des musées."
+    },
+    "n5": {
+     "say": [
+      "Aimerais-tu y aller un jour, ou y retourner ?",
+      "Dis-moi, tu irais là-bas un jour, ou tu y retournerais ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Bien sûr !",
+      "Peut-être, mais j'aimerais découvrir de nouveaux endroits"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pas envie",
+        "pas du tout",
+        "ne voudrais pas",
+        "ne retournerais pas",
+        "n'irais pas",
+        "jamais",
+        "voudrais pas",
+        "aimerais pas",
+        "irais pas",
+        "retournerais pas",
+        "veux pas",
+        "ne veux pas",
+        "pas y aller",
+        "pas retourner",
+        "non",
+        "non merci"
+       ],
+       "reply": [
+        "Je comprends ! Il y a tant d'endroits à découvrir. Merci de m'avoir raconté ton histoire !"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "oui",
+        "ouais",
+        "bien sûr",
+        "bien sur",
+        "peut-être",
+        "peut etre",
+        "peutetre",
+        "volontiers",
+        "avec plaisir",
+        "nouveaux",
+        "nouveau",
+        "endroits",
+        "endroit",
+        "découvrir",
+        "decouvrir",
+        "retournerais",
+        "irais",
+        "aimerais",
+        "voudrais"
+       ],
+       "reply": [
+        "Voyager ouvre l'esprit. Merci de m'avoir raconté ton histoire !"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "non",
+        "préfère",
+        "prefere"
+       ],
+       "reply": [
+        "Je comprends ! Il y a tant d'endroits à découvrir. Merci de m'avoir raconté ton histoire !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Merci de m'avoir raconté ton histoire !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Bien sûr !"
+    }
+   }
+  },
+  {
+   "id": "FR-D17",
+   "emoji": "🚽",
+   "titre": "Où sont les toilettes ?",
+   "desc": "Dire qu'on doit aller aux toilettes, comprendre le chemin, remercier.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oh ! Il y a un souci ? De quoi tu as besoin ?",
+      "Oh ! Qu'est-ce qui se passe ? De quoi tu as besoin ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Où sont les toilettes, s'il te plaît ?",
+      "Je dois aller aux toilettes",
+      "Pipi"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "toilettes",
+        "toilette",
+        "les toilettes",
+        "wc",
+        "pipi",
+        "pipis",
+        "caca",
+        "pipi caca",
+        "envie",
+        "j'ai envie",
+        "urgent",
+        "ou sont",
+        "ou est",
+        "ou sont les toilettes",
+        "ou est la toilette",
+        "petit coin",
+        "lavabo",
+        "salle de bain"
+       ],
+       "reply": [
+        "Ah, les toilettes ! Pas de souci, je t'explique.",
+        "D'accord ! Je t'explique le chemin."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord ! Je t'explique où sont les toilettes."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Où sont les toilettes, s'il te plaît ?"
+    },
+    "n2": {
+     "say": [
+      "Regarde : tout droit, puis la porte à droite. Tu y vas sans aide, ou tu demandes à un adulte de venir avec toi ?",
+      "Tout droit, puis la porte à droite. Tu y vas sans aide, ou tu demandes à un adulte de venir ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'y vais seul",
+      "Je demande à un adulte"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pas peur",
+        "n ai pas peur",
+        "je n ai pas peur"
+       ],
+       "reply": [
+        "Très bien ! Comme tu veux."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "adulte",
+        "un adulte",
+        "a un adulte",
+        "avec moi",
+        "viens avec moi",
+        "pas seul",
+        "pas seule",
+        "pas tout seul",
+        "pas toute seule",
+        "j'ai peur",
+        "peur",
+        "ensemble",
+        "accompagne",
+        "accompagne moi",
+        "maman",
+        "papa",
+        "pas y aller seul"
+       ],
+       "reply": [
+        "Très bien ! Demande à un adulte de venir avec toi.",
+        "Bonne idée ! Dis-le à un adulte."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "seul",
+        "seule",
+        "tout seul",
+        "toute seule",
+        "j'y vais",
+        "j'y vais seul",
+        "j'y vais seule",
+        "je vais seul",
+        "je vais seule",
+        "moi",
+        "sans aide",
+        "je peux",
+        "oui",
+        "d'accord",
+        "ok"
+       ],
+       "reply": [
+        "Très bien ! Bravo !",
+        "Super ! Vas-y !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Très bien ! Vas-y."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : J'y vais seul. Ou : Je demande à un adulte."
+    },
+    "n3": {
+     "say": [
+      "Ensuite, lave-toi les mains avec du savon. Que dit-on pour remercier ?",
+      "Et lave bien tes mains ! Que dit-on pour remercier ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Merci !",
+      "Merci beaucoup"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "merci",
+        "merci beaucoup",
+        "merci sensei",
+        "mercie",
+        "mercy",
+        "mille mercis"
+       ],
+       "reply": [
+        "De rien ! Très bien dit !",
+        "De rien ! À bientôt."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "De rien ! À bientôt."
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Merci, Sensei !"
+    }
+   }
+  },
+  {
+   "id": "FR-D18",
+   "emoji": "🥤",
+   "titre": "J'ai soif, j'ai faim",
+   "desc": "Dire qu'on a soif ou faim, demander à boire ou à manger poliment.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Tu as soif ou tu as faim ?",
+      "Dis-moi : tu as soif ou tu as faim ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'ai soif",
+      "J'ai faim"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "faim",
+        "j'ai faim",
+        "j'ai fin",
+        "fin",
+        "manger",
+        "a manger",
+        "à manger",
+        "nourriture",
+        "grignoter",
+        "goûter",
+        "gouter"
+       ],
+       "reply": [
+        "Tu as faim ! Regardons ce qu'il y a."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "soif",
+        "j'ai soif",
+        "boire",
+        "a boire",
+        "à boire",
+        "boisson",
+        "a soif",
+        "j'ai soi"
+       ],
+       "reply": [
+        "Tu as soif ! Voyons ce qu'il y a."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Mmm, commençons par boire quelque chose."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : J'ai soif. Ou : J'ai faim."
+    },
+    "n2": {
+     "say": [
+      "Il y a de l'eau et du jus. Dis : « Je voudrais de l'eau, s'il te plaît ». Que veux-tu ?",
+      "De l'eau ou du jus ? Dis : « Je voudrais de l'eau, s'il te plaît »."
+     ],
+     "fr": "",
+     "choices": [
+      "Je voudrais de l'eau, s'il te plaît",
+      "Je voudrais du jus, s'il te plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "eau",
+        "l'eau",
+        "de l'eau",
+        "un verre d'eau",
+        "eau fraiche"
+       ],
+       "reply": [
+        "De l'eau fraîche !"
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "jus",
+        "du jus",
+        "jus d'orange",
+        "jus de pomme",
+        "orange",
+        "pomme"
+       ],
+       "reply": [
+        "Un jus ! Délicieux !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Un petit verre d'eau !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Je voudrais de l'eau, s'il te plaît."
+    },
+    "n3": {
+     "say": [
+      "Il y a du pain, un fruit ou un gâteau. Que veux-tu ?",
+      "Du pain, un fruit ou un gâteau ? Dis : « Je voudrais du pain, s'il te plaît »."
+     ],
+     "fr": "",
+     "choices": [
+      "Je voudrais du pain, s'il te plaît",
+      "Je voudrais un fruit, s'il te plaît",
+      "Je voudrais un gâteau, s'il te plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pain",
+        "pains",
+        "du pain",
+        "pin",
+        "peint",
+        "tartine",
+        "sandwich",
+        "baguette"
+       ],
+       "reply": [
+        "Du pain ! Très bien."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "fruit",
+        "fruits",
+        "un fruit",
+        "pomme",
+        "banane",
+        "orange",
+        "fraise",
+        "fraises",
+        "raisin",
+        "raisins"
+       ],
+       "reply": [
+        "Un fruit ! Très bien."
+       ],
+       "next": "n4"
+      },
+      {
+       "keys": [
+        "gateau",
+        "gâteau",
+        "gateaux",
+        "gâteaux",
+        "un gateau",
+        "biscuit",
+        "biscuits",
+        "chocolat",
+        "dessert"
+       ],
+       "reply": [
+        "Un gâteau ! Miam !"
+       ],
+       "next": "n4"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Un petit morceau de pain !"
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Je voudrais du pain, s'il te plaît."
+    },
+    "n4": {
+     "say": [
+      "Voilà ! Que dit-on ?",
+      "Tiens ! Et que dit-on ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Merci !",
+      "Merci beaucoup"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "merci",
+        "merci beaucoup",
+        "mille mercis",
+        "mercie",
+        "mercy"
+       ],
+       "reply": [
+        "De rien ! Très bien dit !",
+        "De rien ! Très bien dit !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "De rien ! À bientôt !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Merci !"
+    }
+   }
+  },
+  {
+   "id": "FR-D19",
+   "emoji": "🤕",
+   "titre": "J'ai mal",
+   "desc": "Dire où l'on a mal et demander de l'aide à un adulte.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oh ! Qu'est-ce qui ne va pas ? Tu as mal où ?",
+      "Qu'est-ce qui ne va pas ? Où as-tu mal ?"
+     ],
+     "fr": "",
+     "choices": [
+      "J'ai mal à la tête",
+      "J'ai mal au ventre",
+      "J'ai mal à la gorge",
+      "J'ai mal à la main"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "tete",
+        "tête",
+        "tet",
+        "mal de tete",
+        "mal a la tete"
+       ],
+       "reply": [
+        "Oh, la tête... Ça fait mal. Dis-le à un adulte."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "ventre",
+        "estomac",
+        "bidon",
+        "mal au ventre"
+       ],
+       "reply": [
+        "Oh, le ventre... Ce n'est pas agréable. Dis-le à un adulte."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "gorge",
+        "dent",
+        "dents",
+        "bouche",
+        "oreille",
+        "oreilles",
+        "mal de gorge"
+       ],
+       "reply": [
+        "Oh, ça fait mal. Dis-le à un adulte."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "main",
+        "mains",
+        "pied",
+        "pieds",
+        "jambe",
+        "jambes",
+        "bras",
+        "genou",
+        "doigt",
+        "doigts",
+        "cheville",
+        "dos",
+        "mal",
+        "partout",
+        "ca fait mal",
+        "oeil",
+        "yeux",
+        "nez",
+        "cou",
+        "epaule",
+        "coude",
+        "poignet",
+        "coeur",
+        "langue",
+        "visage",
+        "fesses"
+       ],
+       "reply": [
+        "Oh, ça fait mal. Dis-le à un adulte."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Oh là là. Dis-le à un adulte."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : J'ai mal à la tête."
+    },
+    "n2": {
+     "say": [
+      "Tu veux de l'aide ? Dis : « J'ai besoin d'aide ».",
+      "Dis : « J'ai besoin d'aide » à un adulte."
+     ],
+     "fr": "",
+     "choices": [
+      "J'ai besoin d'aide",
+      "Oui, s'il te plaît",
+      "Non, merci"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "non merci",
+        "pas besoin",
+        "ca va",
+        "ça va",
+        "c'est passe",
+        "c'est passé",
+        "je n'ai pas besoin"
+       ],
+       "reply": [
+        "D'accord. Si tu as encore mal, dis-le à un adulte."
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "besoin d'aide",
+        "j'ai besoin d'aide",
+        "aide",
+        "aide moi",
+        "aidez moi",
+        "aide-moi",
+        "oui",
+        "s'il te plait",
+        "s'il vous plait",
+        "je veux",
+        "besoin"
+       ],
+       "reply": [
+        "Tu as bien fait de demander. Dis-le à un adulte."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Dis-le à un adulte, c'est important."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : J'ai besoin d'aide."
+    },
+    "n3": {
+     "say": [
+      "Dis-le à un adulte. Est-ce que ça va mieux ?",
+      "Va le dire à un adulte. Ça va mieux ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Oui, ça va un peu mieux",
+      "Non, j'ai encore mal"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "non",
+        "encore",
+        "toujours",
+        "pire",
+        "pas mieux",
+        "ne va pas",
+        "ça ne va pas",
+        "ca ne va pas",
+        "encore mal",
+        "va pas",
+        "ca va pas",
+        "pas bien",
+        "j ai mal",
+        "mal",
+        "ca fait mal",
+        "pas du tout"
+       ],
+       "reply": [
+        "Dis-le maintenant à un adulte."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "oui",
+        "mieux",
+        "un peu mieux",
+        "ça va mieux",
+        "ca va mieux",
+        "ca va",
+        "ça va",
+        "beaucoup mieux",
+        "un peu"
+       ],
+       "reply": [
+        "Tant mieux ! Dis-le quand même à un adulte."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Dis-le à un adulte, c'est important."
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Oui, ça va un peu mieux. Ou : Non, j'ai encore mal."
+    }
+   }
+  },
+  {
+   "id": "FR-D20",
+   "emoji": "😟",
+   "titre": "Je suis perdu",
+   "desc": "Dire qu'on est perdu, donner le nom de ses parents et son prénom.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 99,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Pas de panique ! Tu ne trouves pas ta famille ? Reste où tu es. Dis-le à un policier.",
+      "Oh ! Tu ne vois pas maman ou papa ? Reste où tu es. Dis-le à un vendeur."
+     ],
+     "fr": "",
+     "choices": [
+      "Je suis perdu",
+      "Je cherche ma maman",
+      "Je cherche mon papa"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "perdu",
+        "perdue",
+        "je suis perdu",
+        "je suis perdue",
+        "cherche",
+        "je cherche",
+        "maman",
+        "papa",
+        "mere",
+        "mère",
+        "pere",
+        "père",
+        "parents",
+        "famille",
+        "je ne trouve pas",
+        "aide",
+        "au secours",
+        "je ne trouve plus",
+        "trouve plus",
+        "je suis seul",
+        "je suis seule",
+        "perdus",
+        "ou est maman",
+        "ou est papa"
+       ],
+       "reply": [
+        "Bien dit ! Pas de panique."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Pas de panique. Reste où tu es."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Je suis perdu."
+    },
+    "n2": {
+     "say": [
+      "Comment s'appelle ta maman ou ton papa ?",
+      "Dis-moi, comment s'appelle ta maman ou ton papa ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Ma maman s'appelle Anne",
+      "Mon papa s'appelle Luc"
+     ],
+     "any": {
+      "reply": [
+       "Merci ! Dis ce nom à un policier ou à un vendeur."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Ma maman s'appelle...",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "Et toi, comment tu t'appelles ?",
+      "Et comment tu t'appelles, toi ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je m'appelle {name}"
+     ],
+     "any": {
+      "reply": [
+       "Quel joli prénom !",
+       "Merci ! On y est presque."
+      ],
+      "next": "n4"
+     },
+     "help": "Tu peux dire : Je m'appelle... et ton prénom.",
+     "open": true
+    },
+    "n4": {
+     "say": [
+      "Bravo, c'est très bien ! Reste où tu es. Ne pars jamais avec un inconnu. Parle à un policier ou à un vendeur.",
+      "Très bien ! Reste où tu es. Ne pars jamais avec un inconnu. Parle à un policier ou à un vendeur."
+     ],
+     "fr": "",
+     "choices": [
+      "D'accord, merci",
+      "Merci, Sensei"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "merci",
+        "d'accord",
+        "daccord",
+        "ok",
+        "oui",
+        "bien",
+        "d'accord merci"
+       ],
+       "reply": [
+        "De rien ! Tu as très bien fait."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Tu as très bien fait !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : D'accord, merci."
+    }
+   }
+  },
+  {
+   "id": "FR-D21",
+   "emoji": "⚽",
+   "titre": "Jouer avec un copain",
+   "desc": "Demander à un autre enfant de jouer, choisir un jeu, parler de son tour.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Regarde, un enfant joue au ballon. Tu lui dis quoi ?",
+      "Un enfant joue là-bas. Comment demander à jouer avec lui ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Tu veux jouer avec moi ?",
+      "Je peux jouer ?"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "jouer avec moi",
+        "je peux jouer",
+        "tu veux jouer",
+        "veux jouer",
+        "on joue",
+        "jouer avec toi",
+        "jouer",
+        "joue",
+        "jouons",
+        "jouez",
+        "peux jouer"
+       ],
+       "reply": [
+        "Oui, bien sûr ! Viens jouer !",
+        "Oui, viens ! On joue !"
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Oui, bien sûr ! Viens jouer !"
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Tu veux jouer avec moi ?"
+    },
+    "n2": {
+     "say": [
+      "Oui ! On joue à quoi ?",
+      "D'accord ! À quoi tu veux jouer ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Au ballon",
+      "À cache-cache",
+      "Aux cartes",
+      "Je veux dessiner"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "ballon",
+        "ballons",
+        "balle",
+        "foot",
+        "football",
+        "au ballon"
+       ],
+       "reply": [
+        "Au ballon ! J'adore !"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "cache-cache",
+        "cache cache",
+        "cachecache",
+        "cache",
+        "cacher",
+        "se cacher"
+       ],
+       "reply": [
+        "À cache-cache ! Super !"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "cartes",
+        "carte",
+        "aux cartes",
+        "jeu de cartes"
+       ],
+       "reply": [
+        "Aux cartes ! Bonne idée !"
+       ],
+       "next": "n3"
+      },
+      {
+       "keys": [
+        "dessiner",
+        "dessin",
+        "dessins",
+        "dessine",
+        "colorier",
+        "peindre",
+        "peinture"
+       ],
+       "reply": [
+        "On dessine ! C'est joli !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord ! On joue !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : À cache-cache."
+    },
+    "n3": {
+     "say": [
+      "C'est à qui ? À toi ou à moi ?",
+      "Qui commence ? Toi ou moi ?"
+     ],
+     "fr": "",
+     "choices": [
+      "À moi !",
+      "À toi !"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "toi",
+        "tu commences",
+        "vas-y",
+        "vas y",
+        "à toi",
+        "a toi"
+       ],
+       "reply": [
+        "D'accord, je commence ! C'est amusant !"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "moi",
+        "je commence",
+        "à moi",
+        "a moi"
+       ],
+       "reply": [
+        "Très bien ! Tu commences !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "D'accord ! On joue ensemble !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : À moi !"
+    }
+   }
+  },
+  {
+   "id": "FR-D22",
+   "emoji": "🙏",
+   "titre": "Pardon, merci, je ne comprends pas",
+   "desc": "Demander pardon, remercier, dire qu'on ne comprend pas.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Oups, tu pousses un copain sans faire exprès. Tu dis quoi ?",
+      "Tu pousses un ami sans faire exprès. Que dis-tu ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Pardon !",
+      "Excuse-moi"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pardon",
+        "pardonne moi",
+        "pardonne-moi",
+        "excuse moi",
+        "excuse-moi",
+        "excuses",
+        "excusez moi",
+        "désolé",
+        "désolée",
+        "desole",
+        "desolee",
+        "je suis désolé",
+        "je suis désolée"
+       ],
+       "reply": [
+        "Très bien ! C'est important de dire pardon."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "On dit pardon. C'est important."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Pardon !"
+    },
+    "n2": {
+     "say": [
+      "Ton copain dit : « Ce n'est pas grave ! » Il te prête un jouet. Tu dis quoi ?",
+      "« Ce n'est pas grave ! », dit ton copain. Il te prête un jouet. Que dis-tu ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Merci !",
+      "Merci beaucoup"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "merci",
+        "merci beaucoup",
+        "mercie",
+        "mersi",
+        "merci bien"
+       ],
+       "reply": [
+        "Très bien ! Bravo, c'est poli.",
+        "Voilà ! C'est très bien !"
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "On dit merci. Très bien !"
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Merci !"
+    },
+    "n3": {
+     "say": [
+      "Parfois je parle vite. Si tu ne comprends pas, tu dis quoi ?",
+      "Je parle vite, parfois. Que dis-tu si tu ne comprends pas ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je ne comprends pas",
+      "Répète, s'il te plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "répète",
+        "repete",
+        "répètes",
+        "repetes",
+        "répéter",
+        "repeter",
+        "répétez",
+        "repetez",
+        "encore",
+        "encore une fois",
+        "plus lentement",
+        "lentement",
+        "doucement",
+        "plus doucement"
+       ],
+       "reply": [
+        "Bien sûr ! Je parle plus lentement. Bravo !"
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "comprends pas",
+        "comprend pas",
+        "pas compris",
+        "je ne comprends pas",
+        "je comprends pas",
+        "comprendre pas",
+        "rien compris",
+        "comprends rien"
+       ],
+       "reply": [
+        "Très bien dit ! Je répète plus lentement."
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Pas de souci, je parle plus lentement."
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Je ne comprends pas."
+    }
+   }
+  },
+  {
+   "id": "FR-D23",
+   "emoji": "🆘",
+   "titre": "Demander de l'aide",
+   "desc": "Demander de l'aide, emprunter un objet, dire le mot magique.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Tu n'arrives pas à ouvrir ta bouteille. Tu demandes quoi ?",
+      "Ta bouteille ne s'ouvre pas. Que demandes-tu ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Tu peux m'aider ?",
+      "Aide-moi, s'il te plaît"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "aider",
+        "m'aider",
+        "maider",
+        "aide",
+        "aide moi",
+        "aide-moi",
+        "aidez",
+        "aidez moi",
+        "aidé",
+        "peux m'aider",
+        "coup de main"
+       ],
+       "reply": [
+        "Bien sûr ! Voilà, c'est ouvert."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bien sûr ! Voilà, c'est ouvert."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Tu peux m'aider ?"
+    },
+    "n2": {
+     "say": [
+      "Voilà ! Maintenant, tu veux un crayon. Tu demandes comment ?",
+      "C'est ouvert ! Tu veux un crayon. Que dis-tu ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Tu me prêtes un crayon ?",
+      "J'ai besoin d'un crayon"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "prêtes",
+        "pretes",
+        "prête",
+        "prete",
+        "prêter",
+        "preter",
+        "prêtez",
+        "pretez",
+        "crayon",
+        "crayons",
+        "besoin",
+        "avoir",
+        "veux",
+        "voudrais"
+       ],
+       "reply": [
+        "Bien sûr ! Voilà le crayon."
+       ],
+       "next": "n3"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Bien sûr ! Voilà le crayon."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Tu me prêtes un crayon ?"
+    },
+    "n3": {
+     "say": [
+      "C'est quoi, le mot magique ?",
+      "Il y a un mot magique. C'est quoi ?"
+     ],
+     "fr": "",
+     "choices": [
+      "S'il te plaît",
+      "Merci"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "s'il te plaît",
+        "s'il te plait",
+        "s il te plait",
+        "sil te plait",
+        "s'il vous plaît",
+        "s'il vous plait",
+        "plaît",
+        "plait",
+        "svp",
+        "s'il",
+        "merci",
+        "merci beaucoup",
+        "mercie",
+        "mersi"
+       ],
+       "reply": [
+        "Oui ! « S'il te plaît » et « merci » sont des mots magiques !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "C'est « s'il te plaît » ! Et aussi « merci » !"
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : S'il te plaît. Ou : Merci."
+    }
+   }
+  },
+  {
+   "id": "FR-D24",
+   "emoji": "😊",
+   "titre": "Comment tu te sens ?",
+   "desc": "Dire comment on se sent : content, triste, fatigué, effrayé, en colère.",
+   "niveau": "debutant",
+   "age_min": 4,
+   "age_max": 12,
+   "petits": true,
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "say": [
+      "Comment tu te sens aujourd'hui ?",
+      "Dis-moi, comment tu te sens aujourd'hui ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Je suis content",
+      "Je suis triste",
+      "J'ai sommeil",
+      "J'ai peur"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "pas triste",
+        "pas peur",
+        "pas fatigue",
+        "pas fatiguee",
+        "pas en colere",
+        "pas fache"
+       ],
+       "reply": [
+        "Très bien ! Ça me fait plaisir."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "triste",
+        "tristesse",
+        "pas bien",
+        "pas très bien",
+        "pas tres bien",
+        "pas content",
+        "pas contente",
+        "pas heureux",
+        "pas heureuse",
+        "va pas",
+        "ça va mal",
+        "ca va mal",
+        "pleurer",
+        "pleure",
+        "je pleure",
+        "malheureux",
+        "malheureuse"
+       ],
+       "reply": [
+        "Oh, tu es triste. Dis-le à un adulte de confiance."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "colère",
+        "colere",
+        "en colère",
+        "en colere",
+        "fâché",
+        "fache",
+        "fâchée",
+        "fachee",
+        "furieux",
+        "furieuse",
+        "énervé",
+        "enerve",
+        "énervée",
+        "enervee"
+       ],
+       "reply": [
+        "Je comprends. Respire doucement. Dis-le à un adulte de confiance."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "peur",
+        "j'ai peur",
+        "effrayé",
+        "effraye",
+        "effrayée",
+        "effrayee",
+        "nerveux",
+        "nerveuse",
+        "stressé",
+        "stresse",
+        "stressée",
+        "inquiet",
+        "inquiète",
+        "inquiete"
+       ],
+       "reply": [
+        "Je comprends. Dis-le à un adulte de confiance."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "sommeil",
+        "j'ai sommeil",
+        "somme",
+        "fatigué",
+        "fatigue",
+        "fatiguée",
+        "fatiguee",
+        "crevé",
+        "crevée",
+        "épuisé",
+        "epuise",
+        "épuisée",
+        "epuisee"
+       ],
+       "reply": [
+        "Oh là là, il faut se reposer."
+       ],
+       "next": "n2"
+      },
+      {
+       "keys": [
+        "content",
+        "contente",
+        "heureux",
+        "heureuse",
+        "joyeux",
+        "joyeuse",
+        "bien",
+        "très bien",
+        "tres bien",
+        "ça va",
+        "ca va",
+        "ça va bien",
+        "ca va bien",
+        "super",
+        "génial",
+        "genial",
+        "cool"
+       ],
+       "reply": [
+        "Super ! Ça me fait plaisir."
+       ],
+       "next": "n2"
+      }
+     ],
+     "any": {
+      "reply": [
+       "Merci de me le dire."
+      ],
+      "next": "n2"
+     },
+     "help": "Tu peux dire : Je suis content."
+    },
+    "n2": {
+     "say": [
+      "Pourquoi ? Raconte-moi.",
+      "Et pourquoi ? Dis-moi."
+     ],
+     "fr": "",
+     "choices": [
+      "Parce que c'est mon anniversaire",
+      "Parce que j'ai perdu mon jouet"
+     ],
+     "any": {
+      "reply": [
+       "Je comprends.",
+       "D'accord, merci de me le dire."
+      ],
+      "next": "n3"
+     },
+     "help": "Tu peux dire : Parce que...",
+     "open": true
+    },
+    "n3": {
+     "say": [
+      "Tu veux un câlin ou un jeu ?",
+      "Merci ! Un câlin ou un jeu ?"
+     ],
+     "fr": "",
+     "choices": [
+      "Un câlin",
+      "Un jeu"
+     ],
+     "intents": [
+      {
+       "keys": [
+        "câlin",
+        "calin",
+        "câlins",
+        "calins",
+        "câliner",
+        "bisou",
+        "bisous"
+       ],
+       "reply": [
+        "Voilà un gros câlin ! À bientôt."
+       ],
+       "end": true
+      },
+      {
+       "keys": [
+        "jeu",
+        "jeux",
+        "jouer",
+        "jouons",
+        "un jeu"
+       ],
+       "reply": [
+        "On joue ! À bientôt !"
+       ],
+       "end": true
+      }
+     ],
+     "any": {
+      "reply": [
+       "Un câlin et un jeu ! À bientôt."
+      ],
+      "end": true
+     },
+     "help": "Tu peux dire : Un câlin."
+    }
+   }
+  }
+ ]
+}

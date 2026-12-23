@@ -35,7 +35,7 @@ DLG_DIR    = ROOT / "data" / "dialogues"
 SENSEI_EL  = {"EN": "uDsPstFWFBUXjIBimV7s", "DE": "CP1kYQLB8eBoe8TavZvQ"}
 SENSEI_G   = {"EN": ("en-GB", "en-GB-Neural2-B"), "ES": ("es-ES", "es-ES-Neural2-B"), "DE": ("de-DE", "de-DE-Neural2-B"), "IT": ("it-IT", "it-IT-Neural2-C"),
             "PT": ("pt-BR", "pt-BR-Neural2-B"), "ZH": ("cmn-CN", "cmn-CN-Wavenet-B"), "RU": ("ru-RU", "ru-RU-Wavenet-B"),
-            "UK": ("uk-UA", "uk-UA-Wavenet-A"), "AR": ("ar-XA", "ar-XA-Wavenet-B")}
+            "UK": ("uk-UA", "uk-UA-Wavenet-A"), "AR": ("ar-XA", "ar-XA-Wavenet-B"), "FR": ("fr-FR", "fr-FR-Neural2-B")}
 
 
 def check(d):
@@ -55,7 +55,7 @@ def check(d):
             for it in n.get("intents", []):
                 if not it.get("keys"): errs.append(f"{sid}/{nid}: intent sans mots-clés")
             if outs and not n.get("help"): errs.append(f"{sid}/{nid}: pas de phrase d'aide")
-            if outs and not n.get("fr"): errs.append(f"{sid}/{nid}: pas de traduction FR")
+            if outs and d.get("lang") != "FR" and not n.get("fr"): errs.append(f"{sid}/{nid}: pas de traduction FR")
     return errs
 
 

@@ -1106,7 +1106,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=215">
+<link rel="stylesheet" href="css/jeux.css?v=216">
 </head>
 <body>
 
@@ -1810,11 +1810,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=215"></script>
-<script src="js/jeux-cerveau.js?v=215"></script>
-<script src="js/coach-voix.js?v=215"></script>
-<script src="js/monde-interieur.js?v=215"></script>
-<script src="js/monde-plus.js?v=215"></script>
+<script src="js/jeux.js?v=216"></script>
+<script src="js/jeux-cerveau.js?v=216"></script>
+<script src="js/coach-voix.js?v=216"></script>
+<script src="js/monde-interieur.js?v=216"></script>
+<script src="js/monde-plus.js?v=216"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -12544,7 +12544,7 @@ function getActivePronoLangs(){
 // avec une réaction enregistrée pour chacune. Relance → aide → on continue : jamais bloqué.
 // Voir docs/langues/dialogue_sensei.md
 // ════════════════════════════════════════════════════════════════════════════
-const _DLG_LG={EN:{f:'🇬🇧',n:'anglais',b:'Anglais'},ES:{f:'🇪🇸',n:'espagnol',b:'Espagnol'},IT:{f:'🇮🇹',n:'italien',b:'Italien'},DE:{f:'🇩🇪',n:'allemand',b:'Allemand'},PT:{f:'🇧🇷',n:'portugais',b:'Portugais'},ZH:{f:'🇨🇳',n:'chinois',b:'Chinois'},RU:{f:'🇷🇺',n:'russe',b:'Russe'},UK:{f:'🇺🇦',n:'ukrainien',b:'Ukrainien'},AR:{f:'🇸🇦',n:'arabe',b:'Arabe'}};
+const _DLG_LG={EN:{f:'🇬🇧',n:'anglais',b:'Anglais'},ES:{f:'🇪🇸',n:'espagnol',b:'Espagnol'},IT:{f:'🇮🇹',n:'italien',b:'Italien'},DE:{f:'🇩🇪',n:'allemand',b:'Allemand'},PT:{f:'🇧🇷',n:'portugais',b:'Portugais'},ZH:{f:'🇨🇳',n:'chinois',b:'Chinois'},RU:{f:'🇷🇺',n:'russe',b:'Russe'},UK:{f:'🇺🇦',n:'ukrainien',b:'Ukrainien'},AR:{f:'🇸🇦',n:'arabe',b:'Arabe'},FR:{f:'🇫🇷',n:'français',b:'Français'}};
 const _DLG={data:null,audio:{},lang:'EN',sc:null,node:null,miss:0,stars:0,turns:0,last:{},busy:false,src:null,listening:null};
 const _DLG_GIF={talk:'avatars/Sensei_heureux.gif',listen:'avatars/Sensei_reflexion-main-au-menton.gif',bravo:'avatars/Sensei_bravo.gif',oops:'avatars/Sensei_desole-main-au-front.gif',idle:'avatars/Sensei_neutre.gif'};
 
@@ -12609,12 +12609,14 @@ function _dlgPrefetch(node){
 }
 
 // ── Compréhension : la réponse correspond-elle à un mot-clé attendu ? ──
+// français : l'apostrophe sépare les mots (« l'école » = « l ecole ») des deux côtés, pour que les clés « ecole » ou « d accord » marchent
+function _dlgApo(t){return (_DLG.lang==='FR')?String(t).replace(/['’‘`]/g,' ').replace(/\s+/g,' ').trim():t;}
 function _dlgNormAll(alts){
-  return (alts||[]).map(a=>{const n=_sttNorm(a.t);return ' '+_sttFold(_sttCanon(n,_DLG.lang))+' ';}).filter(x=>x.trim());
+  return (alts||[]).map(a=>{const n=_sttNorm(a.t);return ' '+_dlgApo(_sttFold(_sttCanon(n,_DLG.lang)))+' ';}).filter(x=>x.trim());
 }
 function _dlgHas(normAlts,keys){
   return (keys||[]).some(k=>{
-    const kk=_sttFold(_sttCanon(_sttNorm(k),_DLG.lang));if(!kk)return false;
+    const kk=_dlgApo(_sttFold(_sttCanon(_sttNorm(k),_DLG.lang)));if(!kk)return false;
     return normAlts.some(a=>{
       if(a.includes(' '+kk+' '))return true;                       // mot ou expression exacts
       if(_DLG.lang==='ZH'&&a.replace(/ /g,'').includes(kk.replace(/ /g,'')))return true; // chinois : pas d'espaces entre les mots
@@ -12660,8 +12662,9 @@ async function openDialogueHome(){
   const el=document.getElementById('elist');if(!el)return;
   const st=document.getElementById('stabs');if(st)st.innerHTML='';
   // Langue de la conversation : anglais ou espagnol, d'après les langues du profil (boutons si les deux)
-  const _pp=P();const _dispo=['EN','ES','IT','DE','PT','ZH','RU','UK','AR'].filter(l=>!(APP.dlgSans||[]).includes(l));
-  const _mes=((_pp&&_pp.langs)||_dispo).filter(l=>_dispo.includes(l));const _choix=_mes.length?_mes:_dispo;
+  const _pp=P();const _base=['EN','ES','IT','DE','PT','ZH','RU','UK','AR'].filter(l=>!(APP.dlgSans||[]).includes(l));
+  const _dispo=(_pp&&_pp.native&&String(_pp.native).toUpperCase()!=='FR')?_base.concat(['FR']):_base;   // le français n'est proposé qu'aux enfants dont ce n'est pas la langue maternelle
+  const _mes=((_pp&&_pp.langs)||_base).filter(l=>_dispo.includes(l));const _choix=_mes.length?_mes:_base;
   if(!APP.dlgLang||!_choix.includes(APP.dlgLang))APP.dlgLang=_choix[0];
   const lang=APP.dlgLang;
   el.innerHTML='<div style="text-align:center;padding:40px;color:var(--tl)">Chargement…</div>';
@@ -19337,16 +19340,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=215"></script>
-<script src="js/questions-plus.js?v=215"></script>
-<script src="js/parcours-data.js?v=215"></script>
-<script src="js/parcours.js?v=215"></script>
-<script src="js/fiches.js?v=215"></script>
-<script src="js/relax.js?v=215"></script>
-<script src="js/ccm.js?v=215"></script>
-<script src="js/sport-illus.js?v=215"></script>
-<script src="js/savoirs-langue.js?v=215"></script>
-<script src="js/i18n-ui.js?v=215"></script>
+<script src="js/questions-plus-data.js?v=216"></script>
+<script src="js/questions-plus.js?v=216"></script>
+<script src="js/parcours-data.js?v=216"></script>
+<script src="js/parcours.js?v=216"></script>
+<script src="js/fiches.js?v=216"></script>
+<script src="js/relax.js?v=216"></script>
+<script src="js/ccm.js?v=216"></script>
+<script src="js/sport-illus.js?v=216"></script>
+<script src="js/savoirs-langue.js?v=216"></script>
+<script src="js/i18n-ui.js?v=216"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
