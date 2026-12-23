@@ -19,7 +19,7 @@
       return String((p && p.native) || window._uiLang || 'FR').slice(0, 2).toUpperCase();
     } catch (e) { return 'FR'; }
   }
-  function paysProfil() { try { if (langue() === 'IT') return 'IT'; const p = (typeof P === 'function') ? P() : null; return String((p && p.pays) || ({ FR: 'FR', EN: 'GB', ES: 'ES', IT: 'IT' })[langue()] || ''); } catch (e) { return ''; } }   // profils créés avant le champ : pays déduit de la langue
+  function paysProfil() { try { const lg = langue(); if (lg === 'IT') return 'IT'; const p = (typeof P === 'function') ? P() : null; const def = ({ FR: 'FR', EN: 'GB', ES: 'ES', IT: 'IT', PT: 'BR', NL: 'NL' })[lg] || ''; let pays = String((p && p.pays) || ''); if ((lg === 'PT' || lg === 'NL') && (!pays || pays === 'OT')) pays = def; return pays || def; } catch (e) { return ''; } }   // PT : Brésil par défaut ; NL : Pays-Bas   // profils créés avant le champ : pays déduit de la langue
   function cle() { return langue() + '|' + paysProfil(); }   // la langue ET le pays décident du contenu
   function tableaux(o, out, prof) {   // tous les tableaux de questions de DATA
     if (!o || prof > 3) return out;
@@ -49,10 +49,11 @@
       if (!tp) { absent[pf] = 1; return; }
       applique = k; ajouter(tp, 'FR'); return;
     }
-    if (absent[lg]) return;
+    const fic = (lg === 'PT' && paysProfil().toUpperCase() === 'BR') ? 'pt-br' : lg.toLowerCase();   // portugais du Brésil / du Portugal
+    if (absent[fic]) return;
     let tr = null;
-    try { const r = await fetch('data/savoirs/' + lg.toLowerCase() + '.json'); if (r.ok) tr = await r.json(); } catch (e) { }
-    if (!tr) { absent[lg] = 1; return; }   // pas encore de contenu dans cette langue : on garde le français
+    try { const r = await fetch('data/savoirs/' + fic + '.json'); if (r.ok) tr = await r.json(); } catch (e) { }
+    if (!tr) { absent[fic] = 1; return; }   // pas encore de contenu dans cette langue : on garde le français
     applique = k;
     window._savoirsLangue = lg;
     for (const arr of tableaux((typeof DATA !== 'undefined' ? DATA : window.DATA), [], 0)) {
