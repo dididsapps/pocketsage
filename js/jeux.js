@@ -431,7 +431,7 @@ function buildMastermind(){
   // avant 10 ans : 4 couleurs toutes différentes parmi 5 ; après : 6 couleurs, répétitions possibles
   const PALETTE=age<10?COLORS.slice(0,5):COLORS;
   const CODE=age<10?_melange(PALETTE).slice(0,4):Array.from({length:4},()=>COLORS[Math.floor(Math.random()*COLORS.length)]);
-  let curRow=0,curSlot=0,selected=COLORS[0];
+  let curRow=0,curSlot=0,selected=COLORS[0],aideOuverte=false;
   const maxRows=8;const grid=Array.from({length:maxRows},()=>Array(4).fill(''));
   const inner=document.getElementById('game-inner');
   let score=80;
@@ -441,17 +441,21 @@ function buildMastermind(){
     1️⃣ Choisis une couleur en haut, puis touche une case vide (ou « Placer »). Touche une case remplie pour l'effacer.<br>
     2️⃣ Clique Valider pour voir les indices :<br>
     <span style="background:#333;border-radius:50%;display:inline-block;width:10px;height:10px"></span> Bonne couleur, bonne position &nbsp;
-    <span style="background:#aaa;border-radius:50%;display:inline-block;width:10px;height:10px"></span> Bonne couleur, mauvaise position
+    <span style="background:#fff;border:2px solid #2D2D44;border-radius:50%;display:inline-block;width:8px;height:8px"></span> Bonne couleur, mauvaise position<br>
+    Pas de rond : cette couleur n'est pas dans le code.<br>
+    <b>Les ronds ne disent pas quelle couleur : à toi de deviner !</b>
   </div>`;
   function render(){
-    inner.innerHTML=`${curRow===0?HELP:''}
+    inner.innerHTML=`${curRow===0||aideOuverte?HELP:''}
     <div class="mm-colors">${PALETTE.map((c,i)=>`<button type="button" class="mm-color-btn${c===selected?' cur':''}" onclick="mmSel('${c}')" aria-label="${NOMS[c]}">${c}<small style="display:block;font-size:10px;font-weight:800">${i+1}</small></button>`).join('')}</div>
     <div style="display:flex;gap:8px;justify-content:center;margin:8px 0">
       <button class="adv-continue-btn" style="padding:12px 24px;font-size:14px" onclick="mmPlace()">Placer</button>
       <button class="adv-continue-btn" style="padding:12px 24px;font-size:14px;background:var(--c)" onclick="mmCheck()">Valider</button>
+      <button type="button" class="adv-continue-btn" style="padding:0;width:44px;height:44px;font-size:20px;border-radius:50%;background:var(--v)" onclick="mmAide()" aria-label="Aide : comment jouer ?" aria-expanded="${curRow===0||aideOuverte}">?</button>
     </div>
     <div id="mm-rows">${renderRows()}</div>`;
     window.mmSel=function(c){selected=c;render();};
+    window.mmAide=function(){if(curRow===0)return;aideOuverte=!aideOuverte;render();};  // à la 1re ligne l'aide est déjà affichée
     window.mmPlace=function(){
       const libre=grid[curRow].indexOf('');if(libre<0)return;
       grid[curRow][libre]=selected;curSlot=grid[curRow].filter(Boolean).length;
@@ -474,7 +478,7 @@ function buildMastermind(){
         updateGameScore(score);_gTimeout(()=>endGame(score,80),1200);return;
       }
       score=Math.max(0,score-8);updateGameScore(score);
-      curRow++;curSlot=0;
+      curRow++;curSlot=0;aideOuverte=false;
       if(curRow>=maxRows){
         document.getElementById('mm-rows').innerHTML=renderRows();sndKO();
         inner.insertAdjacentHTML('afterbegin',`<div style="text-align:center;padding:12px;font-size:16px;font-weight:800;color:var(--c)">Presque ! Le code était : ${CODE.join(' ')}</div>`);
