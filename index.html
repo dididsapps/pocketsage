@@ -11441,6 +11441,7 @@ const HOME_MODS=[
   {id:'videos',icon:'🎬',name:t('m_videos'),desc:t('m_videos_d'),color:'linear-gradient(135deg,#E040FB,#AB47BC)',nav:'videos'},
   {id:'ateliers',icon:'🎨',name:t('m_ateliers'),desc:t('m_ateliers_d'),color:'linear-gradient(135deg,#FF6B6B,#FF9F1C)',nav:'ateliers'},
   {id:'ccm',icon:'🛠️',name:'Comment ça marche ?',desc:'Des leçons de quelques minutes pour comprendre les objets et la vie de tous les jours',color:'linear-gradient(135deg,#F59E0B,#EF4444)',nav:'ccm'},
+  {id:'ceintures',icon:'🥋',name:'Mes ceintures',desc:'Ta progression, de la ceinture blanche à la noire',color:'linear-gradient(135deg,#6D4C41,#A1887F)',nav:'ceintures'},
   {id:'relax',icon:'🌿',name:'Relaxation',desc:'Méditations guidées par âge, respirations et ambiances sonores pour se poser quelques minutes',color:'linear-gradient(135deg,#2E7D6B,#56C596)',nav:'relax'},
   {id:'nuit',icon:'🌙',name:t('m_nuit'),desc:t('m_nuit_d'),color:'linear-gradient(135deg,#1A1A3E,#2D2D60)',nav:'nuit'},
   {id:'jeux',icon:'🎮',name:t('m_jeux'),desc:t('m_jeux_d'),color:'linear-gradient(135deg,#26C6DA,#0097A7)',nav:'jeux'},
@@ -11757,6 +11758,7 @@ function buildHome(){try{applyLang();}catch(e){}
             else if(m.nav==='ccm')openCCM();
             else if(m.nav==='nuit')openNuit();
             else if(m.nav==='jeux')openJeux();
+            else if(m.nav==='ceintures')psaCeintures();
             else if(m.nav==='videos')openMod('recompenses');
             else if(m.nav==='ateliers')openAteliers();
             else if(m.nav==='defis')openMod('defis');
