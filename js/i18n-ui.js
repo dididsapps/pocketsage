@@ -8,7 +8,7 @@
   const ATTRS = ['placeholder', 'title', 'aria-label'];
   let dico = null, modeles = [], langue = 'FR', pays = '', actif = false, obs = null, charge = {};
   // Pays de scolarité : un petit fichier par pays remplace le nom des classes (ex. « CE2 » → « 3e primaire » en Belgique)
-  const PAYS_DEFAUT = { FR: 'FR', EN: 'GB', ES: 'ES', PT: 'BR', NL: 'NL' };
+  const PAYS_DEFAUT = { FR: 'FR', EN: 'GB', ES: 'ES', PT: 'BR', NL: 'NL', DE: 'DE' };
   function paysVoulu(lg) {
     try { const p = (typeof P === 'function') ? P() : null; return String((p && p.pays) || PAYS_DEFAUT[lg] || '').toUpperCase(); } catch (e) { return ''; }
   }

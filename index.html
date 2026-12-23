@@ -1106,7 +1106,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=202">
+<link rel="stylesheet" href="css/jeux.css?v=203">
 </head>
 <body>
 
@@ -1271,7 +1271,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
       <button class="native-b" data-nat="FA">🇮🇷 Persan</button>
     </div>
     <h3 style="margin-top:12px">🏫 Pays de scolarité</h3>
-    <select class="inp" id="inp-pays" style="min-height:44px"><option value="FR">🇫🇷 France</option><option value="BE">🇧🇪 Belgique</option><option value="CH">🇨🇭 Suisse</option><option value="CA">🇨🇦 Canada</option><option value="LU">🇱🇺 Luxembourg</option><option value="MC">🇲🇨 Monaco</option><option value="ES">🇪🇸 Espagne</option><option value="IT">🇮🇹 Italie</option><option value="MX">🇲🇽 Mexique</option><option value="CO">🇨🇴 Colombie</option><option value="AR">🇦🇷 Argentine</option><option value="PT">🇵🇹 Portugal</option><option value="BR">🇧🇷 Brésil</option><option value="NL">🇳🇱 Pays-Bas</option><option value="GB">🇬🇧 Royaume-Uni</option><option value="IE">🇮🇪 Irlande</option><option value="US">🇺🇸 États-Unis</option><option value="AU">🇦🇺 Australie</option><option value="NZ">🇳🇿 Nouvelle-Zélande</option><option value="OT">🌐 Autre pays</option></select>
+    <select class="inp" id="inp-pays" style="min-height:44px"><option value="FR">🇫🇷 France</option><option value="BE">🇧🇪 Belgique</option><option value="CH">🇨🇭 Suisse</option><option value="CA">🇨🇦 Canada</option><option value="LU">🇱🇺 Luxembourg</option><option value="MC">🇲🇨 Monaco</option><option value="ES">🇪🇸 Espagne</option><option value="IT">🇮🇹 Italie</option><option value="MX">🇲🇽 Mexique</option><option value="CO">🇨🇴 Colombie</option><option value="AR">🇦🇷 Argentine</option><option value="PT">🇵🇹 Portugal</option><option value="BR">🇧🇷 Brésil</option><option value="NL">🇳🇱 Pays-Bas</option><option value="DE">🇩🇪 Allemagne</option><option value="AT">🇦🇹 Autriche</option><option value="GB">🇬🇧 Royaume-Uni</option><option value="IE">🇮🇪 Irlande</option><option value="US">🇺🇸 États-Unis</option><option value="AU">🇦🇺 Australie</option><option value="NZ">🇳🇿 Nouvelle-Zélande</option><option value="OT">🌐 Autre pays</option></select>
   </div>
   
   <div class="sc2">
@@ -1813,11 +1813,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=202"></script>
-<script src="js/jeux-cerveau.js?v=202"></script>
-<script src="js/coach-voix.js?v=202"></script>
-<script src="js/monde-interieur.js?v=202"></script>
-<script src="js/monde-plus.js?v=202"></script>
+<script src="js/jeux.js?v=203"></script>
+<script src="js/jeux-cerveau.js?v=203"></script>
+<script src="js/coach-voix.js?v=203"></script>
+<script src="js/monde-interieur.js?v=203"></script>
+<script src="js/monde-plus.js?v=203"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -10994,7 +10994,7 @@ function toggleOtherNatives(btn){
 }
 let _setupAge='8',_setupNative='FR',_setupLangs=[];
 // pays de scolarité proposés selon la langue maternelle (un seul pays → on ne pose pas la question)
-const _PAYS_LANG={FR:['FR','BE','CH','CA','LU','MC'],EN:['GB','US','CA','IE','AU','NZ'],ES:['ES','MX','CO','AR'],IT:['IT'],PT:['BR','PT'],NL:['NL','BE']};
+const _PAYS_LANG={FR:['FR','BE','CH','CA','LU','MC'],EN:['GB','US','CA','IE','AU','NZ'],ES:['ES','MX','CO','AR'],IT:['IT'],PT:['BR','PT'],NL:['NL','BE'],DE:['DE','AT','CH']};
 let _paysMaster=null;
 function _majPays(sel,nat,garder){
   if(!sel)return false;
@@ -15394,7 +15394,7 @@ function openProfil(){
       <div class="pn">${p.name}</div>
       <div class="pa">${p.age} ans · ${levelLabel(p.age)}</div>
       <div class="pl">Langue maternelle : ${NATIVE_NAMES[p.native]||p.native||'?'}</div>
-      <div class="pl" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">Pays de scolarité : <select id="prof-pays" style="min-height:44px;border-radius:10px;padding:4px 8px" onchange="try{P().pays=this.value;saveApp();window.i18nUI&&i18nUI.appliquer();}catch(e){}"><option value="FR">🇫🇷 France</option><option value="BE">🇧🇪 Belgique</option><option value="CH">🇨🇭 Suisse</option><option value="CA">🇨🇦 Canada</option><option value="LU">🇱🇺 Luxembourg</option><option value="MC">🇲🇨 Monaco</option><option value="ES">🇪🇸 Espagne</option><option value="IT">🇮🇹 Italie</option><option value="MX">🇲🇽 Mexique</option><option value="CO">🇨🇴 Colombie</option><option value="AR">🇦🇷 Argentine</option><option value="PT">🇵🇹 Portugal</option><option value="BR">🇧🇷 Brésil</option><option value="NL">🇳🇱 Pays-Bas</option><option value="GB">🇬🇧 Royaume-Uni</option><option value="IE">🇮🇪 Irlande</option><option value="US">🇺🇸 États-Unis</option><option value="AU">🇦🇺 Australie</option><option value="NZ">🇳🇿 Nouvelle-Zélande</option><option value="OT">🌐 Autre pays</option></select></div>
+      <div class="pl" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">Pays de scolarité : <select id="prof-pays" style="min-height:44px;border-radius:10px;padding:4px 8px" onchange="try{P().pays=this.value;saveApp();window.i18nUI&&i18nUI.appliquer();}catch(e){}"><option value="FR">🇫🇷 France</option><option value="BE">🇧🇪 Belgique</option><option value="CH">🇨🇭 Suisse</option><option value="CA">🇨🇦 Canada</option><option value="LU">🇱🇺 Luxembourg</option><option value="MC">🇲🇨 Monaco</option><option value="ES">🇪🇸 Espagne</option><option value="IT">🇮🇹 Italie</option><option value="MX">🇲🇽 Mexique</option><option value="CO">🇨🇴 Colombie</option><option value="AR">🇦🇷 Argentine</option><option value="PT">🇵🇹 Portugal</option><option value="BR">🇧🇷 Brésil</option><option value="NL">🇳🇱 Pays-Bas</option><option value="DE">🇩🇪 Allemagne</option><option value="AT">🇦🇹 Autriche</option><option value="GB">🇬🇧 Royaume-Uni</option><option value="IE">🇮🇪 Irlande</option><option value="US">🇺🇸 États-Unis</option><option value="AU">🇦🇺 Australie</option><option value="NZ">🇳🇿 Nouvelle-Zélande</option><option value="OT">🌐 Autre pays</option></select></div>
     </div>
     <div class="psg">
       <div class="pst"><div class="psn">⭐ ${p.score}</div><div class="psl">Étoiles gagnées</div></div>
@@ -19323,16 +19323,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=202"></script>
-<script src="js/questions-plus.js?v=202"></script>
-<script src="js/parcours-data.js?v=202"></script>
-<script src="js/parcours.js?v=202"></script>
-<script src="js/fiches.js?v=202"></script>
-<script src="js/relax.js?v=202"></script>
-<script src="js/ccm.js?v=202"></script>
-<script src="js/sport-illus.js?v=202"></script>
-<script src="js/savoirs-langue.js?v=202"></script>
-<script src="js/i18n-ui.js?v=202"></script>
+<script src="js/questions-plus-data.js?v=203"></script>
+<script src="js/questions-plus.js?v=203"></script>
+<script src="js/parcours-data.js?v=203"></script>
+<script src="js/parcours.js?v=203"></script>
+<script src="js/fiches.js?v=203"></script>
+<script src="js/relax.js?v=203"></script>
+<script src="js/ccm.js?v=203"></script>
+<script src="js/sport-illus.js?v=203"></script>
+<script src="js/savoirs-langue.js?v=203"></script>
+<script src="js/i18n-ui.js?v=203"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

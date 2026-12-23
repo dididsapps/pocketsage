@@ -19,7 +19,7 @@
       return String((p && p.native) || window._uiLang || 'FR').slice(0, 2).toUpperCase();
     } catch (e) { return 'FR'; }
   }
-  function paysProfil() { try { const lg = langue(); if (lg === 'IT') return 'IT'; const p = (typeof P === 'function') ? P() : null; const def = ({ FR: 'FR', EN: 'GB', ES: 'ES', IT: 'IT', PT: 'BR', NL: 'NL' })[lg] || ''; let pays = String((p && p.pays) || ''); if ((lg === 'PT' || lg === 'NL') && (!pays || pays === 'OT')) pays = def; return pays || def; } catch (e) { return ''; } }   // PT : Brésil par défaut ; NL : Pays-Bas   // profils créés avant le champ : pays déduit de la langue
+  function paysProfil() { try { const lg = langue(); if (lg === 'IT') return 'IT'; const p = (typeof P === 'function') ? P() : null; const def = ({ FR: 'FR', EN: 'GB', ES: 'ES', IT: 'IT', PT: 'BR', NL: 'NL', DE: 'DE' })[lg] || ''; let pays = String((p && p.pays) || ''); if ((lg === 'PT' || lg === 'NL' || lg === 'DE') && (!pays || pays === 'OT')) pays = def; return pays || def; } catch (e) { return ''; } }   // PT : Brésil par défaut ; NL : Pays-Bas   // profils créés avant le champ : pays déduit de la langue
   function cle() { return langue() + '|' + paysProfil(); }   // la langue ET le pays décident du contenu
   function tableaux(o, out, prof) {   // tous les tableaux de questions de DATA
     if (!o || prof > 3) return out;
