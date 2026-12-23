@@ -1106,7 +1106,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=203">
+<link rel="stylesheet" href="css/jeux.css?v=205">
 </head>
 <body>
 
@@ -1250,17 +1250,14 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
       <button class="native-b" data-nat="AR">🇸🇦 Arabe</button>
       <button class="native-b" data-nat="DE">🇩🇪 Allemand</button>
       <button class="native-b" data-nat="IT">🇮🇹 Italien</button>
-      <button class="native-b" data-nat="ZH">🇨🇳 Chinois</button>
       <button class="native-b" data-nat="PT">🇧🇷 Portugais</button>
       <button class="native-b" data-nat="NL">🇳🇱 Néerlandais</button>
       <button class="native-b" data-nat="OT" onclick="toggleOtherNatives(this)">🌐 Autre ▾</button>
     </div>
     <!-- Langues maternelles "Autres" — masquées par défaut -->
     <div class="native-g native-g-other" id="native-g-other" style="display:none;margin-top:6px">
-      <button class="native-b" data-nat="RU">🇷🇺 Russe</button>
       <button class="native-b" data-nat="UK">🇺🇦 Ukrainien</button>
       <button class="native-b" data-nat="PL">🇵🇱 Polonais</button>
-      <button class="native-b" data-nat="RO">🇷🇴 Roumain</button>
       <button class="native-b" data-nat="BG">🇧🇬 Bulgare</button>
       <button class="native-b" data-nat="CS">🇨🇿 Tchèque</button>
       <button class="native-b" data-nat="SK">🇸🇰 Slovaque</button>
@@ -1813,11 +1810,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=203"></script>
-<script src="js/jeux-cerveau.js?v=203"></script>
-<script src="js/coach-voix.js?v=203"></script>
-<script src="js/monde-interieur.js?v=203"></script>
-<script src="js/monde-plus.js?v=203"></script>
+<script src="js/jeux.js?v=205"></script>
+<script src="js/jeux-cerveau.js?v=205"></script>
+<script src="js/coach-voix.js?v=205"></script>
+<script src="js/monde-interieur.js?v=205"></script>
+<script src="js/monde-plus.js?v=205"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -10528,7 +10525,7 @@ if(size==='lg')return av.svgStr(72,90);
 return av.svgStr(52,65);
 }
 
-const NATIVE_NAMES={FR:'🇫🇷 Français',EN:'🇬🇧 Anglais',ES:'🇪🇸 Espagnol',AR:'🇸🇦 Arabe',DE:'🇩🇪 Allemand',IT:'🇮🇹 Italien',ZH:'🇨🇳 Chinois',PT:'🇧🇷 Portugais',RU:'🇷🇺 Russe',UK:'🇺🇦 Ukrainien',PL:'🇵🇱 Polonais',RO:'🇷🇴 Roumain',BG:'🇧🇬 Bulgare',CS:'🇨🇿 Tchèque',SK:'🇸🇰 Slovaque',HR:'🇭🇷 Croate',SR:'🇷🇸 Serbe',HU:'🇭🇺 Hongrois',TR:'🇹🇷 Turc',FA:'🇮🇷 Persan',OT:'🌐 Autre'};
+const NATIVE_NAMES={FR:'🇫🇷 Français',EN:'🇬🇧 Anglais',ES:'🇪🇸 Espagnol',AR:'🇸🇦 Arabe',DE:'🇩🇪 Allemand',IT:'🇮🇹 Italien',ZH:'🇨🇳 Chinois',PT:'🇧🇷 Portugais',NL:'🇳🇱 Néerlandais',RU:'🇷🇺 Russe',UK:'🇺🇦 Ukrainien',PL:'🇵🇱 Polonais',RO:'🇷🇴 Roumain',BG:'🇧🇬 Bulgare',CS:'🇨🇿 Tchèque',SK:'🇸🇰 Slovaque',HR:'🇭🇷 Croate',SR:'🇷🇸 Serbe',HU:'🇭🇺 Hongrois',TR:'🇹🇷 Turc',FA:'🇮🇷 Persan',OT:'🌐 Autre'};
 const LANG_NAMES={EN:'🇬🇧 Anglais',ES:'🇪🇸 Espagnol',DE:'🇩🇪 Allemand',AR:'🇸🇦 Arabe',IT:'🇮🇹 Italien',ZH:'🇨🇳 Chinois',PT:'🇧🇷 Portugais',RU:'🇷🇺 Russe',UK:'🇺🇦 Ukrainien'};
 
 // ── EMOJI HINT MAP (langues 4-7) ──
@@ -10627,6 +10624,23 @@ const TRANSLATIONS = {
     challenge:'Next challenge →', well_done:'Well done!',
     understood:'Got it ✓', placeholder_name:'Emma, Lucas, Mum…',
     send_feedback:'Send', feedback_placeholder:'Your comments, ideas…',
+  },
+  NL: {
+    start:'▶ Starten!', play:'▶ Spelen!', validate:'✅ Controleren',
+    next:'Volgende →', back:'← Terug', close:'Sluiten', cancel:'Annuleren',
+    correct:'Super!', wrong:'Probeer het nog eens!', score:'Score',
+    home:'🏠 Start', profile:'Profiel', settings:'Instellingen',
+    done:'Sessie klaar!', retry:'Opnieuw', listen:'🔊 Luisteren',
+    hint:'💡 Hint', question:'Vraag', answer:'Antwoord',
+    success:'Uitstekend!', create_profile:'✨ Mijn profiel maken!',
+    add_profile:'➕ Profiel toevoegen', firstname:'👤 Voornaam',
+    native_lang:'🗺️ Moedertaal', learning_lang:'🌍 Talen leren',
+    age:'🎂 Jouw leeftijd', avatar:'🎭 Kies je avatar',
+    confirm_pin:'Pincode bevestigen', new_pin:'Nieuwe pincode',
+    export:'💾 Exporteren', report:'📊 Verslag', stop:'⏹ Stop',
+    challenge:'Volgende uitdaging →', well_done:'Goed gedaan!',
+    understood:'Begrepen ✓', placeholder_name:'Emma, Lucas, mama…',
+    send_feedback:'Versturen', feedback_placeholder:'Uw opmerkingen, ideeën…',
   },
   DE: {
     start:'▶ Starten!', play:'▶ Spielen!', validate:'✅ Bestätigen',
@@ -11153,7 +11167,7 @@ function updateAgeSlider(val){
 // ════════════════════════════════════════════
 (function(){
   const bl=(navigator.language||'fr').toLowerCase().split('-')[0];
-  const map={fr:'FR',en:'EN',es:'ES',de:'DE',ar:'AR',it:'IT',zh:'ZH',pt:'PT',ru:'RU',uk:'UK'};
+  const map={fr:'FR',en:'EN',es:'ES',de:'DE',ar:'AR',it:'IT',zh:'ZH',pt:'PT',ru:'RU',uk:'UK',nl:'NL'};
   window._uiLang=map[bl]||'FR';
 })();
 
@@ -11257,6 +11271,27 @@ const I18N={
     score_perfect:'¡Perfecto!',score_great:'¡Excelente!',score_good:'¡Bien hecho!',score_keep:'¡Continúa!',
     correct:'🎉 ¡Genial! ¡Es la respuesta correcta!',wrong:'🤔 ¡No del todo! La respuesta correcta está marcada con ✓.',
     nav_home:'Inicio',nav_langues:'Idiomas',nav_savoirs:'Saber',nav_jeux:'Juegos',nav_night:'Noche',nav_back:'¡Continuar!',
+  },
+  NL:{
+    hello:'Hallo',
+    stars_one:'ster',stars_other:'sterren',
+    explore:'Ontdekken →',
+    done_one:'gedaan',done_other:'gedaan',
+    learn:'Leert:',
+    age_label:'jr',
+    level_1:'Ontdekker 🌱',level_2:'Avonturier 🗺️',level_3:'Kampioen 🏆',level_4:'Expert 🔬',level_5:'Meester 🎓',
+    setup_title:'PocketSage Academy',setup_sub:'Maak het persoonlijk!',
+    setup_name:'👤 Voornaam',setup_name_ph:'Emma, Lucas, mama…',
+    setup_native:'🗺️ Moedertaal',
+    setup_langs:'🌍 Talen leren',setup_langs_hint:'(meerdere mogelijk)',
+    setup_age:'🎂 Jouw leeftijd:',
+    setup_avatar:'🎨 Kies je avatar',
+    setup_create:'✨ Profiel maken!',
+    ok1:'🎉 Uitstekend!',ok2:'🌟 Bravo!',ok3:'⭐ Perfect!',ok4:'🏆 Super!',
+    ko1:'😅 Bijna!',ko2:'💪 Probeer het!',ko3:'🤔 Niet helemaal…',ko4:'✊ Door!',
+    score_perfect:'Perfect!',score_great:'Uitstekend!',score_good:'Goed gedaan!',score_keep:'Ga zo door!',
+    correct:'🎉 Super! Dat is het juiste antwoord!',wrong:'🤔 Niet helemaal! Het juiste antwoord is met ✓ gemarkeerd.',
+    nav_home:'Start',nav_langues:'Talen',nav_savoirs:'Kennis',nav_jeux:'Spellen',nav_night:'Nacht',nav_back:'Door!',
   },
   DE:{
     hello:'Hallo',
@@ -11471,7 +11506,7 @@ const HOME_MODS=[
   // Auto-detect language from browser & apply i18n to setup screen
   try{
     var bl=(navigator.language||navigator.userLanguage||'fr').toLowerCase().split('-')[0];
-    var langMap={'fr':'FR','en':'EN','es':'ES','de':'DE','ar':'AR','it':'IT','zh':'ZH','pt':'PT','ru':'RU','uk':'UK'};
+    var langMap={'fr':'FR','en':'EN','es':'ES','de':'DE','ar':'AR','it':'IT','zh':'ZH','pt':'PT','ru':'RU','uk':'UK','nl':'NL'};
     if(langMap[bl]){_setupNative=langMap[bl];}
   }catch(e){}
   try{applyI18nSetup();applyI18nNav();}catch(e){console.error('i18n setup:',e);}
@@ -11737,7 +11772,7 @@ function buildHome(){try{applyLang();}catch(e){}
     const hLvl=document.getElementById('h-lvl');if(hLvl)hLvl.textContent=levelLabel(p.age)+' · '+p.age+' '+t('age_label');
     const langTxt=(p.langs&&p.langs.length)?p.langs.map(l=>LANG_NAMES[l]||l).join(' · '):'';
     const hLangs=document.getElementById('h-langs');if(hLangs)hLangs.textContent=langTxt?t('learn')+' '+langTxt:'';
-    const NATIVE_FLAGS={FR:'🇫🇷',EN:'🇬🇧',ES:'🇪🇸',DE:'🇩🇪',IT:'🇮🇹',AR:'🇸🇦',ZH:'🇨🇳',PT:'🇧🇷',RU:'🇷🇺',UK:'🇺🇦'};
+    const NATIVE_FLAGS={FR:'🇫🇷',EN:'🇬🇧',ES:'🇪🇸',DE:'🇩🇪',IT:'🇮🇹',AR:'🇸🇦',ZH:'🇨🇳',PT:'🇧🇷',NL:'🇳🇱',RU:'🇷🇺',UK:'🇺🇦'};
     const hLangBtn=document.getElementById('h-lang-btn');
     if(hLangBtn)hLangBtn.textContent=NATIVE_FLAGS[p.native]||'🌐';
     try{
@@ -11816,7 +11851,8 @@ const LANG_NIV_I18N={
   ES:['Principiante','Intermedio','Avanzado','Fluido'], DE:['Anfänger','Mittelstufe','Fortgeschritten','Fließend'],
   IT:['Principiante','Intermedio','Avanzato','Fluente'], PT:['Iniciante','Intermediário','Avançado','Fluente'],
   AR:['مبتدئ','متوسط','متقدم','طليق'], ZH:['初级','中级','高级','流利'],
-  RU:['Начинающий','Средний','Продвинутый','Свободный'], UK:['Початківець','Середній','Просунутий','Вільний']
+  RU:['Начинающий','Средний','Продвинутый','Свободный'], UK:['Початківець','Середній','Просунутий','Вільний'],
+  NL:['Beginner','Gemiddeld','Gevorderd','Vloeiend']
 };
 const LANG_NIV_ICON=['🌱','📗','🚀','🎯'];
 function langNivName(i){const n=(P()&&P().native)||'FR';const t=LANG_NIV_I18N[n]||LANG_NIV_I18N.FR;return LANG_NIV_ICON[i]+' '+t[i];}
@@ -19323,16 +19359,16 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=203"></script>
-<script src="js/questions-plus.js?v=203"></script>
-<script src="js/parcours-data.js?v=203"></script>
-<script src="js/parcours.js?v=203"></script>
-<script src="js/fiches.js?v=203"></script>
-<script src="js/relax.js?v=203"></script>
-<script src="js/ccm.js?v=203"></script>
-<script src="js/sport-illus.js?v=203"></script>
-<script src="js/savoirs-langue.js?v=203"></script>
-<script src="js/i18n-ui.js?v=203"></script>
+<script src="js/questions-plus-data.js?v=205"></script>
+<script src="js/questions-plus.js?v=205"></script>
+<script src="js/parcours-data.js?v=205"></script>
+<script src="js/parcours.js?v=205"></script>
+<script src="js/fiches.js?v=205"></script>
+<script src="js/relax.js?v=205"></script>
+<script src="js/ccm.js?v=205"></script>
+<script src="js/sport-illus.js?v=205"></script>
+<script src="js/savoirs-langue.js?v=205"></script>
+<script src="js/i18n-ui.js?v=205"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
