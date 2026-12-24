@@ -75,6 +75,10 @@
       tr.etapes.forEach(x=>ol.appendChild(el('li','margin-bottom:6px',x)));sec.appendChild(ol);
     };
     sec.appendChild(voir);bloc('Le secret',sec);
+    const lg=String((P()&&P().native)||'FR').slice(0,2).toUpperCase();
+    const pdf=el('a',BOUTON+'justify-content:center;text-decoration:none;background:#8B5CF6;color:#fff','📥 Télécharger la fiche PDF');
+    pdf.href='magie/fiches/'+(['FR','EN','ES','PT','IT','DE','NL','RU','UK','AR','ZH'].includes(lg)?lg:'FR')+'/'+tr.id+'.pdf';
+    pdf.download=tr.id+'.pdf';c.appendChild(pdf);
     bloc('Ce que tu dis',texte(tr.boniment));
     bloc('Astuce de magicien',texte(tr.astuce));
     const fini=!!m.faits[tr.id];
