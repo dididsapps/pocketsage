@@ -1,10 +1,17 @@
 // PocketSage Academy — Service Worker v2
-const CACHE = 'pocketsage-v220';
+const CACHE = 'pocketsage-v221';
 const ASSETS = [
   '/',
   '/index.html',
   '/js/jeux.js',
   '/css/jeux.css',
+  '/css/premium-base.css',
+  '/css/premium-arcade.css',
+  '/css/premium-plateau.css',
+  '/css/premium-mots.css',
+  '/js/premium-art-arcade.js',
+  '/js/premium-art-plateau.js',
+  '/js/premium-art-mots.js',
   '/js/jeux-cerveau.js',
   '/js/coach-voix.js',
   '/js/carnet.js',

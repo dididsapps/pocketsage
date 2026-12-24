@@ -1,0 +1,19 @@
+/* PocketSage — rendu premium des mini-jeux : base */
+
+/* ── Menu : pochettes de jeu ── */
+#scr-jeux .jeu-card{padding:8px 8px 12px;border-radius:22px;border:1px solid rgba(108,99,255,.12);box-shadow:0 4px 0 rgba(60,50,170,.12),0 10px 22px rgba(40,30,110,.10)}
+#scr-jeux .jeu-card .je.art{display:block;aspect-ratio:4/3;margin:0 0 8px;border-radius:16px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+#scr-jeux .jeu-card .je.art svg{display:block;width:100%;height:100%}
+#scr-jeux .jeu-card:hover:not(.locked) .je.art{transform:none}
+
+/* ── Barre de score façon jeu ── */
+#scr-game .game-score-bar{gap:8px}
+#scr-game .game-score-bar>span:not(#game-daily-left){background:rgba(108,99,255,.10);border-radius:999px;padding:5px 12px;font-weight:800;font-variant-numeric:tabular-nums}
+
+/* ── Écran de fin ── */
+#scr-game .game-over{margin:auto 0;background:var(--w);border-radius:28px;box-shadow:0 8px 0 rgba(60,50,170,.18),0 22px 44px rgba(30,20,90,.22);animation:pvPop .45s cubic-bezier(.34,1.56,.64,1) both}
+#scr-game .game-over .go-emoji{width:104px;height:104px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;font-size:56px;background:radial-gradient(circle at 35% 30%,#FFF3C4,#FFD166 60%,#E0A100);box-shadow:0 6px 0 #B98200,0 0 34px rgba(255,209,102,.7)}
+#scr-game .game-over .go-btn{box-shadow:0 5px 0 rgba(0,0,0,.18)}
+#scr-game .game-over .go-btn:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
+@keyframes pvPop{from{opacity:0;transform:scale(.85) translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#scr-game .game-over{animation:none}}
