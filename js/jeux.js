@@ -210,6 +210,7 @@ function endGame(finalScore,maxScore){
   // Record time played
   const elapsed=GAME.startMs?Date.now()-GAME.startMs:0;
   addDailyMs(GAME.id,elapsed);GAME.startMs=0;
+  if(window.queteActivite)queteActivite('jeu');
   if(isDailyFull()){const dl=document.getElementById('game-daily-left');if(dl){dl.textContent='Temps de jeu terminé';dl.classList.add('jeux-low');}}
   // Highscore
   const prevHs=getHighscore(GAME.id);
@@ -235,6 +236,8 @@ function endGame(finalScore,maxScore){
 }
 
 function quitGame(){
+  // une minute de jeu compte pour la quête, même sans écran de fin
+  if(GAME.startMs&&Date.now()-GAME.startMs>=60000&&window.queteActivite)queteActivite('jeu');
   _gClearAll();
   if(GAME.timerInt)clearInterval(GAME.timerInt);
   if(GAME.sessionInt)clearInterval(GAME.sessionInt);

@@ -18,7 +18,7 @@
     try{
       const p=profil();if(!p)return;
       markStreakToday();
-      if(!item||!item.id)return;
+      if(!item||!item.id){if(window.queteReponse)queteReponse(item,ok,false);return;}
       const C=p.carnet||(p.carnet={}),e=C[item.id],j=jour();
       const due=!!e&&e.d<=j;
       if(!ok){
@@ -33,6 +33,7 @@
       }
       if(due)p.carnetJour={d:j,n:faitesAujourdhui(p)+1};
       saveApp();
+      if(window.queteReponse)queteReponse(item,ok,due);
     }catch(err){console.error('carnetNote:',err);}
   };
 
@@ -41,6 +42,7 @@
     const l=aRevoir(p);if(!l.length){goHome();return;}
     startEx(l[0],'carnet',0,l.slice());
   };
+  window.carnetARevoir=function(){const p=profil();return p?aRevoir(p).length:0;};
   window.carnetResume=function(){
     const p=profil();if(!p)return null;
     return {enCours:Object.keys(p.carnet||{}).length,maitrisees:p.carnetOk||0};

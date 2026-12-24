@@ -78,7 +78,7 @@
     b.querySelector('[data-a=calme]').onclick=e=>{const c=j.calme||{};
       if(c.ref){const it=(DATA.meditation||[]).concat(DATA.histoires||[]).find(x=>x.id===c.ref);if(it){stopVoix();openReader(it,c.ref.startsWith('MED')?'meditation':'audio');return;}}
       voix(`${pc.id}-J${i+1}-calme`,c.script||'Inspire doucement par le nez… et souffle lentement par la bouche. Encore une fois…',e.currentTarget);};
-    b.querySelector('input').onchange=e=>{marquer(pc.id,i,e.target.checked);if(e.target.checked){try{sndOK();}catch(x){}toast('🏆 Super-pouvoir du jour : fait !');}rendre();};
+    b.querySelector('input').onchange=e=>{marquer(pc.id,i,e.target.checked);if(e.target.checked){if(window.queteActivite)queteActivite('jeu');try{sndOK();}catch(x){}toast('🏆 Super-pouvoir du jour : fait !');}rendre();};
     d.appendChild(b);return d;
   }
   function titreCalme(ref){const it=(DATA.meditation||[]).concat(DATA.histoires||[]).find(x=>x.id===ref);return it?it.titre:ref;}
