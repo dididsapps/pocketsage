@@ -264,9 +264,9 @@
   // ── Diplômes (Espace Parents uniquement) ──
   function trophees(p){
     const l=[],R=medaillesResume(p),haut={};
-    Object.keys(p.medaillesCoupes||{}).forEach(cl=>{const n=coupe(p,cl);if(n)l.push({ico:'🏆',niv:n,classe:cl,titre:'Coupe '+(n===1?'de bronze':n===2?'d’argent':'d’or'),matiere:'Toutes les matières',date:p.medaillesCoupes[cl][n]});});
+    Object.keys(p.medaillesCoupes||{}).forEach(cl=>{const n=coupe(p,cl);if(n)l.push({ico:'🏆',niv:n,classe:cl,titre:['','Coupe de bronze','Coupe d’argent','Coupe d’or'][n],matiere:'Toutes les matières',date:p.medaillesCoupes[cl][n]});});
     R.liste.forEach(m=>{haut[m.classe+'|'+m.matiere]=m;});
-    Object.values(haut).forEach(m=>{if(MAT[m.matiere])l.push({ico:ICO[m.niveau],niv:m.niveau,classe:m.classe,titre:'Médaille '+(m.niveau===1?'de bronze':m.niveau===2?'d’argent':'d’or'),matiere:MAT[m.matiere][1],date:m.date});});
+    Object.values(haut).forEach(m=>{if(MAT[m.matiere])l.push({ico:ICO[m.niveau],niv:m.niveau,classe:m.classe,titre:['','Médaille de bronze','Médaille d’argent','Médaille d’or'][m.niveau],matiere:MAT[m.matiere][1],date:m.date});});
     return l;
   }
   function dessiner(p,t){
