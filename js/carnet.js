@@ -52,11 +52,12 @@
     const p=profil(),sc=document.querySelector('#scr-home .sc');if(!sc)return;
     const vieux=document.getElementById('h-carnet');if(vieux)vieux.remove();
     if(!p)return;
-    const n=aRevoir(p).length;if(!n)return;
+    const n=aRevoir(p).length;let fl=0;try{const d=_flDay();fl=Math.min(Object.values(_flL()).filter(x=>x.b<4&&x.d<=d).length,quota(p));}catch(e){}
+    if(!n&&!fl)return;
     const b=document.createElement('button');b.id='h-carnet';
     b.style.cssText='display:flex;align-items:center;gap:14px;width:100%;margin:4px 0 10px;padding:16px 18px;border:none;border-radius:18px;background:linear-gradient(135deg,#B45309,#D97706);color:#fff;font-family:var(--f);text-align:start;cursor:pointer';
-    b.innerHTML='<span style="font-size:36px;line-height:1">📒</span><span style="flex:1"><span style="display:block;font-size:17px;font-weight:900">Carnet du Sensei</span><span style="display:block;font-size:13px;font-weight:700">'+(n===1?'1 question à revoir':n+' questions à revoir')+'</span></span><span style="font-size:22px">▶️</span>';
-    b.onclick=()=>{try{sndTap();}catch(e){}carnetOuvrir();};
+    b.innerHTML='<span style="font-size:36px;line-height:1">📒</span><span style="flex:1"><span style="display:block;font-size:17px;font-weight:900">À revoir</span><span style="display:block;font-size:13px;font-weight:700">'+(n?(n===1?'1 question à revoir':n+' questions à revoir'):'')+(n&&fl?' · ':'')+(fl?fl+' ⚡ Flash':'')+'</span></span><span style="font-size:22px">▶️</span>';
+    b.onclick=()=>{try{sndTap();}catch(e){}if(n)carnetOuvrir();else openFlash().then(()=>{if(FLASH_CARDS.length){_flashMode='review';renderFlashTabs();renderFlashReview();}});};
     const mods=sc.querySelector('.home-modules');
     if(mods)sc.insertBefore(b,mods);else sc.appendChild(b);
   }

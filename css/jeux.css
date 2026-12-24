@@ -413,3 +413,45 @@ body.night .coach-len-btn{background:#2A1E0A;color:#F5E6C8}body.night .coach-len
 
 /* Ateliers : cibles tactiles 44 px */
 .mp-x{min-width:44px;min-height:44px}.mp-tabs button{min-height:44px}.fam-list button{min-width:44px;min-height:44px}
+
+/* Mon Monde : panneau compact */
+#w3-life .lf-bars{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:8px;align-items:center}
+#w3-life .lf-bar{display:flex;align-items:center;gap:4px}
+#w3-life .lf-bar div{flex:1;margin-top:0}
+#w3-life .lf-plus{border:none;border-radius:8px;background:rgba(255,255,255,.14);color:#fff;min-width:36px;min-height:28px}
+#w3-life .lf-row{display:flex;gap:8px;margin-top:6px}
+#w3-life .lf-next{flex:1;border:none;border-radius:10px;padding:9px;background:#ffd166;color:#3b2600;font-weight:900;font-size:13px;text-align:center}
+#w3-life .lf-next.apprend{background:#8ecbff;color:#06284a}
+#w3-life .lf-next.fini{background:#8ef0c8;color:#06402c}
+#w3-life .lf-next em{font-style:normal}
+#w3-life .lf-row .lf-need{width:48px;margin-top:0;font-size:20px;padding:4px}
+#w3-life .lf-mis .lf-lock{opacity:.55}
+#w3-life .lf-mis small{display:block;opacity:.65}
+#w3-life .lf-fam{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
+#w3-life .lf-fam button{border:none;border-radius:14px;padding:5px 10px;background:rgba(255,255,255,.14);color:#fff;font-weight:800}
+#w3-life .lf-fam button.on{background:#06d6a0;color:#06281c}
+#mp-rail.plie button:not(.mp-plus){display:none}
+#w3-life{max-height:38vh;overflow-y:auto}
+/* menu ouvert sur deux colonnes : il tient aussi sur les petits écrans */
+#mp-rail:not(.plie){display:grid;grid-template-columns:auto auto;direction:rtl;gap:6px}
+
+#mp-rail button:not(.mp-plus){width:66px;height:52px;line-height:1.1}
+#mp-rail button small{display:block;font-size:9px;font-weight:800;color:#2d2d44;overflow:hidden}
+
+#w3-harvest-btn{font-size:13px!important;line-height:1.15}
+
+#iv-but{position:absolute;left:8px;top:64px;z-index:14;max-width:calc(100% - 92px);border:0;border-radius:14px;padding:8px 12px;background:rgba(255,255,255,.93);color:#2d2d44;font:800 12px var(--f);text-align:start;box-shadow:0 3px 10px rgba(0,0,0,.2)}
+#iv-main{position:fixed;z-index:9000;font-size:40px;pointer-events:none;animation:ivmain 1s ease-in-out infinite;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4))}
+@keyframes ivmain{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(12px) scale(.88)}}
+#w3-report button[onclick]{position:sticky;bottom:0}
+
+/* la croix reste visible quand la fenêtre défile */
+.mp-box .mp-x{position:sticky;top:0;float:right;z-index:6;margin:-6px -4px 0 6px}
+.mp-box h3{margin-right:0}
+.mp-box h3+*{clear:both}
+
+/* retours du joueur test */
+.mp-box h3{padding-right:6px}
+#world3-wrap:has(#mp-rail:not(.plie)) #iv-but{display:none}
+.bt-act{position:sticky;bottom:-16px;background:#fff;padding:8px 0;z-index:3}
+@media (max-height:700px){.av-plan{max-width:min(240px,100%)!important}.av-fleches{grid-template-columns:repeat(3,54px)!important}}

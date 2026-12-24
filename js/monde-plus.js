@@ -14,6 +14,10 @@ function pick(a){return a[rnd(a.length)];}
 function say(t,l){try{let L=l;if(!L){const p=P();L=(p&&p.native)||'FR';}ttsSpeak(window.i18nUI?window.i18nUI.t(t):t,L);}catch(e){}}
 function star(){try{sndStar();}catch(e){}}
 function coins(n){const w=W();w.coins+=n;save();}
+function compte(ok){try{window.queteReponse&&queteReponse({id:'MA-VILLE'},ok,false);}catch(e){}}
+function aujourdhui(){const e=X(),d=new Date().toDateString();if(!e.jour||e.jour.d!==d)e.jour={d,n:{}};return e.jour.n;}
+// true tant que la limite du jour n'est pas atteinte
+function unePaie(cle,max){const n=aujourdhui();if((n[cle]||0)>=max)return false;n[cle]=(n[cle]||0)+1;return true;}
 function joie(n){const L=W().life;if(L)L.joie=Math.max(0,Math.min(100,L.joie+n));try{A().panel();}catch(e){}}
 function xp(n){X().xp+=n;if(LEVELS_ON)rail();}
 window.w3Hooks=window.w3Hooks||{draw:[],overlay:[]};
@@ -53,19 +57,22 @@ function openOrders(tab){
     ${tab==='s'?`<div class="mp-stock">${inv.length?inv.map(([g,n])=>`<div><span>${G[g][0]}</span><b>${n}</b><small>${G[g][1]}</small></div>`).join(''):'<p>Ton stock est vide. Récolte tes champs, tes enclos, puis fabrique au moulin, à la boulangerie, à la laiterie… 🌾</p>'}</div>`:
     `<div class="mp-orders">${e.orders.map((od,i)=>`<div class="mp-ord ${canDeliver(od)?'ok':''}"><div class="who">${od.who}</div><div class="lines">${Object.entries(od.lines).map(([g,q])=>{const h=e.inv[g]||0;return `<span class="${h>=q?'have':''}">${G[g][0]} ×${q} <small>(${h})</small></span>`;}).join('')}</div>
       <div class="rew">💰 ${od.val}🪙 <small>+ bonus ${od.bonus}🪙</small></div><div class="btns"><button data-d="${i}" ${canDeliver(od)?'':'disabled'}>🚚 Livrer</button><button data-n="${i}" class="sec">🔄</button></div></div>`).join('')}</div>
-    <p class="mp-hint">Livre une commande puis réponds à la question pour gagner le bonus !</p>`}`);
+    <p class="mp-hint">Livre une commande puis réponds à la question pour gagner le bonus !</p><p class="mp-hint">Le chiffre entre parenthèses, c’est ton stock. Récolte ou fabrique pour en avoir.</p>`}`);
   o.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{o.remove();openOrders(b.dataset.t);});
   o.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{e.orders[+b.dataset.n]=newOrder();save();o.remove();openOrders();});
   o.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const i=+b.dataset.d,od=e.orders[i];if(!canDeliver(od))return;o.remove();quizOrder(od,i);});
 }
 function quizOrder(od,i){
   const e=X(),young=age()<7,lines=Object.entries(od.lines);
-  const right=young?lines.reduce((s,[g,q])=>s+q,0):od.val;
+  // dès 10 ans : rendre la monnaie sur la commande
+  const grand=age()>=10,billet=grand?Math.ceil((od.val+1)/50)*50:0;
+  const right=young?lines.reduce((s,[g,q])=>s+q,0):grand?billet-od.val:od.val;
   const q=young?`Combien d’objets as-tu livrés en tout ?<br><big>${lines.map(([g,q])=>`${G[g][0]}×${q}`).join(' + ')}</big>`:`Combien vaut la commande ?<br><big>${lines.map(([g,q])=>`${q} ${G[g][0]} × ${G[g][2]}🪙`).join(' + ')}</big>`;
+  const question=grand?q.replace('Combien vaut la commande ?',`<span>Le client paie avec</span> <b>${billet} 🪙</b>. <span>Combien dois-tu lui rendre ?</span>`):q;
   const opts=[...new Set([right,right+1+rnd(3),Math.max(1,right-1-rnd(3)),right+5])].slice(0,3).sort(()=>Math.random()-.5);
-  const o=modal(`<h3>🚚 Commande livrée à ${od.who} !</h3><p class="mp-q">${q}</p><div class="mp-opts">${opts.map(v=>`<button data-v="${v}">${v}${young?'':' 🪙'}</button>`).join('')}</div>`);
+  const o=modal(`<h3>🚚 Commande livrée à ${od.who} !</h3><p class="mp-q">${question}</p><div class="mp-opts">${opts.map(v=>`<button data-v="${v}">${v}${young?'':' 🪙'}</button>`).join('')}</div>`);
   o.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{if(o._fait)return;o._fait=1;if(!canDeliver(od)){o.remove();return;}Object.entries(od.lines).forEach(([g,q])=>e.inv[g]-=q);const ok=+b.dataset.v===right;const gain=od.val+(ok?od.bonus:0);coins(gain);xp(ok?12:8);joie(6);
-    e.orders[i]=newOrder();save();if(ok)star();
+    e.orders[i]=newOrder();save();if(ok)star();compte(ok);
     const rv=right+(young?'':' 🪙'),res=ok?`C’était bien ${rv} !`:`La bonne réponse était ${rv}.`,gt=ok?`Tu gagnes ${gain} 🪙 (bonus compris)`:`Tu gagnes ${gain} 🪙`;
     o.querySelector('.mp-box').innerHTML=`<h3>${ok?'🎉 Bravo !':'🙂 Presque !'}</h3><p class="mp-q">${res}</p><p class="mp-q"><b>${gt}</b></p><div class="mp-opts"><button class="mp-close">Super !</button></div>`;
     o.querySelector('.mp-close').onclick=()=>o.remove();});
@@ -88,8 +95,8 @@ window.w3Hooks.draw.push(ctx=>{const e=X(),now=Date.now();Object.entries(e.prod)
   const y=q.y-46+Math.sin(W().t*0.08)*2;ctx.fillStyle='rgba(255,255,255,.95)';ctx.beginPath();ctx.roundRect(q.x-12,y-12,24,22,9);ctx.fill();ctx.font='14px serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#000';ctx.fillText(done?'✅':'⏳',q.x,y);});});
 
 // ── Ateliers-métiers : pizza, gâteau, glace, bouquet, burger, caisse ───
-const ATELIER={pizzeria:'pizza',resto:'burger',bakery:'gateau',icecream:'glace',florist:'bouquet',supermarket:'caisse',shop:'caisse',pharmacy:'caisse'};
-const ATN={pizza:'Pizzaïolo 🍕',burger:'Cuisinier 🍔',gateau:'Pâtissier 🎂',glace:'Glacier 🍦',bouquet:'Fleuriste 💐',caisse:'Caissier 🧾'};
+const ATELIER={pizzeria:'pizza',resto:'burger',bakery:'gateau',icecream:'glace',florist:'bouquet',supermarket:'caisse',shop:'habits',pharmacy:'caisse'};
+const ATN={habits:'Vendeur 👗',pizza:'Pizzaïolo 🍕',burger:'Cuisinier 🍔',gateau:'Pâtissier 🎂',glace:'Glacier 🍦',bouquet:'Fleuriste 💐',caisse:'Caissier 🧾'};
 window.w3CardExtra=(cell,k)=>{let h='';if(REC[cell.id])h+=`<button data-a="plus:fab">🏭 Fabriquer${X().prod[k]?(Date.now()>=X().prod[k].end?' ✅':' ⏳'):''}</button>`;if(ATELIER[cell.id])h+=`<button data-a="plus:job" class="wc-main">🎯 Travailler (${ATN[ATELIER[cell.id]]})</button>`;return h;};
 window.w3CardAction=(a,cell,k)=>{if(a==='fab')openFab(cell,k);if(a==='job')openAtelier(ATELIER[cell.id]);};
 const ING={pizza:[['🍄','champignon'],['🫒','olive'],['🍅','tomate'],['🫑','poivron'],['🧀','fromage'],['🍍','ananas']],
@@ -99,6 +106,8 @@ const ING={pizza:[['🍄','champignon'],['🫒','olive'],['🍅','tomate'],['�
   burger:[['#e9b872','pain'],['#7f3b22','steak'],['#f4c430','fromage'],['#74c69d','salade'],['#e63946','tomate'],['#d4a5e6','oignon']]};
 function plural(n,w){return n>1?(/^carré /.test(w)?w.replace(/^carré/,'$&s'):w.endsWith('s')?w:w+'s'):w;}
 function openAtelier(type){
+  if(window.w3Jeux&&window.w3Jeux[type])return window.w3Jeux[type]();
+  if(type==='habits')type='caisse';
   const a=age(),lvl=a<7?0:a<10?1:2,want={};let text='',seq=null,price=0,given=0;
   // nom d’un ingrédient tel qu’affiché (« 🍄 champignons », « boules fraise ») : un seul nœud de texte, traduit tel quel
   const lab=(k,v)=>{const e=(ING[type].find(x=>x[1]===k)||[''])[0];return e.startsWith('#')?'boule'+(v>1?'s':'')+' '+k:e+' '+plural(v,k);};
@@ -138,8 +147,9 @@ function openAtelier(type){
     else if(type==='burger'){ok=placed.length===seq.length&&placed.every((x,i)=>x===seq[i]);why='Regarde bien l’ordre, du bas vers le haut.';}
     else{const cnt={};placed.forEach(p=>{const n=p.n||p;cnt[n]=(cnt[n]||0)+1;});const keys=new Set([...Object.keys(cnt),...Object.keys(want)]);ok=[...keys].every(k=>(cnt[k]||0)===(want[k]||0));
       const k1=[...keys].find(k=>(cnt[k]||0)!==(want[k]||0));if(k1){const nom=window.i18nUI?window.i18nUI.t(lab(k1,2)):lab(k1,2);why=`Compte encore les ${nom} : il y en a ${cnt[k1]||0}, il en faut ${want[k1]||0}.`;}}
-    if(ok){const pay=10+lvl*5+(type==='caisse'?3:0);coins(pay);xp(10);joie(8);star();
-      o.querySelector('.mp-box').innerHTML=`<h3>🎉 ${cust} est ravi !</h3><p class="mp-q">Bravo, c’est parfait ! Ton salaire : <b>${pay} 🪙</b></p><div class="mp-opts"><button class="again">🔁 Client suivant</button><button class="mp-close sec">Terminer</button></div>`;
+    if(type!=='burger')compte(ok);
+    if(ok){const pay=unePaie('job:'+type,3)?10+lvl*5+(type==='caisse'?3:0):0;coins(pay);xp(10);joie(8);star();
+      o.querySelector('.mp-box').innerHTML=`<h3>🎉 ${cust} est ravi !</h3><p class="mp-q">Bravo, c’est parfait !</p><p class="mp-q">${pay?`Ton salaire : <b>${pay} 🪙</b>`:'Tu t’entraînes : le salaire reviendra demain.'}</p><div class="mp-opts"><button class="again">🔁 Client suivant</button><button class="mp-close sec">Terminer</button></div>`;
       o.querySelector('.again').onclick=()=>{o.remove();openAtelier(type);};o.querySelector('.mp-close').onclick=()=>o.remove();}
     else{const h=o.querySelector('.at-bub');let m=o.querySelector('.at-why');if(!m){m=document.createElement('div');m.className='at-why';h.parentNode.after(m);}m.replaceChildren('🤔 ',why);}
   };
@@ -259,19 +269,28 @@ function openFamily(){
 function famSpawn(){const e=X();if(FAM.length===e.family.length)return;FAM.length=0;const base=homeCR()||avatarCR()||{c:10,r:10};
   e.family.forEach((m,i)=>FAM.push({m,pos:{col:Math.round(base.c)+(i%3)-1,row:Math.round(base.r)+1+(i>2?1:0)},path:[],t:0,idle:60+i*40,dir:1}));}
 window.w3Hooks.draw.push(ctx=>{const e=X();if(!e.family.length)return;famSpawn();const w=W(),api=A();
-  FAM.forEach(f=>{if(f.path.length){f.t+=.03;if(f.t>=1){f.t=0;f.pos=f.path.shift();}}else if(--f.idle<=0){f.idle=200+rnd(300);const h=homeCR()||{c:f.pos.col,r:f.pos.row};
+  FAM.forEach((f,i)=>{const suit=f.m.suit&&w.mode==='life'&&avatarCR();
+    if(suit){const a=avatarCR(),tc=a.c-.6+(i%3)*.5,tr=a.r+.45+Math.floor(i/3)*.4,dx=tc-f.pos.col,dy=tr-f.pos.row,d=Math.hypot(dx,dy);
+      f.path=[];f.marche=d>.12;if(f.marche){const v=Math.min(.065,d*.08);f.pos={col:f.pos.col+dx/d*v,row:f.pos.row+dy/d*v};f.dir=(dx-dy)>0?1:-1;}}
+    else if(f.marche!==undefined){delete f.marche;f.pos={col:Math.round(f.pos.col),row:Math.round(f.pos.row)};}
+    if(suit){}else if(f.path.length){f.t+=.03;if(f.t>=1){f.t=0;f.pos=f.path.shift();}}else if(--f.idle<=0){f.idle=200+rnd(300);const h=homeCR()||{c:f.pos.col,r:f.pos.row};
       for(let k=0;k<8;k++){const tc=Math.round(h.c)+rnd(13)-6,tr=Math.round(h.r)+rnd(13)-6;try{if(api.walk(tc,tr)){const p=api.path({col:f.pos.col,row:f.pos.row},{col:tc,row:tr});if(p&&p.length&&p.length<30){f.path=p;break;}}}catch(err){}}}
     let c=f.pos.col,r=f.pos.row;if(f.path.length&&f.t>0){c+=(f.path[0].col-f.pos.col)*f.t;r+=(f.path[0].row-f.pos.row)*f.t;f.dir=((f.path[0].col-f.pos.col)-(f.path[0].row-f.pos.row))>0?1:-1;}
-    const q=api.toIso(c+.5,r+.5),im=famImg(f.m.av),h=f.m.role==='Bébé'?26:38,bob=f.path.length?Math.abs(Math.sin(w.t*.3))*2:0;
+    const q=api.toIso(c+.5,r+.5),im=famImg(f.m.av),h=f.m.role==='Bébé'?26:38,bob=f.path.length||f.marche?Math.abs(Math.sin(w.t*.3))*2:0;
     ctx.fillStyle='rgba(0,0,0,.22)';ctx.beginPath();ctx.ellipse(q.x,q.y,8,3.5,0,0,7);ctx.fill();
     if(im.ok){const ww=h*im.width/im.height;ctx.save();ctx.translate(q.x,q.y-bob);if(f.dir<0)ctx.scale(-1,1);ctx.drawImage(im,-ww/2,-h,ww,h);ctx.restore();}
     else drawEmoji(ctx,q.x,q.y-bob,{Papa:'👨',Maman:'👩',Frère:'👦',Sœur:'👧',Papi:'👴',Mamie:'👵',Bébé:'👶'}[f.m.role]||'🧑',22,f.dir<0);
     ctx.font='bold 8px sans-serif';ctx.textAlign='center';ctx.textBaseline='top';ctx.lineWidth=2.5;ctx.strokeStyle='rgba(0,0,0,.6)';ctx.strokeText(f.m.name,q.x,q.y+3);ctx.fillStyle='#fff';ctx.fillText(f.m.name,q.x,q.y+3);});});
-window.w3TapPeople=(c,r)=>{const hit=FAM.find(f=>Math.abs(f.pos.col-c)<=0&&Math.abs(f.pos.row-r)<=0);
+window.w3TapPeople=(c,r)=>{const hit=FAM.find(f=>Math.round(f.pos.col)===c&&Math.round(f.pos.row)===r);
   if(hit){const m=hit.m;const o=modal(`<h3>${m.name} <small>${m.role}</small></h3><div class="mp-opts"><button data-a="hug">🤗 Faire un câlin</button><button data-a="hi">👋 Dire bonjour</button><button data-a="help">🧹 L’aider (+5🪙)</button></div>`);
-    o.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;if(a==='hug'){joie(12);toast(`❤️ Un gros câlin avec ${m.name} !`);}if(a==='hi'){say('Bonjour '+m.name+' !');joie(4);}if(a==='help'){coins(5);joie(6);toast('🧹 Merci de m’avoir aidé ! +5🪙');}star();o.remove();});return true;}
+    o.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;if(a==='hug'){joie(12);toast(`❤️ Un gros câlin avec ${m.name} !`);}if(a==='hi'){say('Bonjour '+m.name+' !');joie(4);}if(a==='help'){const paie=unePaie('aide:'+m.name,1);if(paie)coins(5);joie(6);toast(paie?'🧹 Merci de m’avoir aidé ! +5🪙':'🧹 Merci pour ton aide !');}star();o.remove();});return true;}
   if(pet()&&PET.pos&&Math.round(PET.pos.c-.5)===c&&Math.round(PET.pos.r-.5)===r){openPet();return true;}
   return false;};
+
+// choisir qui accompagne l'avatar
+window.w3FamillePanneau=()=>{const f=X().family;if(!f.length)return '';
+  return '<div class="lf-fam"><span>👨‍👩‍👧 Qui vient avec moi ?</span>'+f.map((m,i)=>'<button class="'+(m.suit?'on':'')+'" onclick="w3Emmener('+i+')">'+String(m.name).replace(/[&<>"]/g,'')+'</button>').join('')+'</div>';};
+window.w3Emmener=i=>{const m=X().family[i];if(!m)return;m.suit=!m.suit;save();try{A().panel();}catch(e){}};
 
 // ── Niveaux (prêts, désactivés) ─────────────────────────────────────────
 function level(x){return Math.floor(Math.sqrt((x||0)/40))+1;}
@@ -282,8 +301,29 @@ function rail(){const wrap=document.getElementById('world3-wrap');if(!wrap)retur
   if(!r){r=document.createElement('div');r.id='mp-rail';wrap.appendChild(r);}
   const e=X(),ready=orders().some(canDeliver),lv=window.w3Level();
   r.innerHTML=(LEVELS_ON?`<div class="mp-lvl">Niv. ${lv.level}</div>`:'')+
-   `<button data-r="orders" title="Commandes" aria-label="Commandes">📋${ready?'<i></i>':''}</button><button data-r="album" title="Album" aria-label="Album">📖</button><button data-r="family" title="Famille" aria-label="Famille">👨‍👩‍👧</button><button data-r="pet" title="Animal" aria-label="Animal">${e.pet?(e.pet.type==='chien'?'🐕':'🐈'):'🐾'}</button><button data-r="photo" title="Photo" aria-label="Photo">📸</button>`;
-  r.querySelectorAll('[data-r]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const k=b.dataset.r;if(k==='orders')openOrders();if(k==='album')openAlbum();if(k==='family')openFamily();if(k==='pet')openPet();if(k==='photo')snap();});}
-let railT=0;window.w3Hooks.draw.push(()=>{if(++railT%90===1||!document.getElementById('mp-rail'))rail();});
-window.__plus={openOrders,openAlbum,openFamily,openPet,openAtelier,snap,X};
+   `<button data-r="orders" title="Commandes" aria-label="Commandes">📋${ready?'<i></i>':''}<small>Commandes</small></button><button data-r="album" title="Album" aria-label="Album">📖<small>Album</small></button><button data-r="family" title="Famille" aria-label="Famille">👨‍👩‍👧<small>Famille</small></button><button data-r="pet" title="Animal" aria-label="Animal">${e.pet?(e.pet.type==='chien'?'🐕':'🐈'):'🐾'}<small>Animal</small></button><button data-r="acc" title="Accessoires" aria-label="Accessoires">👒<small>Accessoires</small></button><button data-r="photo" title="Photo" aria-label="Photo">📸<small>Photo</small></button>`;
+  const plus=document.createElement('button');plus.className='mp-plus';plus.textContent=railOuvert?'✖':'☰';plus.setAttribute('aria-label','Menu de la ville');
+  plus.onclick=ev=>{ev.stopPropagation();railOuvert=!railOuvert;rail();};r.prepend(plus);r.classList.toggle('plie',!railOuvert);
+  r.querySelectorAll('[data-r]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const k=b.dataset.r;railOuvert=false;rail();if(k==='orders')openOrders();if(k==='album')openAlbum();if(k==='family')openFamily();if(k==='pet')openPet();if(k==='photo')snap();if(k==='acc')openAcc();});}
+let railT=0,railOuvert=false;window.w3Hooks.draw.push(()=>{if(++railT%90===1||!document.getElementById('mp-rail'))rail();});
+// ── Accessoires de l'avatar (achetés avec les jetons) ──
+const ACC={casquette:['🧢','Casquette',30],couronne:['👑','Couronne',150],fete:['🥳','Chapeau de fête',40],noeud:['🎀','Nœud',25],ballon:['🎈','Ballon',20]};
+function openAcc(){
+  const e=X();e.acc=e.acc||{a:{},porte:null};
+  const o=modal(`<h3>👒 Mes accessoires</h3><div class="mp-opts">${Object.entries(ACC).map(([k,[ic,n,prix]])=>`<button data-k="${k}">${ic} <span>${n}</span> ${e.acc.porte===k?'✅':e.acc.a[k]?'':'· '+prix+' 🪙'}</button>`).join('')}</div><p class="mp-hint">Touche pour acheter, mettre ou enlever.</p>`);
+  o.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const k=b.dataset.k,[ic,n,prix]=ACC[k];
+    if(!e.acc.a[k]){if(W().coins<prix){toast('Pas assez de 🪙');return;}W().coins-=prix;e.acc.a[k]=1;e.acc.porte=k;star();}else e.acc.porte=e.acc.porte===k?null:k;
+    save();o.remove();openAcc();});
+}
+window.w3Accessoire=(ctx,x,y)=>{const e=X(),k=e.acc&&e.acc.porte;if(!k)return;ctx.save();ctx.textAlign='center';ctx.textBaseline='bottom';ctx.fillStyle='#000';
+  if(k==='casquette'){ctx.fillStyle='#e63946';ctx.beginPath();ctx.arc(x,y+8,7,Math.PI,0);ctx.fill();ctx.fillRect(x,y+6,11,2.5);}
+  else if(k==='couronne'){ctx.fillStyle='#ffc300';ctx.strokeStyle='#a87900';ctx.lineWidth=1;ctx.beginPath();[[-7,7],[-7,-1],[-3.5,3],[0,-3],[3.5,3],[7,-1],[7,7]].forEach(([a,b],i)=>i?ctx.lineTo(x+a,y+b):ctx.moveTo(x+a,y+b));ctx.closePath();ctx.fill();ctx.stroke();}
+  else if(k==='fete'){ctx.fillStyle='#7b5cff';ctx.beginPath();ctx.moveTo(x-6,y+7);ctx.lineTo(x,y-8);ctx.lineTo(x+6,y+7);ctx.fill();ctx.fillStyle='#ffd166';ctx.beginPath();ctx.arc(x,y-8,2.5,0,7);ctx.fill();}
+  else if(k==='noeud'){ctx.font='12px serif';ctx.fillText('🎀',x+5,y+12);}
+  else{const b=Math.sin(W().t*.05)*2;ctx.strokeStyle='#555';ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(x+8,y+28);ctx.lineTo(x+15+b,y+6);ctx.stroke();ctx.font='17px serif';ctx.fillText('🎈',x+15+b,y+8);}
+  ctx.restore();};
+// outils partagés avec les mini-jeux (js/jeu-*.js)
+window.__mp={modal,coins,unePaie,compte,joie,xp,age,say,star,toast,X,save,G,W,pick,rnd,gotIt,ALB};
+window.w3Jeux=window.w3Jeux||{};
+window.__plus={openAcc,openOrders,openAlbum,openFamily,openPet,openAtelier,snap,X};
 })();

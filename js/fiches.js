@@ -113,7 +113,8 @@
       el.innerHTML=`<div class="fi-qt">🎯 Question ${n+1}/${qs.length}</div><div class="fi-qq">${esc(x.q)}</div><div class="fi-ch"></div><div class="fi-ex"></div>`;
       const box=el.querySelector('.fi-ch');
       ch.forEach(v=>{const b=document.createElement('button');b.textContent=v;b.dataset.v=v;b.onclick=()=>{
-        const bon=v===x.rep;if(bon)ok++;try{bon?sndOK():sndKO();}catch(e){}
+        const bon=v===x.rep;if(bon)ok++;
+        try{if(window.carnetNote)carnetNote({id:'FI-'+f.id+'-'+n,enonce:x.q,rep:x.rep,choix:x.choix.slice(),expl:x.expl,classe:''},bon);}catch(e){}try{bon?sndOK():sndKO();}catch(e){}
         box.querySelectorAll('button').forEach(z=>{z.disabled=true;if(z.dataset.v===x.rep)z.classList.add('ok');else if(z===b)z.classList.add('ko');});
         el.querySelector('.fi-ex').innerHTML=`<p><b>${bon?'Bravo !':'Pas tout à fait.'}</b> ${esc(x.expl)}</p><button class="fi-btn">${n<qs.length-1?'Question suivante':'Voir mon résultat'}</button>`;
         el.querySelector('.fi-ex button').onclick=()=>{n++;q();};};box.appendChild(b);});};

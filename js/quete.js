@@ -5,7 +5,7 @@
   const PRIME=20, COFFRE=30;
   const MAT={maths:['🔢','Questions de maths','maths'],logique:['🧩','Questions de logique'],sciences:['🔬','Questions de sciences','sci'],
     histoire:['📜',"Questions d'histoire",'hist'],geo:['🌍','Questions de géographie','geo']};
-  const PREFIXE={MA:'maths',LG:'logique',SC:'sciences',HI:'histoire',GE:'geo'};
+  const PREFIXE={MA:'maths',LG:'logique',DN:'logique',LT:'logique',SC:'sciences',HI:'histoire',GE:'geo'};
   const jour=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/86400000);
   const profil=()=>(typeof P==='function'?P():null);
   const matiere=item=>PREFIXE[String(item&&item.id||'').split('-')[0]];
@@ -30,10 +30,16 @@
     q.m.forEach(m=>{
       if(m.fait>=m.but||!test(m))return;
       m.fait++;
-      if(m.fait>=m.but){prime(PRIME);toast('Mission réussie ! +20 🪙','success');}
+      if(m.fait>=m.but){prime(PRIME);toast('Mission réussie ! +20 🪙','success');retourVille();}
     });
     if(!q.coffre&&q.m.every(m=>m.fait>=m.but)){q.coffre=true;prime(COFFRE);setTimeout(()=>{toast('🎁 Coffre bonus ! +30 🪙','success');try{celebrate();}catch(e){}},1800);}
     saveApp();
+  }
+  function retourVille(){
+    if(document.querySelector('#scr-world.on')||document.getElementById('h-ville-retour'))return;
+    const b=document.createElement('button');b.id='h-ville-retour';b.textContent='🏙️ Voir ma ville';
+    b.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:88px;z-index:9999;border:0;border-radius:24px;padding:14px 22px;background:#0E9F6E;color:#fff;font-family:var(--f);font-size:16px;font-weight:900;box-shadow:0 6px 20px rgba(0,0,0,.3);white-space:nowrap';
+    b.onclick=()=>{b.remove();openWorld();};document.body.appendChild(b);setTimeout(()=>b.remove(),9000);
   }
   function prime(n){try{transferCoinsToWorld(n);}catch(e){console.error('quete:',e);}}
 
@@ -44,7 +50,9 @@
       quete(p);
       const k=matiere(item);
       if(k){const s=p.mat||(p.mat={}),x=s[k]||(s[k]=[0,0]);x[0]++;if(!ok)x[1]++;}
+      if(ok)p.bonnes=(p.bonnes||0)+1;
       avancer(p,m=>(m.t==='mat'&&m.k===k)||(m.t==='libre'&&ok)||(m.t==='carnet'&&revue));
+      if(ok&&window.w3BonneReponse)w3BonneReponse();
     }catch(e){console.error('queteReponse:',e);}
   };
   // 'jeu' (mini-jeu ou jour de parcours) ou 'defi'
@@ -58,6 +66,11 @@
     if(m.t==='libre'||m.k==='logique'&&m.t==='mat')return m.t==='libre'?startAdventure():openMod('logique');
     (APP.tabKey=APP.tabKey||{}).savoirs=MAT[m.k][2];openMod('savoirs');
   }
+  // pour Mon Monde : où en est la partie « apprendre » de la journée
+  window.queteNiveau=()=>{const p=profil(),a=p?ageNum(p.age):8;return a<=6?4:a<=9?6:8;};
+  window.queteEtat=()=>{const p=profil();if(!p)return null;const q=quete(p),m=q.m.find(m=>m.fait<m.but);
+    return {faites:q.m.filter(m=>m.fait>=m.but).length,total:q.m.length,suivante:m?libelle(m)[0]+' '+libelle(m)[1]+' '+m.fait+'/'+m.but:'',icone:m?libelle(m)[0]:'',nom:m?libelle(m)[1]:'',compte:m?m.fait+'/'+m.but:''};};
+  window.queteSuivante=()=>{const p=profil();if(!p)return;const m=quete(p).m.find(m=>m.fait<m.but);if(!m)return;const bn=document.querySelector('.bnav');if(bn)bn.style.display='';aller(m);};
   function libelle(m){
     if(m.t==='mat')return [MAT[m.k][0],MAT[m.k][1]];
     return {carnet:['📒','Questions du carnet'],libre:['⭐','Bonnes réponses'],jeu:['🎮','Un mini-jeu'],defi:['🏃','Un défi sportif']}[m.t];

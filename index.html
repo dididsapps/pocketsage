@@ -1106,11 +1106,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=224">
-<link rel="stylesheet" href="css/premium-base.css?v=224">
-<link rel="stylesheet" href="css/premium-arcade.css?v=224">
-<link rel="stylesheet" href="css/premium-plateau.css?v=224">
-<link rel="stylesheet" href="css/premium-mots.css?v=224">
+<link rel="stylesheet" href="css/jeux.css?v=225">
+<link rel="stylesheet" href="css/premium-base.css?v=225">
+<link rel="stylesheet" href="css/premium-arcade.css?v=225">
+<link rel="stylesheet" href="css/premium-plateau.css?v=225">
+<link rel="stylesheet" href="css/premium-mots.css?v=225">
 </head>
 <body>
 
@@ -1334,6 +1334,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
       <div class="pbar"><div class="pbf" id="h-prog" style="width:0%"></div></div>
     </div>
   </div>
+  <!-- MA VILLE -->
+  <button id="ville-btn" onclick="openWorld()" style="width:100%;margin-bottom:12px;padding:16px 20px;border:none;border-radius:20px;background:linear-gradient(135deg,#0E9F6E,#1C7ED6);font-family:var(--f);font-size:18px;font-weight:900;color:#fff;cursor:pointer;display:flex;align-items:center;gap:14px;text-align:start">
+    <span style="font-size:36px;flex-shrink:0">🏙️</span>
+    <div><div>Ma ville</div><div style="font-size:12px;font-weight:700;margin-top:2px">Réponds, gagne des pièces et construis ta ville !</div></div>
+  </button>
   <!-- ADVENTURE BUTTON -->
   <button id="adv-btn" onclick="startAdventure()" style="
     width:100%;margin-bottom:16px;padding:18px 20px;border:none;border-radius:20px;
@@ -1814,14 +1819,18 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/premium-art-arcade.js?v=224"></script>
-<script src="js/premium-art-plateau.js?v=224"></script>
-<script src="js/premium-art-mots.js?v=224"></script>
-<script src="js/jeux.js?v=224"></script>
-<script src="js/jeux-cerveau.js?v=224"></script>
-<script src="js/coach-voix.js?v=224"></script>
-<script src="js/monde-interieur.js?v=224"></script>
-<script src="js/monde-plus.js?v=224"></script>
+<script src="js/premium-art-arcade.js?v=225"></script>
+<script src="js/premium-art-plateau.js?v=225"></script>
+<script src="js/premium-art-mots.js?v=225"></script>
+<script src="js/jeux.js?v=225"></script>
+<script src="js/jeux-cerveau.js?v=225"></script>
+<script src="js/coach-voix.js?v=225"></script>
+<script src="js/monde-interieur.js?v=225"></script>
+<script src="js/monde-plus.js?v=225"></script>
+<script src="js/jeu-cuisine.js?v=225"></script>
+<script src="js/jeu-peche.js?v=225"></script>
+<script src="js/jeu-boutique.js?v=225"></script>
+<script src="js/jeu-metiers.js?v=225"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -10886,6 +10895,7 @@ function show(id){
     if(id!=='defi'){try{clearTimer();}catch(e){}}
     document.body.classList.toggle('nuit-on',id==='nuit'||(id==='reader'&&!!document.querySelector('#scr-reader')));try{_soirTick(true);}catch(e){}
     if(id!=='game'&&typeof _gClearAll==='function')_gClearAll();
+    {const _bn=document.querySelector('.bnav');if(_bn&&id!=='world')_bn.style.display='';}
     if(id!=='relax'&&id!=='defi'){try{if(window.relaxArreter){relaxArreter();relaxStopSons();}}catch(e){}}
     if(id!=='defi'&&typeof hfStop==='function'){hfStop();try{coachStopVoice();coachWakeOff();}catch(e){}}
     // Ne pas appeler ttsStop() ici — speechSynthesis.cancel() gèle sur mobile
@@ -10976,6 +10986,7 @@ function openWorld(){
   const btn=document.querySelector('.nb[data-nav="world"]');
   if(btn)btn.classList.add('active');
   buildWorldScreen();
+  setTimeout(()=>window.w3Guide&&w3Guide(),300);
 }
 function backMod(){if(APP.curEx&&APP.curEx.mod==='carnet'&&document.querySelector('#scr-ex.on')){APP.curEx=null;goHome();return;}try{sportIllusStop();}catch(e){}try{clearTimer();if(APP._retRelax){APP._retRelax=false;openRelax();return;}if(APP.curMod)openMod(APP.curMod);else goHome();}catch(e){goHome();}}
 function clearTimer(){try{if(APP.timer){clearInterval(APP.timer);APP.timer=null;}}catch(e){}}
@@ -12389,7 +12400,7 @@ async function openMod(mod){
     APP.curMod=mod;
     const cfg=MCFG[mod];
     if(!cfg){toast('Module "'+mod+'" introuvable','err');return;}
-    document.getElementById('mod-htit').textContent=cfg.title;
+    document.getElementById('mod-htit').textContent=mod==='savoirs'?t('nav_savoirs'):cfg.title;
     document.getElementById('mod-hsc').textContent='⭐ '+(P()?P().score:0);
     const ban=document.getElementById('mod-ban');
     if(ban)ban.style.background=cfg.bg;
@@ -13700,6 +13711,8 @@ function renderFlash(wrap){
 }
 
 function nextFlashQ(container,maxN){
+  clearTimeout(container._suite);clearInterval(container._timer);
+  setTimeout(()=>{try{container.scrollIntoView({block:'nearest',behavior:'smooth'});}catch(e){}},60);
   const isDiv=_tablesState.op==='/'||(_tablesState.op==='mix'&&Math.random()<.4);
   let a,b,rep,qStr;
   if(isDiv){
@@ -13715,10 +13728,13 @@ function nextFlashQ(container,maxN){
   }
   const w1=rep+(Math.floor(Math.random()*4)+1)*(Math.random()<.5?1:-1);
   const w2=rep+(Math.floor(Math.random()*7)+3)*(Math.random()<.5?1:-1);
-  const choices=[rep,Math.abs(w1)||rep+2,Math.abs(w2)||rep-2<1?rep+6:rep-2].sort(()=>Math.random()-.5);
+  const _faux=new Set();[w1,w2].forEach(w=>{if(w>0&&w!==rep)_faux.add(w);});
+  while(_faux.size<2){const w=rep+Math.floor(Math.random()*13)-6;if(w>0&&w!==rep)_faux.add(w);}
+  const choices=[rep,...[..._faux].slice(0,2)].sort(()=>Math.random()-.5);
 
   // Timer
-  let timeLeft=10;
+  const clavier=!!_tablesState.clavier;
+  let timeLeft=clavier?20:10;
   let timerEl;
 
   container.innerHTML=`
@@ -13726,9 +13742,16 @@ function nextFlashQ(container,maxN){
       <div id="flash-timer" style="font-size:13px;color:var(--tl);margin-bottom:6px;">⏱ <span id="flash-t">${timeLeft}</span>s</div>
       <div style="font-size:36px;font-weight:900;margin-bottom:16px;">${qStr} = ?</div>
       <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
-        ${choices.map(c=>`<button onclick="flashAns(this,${c},${rep},this.closest('#flash-q'),${maxN})" style="padding:14px 22px;border-radius:14px;border:2px solid var(--acc,#6C63FF);background:var(--bg);color:var(--fg);font-size:20px;font-weight:700;cursor:pointer;min-width:70px;">${c}</button>`).join('')}
+        ${clavier?`<input id="flash-in" inputmode="numeric" autocomplete="off" maxlength="4" aria-label="Ta réponse" style="width:110px;font-size:28px;font-weight:900;text-align:center;border-radius:14px;border:2px solid var(--acc,#6C63FF);padding:8px"><button id="flash-ok" style="padding:10px 22px;border-radius:14px;border:none;background:var(--acc,#6C63FF);color:#fff;font-size:20px;font-weight:900">OK</button>`:choices.map(c=>`<button onclick="flashAns(this,${c},${rep},this.closest('#flash-q'),${maxN})" style="padding:14px 22px;border-radius:14px;border:2px solid var(--acc,#6C63FF);background:var(--bg);color:var(--fg);font-size:20px;font-weight:700;cursor:pointer;min-width:70px;">${c}</button>`).join('')}
       </div>
+      <button id="flash-mode" style="margin-top:12px;border:none;background:none;color:var(--tl);font-weight:800;font-family:var(--f);cursor:pointer;text-decoration:underline">${clavier?'👆 Choisir parmi 3 réponses':'⌨️ J’écris la réponse'}</button>
     </div>`;
+  container.querySelector('#flash-mode').onclick=()=>{_tablesState.clavier=!clavier;if(container._timer)clearInterval(container._timer);nextFlashQ(container,maxN);};
+  if(clavier){const inp=container.querySelector('#flash-in'),ok=container.querySelector('#flash-ok');
+    const valider=()=>{const v=parseInt(inp.value,10);if(isNaN(v)||ok.disabled)return;ok.disabled=true;inp.disabled=true;
+      if(v!==rep){const c=document.createElement('div');c.style.cssText='width:100%;font-weight:900;font-size:20px;margin-top:6px';c.textContent=qStr+' = '+rep;inp.parentNode.appendChild(c);}
+      flashAns(ok,v,rep,container,maxN);};
+    ok.onclick=valider;inp.onkeydown=e=>{if(e.key==='Enter')valider();};setTimeout(()=>inp.focus(),50);}
 
   // Countdown
   const tEl=container.querySelector('#flash-t');
@@ -13739,7 +13762,8 @@ function nextFlashQ(container,maxN){
       clearInterval(timerEl);
       _tablesState.streak=0;
       container.querySelectorAll('button').forEach(b=>{b.disabled=true;if(+b.textContent===rep)b.style.background='#4CAF50';});
-      setTimeout(()=>nextFlashQ(container,maxN),1500);
+      const inp=container.querySelector('#flash-in');if(inp){inp.disabled=true;inp.value=rep;inp.style.borderColor='#4CAF50';}
+      container._suite=setTimeout(()=>nextFlashQ(container,maxN),1500);
     }
   },1000);
   container._timer=timerEl;
@@ -13754,13 +13778,13 @@ function flashAns(btn,val,rep,container,maxN){
     // Mettre à jour score affiché
     const sc=document.getElementById('flash-score');const st=document.getElementById('flash-streak');
     if(sc)sc.textContent=_tablesState.score;if(st)st.textContent=_tablesState.streak;
-    setTimeout(()=>nextFlashQ(container,maxN),900);
+    container._suite=setTimeout(()=>nextFlashQ(container,maxN),900);
   } else {
     btn.style.background='#E74C3C';btn.style.color='#fff';btn.style.borderColor='#E74C3C';
     _tablesState.streak=0;
     typeof sndWrong!=="undefined"&&sndWrong();
     container.querySelectorAll('button').forEach(b=>{if(+b.textContent===rep){b.style.background='#4CAF50';b.style.color='#fff';}});
-    setTimeout(()=>nextFlashQ(container,maxN),1500);
+    container._suite=setTimeout(()=>nextFlashQ(container,maxN),1500);
   }
 }
 
@@ -14679,15 +14703,23 @@ function renderPol(item,c){
 }
 
 function ans(ok,btn,cont,item,c){
-  if(cont.dataset.a)return;cont.dataset.a='1';
+  if(cont.dataset.a)return;
+  // 1re erreur : indice puis second essai ; l'erreur reste notée (carnet, suivi)
+  if(!ok&&!cont.dataset.essai&&item&&item.hint&&!APP.car&&(item.choix||[]).length>2&&btn&&btn.closest){
+    cont.dataset.essai='1';btn.classList.add('ko');btn.disabled=true;sndKO();senseiKO();
+    qStat(item,false,btn.dataset.v||btn.textContent);if(window.carnetNote)carnetNote(item,false);
+    const d=document.createElement('div');d.className='q-essai';d.style.cssText='background:var(--ml);border-radius:11px;padding:11px;margin-top:9px;font-size:14px;font-weight:700;color:var(--t)';
+    const t1=document.createElement('div');t1.textContent='🤔 Essaie encore !';const t2=document.createElement('div');t2.textContent='💡 '+item.hint;d.append(t1,t2);cont.after(d);return;}
+  cont.dataset.a='1';
   cont.querySelectorAll('button').forEach(b=>{if(String(b.dataset.v!==undefined?b.dataset.v:b.textContent)===String(item.rep))b.classList.add('ok');});
   if(!ok){btn.classList.add('ko');sndKO();senseiKO();}
   else{sndOK();senseiOK();}
-  qStat(item,ok,btn&&(btn.dataset.v||btn.textContent));
-  if(window.carnetNote)carnetNote(item,ok);
-  markDone(item,ok,c);qAvisRow(item,c);
+  // après un second essai, la réponse aidée est affichée comme juste mais ne compte pas (score, carnet, suivi)
+  const aide=!!cont.dataset.essai;
+  if(!aide){qStat(item,ok,btn&&(btn.dataset.v||btn.textContent));if(window.carnetNote)carnetNote(item,ok);}
+  markDone(item,ok,c,aide);qAvisRow(item,c);
   mkExpl(item,ok,c);
-  if(!ok)reposerPlusTard(item);
+  if(!ok||aide)reposerPlusTard(item);
   if(APP.car&&ok)setTimeout(()=>ttsSpeak('Bravo ! Bonne réponse !'),300);
   if(APP.car&&!ok)setTimeout(()=>ttsSpeak('Pas tout à fait. Essaie encore !'),300);
 }
@@ -14761,9 +14793,10 @@ function qAvisRow(item,c){
       const loc=_qstGet(QST_KEY),w=_qstAdd(loc,item.id,null,-1);w[3]=w[3]||{};w[3][b.dataset.k]=(w[3][b.dataset.k]||0)+1;localStorage.setItem(QST_KEY,JSON.stringify(loc));
       r.innerHTML='<span>Merci, c\'est noté ! 🙏</span>';clearTimeout(_qstT);_qstT=setTimeout(qStatEnvoi,30000);});
     c.appendChild(r);}catch(e){}}
-function markDone(item,ok,c){
+function markDone(item,ok,c,aide){
   const p=P();
-  if(ok&&p&&!p.done[item.id]){p.score++;p.done[item.id]=true;saveApp();celebrate();sndStar();senseiOK(true);setTimeout(function(){showReactOverlay(true);},300);}
+  if(aide){if(p&&!p.done[item.id])p.done[item.id]=false;}
+  else if(ok&&p&&!p.done[item.id]){p.score++;p.done[item.id]=true;saveApp();celebrate();sndStar();senseiOK(true);setTimeout(function(){showReactOverlay(true);},300);}
   else if(p&&!p.done[item.id]){p.done[item.id]=false;setTimeout(function(){showReactOverlay(false);},300);}
   if(p)document.getElementById('ex-hsc').textContent='⭐ '+p.score;
   const res=c.querySelector('.resbanner');
@@ -16893,7 +16926,7 @@ function fromIso(px, py){
   // Inverse of: sx = (col-row)*(TILE_W/2), sy = (col+row)*(TILE_H/2)
   const col = (dx / (TILE_W/2) + dy / (TILE_H/2)) / 2;
   const row = (dy / (TILE_H/2) - dx / (TILE_W/2)) / 2;
-  return { col: Math.round(col), row: Math.round(row) };
+  return { col: Math.floor(col), row: Math.floor(row) }; // toIso donne le sommet haut de la case
 }
 
 // ── Catalogue ───────────────────────────────────────────────────
@@ -16963,6 +16996,10 @@ const CATALOG = [
   { id:'hotel_atlantis',label:'Hôtel Atlantis',         cat:'hotel', cost:3500,income:480,size:25, color:'#f2c6a8', emoji:'🏨' },
   { id:'xmas',     label:'Sapin de Noël 🎄',   cat:'nature', cost:30, income:0, size:1, color:'#2d6a4f', emoji:'🎄' },
   { id:'lanterns', label:'Lanternes 🏮',       cat:'nature', cost:20, income:0, size:1, color:'#d62828', emoji:'🏮' },
+  // Débloqués par les médailles
+  { id:'observatory', label:'Observatoire 🔭', cat:'savoir', cost:200, income:25, size:1, color:'#5b6cc9', emoji:'🔭', medaille:'sciences' },
+  { id:'library',     label:'Bibliothèque 📚', cat:'savoir', cost:200, income:25, size:1, color:'#a0522d', emoji:'📚', medaille:'histoire' },
+  { id:'maptower',    label:'Tour des cartes 🗺️', cat:'savoir', cost:200, income:25, size:1, color:'#2a9d8f', emoji:'🗺️', medaille:'geo' },
   // Transport
   { id:'road',     label:'Route 🛣️',      cat:'infra',    cost:5,   income:0,   size:1, color:'#6b6b6b', emoji:'🛣️' },
   { id:'parking',  label:'Parking 🅿️',    cat:'infra',    cost:40,  income:6,   size:1, color:'#5f6670', emoji:'🅿️' },
@@ -16973,7 +17010,7 @@ const CATALOG = [
   { id:'boat3',    label:'Yacht 🛥️',      cat:'bateau',   cost:120, income:20,  size:1, color:'#f8f32b', emoji:'🛥️' },
 ];
 
-const CAT_LABELS = {nature:'Nature',habitat:'Habitat',prod:'Production',service:'Services',loisir:'Loisirs',sport:'Sport',hotel:'Hôtels',infra:'Infra',bateau:'Bateaux'};
+const CAT_LABELS = {nature:'Nature',habitat:'Habitat',prod:'Production',service:'Services',loisir:'Loisirs',sport:'Sport',hotel:'Hôtels',infra:'Infra',bateau:'Bateaux',savoir:'🏅 Savoir'};
 
 // ── État ─────────────────────────────────────────────────────────
 let W3 = {
@@ -16998,6 +17035,20 @@ let W3 = {
 };
 
 function w3Key(c,r){ return c+','+r; }
+// Terrain ouvert : il s'agrandit avec le nombre de bâtiments (les anciennes villes restent entières)
+const W3_PALIERS=[[0,14],[6,18],[12,22],[20,28],[30,36],[45,48],[60,60]];
+function w3Compte(){return Object.values(W3.grid).filter(g=>{const c=CATALOG.find(x=>x.id===g.id);return c&&c.cat!=='nature'&&c.cat!=='infra';}).length;}
+function w3Zone(){
+  const n=w3Compte();let t=14,suivant=null;
+  for(let i=0;i<W3_PALIERS.length;i++){if(n>=W3_PALIERS[i][0])t=W3_PALIERS[i][1];else{suivant=W3_PALIERS[i];break;}}
+  const borne=v=>Math.max(0,Math.min(GRID_W,v));
+  let c0=borne(9-t/2|0),r0=borne(9-t/2|0),c1=borne(c0+t),r1=borne(r0+t);
+  for(const k in W3.grid){const [c,r]=k.split(',').map(Number);c0=Math.min(c0,c);r0=Math.min(r0,r);c1=Math.max(c1,borne(c+2));r1=Math.max(r1,borne(r+2));}
+  return {c0,r0,c1,r1,t,n,suivant};
+}
+function w3Ouvert(c,r){const z=W3.zone||(W3.zone=w3Zone());return c>=z.c0&&r>=z.r0&&c<z.c1&&r<z.r1;}
+function w3MajZone(annonce){const avant=W3.zone,z=w3Zone();W3.zone=z;
+  if(annonce&&avant&&z.t>avant.t){w3Msg('🎉 Ton terrain s’agrandit !');try{sndStar();}catch(e){}}}
 // Une ville par profil : le 1er profil garde l'ancienne sauvegarde, les autres ont la leur
 function w3Cle(){try{const p=P();if(!p)return 'psa3_world3';
   if(!p.wid){p.wid=(APP.profiles.findIndex(x=>x&&x.wid==='0')<0&&APP.profiles.indexOf(p)===0)?'0':Date.now().toString(36)+Math.random().toString(36).slice(2,6);saveApp();}
@@ -17012,11 +17063,11 @@ function w3Save(){
 function w3Load(){
   try{
     const k=w3Cle();
-    if(W3._cle&&W3._cle!==k){Object.assign(W3,{coins:500,grid:{},cars:[],boats:[],anchoredBoats:{},life:null,harvestTotal:0,stats:{},earnings:{},floats:[]});}  // autre profil : ville vierge
+    if(W3._cle&&W3._cle!==k){Object.assign(W3,{zone:null,coins:500,grid:{},cars:[],boats:[],anchoredBoats:{},life:null,harvestTotal:0,stats:{},earnings:{},floats:[]});}  // autre profil : ville vierge
     W3._cle=k;
     const s=JSON.parse(localStorage.getItem(k)||'null');W3.extra=(s&&s.extra)||{};
     if(!s)return;
-    W3.coins=s.coins||500;
+    W3.coins=s.coins??500;
     if(s.life)W3.life=s.life;
     const rawGrid=s.grid||{};
     // Nettoyer les cases avec id inconnu (corrompu ou ancien format)
@@ -17188,6 +17239,8 @@ function w3Dur(sec){sec=Math.max(0,Math.ceil(sec));return sec>=60?Math.floor(sec
 function getIncome(id){
   return CATALOG.find(c=>c.id===id)?.income||0;
 }
+const W3_JOUR_MAX=3; // récoltes produites par bâtiment et par jour
+function w3Quota(cell,cycles){const d=lifeToday();if(cell.jour!==d){cell.jour=d;cell.jn=0;}const n=Math.max(0,Math.min(cycles,W3_JOUR_MAX-(cell.jn||0)));cell.jn=(cell.jn||0)+n;return n;}
 function tickHarvest(){
   const now=W3.t;
   // Grille normale
@@ -17197,9 +17250,9 @@ function tickHarvest(){
     if(inc>0){
       const cy=w3Cycle(cell.id),cycles=Math.floor((now-(cell.lastTick||cell.buildTime||0))/cy);
       if(cycles>0){
-        cell.harvest=(cell.harvest||0)+inc*cycles;
+        const n=w3Quota(cell,cycles);
+        cell.harvest=(cell.harvest||0)+inc*n;
         cell.lastTick=(cell.lastTick||0)+cycles*cy;
-        if(cell.harvest>inc*10)cell.harvest=inc*10;
       }
     }
   });
@@ -17211,7 +17264,7 @@ function tickHarvest(){
       if(inc>0){
         const cy=w3Cycle(ab.id),cycles=Math.floor((now-(ab.lastTick||ab.buildTime||0))/cy);
         if(cycles>0){
-          ab.harvest=(ab.harvest||0)+inc*cycles;
+          ab.harvest=(ab.harvest||0)+inc*w3Quota(ab,cycles);
           ab.lastTick=(ab.lastTick||0)+cycles*cy;
           if(ab.harvest>inc*10)ab.harvest=inc*10;
         }
@@ -17500,7 +17553,18 @@ function drawCrop(ctx,col,row,cell){
   return {x,top:y-6};
 }
 const W3_CROP_IDS=['salad','carrot','wheat','tomato','strawberry','pumpkin','orchard'];
-const W3_DRAW={park:drawFerris,carousel:drawCarousel,waterpark:drawWaterpark,
+// médaille (au moins bronze, dans une classe) exigée pour certains bâtiments
+function w3Medaille(k){const p=P();return !!(p&&Object.values(p.medailles||{}).some(m=>m[k]>0));}
+function w3Savoir(type){return (ctx,col,row)=>{
+  const {x,y}=toIso(col,row),P2=w3P(col,row);
+  if(type==='observatory'){isoBox(ctx,P2,.15,.85,.15,.85,0,22,'#e9ecef','#ced4da','#adb5bd');const c=P2(.5,.5,22);ctx.fillStyle='#5b6cc9';ctx.beginPath();ctx.arc(c[0],c[1],17,Math.PI,0);ctx.ellipse(c[0],c[1],17,6,0,0,Math.PI);ctx.fill();
+    ctx.strokeStyle='#343a40';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(c[0]+2,c[1]-8);ctx.lineTo(c[0]+18,c[1]-24);ctx.stroke();return {x,top:c[1]-26};}
+  const h=type==='library'?26:44,m=type==='library'?.1:.25;
+  isoBox(ctx,P2,m,1-m,m,1-m,0,h,type==='library'?'#f1e3c6':'#d9f0ec',type==='library'?'#c9a66b':'#7fc4ba',type==='library'?'#a67c45':'#4f9d92');
+  const a=P2(m,m,h),b=P2(1-m,m,h),d=P2(1-m,1-m,h),e=P2(m,1-m,h),t=P2(.5,.5,h+18),toit=type==='library'?['#b23a2e','#8f2a20']:['#2a9d8f','#1d6f65'];
+  w3Poly(ctx,[e,d,t],toit[0]);w3Poly(ctx,[d,b,t],toit[1]);
+  ctx.font='15px serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#000';ctx.fillText(type==='library'?'📚':'🗺️',x,t[1]-10);return {x,top:t[1]-18};};}
+const W3_DRAW={observatory:w3Savoir('observatory'),library:w3Savoir('library'),maptower:w3Savoir('maptower'),park:drawFerris,carousel:drawCarousel,waterpark:drawWaterpark,
   coaster1:(c,a,b)=>drawCoaster(c,a,b,'coaster1'),coaster2:(c,a,b)=>drawCoaster(c,a,b,'coaster2'),coaster3:(c,a,b)=>drawCoaster(c,a,b,'coaster3'),
   bridge_h:(c,a,b)=>{drawBridge(c,a,b,'h');return null;},bridge_v:(c,a,b)=>{drawBridge(c,a,b,'v');return null;}};
 W3_CROP_IDS.forEach(id=>W3_DRAW[id]=drawCrop);
@@ -17510,12 +17574,12 @@ const W3_FP={house3:[2,1],castle:[2,2],hospital:[3,2],cinema:[3,2],supermarket:[
 function w3FpCells(c,r,id){const f=W3_FP[id];const out=[];if(!f)return [[c,r]];for(let i=0;i<f[0];i++)for(let j=0;j<f[1];j++)out.push([c+i,r+j]);return out;}
 function w3Anchor(key){const g=W3.grid[key];return g&&g.id==='_occ'?g.ref:key;}
 function w3Claim(c,r,id){const k=w3Key(c,r);w3FpCells(c,r,id).forEach(([a,b])=>{if(a!==c||b!==r)W3.grid[w3Key(a,b)]={id:'_occ',ref:k};});W3.grid[k].fp=1;}
-function w3FreeFp(c,r,id){return w3FpCells(c,r,id).every(([a,b])=>a>=0&&b>=0&&a<GRID_W&&b<GRID_H&&!W3.grid[w3Key(a,b)]);}
+function w3FreeFp(c,r,id,ouvert){return w3FpCells(c,r,id).every(([a,b])=>a>=0&&b>=0&&a<GRID_W&&b<GRID_H&&!W3.grid[w3Key(a,b)]&&(!ouvert||w3Ouvert(a,b)));}
 // Trouver une position d'ancrage pour que la case touchée soit dans l'emprise (de préférence au centre)
 function w3FitAnchor(col,row,id){const f=W3_FP[id];if(!f)return null;
   const offs=[];for(let i=0;i<f[0];i++)for(let j=0;j<f[1];j++)offs.push([i,j]);
   const ci=(f[0]-1)/2,cj=(f[1]-1)/2;offs.sort((a,b)=>(Math.abs(a[0]-ci)+Math.abs(a[1]-cj))-(Math.abs(b[0]-ci)+Math.abs(b[1]-cj)));
-  for(const [i,j] of offs){if(w3FreeFp(col-i,row-j,id))return [col-i,row-j];}return null;}
+  for(const [i,j] of offs){if(w3FreeFp(col-i,row-j,id,true))return [col-i,row-j];}return null;}
 function w3RemoveItem(key){const g=W3.grid[key];if(!g)return;delete W3.grid[key];
   Object.keys(W3.grid).forEach(k=>{const o=W3.grid[k];if(o.id==='_occ'&&o.ref===key)delete W3.grid[k];});}
 function w3DrawCar(ctx,car){
@@ -18206,6 +18270,31 @@ function darken(hex,factor){
   return `rgb(${Math.round(r*factor)},${Math.round(g*factor)},${Math.round(b*factor)})`;
 }
 
+function w3Hash(c,r){return ((c*73856093)^(r*19349663))>>>0;}
+function w3Sol(ctx,vw,vh){
+  const z=W3.cam.zoom,x0=-W3.cam.x/z-TILE_W,x1=(vw-W3.cam.x)/z+TILE_W,y0=-W3.cam.y/z-TILE_H*2,y1=(vh-W3.cam.y)/z+TILE_H;
+  const arbres=[];
+  for(let c=-12;c<GRID_W+12;c++)for(let r=-12;r<GRID_H+12;r++){
+    const {x,y}=toIso(c,r);if(x<x0||x>x1||y<y0||y>y1)continue;
+    const h=w3Hash(c,r),pair=((c+r)&1)===0;
+    if(!w3Ouvert(c,r)){drawTile(ctx,c,r,pair?'#6fa35a':'#699d55');if(h%3===0)arbres.push([x+(h%17)-8,y+TILE_H/2+(h%7)-3,h]);continue;}
+    drawTile(ctx,c,r,pair?'#93cc6c':'#8cc665');
+    if(W3.grid[w3Key(c,r)])continue;
+    if(h%11===0){ctx.strokeStyle='#6dae4c';ctx.lineWidth=1.2;const gx=x+(h%23)-11,gy=y+TILE_H/2+(h%9)-4;ctx.beginPath();ctx.moveTo(gx-3,gy-3);ctx.lineTo(gx,gy);ctx.lineTo(gx,gy-5);ctx.moveTo(gx,gy);ctx.lineTo(gx+3,gy-3);ctx.stroke();}
+    else if(h%17===0){const col=['#ffffff','#ffd166','#f78fb3','#b8a1ff'][(h>>3)%4];ctx.fillStyle=col;for(let i=0;i<3;i++){ctx.beginPath();ctx.arc(x+((h>>i*3)%22)-11,y+TILE_H/2+((h>>i*2)%10)-5,1.7,0,7);ctx.fill();}}
+  }
+  arbres.sort((a,b)=>a[1]-b[1]).forEach(([x,y,h])=>{const k=.8+(h%5)*.09;ctx.fillStyle='rgba(0,0,0,.18)';ctx.beginPath();ctx.ellipse(x+2,y,10*k,4*k,0,0,7);ctx.fill();
+    ctx.fillStyle='#7a5a3a';ctx.fillRect(x-1.5*k,y-9*k,3*k,9*k);
+    ctx.fillStyle=h&8?'#3f7d46':'#4a8a4a';ctx.beginPath();ctx.arc(x,y-14*k,9*k,0,7);ctx.fill();ctx.fillStyle=h&8?'#56985a':'#62a35c';ctx.beginPath();ctx.arc(x-3*k,y-17*k,5*k,0,7);ctx.fill();});
+}
+// garde la vue sur le terrain
+function w3Borne(){
+  const cv=W3.canvas,z=W3.zone;if(!cv||!z)return;const k=W3.cam.zoom,w=cv.clientWidth,h=cv.clientHeight;
+  const milieu=(x,y)=>({x:(x-W3.cam.x)/k,y:(y-W3.cam.y)/k}),m=milieu(w/2,h/2);
+  let {col,row}={col:((m.x-ISO_ORIGIN_X)/(TILE_W/2)+(m.y-ISO_ORIGIN_Y)/(TILE_H/2))/2,row:((m.y-ISO_ORIGIN_Y)/(TILE_H/2)-(m.x-ISO_ORIGIN_X)/(TILE_W/2))/2};
+  const c=Math.max(z.c0,Math.min(z.c1,col)),r=Math.max(z.r0,Math.min(z.r1,row));
+  if(c!==col||r!==row){const p=toIso(c,r);W3.cam.x=w/2-p.x*k;W3.cam.y=h/2-p.y*k;}
+}
 function w3Draw(){
   const canvas=W3.canvas;
   if(!canvas)return;
@@ -18224,19 +18313,16 @@ function w3Draw(){
   ctx.fillRect(0,0,cw,ch);
 
   ctx.setTransform(W3.dpr||1,0,0,W3.dpr||1,0,0);
+  w3Borne();
   ctx.save();
   ctx.translate(W3.cam.x, W3.cam.y);
   ctx.scale(W3.cam.zoom, W3.cam.zoom);
 
   W3.t++;
 
-  // Grille de base — herbe
-  for(let c=0;c<GRID_W;c++){
-    for(let r=0;r<GRID_H;r++){
-      const shade=((c+r)%2===0)?'#90c96b':'#88c263';
-      drawTile(ctx,c,r,shade);
-    }
-  }
+  // Grille de base — herbe (terrain ouvert) et forêt tout autour
+  if(W3.t%30===1)w3MajZone(true);
+  w3Sol(ctx,cw/(W3.dpr||1),ch/(W3.dpr||1));
 
   // Éléments placés (tri par col+row pour z-order)
   const sorted=Object.entries(W3.grid).filter(e=>e[1].id!=='_occ').sort((a,b)=>w3Depth(a[0],a[1])-w3Depth(b[0],b[1]));
@@ -18562,6 +18648,11 @@ function w3Draw(){
   const W3_FLAT=new Set(['road','parking','river','lake']);
   sorted.forEach(e=>{if(W3_FLAT.has(e[1].id))drawCell(e);
     else if(W3_BRIDGE(e[1].id)){const [c,r]=e[0].split(',').map(Number);if(e[1].under||w3NearWater(c,r))drawTile(ctx,c,r,'rgba(72,202,228,.95)','#0077b6');}});
+  // trottoirs : liseré clair sur les bords de route
+  ctx.strokeStyle='#d9d4c7';ctx.lineWidth=3;ctx.lineCap='round';
+  sorted.forEach(([k,g])=>{if(g.id!=='road')return;const [c,r]=k.split(',').map(Number),{x,y}=toIso(c,r),T=[x,y],R=[x+TILE_W/2,y+TILE_H/2],B=[x,y+TILE_H],L=[x-TILE_W/2,y+TILE_H/2];
+    [[0,-1,T,R],[1,0,R,B],[0,1,B,L],[-1,0,L,T]].forEach(([dc,dr,a,b])=>{if(!W3_ROADLIKE(W3.grid[w3Key(c+dc,r+dr)]?.id)){ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();}});});
+  ctx.lineCap='butt';
   // Bateaux sur l'eau — logique dans tickBoats(), ici rendu pur
   tickBoats();
   W3.boats.forEach(boat=>{
@@ -18583,7 +18674,7 @@ function w3Draw(){
       if(!cat)return;
       // Tick harvest
       const _cy=w3Cycle(cell.id),cycles=Math.floor((W3.t-(cell.lastTick||cell.buildTime||0))/_cy);
-      if(cycles>0){cell.harvest+=(cell.income||cat.income||0)*cycles;cell.lastTick=(cell.lastTick||cell.buildTime||0)+cycles*_cy;}
+      if(cycles>0){cell.harvest+=(cell.income||cat.income||0)*w3Quota(cell,cycles);cell.lastTick=(cell.lastTick||cell.buildTime||0)+cycles*_cy;}
       const wave=Math.sin(W3.t*0.04+c)*1.5;
       const sc=cell.anim<1?(0.4+0.6*Math.min(1,cell.anim+0.05)):1;
       cell.anim=Math.min(1,cell.anim+0.05);
@@ -18600,12 +18691,17 @@ function w3Draw(){
   // (on dessine la voiture juste avant le 1er bâtiment devant lequel elle passe « derrière »)
   const _solid=sorted.filter(e=>!W3_FLAT.has(e[1].id)).map(e=>{const [c,r]=e[0].split(',').map(Number),f=(e[1].fp&&W3_FP[e[1].id])||[1,1];return {e,c,r,fw:f[0],fh:f[1]};});
   const _before=new Map();const _end=[];
+  const _devant=(cc,cr)=>{return _solid.findIndex(B=>!(B.c===cc&&B.r===cr&&B.fw===1&&B.fh===1)&&cc<B.c+B.fw&&cr<B.r+B.fh&&cc+cr<B.c+B.r+B.fw+B.fh-1
+      &&Math.abs((B.c+B.fw/2)-(B.r+B.fh/2)-(cc+.5-(cr+.5)))<=(B.fw+B.fh)/2+.6&&(B.c+B.fw/2+B.r+B.fh/2)-(cc+cr+1)<=B.fw+B.fh+4);
+    };
+  const _av=W3.mode==='life'&&W3.life&&W3.life.pos;let _ak=-2;
+  if(_av){lifeTick();const L=W3.life,t=L.path&&L.path.length?L.t:0,n=t?L.path[0]:L.pos;_ak=_devant(Math.round(L.pos.col+(n.col-L.pos.col)*t),Math.round(L.pos.row+(n.row-L.pos.row)*t));}
   W3.cars.forEach(car=>{const t=car.t||0,pc=car.pCol??car.col,pr=car.pRow??car.row;
     const cc=Math.round(pc+(car.col-pc)*t),cr=Math.round(pr+(car.row-pr)*t);
-    const k=_solid.findIndex(B=>!(B.c===cc&&B.r===cr&&B.fw===1&&B.fh===1)&&cc<B.c+B.fw&&cr<B.r+B.fh&&cc+cr<B.c+B.r+B.fw+B.fh-1
-      &&Math.abs((B.c+B.fw/2)-(B.r+B.fh/2)-(cc+.5-(cr+.5)))<=(B.fw+B.fh)/2+.6&&(B.c+B.fw/2+B.r+B.fh/2)-(cc+cr+1)<=B.fw+B.fh+4);
+    const k=_devant(cc,cr);
     if(k<0)_end.push(car);else{if(!_before.has(k))_before.set(k,[]);_before.get(k).push(car);}});
   _solid.forEach((B,i)=>{const l=_before.get(i);if(l)l.forEach(car=>w3DrawCar(ctx,car));
+    if(i===_ak)lifeSprite(ctx);
     if(w3Building(B.e[1])){ctx.save();ctx.globalAlpha=.45;drawCell(B.e);ctx.restore();w3DrawChantier(ctx,B);}else drawCell(B.e);});
   _end.forEach(car=>w3DrawCar(ctx,car));
   // bâtiment choisi (surbrillance) + badges ⭐ ma maison / 🛋️ décorée
@@ -18617,7 +18713,7 @@ function w3Draw(){
     ctx.fillStyle='#000';ctx.fillText((g.home?'⭐':'')+(Array.isArray(g.deco)&&g.deco.some(x=>x.buy)?'🛋️':''),p[0],y+1);});
 
   // Avatar (mode Ma vie)
-  if(W3.mode==='life'){lifeTick();lifeDraw(ctx);}
+  if(_av){if(_ak<0)lifeSprite(ctx);else{ctx.save();ctx.globalAlpha=.28;lifeSprite(ctx);ctx.restore();}lifeDraw(ctx);}
   if(window.w3Hooks)w3Hooks.draw.forEach(f=>{try{f(ctx);}catch(e){}});
 
   // Floats
@@ -18669,7 +18765,7 @@ function w3Draw(){
     if(btn){btn.textContent='🌾 Récolter tout (+'+Math.ceil(totalPending)+'🪙)';btn.style.opacity='1';}
   } else {
     const btn=document.getElementById('w3-harvest-btn');
-    if(btn)btn.style.opacity='0.4';
+    if(btn){btn.textContent='🌾 Récolter';btn.style.opacity='0.4';}
   }
 
   W3.raf=requestAnimationFrame(w3Draw);
@@ -18685,9 +18781,9 @@ function buildWorldScreen(){
 <div id="world3-wrap" style="position:relative;width:100%;height:100vh;overflow:hidden;background:#87CEEB;display:flex;flex-direction:column;">
   <!-- HUD top -->
   <div id="w3-hud-div" style="display:flex;align-items:center;justify-content:space-between;padding:8px 12px;background:rgba(0,0,0,0.55);color:#fff;font-size:13px;z-index:10;flex-shrink:0;">
-    <span>🏡 Ma Ville</span>
+    <button onclick="w3Sortir()" aria-label="Accueil" style="background:#fff;border:none;border-radius:8px;padding:4px 10px;font-size:15px;cursor:pointer;">🏠</button>
     <span id="w3-coins-hud">🪙 ${W3.coins}</span>
-    <span id="w3-harvest-total">Récolté: ${W3.harvestTotal}🪙</span>
+    <span id="w3-harvest-total" style="display:none">Récolté: ${W3.harvestTotal}🪙</span>
 <button id="w3-mode-btn" onclick="w3ToggleLife()" style="background:#06d6a0;border:none;border-radius:8px;padding:4px 10px;font-size:12px;font-weight:800;cursor:pointer;">🚶 Ma vie</button>
     <button onclick="w3ShowReport()" style="background:#f4c430;border:none;border-radius:8px;padding:4px 10px;font-size:12px;cursor:pointer;">📊</button>
   </div>
@@ -18702,6 +18798,9 @@ function buildWorldScreen(){
     </div>
     <div style="display:flex;gap:8px;margin-top:6px;align-items:center;">
       <button id="w3-harvest-btn" onclick="w3HarvestAll()" style="flex:1;padding:8px;background:#2d6a4f;color:#fff;border:none;border-radius:10px;font-size:13px;cursor:pointer;opacity:0.4;">🌾 Récolter</button>
+      <button onclick="w3Plier()" id="w3-plier" aria-label="Agrandir la carte" style="padding:8px 12px;background:#333;color:#fff;border:none;border-radius:10px;font-size:12px;cursor:pointer;">▾</button>
+      <button onclick="w3Zoom(1/1.3)" aria-label="Dézoomer" style="padding:8px 14px;background:#333;color:#fff;border:none;border-radius:10px;font-size:15px;cursor:pointer;">−</button>
+      <button onclick="w3Zoom(1.3)" aria-label="Zoomer" style="padding:8px 14px;background:#333;color:#fff;border:none;border-radius:10px;font-size:15px;cursor:pointer;">+</button>
       <button onclick="w3ResetCam()" style="padding:8px 12px;background:#333;color:#fff;border:none;border-radius:10px;font-size:12px;cursor:pointer;">🗺️</button>
     </div>
   </div>
@@ -18728,7 +18827,7 @@ function buildWorldScreen(){
     const hud = document.getElementById('w3-hud-div');
     const toolbarH = toolbar ? toolbar.offsetHeight : 100;
     const hudH = hud ? hud.offsetHeight : 40;
-    const bn=document.querySelector('.bnav');const bnH=bn&&getComputedStyle(bn).display!=='none'?bn.offsetHeight:0;
+    const bn=document.querySelector('.bnav');if(bn)bn.style.display=document.querySelector('#scr-world.on')?'none':'';const bnH=0;
     if(wrap)wrap.style.height=(window.innerHeight-bnH)+'px';
     const cssW=wrap ? wrap.offsetWidth : window.innerWidth;
     const cssH=Math.max(200, (wrap ? wrap.offsetHeight : window.innerHeight) - toolbarH - hudH);
@@ -18736,9 +18835,10 @@ function buildWorldScreen(){
     canvas.width=Math.round(cssW*dpr);canvas.height=Math.round(cssH*dpr);
     canvas.style.width=cssW+'px';canvas.style.height=cssH+'px';canvas.style.flex='none';
     // Recompute iso origin so grid[0][0] is top-centre
-    ISO_ORIGIN_X = cssW / 2;
-    ISO_ORIGIN_Y = 30;
-    w3ResetCam();
+    const garder=W3._vue&&W3._vue.cv===canvas,v=W3._vue;
+    if(!garder){ISO_ORIGIN_X = cssW / 2;ISO_ORIGIN_Y = 30;w3ResetCam();}
+    else{W3.cam.x+=(cssW-v.w)/2;W3.cam.y+=(cssH-v.h)/2;}
+    W3._vue={cv:canvas,w:cssW,h:cssH};
   }
   // Delay resize until layout is painted
   W3.resize=resize;
@@ -18770,6 +18870,8 @@ function buildWorldScreen(){
     W3.cam.zoom=newZoom;
   }
 
+  let lastTap=0;
+  const tap=(x,y)=>{const now=Date.now();if(now-lastTap<250)return;lastTap=now;w3HandleTap(x,y);};
   canvas.addEventListener('pointerdown',e=>{
     if(pinchActive)return;
     drag={active:true,sx:e.clientX,sy:e.clientY,camx:W3.cam.x,camy:W3.cam.y,moved:false,startT:Date.now()};
@@ -18796,13 +18898,13 @@ function buildWorldScreen(){
     drag.active=false;
     if(!wasMoved){
       const w=cssToWorld(e.clientX,e.clientY);
-      w3HandleTap(w.x,w.y);
+      tap(w.x,w.y);
     }
   });
   canvas.addEventListener('click',e=>{
     if(drag.moved)return;
     const w=cssToWorld(e.clientX,e.clientY);
-    w3HandleTap(w.x,w.y);
+    tap(w.x,w.y);
   });
   // Touchend tap fallback (certains mobiles n'envoient pas pointerup proprement)
   canvas.addEventListener('touchend',e=>{
@@ -18814,7 +18916,7 @@ function buildWorldScreen(){
       if(!drag.moved||elapsed<300){
         drag.active=false;
         const w=cssToWorld(t.clientX,t.clientY);
-        w3HandleTap(w.x,w.y);
+        tap(w.x,w.y);
       }
     }
   },{passive:false});
@@ -18866,9 +18968,16 @@ function buildWorldScreen(){
   },{passive:false});
   // touchend géré plus haut (touchend fallback tap)
 
+  window.w3Zoom=f=>{const r=canvas.getBoundingClientRect();applyZoom(Math.max(.45,Math.min(3,W3.cam.zoom*f)),r.left+r.width/2,r.top+r.height/2);W3.userPan=Date.now();};
+  window.w3Plier=()=>{W3.plie=!W3.plie;const t=document.getElementById('w3-build-tools'),l=document.getElementById('w3-life'),b=document.getElementById('w3-plier');
+    if(W3.mode==='life')l.style.display=W3.plie?'none':'block';else t.style.display=W3.plie?'none':'';b.textContent=W3.plie?'▴':'▾';setTimeout(W3.resize,20);};
+  W3.plie=false;W3.mode='build';W3._vue=null;
   w3Init();
+  w3UpdateHUD();
+  w3MajZone(false);
   w3Draw();
 }
+window.w3Sortir=function(){const bn=document.querySelector('.bnav');if(bn)bn.style.display='';goHome();};
 
 function w3ResetCam(){
   // Centre on starter area (around col=9, row=9)
@@ -18878,7 +18987,7 @@ function w3ResetCam(){
   const {x:cx,y:cy}=toIso(9,9);
   W3.cam.x=cw/2-cx;
   W3.cam.y=ch/3-cy;
-  W3.cam.zoom=1.5;
+  W3.cam.zoom=1.1;
 }
 
 
@@ -18909,19 +19018,21 @@ function lifeToday(){const d=new Date();return d.getFullYear()+'-'+(d.getMonth()
 function lifeInit(){
   const L=W3.life||(W3.life={});
   ['faim','energie','joie'].forEach(k=>{if(typeof L[k]!=='number')L[k]=80;});
+  const have=new Set(Object.values(W3.grid).map(c=>c.id));
   if(L.day!==lifeToday()){ // nouvelles missions chaque jour
     L.day=lifeToday();
-    const have=new Set(Object.values(W3.grid).map(c=>c.id));
     const pool=LIFE_MISSIONS.filter(m=>have.has(m[0])).sort(()=>Math.random()-.5);
     L.missions=pool.slice(0,3).map(m=>({id:m[0],t:m[1],ok:false}));
-    while(L.missions.length<3){const b=['resto','park','school'][L.missions.length];L.missions.push({id:b,t:'Construis : '+((CATALOG.find(c=>c.id===b)||{}).label||b),ok:false,build:true});}
-    L.bonus=false;
   }
+  // il manque des bâtiments (ou ils viennent d'être construits) : on complète avec de vraies missions
+  L.missions=(L.missions||[]).filter(m=>m.ok||!m.build&&have.has(m.id));
+  LIFE_MISSIONS.filter(m=>have.has(m[0])&&!L.missions.some(x=>x.id===m[0])).slice(0,3-L.missions.length).forEach(m=>L.missions.push({id:m[0],t:m[1],ok:false}));
   if(!L.pos||!L.pos.col&&L.pos.col!==0){
     const home=Object.keys(W3.grid).find(k=>/^house/.test(W3.grid[k].id));
     const [c,r]=(home||'10,10').split(',').map(Number);L.pos={col:c,row:r+1};
   }
   L.path=[];L.t=0;L.lastDecay=Date.now();
+  setTimeout(lifeEcole,0);
 }
 function lifeWalkable(c,r,dest){
   if(c<0||r<0||c>=GRID_W||r>=GRID_H)return false;
@@ -18951,7 +19062,7 @@ function lifeGo(col,row,manual){
   }
   if(!p){if(manual&&g&&window.w3IntHas&&w3IntHas(g.id)){L.path=[];L.target={col,row,id:g.id,manual:true};lifeArrive();return;}   // vraiment aucun chemin : on entre quand même
     w3Msg('Je ne trouve pas de chemin jusque-là 🤔');return;}
-  L.path=p;L.t=0;L.target=g?{col,row,id:g.id,manual:!!manual}:null;L.idle=0;
+  L.path=p;L.t=0;L.target=g?{col,row,id:g.id,manual:!!manual,auto:W3._auto}:null;L.idle=0;
   if(!p.length)lifeArrive();
 }
 function lifeArrive(){
@@ -18959,25 +19070,42 @@ function lifeArrive(){
   // bâtiment avec intérieur (choisi par l'enfant) → on entre ! (la mission compte dès l'entrée)
   if(T.manual&&w3Building(W3.grid[w3Key(T.col,T.row)])){w3Msg('🏗️ Ce bâtiment est encore en construction !');return;}
   if(T.manual&&window.w3IntHas&&w3IntHas(T.id)){
-    const pos=toIso(L.pos.col,L.pos.row),m=(L.missions||[]).find(x=>!x.ok&&!x.build&&x.id===T.id);
-    if(m){m.ok=true;W3.coins+=20;W3.floats.push({x:pos.x,y:pos.y-50,text:'Mission réussie ! +20🪙',life:110,dy:-0.35});try{sndStar();}catch(e){}
-      if(!L.bonus&&L.missions.every(x=>x.ok)){L.bonus=true;W3.coins+=30;w3Msg('🏆 Les 3 missions du jour sont réussies ! +30🪙');}}
+    lifeMission(T);
     const hc=W3.grid[w3Key(T.col,T.row)];if(hc&&hc.harvest>0)harvestCell(T.col,T.row); // l'argent du bâtiment est ramassé en entrant
     w3UpdateHUD();w3Save();lifePanel();Promise.resolve(w3IntOpen(T.id,w3Key(T.col,T.row))).then(ok=>{if(ok===false)w3Msg('Ce bâtiment n’a pas encore d’intérieur');}).catch(e=>{console.error(e);w3Msg('😕 Impossible d’ouvrir l’intérieur (connexion ?) — réessaie');});return;
   }
-  const a=LIFE_ACT[T.id];if(!a){w3Msg('Tu visites : '+((CATALOG.find(c=>c.id===T.id)||{}).label||T.id));return;}
+  const a=LIFE_ACT[T.id];if(a){const e=a.t.match(/\p{Extended_Pictographic}/u);if(e)L.act={e:e[0],t:Date.now()};}
+  if(!a){w3Msg('Tu visites : '+((CATALOG.find(c=>c.id===T.id)||{}).label||T.id));return;}
   if(a.c&&W3.coins<a.c){w3Msg('Pas assez de 🪙 pour : '+a.t+' ('+a.c+'🪙)');return;}
   if(a.c){W3.coins-=a.c;}
   if(a.work){const cell=W3.grid[w3Key(T.col,T.row)];if(cell&&cell.harvest){cell.harvest=Math.ceil(cell.harvest*1.25);harvestCell(T.col,T.row);}}
   const cl=v=>Math.max(0,Math.min(100,v));
   if(a.f)L.faim=cl(L.faim+a.f);if(a.e)L.energie=cl(L.energie+a.e);if(a.j)L.joie=cl(L.joie+a.j);
   const pos=toIso(L.pos.col,L.pos.row);W3.floats.push({x:pos.x,y:pos.y-30,text:a.t+(a.c?' −'+a.c+'🪙':''),life:90,dy:-0.4});
-  // missions
-  const m=(L.missions||[]).find(x=>!x.ok&&!x.build&&x.id===T.id);
-  if(m){m.ok=true;W3.coins+=20;W3.floats.push({x:pos.x,y:pos.y-50,text:'Mission réussie ! +20🪙',life:110,dy:-0.35});try{sndStar();}catch(e){}
-    if(!L.bonus&&L.missions.every(x=>x.ok)){L.bonus=true;W3.coins+=30;w3Msg('🏆 Les 3 missions du jour sont réussies ! +30🪙');}}
+  lifeMission(T);
   w3UpdateHUD();w3Save();lifePanel();
 }
+// Mission i débloquée quand i+1 étapes d'apprentissage de la quête du jour sont réussies
+function lifeOpen(i){const q=window.queteEtat&&queteEtat();return !q||q.faites>i;}
+function lifeMission(T){
+  const L=W3.life;if(T.auto)return;
+  const i=(L.missions||[]).findIndex((x,i)=>!x.ok&&x.id===T.id&&lifeOpen(i));if(i<0)return;
+  const m=L.missions[i];
+  if(m.id==='school'){const n=window.queteNiveau?queteNiveau():6;
+    if(m.debut==null){m.debut=lifeBonnes();w3Save();}
+    if(lifeBonnes()-m.debut<n){w3Msg('📚 À l’école : réussis '+n+' questions pour valider la mission');return;}}
+  m.ok=true;W3.coins+=10;const p=lifeScreenPos();W3.floats.push({x:p.x,y:p.y-50,text:window.i18nUI?i18nUI.t('Mission réussie ! +10🪙'):'Mission réussie ! +10🪙',life:110,dy:-0.35});try{sndStar();}catch(e){}
+  w3UpdateHUD();w3Save();lifePanel();
+}
+// l'école : bonnes réponses comptées par enfant (quete.js) depuis l'arrivée
+function lifeBonnes(){const p=P();return (p&&p.bonnes)||0;}
+function lifeEcole(){
+  const L=W3.life;if(W3._cle!==w3Cle()||!L||!L.missions||L.day!==lifeToday())return;
+  const i=L.missions.findIndex(x=>x.id==='school'&&!x.ok&&x.debut!=null);if(i<0||!lifeOpen(i))return;
+  if(lifeBonnes()-L.missions[i].debut>=(window.queteNiveau?queteNiveau():6)){L.missions[i].ok=true;W3.coins+=10;w3Save();w3UpdateHUD();lifePanel();try{toast('📚 Mission de l’école réussie ! +10 🪙','success');}catch(e){}}
+}
+window.w3BonneReponse=lifeEcole;
+window.w3Mission=function(i){const L=W3.life,m=L&&L.missions&&L.missions[i];if(!m)return;const t=lifeNearest([m.id]);if(t){W3.userPan=0;lifeGo(t.col,t.row,true);}};
 function lifeNeed(){const L=W3.life;if(L.faim<30)return ['faim','🍔',['resto','supermarket','icecream','popcorn']];if(L.energie<30){const hk=Object.keys(W3.grid).find(k=>W3.grid[k].home);if(hk)return ['energie','😴',[W3.grid[hk].id]];}if(L.energie<30)return ['energie','😴',['castle','house3','tower_mod','tower10','apt3','house2','house1','pharmacy']];if(L.joie<30)return ['joie','🎈',['park','carousel','coaster1','cinema','zoo','beach','casino','shop']];return null;}
 function lifeNearest(ids){const L=W3.life;let best=null,bd=1e9;Object.entries(W3.grid).forEach(([k,c])=>{if(!ids.includes(c.id))return;const [cc,rr]=k.split(',').map(Number);const d=Math.abs(cc-L.pos.col)+Math.abs(rr-L.pos.row);if(d<bd){bd=d;best={col:cc,row:rr};}});return best;}
 function lifeTick(){
@@ -18994,7 +19122,7 @@ function lifeTick(){
     if(L.idle>240){L.idle=0;const n=lifeNeed();const t=n?lifeNearest(n[2]):null;
       const ks=Object.keys(W3.grid).filter(k=>LIFE_ACT[W3.grid[k].id]);
       const dest=t||(ks.length?(([c,r])=>({col:c,row:r}))(ks[Math.floor(Math.random()*ks.length)].split(',').map(Number)):null);
-      if(dest)lifeGo(dest.col,dest.row);}
+      if(dest){W3._auto=true;try{lifeGo(dest.col,dest.row);}finally{W3._auto=false;}}}
   }
   // la caméra suit l'avatar
   const cv=W3.canvas;if(cv&&!(W3.userPan&&Date.now()-W3.userPan<4000)){const p=lifeScreenPos();const W=(cv.clientWidth||cv.width),H=(cv.clientHeight||cv.height);
@@ -19010,18 +19138,29 @@ function lifeAvatarEl(){
     if(src){av.onload=()=>{av.dataset.ok='1';};av.src=src;}wrap.appendChild(av);}
   return av;
 }
-function lifeDraw(ctx){
+function lifeSprite(ctx){
   const L=W3.life;if(!L)return;const p=lifeScreenPos();const moving=L.path&&L.path.length;
   const bob=moving?Math.abs(Math.sin(W3.t*0.3))*3:0;
   ctx.save();ctx.fillStyle='rgba(0,0,0,.25)';ctx.beginPath();ctx.ellipse(p.x,p.y+2,9,4,0,0,7);ctx.fill();
-  const av=document.getElementById('w3-av');
-  // Andrew : vrais sprites animés (4 directions) dessinés sur la carte
+  const av=document.getElementById('w3-av');if(av)av.style.display='none';
   const dc=moving?L.path[0].col-L.pos.col:0,dr=moving?L.path[0].row-L.pos.row:0;
-  if(window.w3DrawAvatar&&w3DrawAvatar(ctx,p.x,p.y+2,moving?((dc<0||dr<0)?'walkB':'walkF'):'idle',Math.floor(W3.t*0.18),dc>0||dr<0)){if(av)av.style.display='none';}
-  else if(av&&av.dataset.ok){const cv=W3.canvas;const z=W3.cam.zoom;const h=Math.round(44*z);
-    av.style.height=h+'px';av.style.left=(cv.offsetLeft+W3.cam.x+p.x*z)+'px';av.style.top=(cv.offsetTop+W3.cam.y+(p.y-bob+2)*z-h)+'px';av.style.display='block';
-    av.style.transform='translateX(-50%)'+((L.path&&L.path.length&&L.path[0].col<L.pos.col)||(L.path&&L.path.length&&L.path[0].row>L.pos.row)?' scaleX(-1)':'');}
-  else{ctx.fillStyle='#000';ctx.font='26px serif';ctx.textAlign='center';ctx.fillText('🧒',p.x,p.y-12-bob);}
+  let haut=44;
+  if(window.w3DrawAvatar&&w3DrawAvatar(ctx,p.x,p.y+2,moving?((dc<0||dr<0)?'walkB':'walkF'):'idle',Math.floor(W3.t*0.18),dc>0||dr<0)){haut=47;}
+  else if(av&&av.dataset.ok){const h=44,w=h*av.naturalWidth/av.naturalHeight;ctx.save();ctx.translate(p.x,p.y+2-bob);if(dc<0||dr>0)ctx.scale(-1,1);ctx.drawImage(av,-w/2,-h,w,h);ctx.restore();}
+  else{ctx.fillStyle='#000';ctx.font='26px serif';ctx.textAlign='center';ctx.fillText('🧒',p.x,p.y-12-bob);haut=36;}
+  if(window.w3Accessoire)w3Accessoire(ctx,p.x,p.y+2-haut-bob);
+  ctx.restore();
+}
+function lifeDraw(ctx){
+  const L=W3.life;if(!L)return;const p=lifeScreenPos();const moving=L.path&&L.path.length;
+  ctx.save();
+  // action en cours : icône qui danse + petite jauge
+  if(L.act){const k=(Date.now()-L.act.t)/2200;if(k>=1)L.act=null;else{const y=p.y-62-Math.abs(Math.sin(k*12))*7;ctx.font='22px serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#000';ctx.fillText(L.act.e,p.x,y);
+    ctx.fillStyle='rgba(0,0,0,.4)';ctx.fillRect(p.x-16,y+14,32,5);ctx.fillStyle='#06d6a0';ctx.fillRect(p.x-16,y+14,32*k,5);}}
+  // « ! » sur les bâtiments des missions débloquées
+  (L.missions||[]).forEach((m,i)=>{if(m.ok||!lifeOpen(i))return;const d=lifeNearest([m.id]);if(!d)return;const g=W3.grid[w3Key(d.col,d.row)],f=(g.fp&&W3_FP[g.id])||[1,1],q=w3P(d.col,d.row)(f[0]/2,f[1]/2,0);
+    const y=q[1]-58-Math.max(f[0],f[1])*8+Math.sin(W3.t*0.1)*4;ctx.fillStyle='#ffd166';ctx.strokeStyle='#7a4b00';ctx.lineWidth=2;ctx.beginPath();ctx.arc(q[0],y,11,0,7);ctx.fill();ctx.stroke();
+    ctx.fillStyle='#7a4b00';ctx.font='bold 16px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('!',q[0],y+1);});
   // bulle d'envie
   const n=lifeNeed();
   if(n&&!moving){ctx.fillStyle='#fff';ctx.strokeStyle='rgba(0,0,0,.2)';ctx.beginPath();ctx.roundRect(p.x+6,p.y-62,26,24,8);ctx.fill();ctx.stroke();
@@ -19044,21 +19183,29 @@ function lifeTap(col,row){
 function lifePanel(){
   const el=document.getElementById('w3-life');if(!el||!W3.life)return;const L=W3.life;
   const bar=(k,ic,lb)=>{const v=Math.round(L[k]);const col=v<30?'#e63946':v<60?'#f4a261':'#06d6a0';
-    return `<div class="lf-bar"><span>${ic} ${lb}</span><div><i style="width:${v}%;background:${col}"></i></div></div>`;};
-  const n=lifeNeed();
-  el.innerHTML=`<div class="lf-bars">${bar('faim','😋','Faim')}${bar('energie','⚡','Énergie')}${bar('joie','😊','Joie')}</div>
-    ${n?`<button class="lf-need" onclick="w3LifeNeed()">${n[1]} ${n[0]==='faim'?'J\'ai faim ! Aller manger':n[0]==='energie'?'Je suis fatigué ! Aller dormir':'Je m\'ennuie ! Aller m\'amuser'}</button>`:''}
-    <div class="lf-mis"><b>🥋 Missions de Sensei</b>${(L.missions||[]).map(m=>`<div class="${m.ok?'lf-ok':''}">${m.ok?'✅':'⬜'} ${m.t}${m.ok?'':' <em>+20🪙</em>'}</div>`).join('')}</div>
-    <label class="lf-libre"><input type="checkbox" ${L.libre?'checked':''} onchange="w3LifeLibre(this.checked)"> 🎲 Quartier libre (l'avatar choisit seul)</label>
-    <div class="lf-tip">Touche un bâtiment pour y aller. 🚪 Maison, resto, magasins, école, hôpital, hôtel : on peut entrer dedans !</div>`;
+    return `<div class="lf-bar" title="${lb}"><span>${ic}</span><div><i style="width:${v}%;background:${col}"></i></div></div>`;};
+  const n=lifeNeed(),q=window.queteEtat&&queteEtat(),mis=L.missions||[];
+  const suivante=mis.findIndex((m,i)=>!m.ok&&lifeOpen(i));
+  const tete=suivante>=0?`<button class="lf-next" onclick="w3Mission(${suivante})">▶ ${mis[suivante].t} <em>+10🪙</em></button>`
+    :q&&q.faites<q.total?`<button class="lf-next apprend" onclick="queteSuivante()">📘 <span>${q.icone}</span> <span>${q.nom}</span> <span dir="ltr">${q.compte}</span> <em>+20🪙</em></button>`
+    :`<div class="lf-next fini">🏆 Tout est fait pour aujourd’hui</div>`;
+  el.innerHTML=`<div class="lf-bars">${bar('faim','😋','Faim')}${bar('energie','⚡','Énergie')}${bar('joie','😊','Joie')}
+      <button class="lf-plus" onclick="w3LifePlus()" aria-label="Détails">${W3.plus?'▾':'▴'}</button></div>
+    <div class="lf-row">${tete}${n?`<button class="lf-need" onclick="w3LifeNeed()" aria-label="Besoin">${n[1]}</button>`:''}</div>
+    ${W3.plus?`<div class="lf-mis"><b>🎯 <span>Quête du jour</span>${q?` <span dir="ltr">· ${q.faites}/${q.total}</span>`:''}</b>${mis.map((m,i)=>m.ok?`<div class="lf-ok">✅ ${m.t}</div>`:lifeOpen(i)?`<div onclick="w3Mission(${i})">⬜ <span>${m.t}</span> <em>+10🪙</em></div>`:`<div class="lf-lock" onclick="queteSuivante()">🔒 <span>${m.t}</span></div>`).join('')}
+      <small>Chaque mission d’apprentissage réussie débloque une sortie en ville.</small></div>
+    ${window.w3FamillePanneau?w3FamillePanneau():''}
+    <label class="lf-libre"><input type="checkbox" ${L.libre?'checked':''} onchange="w3LifeLibre(this.checked)"> 🎲 Quartier libre (l'avatar se promène seul)</label>`:''}`;
 }
-window.w3LifeNeed=function(){const n=lifeNeed();if(!n)return;const t=lifeNearest(n[2]);if(t)lifeGo(t.col,t.row);else w3Msg('Construis d\'abord : '+n[2].slice(0,2).map(i=>(CATALOG.find(c=>c.id===i)||{}).label||i).join(' ou '));};
+window.w3LifePlus=function(){W3.plus=!W3.plus;lifePanel();if(W3.resize)setTimeout(W3.resize,20);};
+window.w3LifeNeed=function(){const n=lifeNeed();if(!n)return;const t=lifeNearest(n[2]);if(t){W3.userPan=0;lifeGo(t.col,t.row);}else w3Msg('Construis d\'abord : '+n[2].slice(0,2).map(i=>(CATALOG.find(c=>c.id===i)||{}).label||i).join(' ou '));};
 window.w3LifeLibre=function(v){W3.life.libre=!!v;w3Save();};
-window.__w3={get W3(){return W3;},go:(c,r,m)=>lifeGo(c,r,m),iso:(c,r)=>toIso(c,r),tap:(x,y)=>w3HandleTap(x,y),save:()=>w3Save(),hud:()=>w3UpdateHUD(),msg:t=>w3Msg(t),panel:()=>lifePanel(),toIso:(c,r)=>toIso(c,r),key:(c,r)=>w3Key(c,r),walk:(c,r)=>lifeWalkable(c,r),path:(a,b)=>lifePath(a,b),catalog:CATALOG,select:k=>w3Select(k),card:()=>w3Card(),focus:k=>w3Focus(k),fp:W3_FP}; // aide aux tests
+window.__w3={get W3(){return W3;},zone:()=>w3Zone(),mission:T=>lifeMission(T),go:(c,r,m)=>lifeGo(c,r,m),iso:(c,r)=>toIso(c,r),tap:(x,y)=>w3HandleTap(x,y),save:()=>w3Save(),hud:()=>w3UpdateHUD(),msg:t=>w3Msg(t),panel:()=>lifePanel(),toIso:(c,r)=>toIso(c,r),key:(c,r)=>w3Key(c,r),walk:(c,r)=>lifeWalkable(c,r),path:(a,b)=>lifePath(a,b),catalog:CATALOG,select:k=>w3Select(k),card:()=>w3Card(),focus:k=>w3Focus(k),fp:W3_FP}; // aide aux tests
 window.w3ToggleLife=function(){
   W3.mode=W3.mode==='life'?'build':'life';
+  W3.plie=false;const pl=document.getElementById('w3-plier');if(pl)pl.textContent='▾';
   const tb=document.getElementById('w3-build-tools'),lf=document.getElementById('w3-life'),bt=document.getElementById('w3-mode-btn');
-  if(W3.mode==='life'){lifeInit();lifeAvatarEl();W3.selectedTool=null;if(W3.cam.zoom<1.3)W3.cam.zoom=1.4;if(tb)tb.style.display='none';if(lf)lf.style.display='block';if(bt)bt.textContent='🏗️ Construire';lifePanel();}
+  if(W3.mode==='life'){lifeInit();lifeAvatarEl();W3.selectedTool=null;if(W3.cam.zoom<1.1)W3.cam.zoom=1.15;if(tb)tb.style.display='none';if(lf)lf.style.display='block';if(bt)bt.textContent='🏗️ Construire';lifePanel();}
   else{if(tb)tb.style.display='';if(lf)lf.style.display='none';if(bt)bt.textContent='🚶 Ma vie';const av=document.getElementById('w3-av');if(av)av.style.display='none';}
   if(W3.resize)setTimeout(W3.resize,30);
   w3Save();
@@ -19091,6 +19238,9 @@ function w3HandleTap(px,py){
   if(W3.selectedTool){
     const cat=CATALOG.find(c=>c.id===W3.selectedTool);
     if(!cat)return;
+    w3MajZone(false);
+    if(cat.medaille&&!w3Medaille(cat.medaille)){w3Msg(({sciences:'🏅 Gagne la médaille de bronze en sciences pour le construire',histoire:'🏅 Gagne la médaille de bronze en histoire pour le construire',geo:'🏅 Gagne la médaille de bronze en géographie pour le construire'})[cat.medaille]);return;}
+    if(!w3Ouvert(col,row)){const s=W3.zone.suivant;w3Msg(s?'🔒 Construis encore '+(s[0]-W3.zone.n)+' bâtiment(s) pour ouvrir ce terrain':'🔒 Terrain fermé');return;}
 
     const isBateau=cat.cat==='bateau';
     if(W3_FP[cat.id]){
@@ -19176,7 +19326,7 @@ function w3Card(){
   el.innerHTML=`<div class="wc-h"><span class="wc-e">${cat.emoji||'🏠'}</span><b class="wc-n">${w3Esc(cell.nom||cat.label||cell.id)}</b>${cell.home?'<span class="wc-star">⭐</span>':''}<button class="wc-x" data-a="x">✖</button></div>
    <div class="wc-l">${cat.income?`💰 Rapporte +${cat.income}🪙 par récolte <small>(≈ ${perMin}🪙 par minute de jeu)</small>`:'🏡 Ne rapporte pas d’argent'}</div>
    <div class="wc-l">📈 Depuis le ${w3Fmt(cell.since)} : ${Math.floor(cell.earned||0)}🪙 gagnés</div>
-   ${_bld?`<div class="wc-l">🏗️ En construction… prêt dans <b>${w3Dur((cell.bUntil-Date.now())/1000)}</b></div>`:cell.harvest>0?`<div class="wc-l">💰 À récolter : <b>${Math.ceil(cell.harvest)}🪙</b></div>`:cat.income?`<div class="wc-l">⏳ Prochaine récolte dans <b>${w3Dur(_wait)}</b> <small>(toutes les ${w3Dur(w3CycleSec(cell.id))})</small></div>`:''}
+   ${!_bld&&cat.income&&!(cell.harvest>0)&&cell.jour===lifeToday()&&cell.jn>=W3_JOUR_MAX?'<div class="wc-l">🌙 Production du jour terminée. À demain !</div>':_bld?`<div class="wc-l">🏗️ En construction… prêt dans <b>${w3Dur((cell.bUntil-Date.now())/1000)}</b></div>`:cell.harvest>0?`<div class="wc-l">💰 À récolter : <b>${Math.ceil(cell.harvest)}🪙</b></div>`:cat.income?`<div class="wc-l">⏳ Prochaine récolte dans <b>${w3Dur(_wait)}</b> <small>(toutes les ${w3Dur(w3CycleSec(cell.id))})</small></div>`:''}
    ${nDeco?`<div class="wc-l">${decoTxt}</div>`:''}
    <div class="wc-b">${cell.harvest>0?'<button data-a="harvest">💰 Récolter</button>':''}${inter&&!_bld?'<button data-a="enter" class="wc-main">🚪 Entrer</button>':''}<button data-a="go">🚶 Y aller</button>${hab?`<button data-a="home">${cell.home?'⭐ Ma maison':'☆ C’est ma maison'}</button>`:''}<button data-a="name">✏️ Nom</button>${window.w3CardExtra?w3CardExtra(cell,k):''}</div>
    <div class="wc-tip">${life?'Touche encore le bâtiment pour y aller':cell.harvest>0?'Touche encore le bâtiment pour récolter':''}</div>`;
@@ -19220,9 +19370,10 @@ function w3SelectCat(cat){
   div.innerHTML='';
   CATALOG.filter(c=>c.cat===W3.selectedCat).forEach(item=>{
     const btn=document.createElement('button');
-    const canAfford=W3.coins>=item.cost;
-    btn.innerHTML=`<div style="font-size:18px">${item.emoji}</div><div style="font-size:9px;margin-top:2px">${item.label}${W3_FP[item.id]?' <b>'+W3_FP[item.id][0]+'×'+W3_FP[item.id][1]+'</b>':''}</div><div style="font-size:9px;color:${canAfford?'#90ee90':'#ff8888'}">${item.cost}🪙${item.income?` +${item.income}/cycle`:''}</div>`;
-    btn.style.cssText=`display:inline-flex;flex-direction:column;align-items:center;padding:6px 8px;background:${W3.selectedTool===item.id?'#f4c430':'rgba(255,255,255,0.1)'};border:none;border-radius:10px;color:#fff;cursor:pointer;min-width:56px;`;
+    const canAfford=W3.coins>=item.cost,choisi=W3.selectedTool===item.id,verrou=item.cat==='savoir'&&!w3Medaille(CATALOG.find(c=>c.id===item.id).medaille);
+    btn.innerHTML=`<div style="font-size:18px">${verrou?'🔒':item.emoji}</div><div style="font-size:9px;margin-top:2px">${item.label}${W3_FP[item.id]?' <b>'+W3_FP[item.id][0]+'×'+W3_FP[item.id][1]+'</b>':''}</div><div style="font-size:9px;color:${choisi?(canAfford?'#14532d':'#8b0000'):(canAfford?'#90ee90':'#ff8888')};font-weight:800">${item.cost}🪙${item.income?`<br>+${item.income}🌾`:''}</div>`;
+    if(verrou)btn.insertAdjacentHTML('beforeend','<div style="font-size:9px">🏅 Médaille de bronze</div>');
+    btn.style.cssText=`display:inline-flex;flex-direction:column;align-items:center;padding:6px 8px;background:${W3.selectedTool===item.id?'#f4c430':'rgba(255,255,255,0.1)'};border:none;border-radius:10px;color:${choisi?'#3d2b00':'#fff'};cursor:pointer;min-width:56px;`;
     btn.onclick=()=>w3SelectTool(item.id);
     div.appendChild(btn);
   });
@@ -19274,6 +19425,18 @@ function w3HarvestAll(){
     w3Msg('Rien à récolter encore… attends un peu !');
   }
 }
+
+// première visite : le principe en 3 gestes (une fois par enfant), lu à voix haute à la demande
+window.w3Guide=function(){
+  const p=P(),scr=document.getElementById('world3-wrap');if(!p||p.guideVille||!scr||document.getElementById('w3-guide'))return;
+  const d=document.createElement('div');d.id='w3-guide';
+  d.style.cssText='position:fixed;inset:0;z-index:10001;background:rgba(10,15,35,.78);display:flex;align-items:center;justify-content:center;padding:18px';
+  const pas=[['📚','Réponds aux questions pour gagner des pièces.'],['🏠','Choisis une maison, puis touche l’herbe.'],['🚶','Touche « Ma vie » pour faire des missions dans ta ville.']];
+  d.innerHTML='<div style="background:#fff;color:#2d2d44;border-radius:22px;padding:18px;max-width:360px;width:100%;font-family:var(--f)"><h3 style="margin:0 0 10px;text-align:center">Comment jouer ?</h3>'+pas.map(x=>'<div class="w3g" style="display:flex;gap:12px;align-items:center;margin:10px 0;font-size:16px;font-weight:800"><span style="font-size:34px">'+x[0]+'</span><span>'+x[1]+'</span></div>').join('')+'<div style="display:flex;gap:10px;margin-top:12px"><button id="w3g-son" aria-label="Écouter" style="border:0;border-radius:14px;padding:12px 18px;font-size:22px">🔊</button><button id="w3g-ok" style="flex:1;border:0;border-radius:14px;padding:12px;background:#06D6A0;font-family:var(--f);font-size:17px;font-weight:900">C’est parti !</button></div></div>';
+  scr.appendChild(d);
+  d.querySelector('#w3g-son').onclick=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([...d.querySelectorAll('.w3g span:last-child')].map(x=>x.textContent).join(' '));u.lang={FR:'fr-FR',EN:'en-GB',ES:'es-ES',IT:'it-IT',DE:'de-DE',PT:'pt-BR',NL:'nl-NL',RU:'ru-RU',UK:'uk-UA',ZH:'zh-CN',AR:'ar-SA'}[p.native]||'fr-FR';u.rate=.9;speechSynthesis.speak(u);}catch(e){}};
+  d.querySelector('#w3g-ok').onclick=()=>{try{speechSynthesis.cancel();}catch(e){}p.guideVille=1;saveApp();d.remove();};
+};
 
 function w3UpdateHUD(){
   const el=document.getElementById('w3-coins-hud');
@@ -19351,7 +19514,7 @@ window.transferCoinsToWorld=function(n){
     const k=w3Cle();
     if(W3._cle===k){W3.coins+=n;w3Save();w3UpdateHUD();return;}
     const s=JSON.parse(localStorage.getItem(k)||'{}');
-    s.coins=(s.coins||500)+n;
+    s.coins=(s.coins??500)+n;
     localStorage.setItem(k,JSON.stringify(s));
   }catch(e){}
 };
@@ -19360,23 +19523,24 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=224"></script>
-<script src="js/questions-plus.js?v=224"></script>
-<script src="js/parcours-data.js?v=224"></script>
-<script src="js/parcours.js?v=224"></script>
-<script src="js/fiches.js?v=224"></script>
-<script src="js/relax.js?v=224"></script>
-<script src="js/ccm.js?v=224"></script>
-<script src="js/sport-illus.js?v=224"></script>
-<script src="js/savoirs-langue.js?v=224"></script>
-<script src="js/carnet.js?v=224"></script>
-<script src="js/quete.js?v=224"></script>
-<script src="js/medailles.js?v=224"></script>
-<script src="js/parents-plus.js?v=224"></script>
-<script src="js/defi-famille.js?v=224"></script>
-<script src="js/magie-data.js?v=224"></script>
-<script src="js/magie.js?v=224"></script>
-<script src="js/i18n-ui.js?v=224"></script>
+<script src="js/questions-plus-data.js?v=225"></script>
+<script src="js/questions-plus.js?v=225"></script>
+<script src="js/parcours-data.js?v=225"></script>
+<script src="js/parcours.js?v=225"></script>
+<script src="js/fiches.js?v=225"></script>
+<script src="js/relax.js?v=225"></script>
+<script src="js/ccm.js?v=225"></script>
+<script src="js/sport-illus.js?v=225"></script>
+<script src="js/savoirs-langue.js?v=225"></script>
+<script src="js/carnet.js?v=225"></script>
+<script src="js/quete.js?v=225"></script>
+<script src="js/idees-ville.js?v=225"></script>
+<script src="js/medailles.js?v=225"></script>
+<script src="js/parents-plus.js?v=225"></script>
+<script src="js/defi-famille.js?v=225"></script>
+<script src="js/magie-data.js?v=225"></script>
+<script src="js/magie.js?v=225"></script>
+<script src="js/i18n-ui.js?v=225"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

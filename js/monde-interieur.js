@@ -61,7 +61,7 @@ function open(bid,bk){
     list.forEach(x=>{if(x.m[0]==='@'&&!x.fw){const o=L.items.find(y=>y.m===x.m&&y.fw);if(o){x.fw=o.fw;x.fh=o.fh;}}});
     const S=build(L,list);const p=L.porte||[0,0];
     ST={S,bid,lid,bk,cell,pos:{c:p[0],r:p[1]},path:[],t:0,dir:[0,1],walk:0,busy:null,floats:[],cam:{x:0,y:0,z:1},sel:null,deco:false,pick:null,moving:false};
-    ui();fit();loop();return true;});
+    ui();fit();agrandir();loop();return true;});
 }
 function close(){if(!ST)return;ST=null;const o=document.getElementById('int-ov');if(o)o.remove();try{window.__w3.save();window.__w3.hud();}catch(e){}}
 function ui(){
@@ -95,6 +95,8 @@ function bounds(u0,v0,u1,v1){const pts=[P(u0,v0,WALL),P(u1,v0,WALL),P(u0,v1,WALL
 function frame(b,maxZ){const cv=ST.cv,w=cv.clientWidth,h=cv.clientHeight;const z=Math.max(.6,Math.min(maxZ||2.4,Math.min((w-24)/(b[2]-b[0]),(h-24)/(b[3]-b[1]))));
   ST.cam.z=z;ST.cam.x=w/2-(b[0]+b[2])/2*z;ST.cam.y=h/2-(b[1]+b[3])/2*z;}
 function fit(){frame(bounds(0,0,ST.S.w,ST.S.h),2);}
+// sur un téléphone tenu droit, le plan entier est tout petit : on l'agrandit (on glisse pour voir les côtés)
+function agrandir(){const cv=ST.cv,b=bounds(0,0,ST.S.w,ST.S.h),h=(b[3]-b[1])*ST.cam.z;if(cv.clientHeight&&h<cv.clientHeight*.6)zoomAt(ST.cam.z*Math.min(1.18,cv.clientHeight*.6/h));}
 function zoomRoom(p){const u=p[1],v=p[2];frame(bounds(Math.max(0,u-2),Math.max(0,v-2),Math.min(ST.S.w,u+2),Math.min(ST.S.h,v+2)),3);}
 function zoomAt(z){const cv=ST.cv,w=cv.clientWidth/2,h=cv.clientHeight/2;const wx=(w-ST.cam.x)/ST.cam.z,wy=(h-ST.cam.y)/ST.cam.z;ST.cam.z=z;ST.cam.x=w-wx*z;ST.cam.y=h-wy*z;}
 // ── écran → case ──
