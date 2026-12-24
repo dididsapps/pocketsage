@@ -1,5 +1,5 @@
 // PocketSage Academy — Service Worker v2
-const CACHE = 'pocketsage-v216';
+const CACHE = 'pocketsage-v217';
 const ASSETS = [
   '/',
   '/index.html',
@@ -7,6 +7,7 @@ const ASSETS = [
   '/css/jeux.css',
   '/js/jeux-cerveau.js',
   '/js/coach-voix.js',
+  '/js/carnet.js',
   '/manifest.json'
 ];
 

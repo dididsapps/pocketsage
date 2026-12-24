@@ -1106,7 +1106,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 /* Hide Netlify badge */
 [data-netlify-deploy-id],[aria-label="Netlify"]{display:none!important}
 </style>
-<link rel="stylesheet" href="css/jeux.css?v=216">
+<link rel="stylesheet" href="css/jeux.css?v=217">
 </head>
 <body>
 
@@ -1810,11 +1810,11 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   <button class="nb" data-nav="legal" onclick="showLegal()"><span class="ni">📋</span><span class="nl">Légal</span></button>
 </div>
 
-<script src="js/jeux.js?v=216"></script>
-<script src="js/jeux-cerveau.js?v=216"></script>
-<script src="js/coach-voix.js?v=216"></script>
-<script src="js/monde-interieur.js?v=216"></script>
-<script src="js/monde-plus.js?v=216"></script>
+<script src="js/jeux.js?v=217"></script>
+<script src="js/jeux-cerveau.js?v=217"></script>
+<script src="js/coach-voix.js?v=217"></script>
+<script src="js/monde-interieur.js?v=217"></script>
+<script src="js/monde-plus.js?v=217"></script>
 <script>
 const _GH="https://pub-8cdc5500f1ab4785ba254b7335f7a68a.r2.dev/avatars/";
 // Fichier d'avatar : nom seul → CDN R2 ; chemin « avatars/… » → servi par le site. Une humeur peut avoir plusieurs GIF (tirage au hasard).
@@ -10959,7 +10959,7 @@ function openWorld(){
   if(btn)btn.classList.add('active');
   buildWorldScreen();
 }
-function backMod(){try{sportIllusStop();}catch(e){}try{clearTimer();if(APP._retRelax){APP._retRelax=false;openRelax();return;}if(APP.curMod)openMod(APP.curMod);else goHome();}catch(e){goHome();}}
+function backMod(){if(APP.curEx&&APP.curEx.mod==='carnet'&&document.querySelector('#scr-ex.on')){APP.curEx=null;goHome();return;}try{sportIllusStop();}catch(e){}try{clearTimer();if(APP._retRelax){APP._retRelax=false;openRelax();return;}if(APP.curMod)openMod(APP.curMod);else goHome();}catch(e){goHome();}}
 function clearTimer(){try{if(APP.timer){clearInterval(APP.timer);APP.timer=null;}}catch(e){}}
 
 // ════════════════════════════════════════════
@@ -14452,7 +14452,7 @@ function startEx(item,mod,idx,list){
 
 function renderEx(item,mod){
   const c=document.getElementById('ex-c');c.innerHTML='';
-  if(mod==='politesse'){renderPol(item,c);return;}
+  if(mod==='politesse'||item.situation){renderPol(item,c);return;}
   if(item.type==='Suite logique'){renderSuite(item,c);return;}
   if(item.type==='Intrus'){renderIntrus(item,c);return;}
   renderGeneric(item,c);
@@ -14541,6 +14541,7 @@ function mkNext(){
       startEx(list[idx+1],mod,idx+1,list);
     } else {
       // Fin de la liste : écran de bilan (étoiles, réussites)
+      if(mod==='carnet'){toast('📒 Carnet relu, bravo !','success');goHome();return;}
       try{showFinal(list,mod);}catch(e){if(mod)openMod(mod);else goHome();}
     }
   };
@@ -14663,6 +14664,7 @@ function ans(ok,btn,cont,item,c){
   if(!ok){btn.classList.add('ko');sndKO();senseiKO();}
   else{sndOK();senseiOK();}
   qStat(item,ok,btn&&(btn.dataset.v||btn.textContent));
+  if(window.carnetNote)carnetNote(item,ok);
   markDone(item,ok,c);qAvisRow(item,c);
   mkExpl(item,ok,c);
   if(!ok)reposerPlusTard(item);
@@ -14694,6 +14696,7 @@ function ansPol(ch,btn,cont,item,c){
   });
   if(ch.s){sndOK();senseiOK();}else{sndKO();senseiKO();}
   qStat(item,ch.s,ch.t);
+  if(window.carnetNote)carnetNote(item,ch.s);
   markDone(item,ch.s,c);
   {
     const ex=document.createElement('div');
@@ -14784,7 +14787,7 @@ function showFinal(list,mod){
 // DÉFIS
 // ════════════════════════════════════════════
 // Une étoile par défi et par jour (refaire sa séance le lendemain rapporte encore)
-function _dfEtoile(p,id){const j=new Date().toISOString().slice(0,10);p.dfJour=p.dfJour||{};if(p.dfJour[id]===j)return false;p.dfJour[id]=j;return true;}
+function _dfEtoile(p,id){const j=new Date().toISOString().slice(0,10);p.dfJour=p.dfJour||{};if(p.dfJour[id]===j)return false;p.dfJour[id]=j;markStreakToday();return true;}
 function startDefi(item,idx,list,auto){
   APP.curEx={item,mod:'defis',idx,list};
   try{coachStopVoice();}catch(e){}
@@ -15961,6 +15964,7 @@ function advHandleAnswer(ok, btn, container, item, c, isPol){
   else{sndKO();senseiKO();setTimeout(()=>showReactOverlay(false),300);}
   if(!isPol){qStat(item,ok,btn&&(btn.dataset&&btn.dataset.v||btn.textContent));qAvisRow(item,c);}
   // Sauvegarder
+  if(window.carnetNote)carnetNote(item,ok);
   const p=P();
   if(ok&&p&&!p.done[item.id]){p.score++;p.done[item.id]=true;saveApp();celebrate();sndStar();}
   // Résultat
@@ -16342,27 +16346,16 @@ const AudioDB = (() => {
 // STREAK SYSTEM
 // ════════════════════════════════════════════
 function getStreak(){
-  try{
-    const raw=localStorage.getItem('psa3_streak');
-    if(!raw)return{count:0,last:null};
-    const s=JSON.parse(raw);
-    const today=new Date().toDateString();
-    const yesterday=new Date(Date.now()-86400000).toDateString();
-    if(s.last===today)return s;
-    if(s.last===yesterday){return s;} // still valid, user hasn't played yet today
-    // streak broken
-    return{count:0,last:null};
-  }catch(e){return{count:0,last:null};}
+  // série propre à chaque enfant
+  const p=P(),x=p&&p.serie;if(!x)return{count:0,last:null};
+  const today=new Date().toDateString(),yesterday=new Date(Date.now()-86400000).toDateString();
+  return(x.last===today||x.last===yesterday)?x:{count:0,last:null};
 }
 function markStreakToday(){
-  try{
-    const s=getStreak();
-    const today=new Date().toDateString();
-    const yesterday=new Date(Date.now()-86400000).toDateString();
-    if(s.last===today)return; // already marked
-    const newCount=(s.last===yesterday)?s.count+1:1;
-    localStorage.setItem('psa3_streak',JSON.stringify({count:newCount,last:today}));
-  }catch(e){}
+  const p=P();if(!p)return;
+  const s=getStreak(),today=new Date().toDateString();
+  if(s.last===today)return; // déjà compté
+  p.serie={count:s.count+1,last:today};saveApp();
 }
 
 // ════════════════════════════════════════════
@@ -16479,7 +16472,10 @@ function _showParentPanel(){
     html+=`<div style="background:#f0f0ff;border-radius:12px;padding:14px;margin-bottom:12px">`;
     html+=`<b>${p.name}</b> · ${p.age} ans · ${p.score} ⭐<br>`;
     html+=streak.count===1?'Série actuelle : 1 jour 🔥<br>':`Série actuelle : ${streak.count} jours 🔥<br>`;
-    html+=`Activités réussies : ${Object.keys(p.done||{}).filter(k=>p.done[k]).length}</div>`;
+    html+=`Activités réussies : ${Object.keys(p.done||{}).filter(k=>p.done[k]).length}`;
+    const cr=window.carnetResume&&carnetResume();
+    if(cr)html+=`<br>Carnet de révision : ${cr.enCours} en cours · ${cr.maitrisees} maîtrisées 📒`;
+    html+=`</div>`;
   }
   html+=`<div style="margin-bottom:12px"><b>⏱️ Temps d'écran dans l'appli (tout compris) :</b> ${limit} min/jour<br>`;
   html+=`<button onclick="setParentLimit(30)" style="margin:4px;min-height:44px;padding:10px 14px;border-radius:8px;border:none;background:#6C63FF;color:#fff;cursor:pointer">30 min</button>`;
@@ -16805,7 +16801,7 @@ function checkSessionLimit(){
     if(!window._sessWarnAt||now-window._sessWarnAt>=600000){window._sessWarnAt=now;
       if(!(typeof _ttsPlaying!=='undefined'&&_ttsPlaying))toast('⏰ Temps de session écoulé ! Fais une pause 🌟');
       else window._sessWarnAt=now-540000; // réessayer dans ~1 min, une fois la lecture finie
-      markStreakToday();}
+    }
   }
 }
 setInterval(checkSessionLimit,30000);
@@ -16817,6 +16813,7 @@ buildHome=function(){
   // Streak display in hero
   const streak=getStreak();
   const heroName=document.getElementById('h-name');
+  if(streak.count===0){const v=document.getElementById('h-streak');if(v)v.remove();}
   if(heroName&&streak.count>0){
     let streakEl=document.getElementById('h-streak');
     if(!streakEl){
@@ -19340,16 +19337,17 @@ window.transferCoinsToWorld=function(n){
 
 })();
 </script>
-<script src="js/questions-plus-data.js?v=216"></script>
-<script src="js/questions-plus.js?v=216"></script>
-<script src="js/parcours-data.js?v=216"></script>
-<script src="js/parcours.js?v=216"></script>
-<script src="js/fiches.js?v=216"></script>
-<script src="js/relax.js?v=216"></script>
-<script src="js/ccm.js?v=216"></script>
-<script src="js/sport-illus.js?v=216"></script>
-<script src="js/savoirs-langue.js?v=216"></script>
-<script src="js/i18n-ui.js?v=216"></script>
+<script src="js/questions-plus-data.js?v=217"></script>
+<script src="js/questions-plus.js?v=217"></script>
+<script src="js/parcours-data.js?v=217"></script>
+<script src="js/parcours.js?v=217"></script>
+<script src="js/fiches.js?v=217"></script>
+<script src="js/relax.js?v=217"></script>
+<script src="js/ccm.js?v=217"></script>
+<script src="js/sport-illus.js?v=217"></script>
+<script src="js/savoirs-langue.js?v=217"></script>
+<script src="js/carnet.js?v=217"></script>
+<script src="js/i18n-ui.js?v=217"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
