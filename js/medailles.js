@@ -276,16 +276,19 @@
     g.strokeStyle=FOND[t.niv];g.lineWidth=24;g.strokeRect(30,30,1140,790);
     g.lineWidth=4;g.strokeRect(58,58,1084,734);
     g.textAlign='center';g.textBaseline='middle';
+    const T=s=>window.i18nUI?window.i18nUI.t(s):s;
+    const lg=(window.i18nUI?window.i18nUI.langue():'FR').toLowerCase();
+    g.direction=lg==='ar'?'rtl':'ltr';
     const ligne=(txt,y,taille,couleur,gras)=>{g.font=(gras?'bold ':'')+taille+'px Nunito, system-ui, sans-serif';g.fillStyle=couleur;g.fillText(txt,600,y,1000);};
-    ligne('DIPLÔME',135,72,'#2D2D44',true);
+    ligne(T('DIPLÔME'),135,72,'#2D2D44',true);
     ligne('PocketSage Academy',195,30,'#5A52D5',true);
     g.beginPath();g.arc(600,325,90,0,7);g.fillStyle=FOND[t.niv];g.globalAlpha=.25;g.fill();g.globalAlpha=1;
     ligne(t.ico,330,110,'#000');
-    ligne('Félicitations',455,30,'#666');
+    ligne(T('Félicitations'),455,30,'#666');
     ligne(String(p.name||'').trim().split(/\s+/)[0],520,76,'#2D2D44',true);
-    ligne(t.titre,602,44,'#2D2D44',true);
-    ligne(t.matiere+' · '+nomClasse(t.classe),658,34,'#444');
-    if(t.date)ligne(t.date.split('-').reverse().join('/'),718,28,'#666');
+    ligne(T(t.titre),602,44,'#2D2D44',true);
+    ligne(T(t.matiere)+' · '+T(nomClasse(t.classe)),658,34,'#444');
+    if(t.date)ligne(lg==='fr'?t.date.split('-').reverse().join('/'):new Date(t.date+'T12:00:00').toLocaleDateString(lg),718,28,'#666');
     ligne('pocketsage.org',766,28,'#5A52D5',true);
     return cv;
   }
